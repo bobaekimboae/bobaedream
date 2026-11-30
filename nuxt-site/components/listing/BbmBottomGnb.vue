@@ -1,6 +1,7 @@
 <script setup lang="ts">
 // 리액트 bbm-list.tsx 의 BbmBottomGnb(모바일 하단 탭바: 홈 · 채팅 · 매물등록(＋ 원형) · 커뮤니티 · 마이). onNotify(message) → emit("notify", message)
-import { bbmIcon } from "@proto/listing/bbm-list";
+import { bbmIcon, bbmFooterSix, bbmFooterSixItems, bbmFooterSixIcon, bbmFooterSixChoose } from "@proto/listing/bbm-list";
+import "@proto/listing/bbm-bottom-gnb6.css";
 import "@proto/listing/bbm-tokens.css";
 import "@proto/listing/thumbnail-states.css";
 
@@ -16,7 +17,17 @@ const chooseBottomMenu = (label: string, icon: string) => {
 };
 </script>
 <template>
-  <nav class="bbm-bottom-gnb" aria-label="하단 메뉴">
+  <!-- 푸터 메뉴 6개 시안(`&footer=six`): 리액트 BbmBottomGnbSix 와 같은 구성 -->
+  <nav v-if="bbmFooterSix" class="bbm-bottom-gnb is-six" aria-label="하단 메뉴">
+    <div class="bbm-bottom-gnb__inner">
+      <button v-for="[label, icon] in bbmFooterSixItems" :key="label" type="button" :class="`bbm-bottom-gnb__item${icon === 'search' ? ' is-active' : ''}`" :aria-current="icon === 'search' ? 'page' : undefined" @click="bbmFooterSixChoose(label, icon, (message) => emit('notify', message))">
+        <span v-if="icon === 'add'" class="bbm-bottom-gnb6__sell" aria-hidden="true"><span class="bbm-bottom-gnb6__icon" :style="{ '--gnb6-icon': bbmFooterSixIcon(icon, false) }" /></span>
+        <span v-else class="bbm-bottom-gnb6__icon" aria-hidden="true" :style="{ '--gnb6-icon': bbmFooterSixIcon(icon, icon === 'search') }" />
+        <span class="bbm-bottom-gnb__label">{{ label }}</span>
+      </button>
+    </div>
+  </nav>
+  <nav v-else class="bbm-bottom-gnb" aria-label="하단 메뉴">
     <img class="bbm-bottom-gnb__background" :src="bbmIcon('m-gnb-background')" alt="" aria-hidden="true" />
     <div class="bbm-bottom-gnb__inner">
       <template v-for="[label, icon] in items" :key="label">
