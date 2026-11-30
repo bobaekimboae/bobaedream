@@ -12,3 +12,6 @@
 .bbm-bottom-gnb.is-six .bbm-bottom-gnb__item.is-active .bbm-bottom-gnb__label { color: #222; font-weight: 700; }
 .bbm-bottom-gnb6__sell { display: grid; width: 20px; height: 20px; place-items: center; border-radius: 50%; background: #306BD9; }
 .bbm-bottom-gnb6__sell .bbm-bottom-gnb6__icon { width: 12px; height: 12px; background: #fff; }
+
+/* 6칸 푸터(막대 52)일 때 바닥글 아래 여백도 80 → 52 */
+*:has(> .bbm-bottom-gnb.is-six) .marketplace.is-bbm-m > .app-shell__footer { padding-bottom: calc(52px + var(--mobile-safe-area-height)); }

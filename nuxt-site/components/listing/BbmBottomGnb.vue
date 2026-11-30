@@ -17,7 +17,7 @@ const chooseBottomMenu = (label: string, icon: string) => {
 };
 </script>
 <template>
-  <!-- 푸터 메뉴 6개 시안(`&footer=six`): 리액트 BbmBottomGnbSix 와 같은 구성 -->
+  <!-- 푸터 메뉴 6개(기본, 이전 5칸은 `&footer=old`): 리액트 BbmBottomGnbSix 와 같은 구성 -->
   <nav v-if="bbmFooterSix" class="bbm-bottom-gnb is-six" aria-label="하단 메뉴">
     <div class="bbm-bottom-gnb__inner">
       <button v-for="[label, icon] in bbmFooterSixItems" :key="label" type="button" :class="`bbm-bottom-gnb__item${icon === 'search' ? ' is-active' : ''}`" :aria-current="icon === 'search' ? 'page' : undefined" @click="bbmFooterSixChoose(label, icon, (message) => emit('notify', message))">
