@@ -1,0 +1,14 @@
+/* 푸터 메뉴 6개 시안(2026-12-01, 미리보기 `&footer=six`): 홈 · 숏폼 · 커뮤니티 · 차량검색 · 판매 · 마이.
+   치수 = 초톳 앱 푸터 캡처 실측(384 환산: 막대 52 · 칸 64 · 아이콘 20 · 라벨 11/14 · 등록 원 20, 위로 튀어나오지 않음).
+   선택 표시 = 네이버 카페 방식(같은 그림의 채운 판 + 굵은 라벨). 아이콘 = 레딧 공식 원본(public/assets/bbm/footer6). 색은 판매 파랑 하나만. */
+.bbm-bottom-gnb.is-six { height: calc(52px + var(--device-safe-area-bottom, 0px)); padding-top: 0; border-top: 1px solid #EBEBEB; background: #fff; }
+.bbm-bottom-gnb.is-six::after { height: var(--device-safe-area-bottom, 0px); }
+.bbm-bottom-gnb.is-six .bbm-bottom-gnb__inner { height: 51px; }
+.bbm-bottom-gnb.is-six .bbm-bottom-gnb__item { flex: 1 1 0; min-width: 0; gap: 2px; margin-top: 0; padding: 9px 0 0; color: #8C8C8C; -webkit-tap-highlight-color: transparent; }
+.bbm-bottom-gnb.is-six .bbm-bottom-gnb__item:active { opacity: .6; }
+.bbm-bottom-gnb6__icon { display: block; width: 20px; height: 20px; background: currentColor; -webkit-mask: var(--gnb6-icon) center / contain no-repeat; mask: var(--gnb6-icon) center / contain no-repeat; }
+.bbm-bottom-gnb.is-six .bbm-bottom-gnb__label { color: inherit; font-size: 11px; font-weight: 400; line-height: 14px; letter-spacing: 0; white-space: nowrap; }
+.bbm-bottom-gnb.is-six .bbm-bottom-gnb__item.is-active { color: #222; }
+.bbm-bottom-gnb.is-six .bbm-bottom-gnb__item.is-active .bbm-bottom-gnb__label { color: #222; font-weight: 700; }
+.bbm-bottom-gnb6__sell { display: grid; width: 20px; height: 20px; place-items: center; border-radius: 50%; background: #306BD9; }
+.bbm-bottom-gnb6__sell .bbm-bottom-gnb6__icon { width: 12px; height: 12px; background: #fff; }

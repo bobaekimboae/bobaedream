@@ -11,6 +11,7 @@ import { truckPlaceV09 } from "../truck/scenario-v09";
 import { formatLocalListingPrice, localPriceDisclosure, translateListingText, useListingLocale } from "./listing-i18n";
 import "./bbm-tokens.css";
 import "./thumbnail-states.css";
+import "./bbm-bottom-gnb6.css";
 
 // QF-091: 개발 시안(dev.bbmuseum.co.kr/car/list) 원본과 같은 목록 부품. 수치·아이콘은 원본에서 뽑은 값(bbm-tokens.css, public/assets/bbm/).
 
@@ -851,7 +852,41 @@ export function BbmTextViewTable({ cars, likedIds, onOpen, onToggleLike }: { car
 }
 
 // ── 모바일 하단 탭바: 홈 · 채팅 · 매물등록(＋ 원형) · 커뮤니티 · 마이
+// 푸터 메뉴 6개 시안(2026-12-01 「푸터 메뉴를 초톳처럼 6개로」, 미리보기 `&footer=six`): 홈 · 숏폼 · 커뮤니티 · 차량검색 · 판매 · 마이.
+// 치수 = 초톳 푸터 실측, 선택 = 네이버 카페 방식(채운 아이콘), 아이콘 = 레딧 공식 원본, 색은 판매 파랑만. 매물 목록 화면이라 「차량검색」이 선택 상태다.
+export const bbmFooterSix = typeof window !== "undefined" && new URLSearchParams(window.location.search).get("footer") === "six";
+export const bbmFooterSixItems: Array<[string, string]> = [["홈", "home"], ["숏폼", "video-post"], ["커뮤니티", "users"], ["차량검색", "search"], ["판매", "add"], ["마이", "user"]];
+export const bbmFooterSixIcon = (name: string, active: boolean) => `url("${asset(`bbm/footer6/${name}-${active ? "fill" : "outline"}.svg`)}")`;
+export const bbmFooterSixChoose = (label: string, icon: string, onNotify: (message: string) => void) => {
+  if (icon === "search") return;
+  if (icon === "users") {
+    window.location.assign(new URL("community/naver-cafe-list.html", window.location.href).toString());
+    return;
+  }
+  onNotify(`${label}은(는) 정식 서비스에서 이용해 주세요.`);
+};
+function BbmBottomGnbSix({ onNotify }: { onNotify: (message: string) => void }) {
+  return (
+    <nav className="bbm-bottom-gnb is-six" aria-label="하단 메뉴">
+      <div className="bbm-bottom-gnb__inner">
+        {bbmFooterSixItems.map(([label, icon]) => {
+          const active = icon === "search";
+          return (
+            <button key={label} type="button" className={`bbm-bottom-gnb__item${active ? " is-active" : ""}`} aria-current={active ? "page" : undefined} onClick={() => bbmFooterSixChoose(label, icon, onNotify)}>
+              {icon === "add"
+                ? <span className="bbm-bottom-gnb6__sell" aria-hidden="true"><span className="bbm-bottom-gnb6__icon" style={{ ["--gnb6-icon" as string]: bbmFooterSixIcon(icon, false) }} /></span>
+                : <span className="bbm-bottom-gnb6__icon" aria-hidden="true" style={{ ["--gnb6-icon" as string]: bbmFooterSixIcon(icon, active) }} />}
+              <span className="bbm-bottom-gnb__label">{label}</span>
+            </button>
+          );
+        })}
+      </div>
+    </nav>
+  );
+}
+
 export function BbmBottomGnb({ onNotify }: { onNotify: (message: string) => void }) {
+  if (bbmFooterSix) return <BbmBottomGnbSix onNotify={onNotify} />;
   const items: Array<[string, string]> = [["홈", "home"], ["채팅", "chat"], ["매물등록", "register"], ["커뮤니티", "community"], ["마이", "my"]];
   const chooseBottomMenu = (label: string, icon: string) => {
     if (icon === "home") return;
