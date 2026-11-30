@@ -856,7 +856,7 @@ export function BbmTextViewTable({ cars, likedIds, onOpen, onToggleLike }: { car
 // 치수 = 초톳 푸터 실측, 선택 = 네이버 카페 방식(채운 아이콘), 아이콘 = 레딧 공식 원본, 색은 판매 파랑만. 매물 목록 화면이라 「차량검색」이 선택 상태다.
 // 6칸 푸터가 기본. 이전 5칸은 `&footer=old`로만 비교용으로 본다(서버 렌더에서도 기본은 6칸).
 export const bbmFooterSix = typeof window === "undefined" || new URLSearchParams(window.location.search).get("footer") !== "old";
-export const bbmFooterSixItems: Array<[string, string]> = [["홈", "home"], ["숏폼", "video-post"], ["커뮤니티", "users"], ["차량검색", "search"], ["판매", "add"], ["마이", "profile"]];
+export const bbmFooterSixItems: Array<[string, string]> = [["홈", "home"], ["숏폼카", "video-post"], ["차량검색", "search"], ["판매", "add"], ["커뮤니티", "users"], ["마이", "profile"]];
 export const bbmFooterSixIcon = (name: string, active: boolean) => `url("${asset(`bbm/footer6/${name}-${active ? "fill" : "outline"}.svg`)}")`;
 export const bbmFooterSixChoose = (label: string, icon: string, onNotify: (message: string) => void) => {
   if (icon === "search") return;

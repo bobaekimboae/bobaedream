@@ -18,7 +18,7 @@
 | 모바일 푸터 6칸 | 판매 원 | 22×22 · #306BD9 · 흰 더하기 13 · 위로 튀어나오지 않음 | 초톳 등록 원 약 21~23 | 같은 파일 .bbm-bottom-gnb6__sell | 원 크기·색 | 배포 |
 | 모바일 푸터 6칸 | 눌렀을 때 | 투명도 0.6 | 초톳 눌림 표시 | 같은 파일 :active | 눌러 보기 | 배포 |
 | 모바일 푸터 6칸 | 바닥글 아래 여백 | 52 + 안전 영역 | 푸터가 바닥글을 가리지 않게 | 같은 파일 마지막 줄 | 맨 아래까지 스크롤 | 배포 |
-| 모바일 푸터 6칸 | 메뉴 순서·동작 | 홈 · 숏폼 · 커뮤니티 · 차량검색(목록에서 선택) · 판매 · 마이. 커뮤니티만 이동, 나머지는 안내 | 사용자 지시 2026-12-01 | src/prototype/listing/bbm-list.tsx bbmFooterSixItems | 각 칸 눌러 보기 | 배포 |
+| 모바일 푸터 6칸 | 메뉴 순서·동작 | 홈 · 숏폼카 · 차량검색(목록에서 선택) · 판매 · 커뮤니티 · 마이. 커뮤니티만 이동, 나머지는 안내 | 노아성 팀장 의견 · 사용자 지시 2026-12-01 | src/prototype/listing/bbm-list.tsx bbmFooterSixItems | 각 칸 눌러 보기 | 배포 |
 | 모바일 푸터 6칸 | 비교 주소 | &footer=old = 이전 5칸 | 사용자 지시 | bbm-list.tsx bbmFooterSix | 주소 끝에 붙여 열기 | 배포 |
 | 모바일 화면 전체 | 화면 높이 | min-height 100dvh(주소창이 보여도 지금 보이는 높이) | 100vh는 주소창만큼(약 56) 아래가 밀려 푸터가 안 보였음 | src/prototype/base.css 7행 | 실제 폰 크롬에서 주소창 보인 채 푸터 확인 | 배포 PR #1243 |
 | 초톳 앱 푸터(참고 원본) | 실측값 | 높이 약 55 · 6칸 · 누르는 폭 약 57 · 피치 약 65 · 아이콘 16~17 · 등록 원 약 21 · 프사 약 20.5 · 라벨 줄 약 12.8 | POCO F7 Pro 1080×2400 캡처 ÷2.8125 | — | 코덱스 마스터 재확인 요청 | 미확인(1명 측정) |
@@ -28,7 +28,7 @@
 | 메뉴 | 파일(비선택 / 선택) | 출처 | 크기 | 색 처리 | 규칙 |
 |---|---|---|---|---|---|
 | 홈 | home-outline.svg / home-fill.svg | 레딧 공식 reddit/devvit-docs docs/assets/icons | 20 | CSS mask + currentColor | 원본 파일 수정 금지, icon- 접두어만 뺌 |
-| 숏폼 | video-post-outline.svg / video-post-fill.svg | 같음 | 20 | 같음 | 같음 |
+| 숏폼카 | video-post-outline.svg / video-post-fill.svg | 같음 | 20 | 같음 | 같음 |
 | 커뮤니티 | users-outline.svg / users-fill.svg | 같음 | 20 | 같음 | 같음 |
 | 차량검색 | search-outline.svg / search-fill.svg | 같음 | 20 | 같음 | 같음 |
 | 판매 | add-outline.svg(선택 판 없음) | 같음 | 13(22 파랑 원 안) | mask + 흰색 | 원 색 #306BD9 |
