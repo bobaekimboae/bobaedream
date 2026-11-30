@@ -37,7 +37,6 @@ import KeyboardInputVue from "../mobile/KeyboardInput.vue";
 import MobileScroll from "../mobile/MobileScroll.vue";
 import Icon from "../shared/Icon.vue";
 import CatalogSearchResults from "../vehicle-catalog/CatalogSearchResults.vue";
-import ListingLanguageSelect from "./ListingLanguageSelect.vue";
 import BbIcon from "./BbIcon.vue";
 import ChototSearchIcon from "./ChototSearchIcon.vue";
 import BookmarkFilledIcon from "../icons/BookmarkFilledIcon.vue";
@@ -232,7 +231,6 @@ export const Header = defineComponent((props: HeaderProps) => {
           <span class="search-divider" />
           <button type="button" class={`search-save${searchSaved ? " is-saved" : ""}`} aria-label={searchSaved ? "저장한 검색 조건 삭제" : "검색 조건 저장"} aria-pressed={searchSaved} onPointerdown={(event: PointerEvent) => event.preventDefault()} onClick={onToggleSearchSaved}>{searchSaved ? <BookmarkFilledIcon /> : headerIcon("bookmark", "bookmark.svg")}</button>
         </label>
-        <ListingLanguageSelect compact />
         <button class="icon-button" type="button" aria-label="저장한 매물 열기" onClick={onOpenFavorites}>{headerIcon("heart", "heart.svg")}</button>
         {!bbm ? <button class="icon-button" type="button" aria-label="메시지">{headerIcon("chat", "message.svg")}</button> : null}
       </header>
