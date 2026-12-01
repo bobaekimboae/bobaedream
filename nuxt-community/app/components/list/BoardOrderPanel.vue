@@ -395,7 +395,7 @@ defineExpose({ openPanel, closePanel, isOpen: () => open.value })
             <div><strong>내 게시판</strong><span class="boardOrderGuide">{{ editing ? '끌어서 순서 바꾸기' : '눌러서 게시판 이동' }}</span></div>
             <div class="boardOrderHeadActions">
               <button class="boardOrderRestore" type="button" @click="restore"><img :src="a('assets/reddit-ui/icon-refresh-outline.svg')" alt="">기본값 복원</button>
-              <button class="boardOrderEdit" :aria-pressed="(editing)" @click="setEditing(!editing)"><img :src="a(editing ? 'assets/reddit-ui/icon-checkmark-outline.svg' : 'assets/reddit-ui/icon-edit-outline.svg')" alt=""><span class="boardOrderEditLabel">{{ editing ? '완료' : '편집' }}</span></button>
+              <button class="boardOrderEdit" :aria-pressed="(editing)" @click="setEditing(!editing)"><img :src="a(editing ? 'assets/reddit-ui/icon-checkmark-fill.svg' : 'assets/reddit-ui/icon-edit-outline.svg')" alt=""><span class="boardOrderEditLabel">{{ editing ? '완료' : '편집' }}</span></button>
             </div>
           </div>
           <div ref="myGrid" class="boardOrderMyGrid">
