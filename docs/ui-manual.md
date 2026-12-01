@@ -45,6 +45,13 @@
 | 마이 | profile-outline.svg / profile-fill.svg | 같음 | 20 | mask + currentColor | 로그인 뒤 원형 프사 20은 다음 단계 |
 | (예비) | user-outline.svg / user-fill.svg | 같음 | — | — | profile로 바꾸기 전 것, 지금 안 씀 |
 | 폴더 | public/assets/bbm/footer6/ + CREDITS.md |  |  |  | 새 아이콘은 출처를 CREDITS.md에 적는다 |
+| 커뮤니티 · 전체 게시판 창 빼기 / 추가 | icon-subtract-fill.svg / icon-add-fill.svg | 레딧 공식 reddit/devvit-docs 48655e3 | 10(회색 원 16 안) | img + filter로 흰색 | 원은 CSS #9A9A9A, 값은 --bp-badge-glyph |
+| 커뮤니티 · 글만 보기 사진 / 영상 표시 | icon-image-post-outline.svg / icon-video-post-outline.svg | 같음 | 14 | 투명도 .58 | 치지직 media-image · media-video 대체 |
+| 커뮤니티 · 베스트 랭킹 안내 | icon-info-outline.svg | 같음 | 기존 크기 | — | 초톳 info 대체 |
+| 커뮤니티 · 연비·전비 위치 / 저장 | icon-location-outline.svg / icon-save-outline.svg | 같음 | 18 / 기존 크기 | — | 초톳 location · bookmark 대체 |
+| 커뮤니티 · 결함·불만 · 리뷰 저장 / 사진 / 필터 | icon-save-outline.svg / icon-camera-outline.svg / icon-filter-outline.svg | 같음 | 기존 크기(필터 14) | — | 치지직 bookmark · camera · filter 대체 |
+| 커뮤니티 · 그대로 둔 것 | 댓글·추천·비추천(네이버), 평점 별(초톳), 마이·찜·PC 머리줄(assets/icons/bb) | — | — | — | 사용자 지시·사이트 공용이라 유지 |
+| 커뮤니티 폴더 | public/community/assets/reddit-ui/icon-*.svg |  |  |  | 레딧 원본 파일 이름 그대로(icon- 접두어 유지) |
 
 ## 3. 작업 매뉴얼
 
@@ -70,6 +77,7 @@
 | 2026-12-01 | #1243 b30a0e2 | 실제 폰에서 푸터 안 보이던 문제(100vh → 100dvh) | f3ec6bb에 포함 | POCO 크롬 |
 | 2026-12-01 | f3ec6bb | 부의장 조합(라벨 #707070 · 판매 원 22 · 마이 profile) | f3ec6bb · 번들 assets/main-DPCCGvVP.js | POCO 크롬 08:06 KST 배지 |
 | 2026-12-01 | #1253 | 커뮤니티 전체 게시판 창: 실제 폰(POCO 크롬) 재측정으로 제목·「내 게시판」 글자 1.07 올림, 길게 누르기 400 → 393ms, 사진·파비콘 404 수정 | 배포 전 | 에뮬레이션 360·384·393·412(실제 폰 재측정은 배포 뒤) |
+| 2026-12-01 | #1255 5e82ea8 | 커뮤니티 아이콘 레딧 통일 보강(창 빼기·추가, 사진·영상 표시, 안내, 위치, 저장, 사진, 필터 11곳) | 병합 전 | 로컬 384 전후 비교(넘침 0 · 오류 0) |
 
 ## 5. 평가 요청 · 미확인
 
