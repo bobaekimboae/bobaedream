@@ -15,8 +15,8 @@ export const boardPanelMotion = {
   reflowEase: 'cubic-bezier(.2,.7,.3,1)',
   // D-07 끄는 칩: 크기·그림자 변화 없음
   dragScale: 1,
-  // D-04 길게 눌러 편집 시작(원본 누른 순간 미측정 → 안드로이드 기본 길게 누르기 400ms)
-  longPressMs: 400,
+  // D-09: 텐센트가 누름을 받은 뒤 첫 편집 표시까지 5회 중앙값 392.98ms.
+  longPressMs: 393,
   dragHoldMs: 180,
 } as const
 export const boardPanelIsSheetWidth = () => typeof matchMedia === 'function' && matchMedia('(max-width: 767px)').matches

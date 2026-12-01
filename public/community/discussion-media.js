@@ -43,7 +43,10 @@
     var count=Number(post.photos)||0;
     if(count<=0)return [];
     var id=Number(post.id);
-    return (related[id]||[id]).slice(0,Math.min(6,count)).map(function(mediaId){
+    if(!related[id]){
+      return post.thumbnail ? [{src:post.thumbnail,ratio:0,mediaId:0}] : [];
+    }
+    return related[id].slice(0,Math.min(6,count)).map(function(mediaId){
       return {src:src(mediaId),ratio:ratio[mediaId]||1,mediaId:mediaId};
     });
   }
