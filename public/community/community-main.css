@@ -158,7 +158,7 @@ img { display: block; max-width: 100%; }
 .channel-nav h2 { font-size: 18px; margin: 0 0 14px; }
 .channel-nav button { width: 100%; min-height: 46px; border: 0; background: transparent; display: grid; grid-template-columns: 24px 1fr auto; gap: 8px; align-items: center; text-align: left; color: #25324a; border-radius: 6px; padding: 0 9px; cursor: pointer; font-weight: 800; }
 .channel-nav button img { width: 20px; height: 20px; }
-.channel-nav button[data-category="photo"] img { content: url("../icons/chotot/chotot-common-image.svg"); }
+.channel-nav button[data-category="photo"] img { content: url("assets/reddit-ui/icon-image-post-outline.svg"); }
 .channel-nav button.active { background: #e6f0ff; color: var(--brand-strong); }
 .channel-nav .count { border-radius: 12px; padding: 3px 7px; background: #ffe8e4; color: var(--danger); font-size: 11px; }
 .channel-links { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 10px; }

@@ -445,7 +445,7 @@ defineExpose({ openPanel, closePanel, isOpen: () => open.value })
               :aria-label="boardById[id]!.displayName + ' 내 게시판에서 제외'"
               @pointerdown.stop
               @click.stop="removeBoard(($event.currentTarget as HTMLElement).parentElement as HTMLElement, id)"
-            ><img :src="a('assets/reddit-ui/icon-clear-fill.svg')" alt=""></button></div>
+            ><img :src="a('assets/reddit-ui/icon-subtract-fill.svg')" alt=""></button></div>
           </div>
           <div class="boardOrderAvailable">
             <div ref="tabs" class="boardOrderSectionTabs" role="tablist" aria-label="게시판 분류">
@@ -471,7 +471,7 @@ defineExpose({ openPanel, closePanel, isOpen: () => open.value })
                     :data-board-id="board.id"
                     :aria-label="board.displayName + ' 내 게시판에 추가'"
                     @click="addBoard($event, board.id)"
-                  ><span>{{ board.shortName }}</span><img class="boardOrderPlusIcon" :src="a('assets/reddit-ui/icon-add-outline.svg')" alt=""></button>
+                  ><span>{{ board.shortName }}</span><img class="boardOrderPlusIcon" :src="a('assets/reddit-ui/icon-add-fill.svg')" alt=""></button>
                 </div>
                 <p v-else class="boardOrderSectionEmpty">모두 ‘내 게시판’에 추가했어요</p>
               </section>

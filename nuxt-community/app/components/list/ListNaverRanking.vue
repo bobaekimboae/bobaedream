@@ -7,7 +7,6 @@ import { useListPageCtx } from '~/composables/list/useListPage'
 const page = useListPageCtx()
 const router = useRouter()
 const a = (p: string) => communityAsset(p)
-const site = (p: string) => siteAsset(p)
 const infoOpen = ref(false)
 const failed = reactive(new Set<string>())
 const tabs: Array<[string, string]> = [['popular', '많이 본'], ['comment', '댓글 많은'], ['recommend', '추천 많은']]
@@ -39,7 +38,7 @@ const heading = computed(() => tabs.find(t => t[0] === page.rankingMetric.value)
     <div class="naverRankingTabs" role="tablist" aria-label="랭킹 기준">
       <button v-for="[id, label] in tabs" :key="id" type="button" role="tab" :aria-selected="(id === page.rankingMetric.value)" :class="id === page.rankingMetric.value ? 'on' : ''" :data-ranking-metric="id" @click="page.rankingMetric.value = id"><span>{{ label }}</span></button>
     </div>
-    <div class="naverRankingHeading"><strong>{{ heading }} 랭킹</strong><button type="button" data-ranking-info aria-label="랭킹 집계 기준 안내" :aria-expanded="(infoOpen)" @click="infoOpen = !infoOpen"><img :src="site('icons/chotot/chotot-common-info.svg')" alt=""></button><div class="naverRankingPopover" data-ranking-popover :hidden="!infoOpen">조회·댓글·추천 반응을 기준으로 정렬합니다.<br>실시간 수치와 다를 수 있습니다.</div></div>
+    <div class="naverRankingHeading"><strong>{{ heading }} 랭킹</strong><button type="button" data-ranking-info aria-label="랭킹 집계 기준 안내" :aria-expanded="(infoOpen)" @click="infoOpen = !infoOpen"><img :src="a('assets/reddit-ui/icon-info-outline.svg')" alt=""></button><div class="naverRankingPopover" data-ranking-popover :hidden="!infoOpen">조회·댓글·추천 반응을 기준으로 정렬합니다.<br>실시간 수치와 다를 수 있습니다.</div></div>
   </section>
   <div class="naverRankingRows">
     <template v-if="groups.length">

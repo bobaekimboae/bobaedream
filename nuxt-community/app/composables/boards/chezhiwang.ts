@@ -7,11 +7,11 @@ export const czwCommentKey = 'bobae-chezhiwang-complaint-comments-v1'
 export const czwSearchKey = 'bobae-chezhiwang-search-v1'
 export const czwIcons: Record<string, string> = {
   back: 'assets/reddit-ui/back.svg', share: 'assets/chzzk-detail/icons/share-reddit.svg', chat: 'assets/reactions/comment-outline.svg', like: 'assets/reactions/recommend.svg',
-  save: 'assets/chzzk-detail/icons/bookmark.svg', write: 'assets/reddit-ui/write.svg', photo: 'assets/chzzk-detail/icons/camera.svg', check: '../%61ssets/register/chotot-v01/check-mark.svg',
+  save: 'assets/reddit-ui/icon-save-outline.svg', write: 'assets/reddit-ui/write.svg', photo: 'assets/reddit-ui/icon-camera-outline.svg', check: '../%61ssets/register/chotot-v01/check-mark.svg',
 }
 export const czsIcons: Record<string, string> = {
   search: 'assets/reddit-ui/search.svg', right: 'assets/reddit-ui/chevron-right.svg', del: 'assets/reddit-ui/delete.svg', chat: 'assets/reactions/comment-outline.svg',
-  like: 'assets/reactions/recommend.svg', back: 'assets/reddit-ui/back.svg', share: 'assets/chzzk-detail/icons/share-reddit.svg', filter: 'assets/chzzk-detail/icons/filter.svg',
+  like: 'assets/reactions/recommend.svg', back: 'assets/reddit-ui/back.svg', share: 'assets/chzzk-detail/icons/share-reddit.svg', filter: 'assets/reddit-ui/icon-filter-outline.svg',
   chevron: 'assets/reddit-ui/chevron-down.svg',
 }
 export const KEYS = ['f_from', 'f_to', 'f_pmin', 'f_pmax', 'f_brand', 'f_model', 'f_trim', 'f_body', 'f_fuel', 'f_price', 'f_origin', 'f_country', 'f_age', 'f_quality', 'f_service', 'f_other', 'f_sales']
