@@ -6,6 +6,7 @@ export default defineNuxtConfig({
     '~/assets/css/main.css',
     '~/../../public/community/hupu-board-navigation.css',
     '~/../../public/community/community-layout-align.css',
+    '~/../../public/community/board-order-panel.css',
   ],
   app: {
     baseURL: process.env.NUXT_APP_BASE_URL || '/bobaedream/nuxt-community/',

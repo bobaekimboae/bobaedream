@@ -46,6 +46,7 @@ useHead({
     { rel: 'stylesheet', href: siteAsset('assets/fonts/pretendard/pretendard-guazi.css'), tagPriority: 100 },
     ...staticCss.map((f, i) => ({ rel: 'stylesheet' as const, href: communityAsset(f), tagPriority: 101 + i })),
     { rel: 'stylesheet', href: communityAsset('community-layout-align.css'), tagPriority: 201 },
+    { rel: 'stylesheet', href: communityAsset('board-order-panel.css'), tagPriority: 202 },
     { rel: 'icon', href: communityAsset('assets/chzzk-detail/author-avatar.png') },
   ],
   style: [
