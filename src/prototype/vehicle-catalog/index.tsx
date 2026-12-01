@@ -210,12 +210,18 @@ export function CatalogLogo({ path, name, kind = "list", scope = "car" }: { path
   })() : null;
   const sheetSize = kind === "sheet" && approved ? (() => {
     const ratio = approved.width / approved.height;
-    if (name === "현대") return { width: 35, height: 35 / ratio };
-    if (name === "기아") return { width: 38, height: 38 / ratio };
-    if (name === "르노코리아(삼성)") return { width: 30.5 * ratio, height: 30.5 };
-    if (name === "기타 제조사" || name === "기타 수입차") return { width: 30, height: 30 };
-    if (ratio <= 1.25) return { width: Math.min(40, 30 * ratio), height: 30 };
-    return { width: 40, height: Math.min(30, 40 / ratio) };
+    // 2026-12-01 차란차 앱 제조사 목록 실측(같은 폰, 잉크 크기): 원형 28 · 세로형 너비 약 24(높이 최대 35) · 가로형 높이 약 19(너비 32.6~38.8)
+    if (name === "현대") return { width: 34.9, height: 34.9 / ratio };
+    if (name === "아우디") return { width: 32.6, height: 32.6 / ratio };
+    if (name === "제네시스") return { width: 40, height: 40 / ratio };
+    if (name === "포르쉐") return { width: 29.5 * ratio, height: 29.5 };
+    if (name === "기타 제조사" || name === "기타 수입차") return { width: 28, height: 28 };
+    if (ratio <= 1.25) {
+      const height = Math.min(35, Math.max(28, 24 / ratio));
+      return { width: Math.min(40, height * ratio), height };
+    }
+    const width = Math.min(38.8, Math.max(32.6, 19 * ratio));
+    return { width, height: width / ratio };
   })() : null;
   const style = sheetSize
     ? { width: `${sheetSize.width}px`, height: `${sheetSize.height}px` }
