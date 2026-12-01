@@ -1,0 +1,17 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({args:['--no-proxy-server']});
+const W=+(process.argv[2]||384);
+const p=await b.newPage({viewport:{width:W,height:810},deviceScaleFactor:2.8125,isMobile:true,hasTouch:true});
+await p.goto('http://127.0.0.1:4813/nuxt-community/#/?menu=all',{waitUntil:'networkidle'});
+await p.waitForTimeout(1500);
+await p.screenshot({path:`ours_normal_${W}.png`});
+const q=()=>p.evaluate(()=>{const o={};const g=(k,s,n=40)=>{o[k]=[...document.querySelectorAll(s)].slice(0,n).map(e=>{const b=e.getBoundingClientRect();return [+b.x.toFixed(2),+b.y.toFixed(2),+b.width.toFixed(2),+b.height.toFixed(2)]})};
+g('panel','.boardOrderPanel');g('title','#boardOrderTitle');g('close','.boardOrderClose img');g('label','.boardOrderHeading strong');g('restore','.boardOrderRestore');g('edit','.boardOrderEdit');g('chips','.boardOrderMyGrid > *');g('avail','.boardOrderAvailable');g('tabs','.boardOrderSectionTabs');g('atitle','.boardOrderAvailableTitle');g('add','.boardOrderAdd');g('remove','.boardOrderRemove');
+const cs=(s)=>{const e=document.querySelector(s);if(!e)return null;const c=getComputedStyle(e);return [c.fontSize,c.fontWeight,c.color,c.backgroundColor,c.borderRadius].join(' ')};
+o.css={title:cs('#boardOrderTitle'),label:cs('.boardOrderHeading strong'),chip:cs('.boardOrderItem[data-movable]'),name:cs('.boardOrderItem[data-movable] .boardOrderName'),edit:cs('.boardOrderEdit'),atitle:cs('.boardOrderAvailableTitle'),hscroll:document.documentElement.scrollWidth+'/'+innerWidth};return o});
+const n=await q();
+await p.click('.boardOrderEdit');await p.waitForTimeout(400);await p.screenshot({path:`ours_edit_${W}.png`});
+const e=await q();
+require('fs').writeFileSync(`ours_${W}.json`,JSON.stringify({n,e}));
+console.log(JSON.stringify(n.css)); console.log('panel',n.panel,'title',n.title,'close',n.close,'label',n.label,'restore',n.restore,'edit',n.edit);console.log('chips',n.chips.slice(0,5),'last',n.chips.at(-1));console.log('avail',n.avail,'tabs',n.tabs,'atitle',n.atitle.slice(0,2),'add',n.add.slice(0,2));console.log('remove',e.remove.slice(0,2),'editbtn',e.edit);
+await b.close()})();

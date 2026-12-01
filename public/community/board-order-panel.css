@@ -1,0 +1,71 @@
+/* 「전체 게시판」 창 모양 값(한 곳). 2026-12-01 「텐센트 동일하게 하고 하단 분류 탭은 유지하자 바이두처럼」.
+   근거: 텐센트 비디오 9.04.90 「全部频道」 POCO F7 Pro 무손실 캡처(1080×2400 ÷ 2.8125 = 384dp, 상태 표시줄 43dp 아래 기준).
+   글자 크기는 그 폰의 글꼴 크기 1.1배가 들어간 「보이는 값」이다. 행 번호(S-xx)는 reports 측정표와 같다.
+   이 파일은 hupu-board-navigation.css · community-layout-align.css 의 창 규칙을 마지막에 덮는다. 값은 여기서만 고친다.
+   원본과 다르게 둔 것: 아이콘(레딧 원본) · 분류 탭(바이두 실측) · 선택 칩 검정(11-03 결정) · 순서 잠금 없음 · 한글 글꼴. */
+html body .boardOrderBackdrop .boardOrderPanel{
+  --bp-side:16px;            /* S-01 좌우 여백 16 */
+  --bp-title-size:21px;      /* S-02 제목 잉크 높이 18.5 → 한글 21px */
+  --bp-label-size:17.5px;    /* S-05 「내 게시판」·구역 제목 잉크 15.3 → 17.5px */
+  --bp-action-size:13px;     /* S-07 오른쪽 글자 버튼 */
+  --bp-chip-h:40px;          /* S-10 칩 82×40 */
+  --bp-chip-gap:8px;         /* S-11 칩 사이 8 · 줄 간격 48 */
+  --bp-chip-bg:#f1f1f1;      /* S-12 */
+  --bp-chip-size:15px;       /* S-13 칩 글자 잉크 13.5 → 한글 15px */
+  --bp-ink:#111;             /* S-14 글자색 */
+  --bp-ink-fixed:#ababab;    /* S-15 편집 중 고정 칩 글자 */
+  --bp-badge:16px;           /* S-16 빼기·추가 원 16, 칩 위 −4 · 오른쪽 +4 */
+  --bp-badge-bg:#9a9a9a;
+  --bp-divider:#e7e7e7;      /* S-18 구분선, 마지막 칩 아래 24 */
+}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeader{height:50px!important;flex:0 0 50px!important;padding:0 calc(var(--bp-side) - 10px) 0 var(--bp-side)!important;grid-template-columns:1fr 44px}
+html body .boardOrderBackdrop .boardOrderPanel #boardOrderTitle{position:static!important;top:auto!important;margin:0;color:var(--bp-ink)!important;font-size:var(--bp-title-size)!important;line-height:28px!important;font-weight:500!important;letter-spacing:-.02em;transform:translateY(1.8px)}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderClose{transform:translate(-4px,-.9px)!important;width:44px;height:44px}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderClose img{width:15px!important;height:15px!important;opacity:1;filter:brightness(0)}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderBody{padding:0 var(--bp-side) calc(24px + env(safe-area-inset-bottom))!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading,html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading:first-child{min-height:46px!important;height:46px;margin:0 0 4px!important;align-items:center}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading>div{align-items:center}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading strong,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAvailableTitle{color:var(--bp-ink)!important;font-size:var(--bp-label-size)!important;line-height:24px!important;font-weight:600!important;letter-spacing:-.02em}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading strong{position:relative;top:.7px}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeadActions{gap:12px}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderRestore,html body .boardOrderBackdrop .boardOrderPanel .boardOrderEdit{height:44px;gap:2px;color:var(--bp-ink)!important;font-size:var(--bp-action-size)!important;line-height:18px!important;font-weight:400!important;letter-spacing:-.01em}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderRestore img,html body .boardOrderBackdrop .boardOrderPanel .boardOrderEdit img{width:14px!important;height:14px!important;opacity:1;filter:brightness(0)}
+html body .boardOrderBackdrop.isEditing .boardOrderPanel .boardOrderRestore{display:none}
+html body .boardOrderBackdrop.isEditing .boardOrderPanel .boardOrderEdit{color:var(--bp-ink)!important;font-weight:400!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderMyGrid,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAvailableGrid,html body .boardOrderBackdrop .boardOrderPanel[data-grid-columns] .boardOrderMyGrid,html body .boardOrderBackdrop .boardOrderPanel[data-grid-columns] .boardOrderAvailableGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:var(--bp-chip-gap)!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderItem,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd{height:var(--bp-chip-h)!important;padding:0 4px!important;border:0!important;border-radius:999px!important;background:var(--bp-chip-bg)!important;overflow:visible;transition:none!important;transform:none;box-shadow:none!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderItem:active,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd:active{background:var(--bp-chip-bg)!important;transform:none}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderName,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd span{position:static!important;top:auto!important;color:var(--bp-ink)!important;font-size:var(--bp-chip-size)!important;line-height:20px!important;font-weight:400!important;letter-spacing:-.03em!important;transform:translateY(1.2px)}
+html body .boardOrderBackdrop.isEditing .boardOrderPanel .boardOrderItem.boardOrderFixed .boardOrderName{color:var(--bp-ink-fixed)!important}
+html body .boardOrderBackdrop:not(.isEditing) .boardOrderPanel .boardOrderItem.selected,html body .boardOrderBackdrop:not(.isEditing) .boardOrderPanel .boardOrderItem.selected:active{background:#161823!important}
+html body .boardOrderBackdrop:not(.isEditing) .boardOrderPanel .boardOrderItem.selected .boardOrderName{color:#fff!important;font-weight:500!important}
+html body .boardOrderBackdrop.isEditing .boardOrderPanel .boardOrderItem.selected .boardOrderName{font-weight:400!important}
+/* 끄는 칩(D-07): 크기·그림자 변화 없음 */
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderItem.dragging{background:var(--bp-chip-bg)!important;border:0!important;box-shadow:none!important;opacity:.92;z-index:5}
+/* 빼기 · 추가 원(S-16): CSS 로 그린 원과 흰 막대. 편집 중에만 보인다(D-03 약 80ms 로 나타남). */
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove{right:-18px!important;top:-18px!important;width:44px;height:44px}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove img,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd .boardOrderPlusIcon{display:none!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove:before,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd:after{content:""!important;display:block!important;position:absolute;width:var(--bp-badge);height:var(--bp-badge);border-radius:50%;pointer-events:none;background:
+  linear-gradient(#fff,#fff) center/8px 1.5px no-repeat,var(--bp-badge-bg);animation:bpBadgeIn .08s linear}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove:before{right:14px;top:14px}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd{position:relative;display:flex;align-items:center;justify-content:center;gap:0}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd:after{right:-4px;top:-4px;left:auto;background:linear-gradient(#fff,#fff) center/8px 1.5px no-repeat,linear-gradient(#fff,#fff) center/1.5px 8px no-repeat,var(--bp-badge-bg)}
+html body .boardOrderBackdrop:not(.isEditing) .boardOrderPanel .boardOrderAdd:after{display:none!important}
+@keyframes bpBadgeIn{from{opacity:0}to{opacity:1}}
+/* 구분선(S-18) + 분류 탭(바이두 방식 유지) */
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderAvailable{margin-top:24px!important;position:relative}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderAvailable:before{content:"";display:block;height:1px;background:var(--bp-divider);transform:scaleY(.5);transform-origin:0 0}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderSectionTabs{margin:8px calc(var(--bp-side) * -1) 12px!important;padding:0 var(--bp-side) 2px!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderSectionTabs button{color:#595959;font-size:15px;font-weight:400}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderSectionTabs button.on{color:var(--bp-ink);font-weight:700}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderSectionTabs button.on:after{background:var(--bp-ink)}
+/* 구역 제목(S-19·20): 앞 칩 아래 28.4 → 제목 잉크, 제목 잉크 아래 19.2 → 칩 */
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderAvailableSection+.boardOrderAvailableSection{margin-top:24px!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderAvailableTitle{margin:0 0 15px!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderSectionEmpty{color:#8c8c8c;font-size:13px;line-height:18px}
+/* 모바일 폭: 원본처럼 화면 전체를 덮는 흰 창(둥근 모서리·검은 바탕 없음). 768 이상은 가운데 창 그대로. */
+@media(max-width:767px){
+  html body .boardOrderBackdrop{background:transparent!important;align-items:stretch}
+  html body .boardOrderBackdrop .boardOrderPanel{height:100dvh!important;max-width:none;border-radius:0!important;--board-panel-height:100dvh;will-change:transform,opacity}
+}
+@media(prefers-reduced-motion:reduce){html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove:before,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd:after{animation:none}}

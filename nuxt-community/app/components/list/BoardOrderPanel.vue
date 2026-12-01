@@ -3,6 +3,7 @@
 // 바이두 「我的频道管理」 동작: 길게 누르면 편집, 편집 중 누르면 빼기, 날아가는 이동, 손가락을 따라오는 끌기, 분류 탭 따라가기.
 import { boardById, defaultActiveOrder, loadChannelState, menuSections, movableBoards, normalizeActiveOrder, saveChannelState } from '~/composables/list/listBoards'
 import { useListNavCtx } from '~/composables/list/useListNav'
+import { boardPanelIsSheetWidth, boardPanelMotion as motion } from '~/composables/list/boardPanelMotion'
 
 const nav = useListNavCtx()
 const a = (p: string) => communityAsset(p)
@@ -20,6 +21,7 @@ const myGrid = ref<HTMLElement | null>(null)
 const tabs = ref<HTMLElement | null>(null)
 const sectionsEl = ref<HTMLElement | null>(null)
 let opener: HTMLElement | null = null
+let closeAnim: Animation | null = null
 let toastTimer: ReturnType<typeof setTimeout> | undefined
 const reduceMotion = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -73,11 +75,11 @@ function animateTiles(before: Record<string, DOMRect>, fly?: { target?: Element 
     const now = el.getBoundingClientRect()
     const dx = old.left - now.left, dy = old.top - now.top
     if (!dx && !dy) return
-    el.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px)' }, { transform: 'none' }], { duration: 240, easing: 'cubic-bezier(.2,0,0,1)' })
+    el.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px)' }, { transform: 'none' }], { duration: motion.reflowMs, easing: motion.reflowEase })
   })
-  if (fly && fly.target && fly.from) {
+  if (fly && fly.target && fly.from && motion.addRemoveMs > 0) {
     const to = fly.target.getBoundingClientRect()
-    fly.target.animate([{ transform: 'translate(' + (fly.from.left - to.left) + 'px,' + (fly.from.top - to.top) + 'px)', opacity: 0.6 }, { transform: 'none', opacity: 1 }], { duration: 300, easing: 'cubic-bezier(.2,0,0,1)' })
+    fly.target.animate([{ transform: 'translate(' + (fly.from.left - to.left) + 'px,' + (fly.from.top - to.top) + 'px)', opacity: 0.6 }, { transform: 'none', opacity: 1 }], { duration: motion.addRemoveMs, easing: motion.reflowEase })
   }
 }
 
@@ -93,7 +95,7 @@ function removeBoard(el: HTMLElement, id: string) {
   draftOrder.value = draftOrder.value.filter(b => b !== id)
   commitDraft(name + ' 내 게시판에서 제외')
   if (nav.selectedId.value === id) nav.choose('home', { silent: true })
-  nextTick(() => animateTiles(before, { from, target: sectionsEl.value?.querySelector('.boardOrderAdd[data-board-id="' + id + '"]') }))
+  if (motion.addRemoveMs > 0) nextTick(() => animateTiles(before, { from, target: sectionsEl.value?.querySelector('.boardOrderAdd[data-board-id="' + id + '"]') }))
 }
 function addBoard(event: MouseEvent, id: string) {
   const from = (event.currentTarget as HTMLElement).getBoundingClientRect()
@@ -108,7 +110,7 @@ function addBoard(event: MouseEvent, id: string) {
     draftOrder.value = next.slice()
     nav.choose(id, { silent: true })
   }
-  nextTick(() => animateTiles(before, { from, target: myGrid.value?.querySelector('.boardOrderItem[data-board-id="' + id + '"]') }))
+  if (motion.addRemoveMs > 0) nextTick(() => animateTiles(before, { from, target: myGrid.value?.querySelector('.boardOrderItem[data-board-id="' + id + '"]') }))
   announce(boardById[id]!.displayName + ' 내 게시판에 추가')
 }
 
@@ -172,7 +174,7 @@ function finishDrag(shouldSave?: boolean) {
     if (el.style.transform) {
       const settle = el.style.transform
       el.style.transform = ''
-      if (!reduceMotion) el.animate([{ transform: settle }, { transform: 'none' }], { duration: 200, easing: 'cubic-bezier(.2,0,0,1)' })
+      if (!reduceMotion) el.animate([{ transform: settle }, { transform: 'none' }], { duration: motion.reflowMs, easing: motion.reflowEase })
     }
     dragGrab = null
     suppressClick = true
@@ -192,7 +194,7 @@ function finishDrag(shouldSave?: boolean) {
 function followFinger(el: HTMLElement, event: PointerEvent | DragEvent) {
   if (!dragGrab || !myGrid.value) return
   const grid = myGrid.value.getBoundingClientRect()
-  el.style.transform = 'translate(' + (event.clientX - dragGrab.x - grid.left - el.offsetLeft) + 'px,' + (event.clientY - dragGrab.y - grid.top - el.offsetTop) + 'px) scale(1.1)'
+  el.style.transform = 'translate(' + (event.clientX - dragGrab.x - grid.left - el.offsetLeft) + 'px,' + (event.clientY - dragGrab.y - grid.top - el.offsetTop) + 'px) scale(' + motion.dragScale + ')'
 }
 function moveItem(el: HTMLElement, targetEl: HTMLElement | null, event: { clientX: number; clientY: number }) {
   if (!targetEl || targetEl === el || targetEl.dataset.movable !== 'true') return false
@@ -223,14 +225,14 @@ function onTilePointerDown(event: PointerEvent, movable: boolean) {
       setTimeout(() => { suppressClick = false }, 450)
       if (navigator.vibrate) { try { navigator.vibrate(12) } catch { /* 무시 */ } }
       setEditing(true)
-    }, 450)
+    }, motion.longPressMs)
     return
   }
   if ((event.target as Element).closest('.boardOrderRemove') || event.pointerType === 'mouse') return
   clearTimeout(longPressTimer)
   const pointerId = event.pointerId
   dragPointerStart = { pointerId, x: event.clientX, y: event.clientY }
-  longPressTimer = setTimeout(() => startDrag(el, pointerId), 180)
+  longPressTimer = setTimeout(() => startDrag(el, pointerId), motion.dragHoldMs)
 }
 function onTilePointerMove(event: PointerEvent) {
   if (!editing.value) return
@@ -318,19 +320,37 @@ function openPanel(options: { opener?: HTMLElement | null } = {}) {
   editing.value = false
   draftOrder.value = loadChannelState().activeOrder.slice()
   activeSection.value = '일반'
+  closeAnim?.cancel()
+  closeAnim = null
   open.value = true
   document.body.classList.add('boardOrderOpen')
-  nextTick(() => panel.value?.focus({ preventScroll: true }))
+  nextTick(() => {
+    panel.value?.focus({ preventScroll: true })
+    // 열기(D-01): 모바일 폭에서만 위에서 내려오며 나타난다.
+    if (!reduceMotion && boardPanelIsSheetWidth() && panel.value?.animate) panel.value.animate([{ opacity: 0, transform: 'translateY(-' + motion.slidePx + 'px)' }, { opacity: 1, transform: 'none' }], { duration: motion.openMs, easing: motion.openEase })
+  })
 }
 function closePanel() {
   if (editing.value) commitDraft()
   finishDrag(false)
   hideToast()
   editing.value = false
-  open.value = false
-  document.body.classList.remove('boardOrderOpen')
-  if (opener && opener.isConnected) opener.focus()
-  else document.getElementById('boardOrderMenu')?.focus()
+  const finish = () => {
+    closeAnim = null
+    open.value = false
+    document.body.classList.remove('boardOrderOpen')
+    if (opener && opener.isConnected) opener.focus()
+    else document.getElementById('boardOrderMenu')?.focus()
+  }
+  // 닫기(D-02): 모바일 폭에서만 위로 올라가며 사라진 뒤 숨긴다.
+  if (open.value && !closeAnim && !reduceMotion && boardPanelIsSheetWidth() && panel.value?.animate) {
+    closeAnim = panel.value.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateY(-' + motion.slidePx + 'px)' }], { duration: motion.closeMs, easing: motion.closeEase, fill: 'forwards' })
+    const anim = closeAnim
+    anim.onfinish = () => { anim.cancel(); if (closeAnim === anim) finish() }
+    return
+  }
+  if (closeAnim) return
+  finish()
 }
 function focusable() {
   return Array.from(panel.value?.querySelectorAll<HTMLElement>('button,[href],[tabindex]:not([tabindex="-1"])') || [])
@@ -375,7 +395,7 @@ defineExpose({ openPanel, closePanel, isOpen: () => open.value })
             <div><strong>내 게시판</strong><span class="boardOrderGuide">{{ editing ? '끌어서 순서 바꾸기' : '눌러서 게시판 이동' }}</span></div>
             <div class="boardOrderHeadActions">
               <button class="boardOrderRestore" type="button" @click="restore"><img :src="a('assets/reddit-ui/icon-refresh-outline.svg')" alt="">기본값 복원</button>
-              <button class="boardOrderEdit" :aria-pressed="(editing)" @click="setEditing(!editing)"><img :src="a('assets/reddit-ui/icon-edit-outline.svg')" alt=""><span class="boardOrderEditLabel">{{ editing ? '완료' : '편집' }}</span></button>
+              <button class="boardOrderEdit" :aria-pressed="(editing)" @click="setEditing(!editing)"><img :src="a(editing ? 'assets/reddit-ui/sort-check.svg' : 'assets/reddit-ui/icon-edit-outline.svg')" alt=""><span class="boardOrderEditLabel">{{ editing ? '완료' : '편집' }}</span></button>
             </div>
           </div>
           <div ref="myGrid" class="boardOrderMyGrid">
