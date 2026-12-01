@@ -261,25 +261,25 @@ onBeforeUnmount(() => {
     <section class="loungeHero">
       <div class="loungeHeroInner">
         <div class="loungeTitleBlock">
-          <button ref="menuTrigger" class="loungeMenuButton" type="button" aria-label="커뮤니티 전체 메뉴" :aria-expanded="menuOpen ? 'true' : 'false'" @click="setMenu(!menuOpen)"><img :src="communityAsset('assets/lounge-menu.svg')" alt="" aria-hidden="true"></button>
+          <button ref="menuTrigger" class="loungeMenuButton" type="button" aria-label="커뮤니티 전체 메뉴" :aria-expanded="menuOpen ? 'true' : 'false'" @click="setMenu(!menuOpen)"><img :src="communityAsset('assets/reddit-ui/icon-menu-outline.svg')" alt="" aria-hidden="true"></button>
           <a class="loungeBrandHome" :href="siteHref('?qf=guazi&pc=1')" aria-label="보배드림 메인">
             <span class="loungeBrandEmblem" aria-hidden="true"><img :src="siteAsset('assets/bbm/header-logo.svg')" alt=""></span>
             <span class="loungeBrandWord" aria-hidden="true">보배드림</span>
           </a>
         </div>
         <form class="loungeSearch" role="search" @submit.prevent="onHeaderSearch">
-          <button class="loungeSearchCategory" type="button" aria-label="검색 범위 커뮤니티"><span>커뮤니티</span><img :src="siteAsset('assets/icons/bb/chevron-down.svg')" alt="" aria-hidden="true"></button>
+          <button class="loungeSearchCategory" type="button" aria-label="검색 범위 커뮤니티"><span>커뮤니티</span><img :src="communityAsset('assets/reddit-ui/icon-caret-down-outline.svg')" alt="" aria-hidden="true"></button>
           <span class="loungeSearchDivider" aria-hidden="true" />
           <input ref="headerInput" v-model="headerQuery" class="loungeSearchInput" type="search" name="q" placeholder="보배드림 검색" autocomplete="off" aria-label="보배드림 검색">
-          <button class="loungeSearchButton" type="submit" aria-label="보배드림 검색"><img :src="communityAsset('assets/lounge-search.svg')" alt="" aria-hidden="true"></button>
+          <button class="loungeSearchButton" type="submit" aria-label="보배드림 검색"><img :src="communityAsset('assets/reddit-ui/icon-search-outline.svg')" alt="" aria-hidden="true"></button>
         </form>
         <nav class="loungeActions" aria-label="회원 메뉴">
-          <a class="loungeActionIcon" :href="href('/pc?view=saved&layout=reddit')" aria-label="관심 게시글"><img :src="siteAsset('assets/icons/bb/heart.svg')" alt="" aria-hidden="true"></a>
+          <a class="loungeActionIcon" :href="href('/pc?view=saved&layout=reddit')" aria-label="관심 게시글"><img :src="communityAsset('assets/reddit-ui/icon-heart-outline.svg')" alt="" aria-hidden="true"></a>
           <a class="loungeLogin" :href="siteHref('?qf=guazi&pc=1&pcauth=member')">로그인/회원가입</a>
           <a class="loungeWrite" :href="href('/pc/write?layout=reddit')">글쓰기</a>
           <button class="loungeAccount" type="button" aria-label="로그인 및 계정 메뉴">
-            <span class="loungeAccountAvatar" aria-hidden="true"><img :src="siteAsset('assets/icons/bb/mypage.svg')" alt=""></span>
-            <img class="loungeAccountChevron" :src="siteAsset('assets/icons/bb/chevron-down.svg')" alt="" aria-hidden="true">
+            <span class="loungeAccountAvatar" aria-hidden="true"><img :src="communityAsset('assets/reddit-ui/icon-profile-outline.svg')" alt=""></span>
+            <img class="loungeAccountChevron" :src="communityAsset('assets/reddit-ui/icon-caret-down-outline.svg')" alt="" aria-hidden="true">
           </button>
         </nav>
       </div>
@@ -336,7 +336,7 @@ onBeforeUnmount(() => {
             </section>
             <section class="articleControl" aria-label="게시글 필터">
               <div class="sortFilters">
-                <button v-for="s in sorts" :key="s.key" class="sortButton" :class="{ active: sortKey === s.key }" @click="onSort(s.key)"><img class="sortCheckIcon" :src="communityAsset('assets/reddit-ui/sort-check.svg')" alt="" aria-hidden="true">{{ s.label }}</button>
+                <button v-for="s in sorts" :key="s.key" class="sortButton" :class="{ active: sortKey === s.key }" @click="onSort(s.key)"><img class="sortCheckIcon" :src="communityAsset('assets/reddit-ui/icon-checkmark-outline.svg')" alt="" aria-hidden="true">{{ s.label }}</button>
               </div>
               <div class="searchBox">
                 <select class="searchSelect" aria-label="검색 범위">
@@ -381,7 +381,7 @@ onBeforeUnmount(() => {
                 <tbody id="postRows">
                   <tr v-if="!rendered.posts.length"><td colspan="5" class="emptyBoardRows">{{ emptyText }}</td></tr>
                   <template v-else><tr v-for="(post, i) in rendered.posts" :key="i + post[1]" :class="{ isNotice: post[10] === true }">
-                    <td><div class="boardTitleCell"><img v-if="post[10] === true" class="boardNoticeIcon" :src="communityAsset('assets/radix-drawing-pin-filled-white.svg')" alt="고정"><span class="boardLabel">{{ post[0] }}</span><a class="articleTitle" :href="rowHref(post)">{{ post[1] }}</a><span v-if="post[6]" class="replyNum">({{ post[6] }})</span><span v-if="post[0] === '사고/블박'" class="locked">!</span></div></td>
+                    <td><div class="boardTitleCell"><img v-if="post[10] === true" class="boardNoticeIcon" :src="communityAsset('assets/reddit-ui/icon-pin-fill.svg')" alt="고정"><span class="boardLabel">{{ post[0] }}</span><a class="articleTitle" :href="rowHref(post)">{{ post[1] }}</a><span v-if="post[6]" class="replyNum">({{ post[6] }})</span><span v-if="post[0] === '사고/블박'" class="locked">!</span></div></td>
                     <td class="authorCell">{{ post[2] }}</td>
                     <td class="centerCell">{{ post[3] }}</td>
                     <td class="centerCell">{{ post[4] }}</td>

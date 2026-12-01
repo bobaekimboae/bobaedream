@@ -9,7 +9,7 @@ const router = useRouter()
 const a = (p: string) => communityAsset(p)
 const failed = reactive(new Set<string>())
 const metaIcons: Record<string, string> = {
-  eye: 'assets/chzzk-view.svg?v=20261017chzzkicons1', thumb: 'assets/reactions/recommend.svg', comment: 'assets/reactions/comment-outline.svg', clock: 'assets/reddit-ui/icon-refresh-outline.svg',
+  eye: 'assets/reddit-ui/icon-views-outline.svg', thumb: 'assets/reactions/recommend.svg', comment: 'assets/reactions/comment-outline.svg', clock: 'assets/reddit-ui/icon-refresh-outline.svg',
 }
 const rankSymbols = ['−', '=', '≡', '▰', '⌄', '≡', '★']
 

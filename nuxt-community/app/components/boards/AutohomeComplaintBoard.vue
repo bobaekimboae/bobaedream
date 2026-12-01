@@ -11,8 +11,8 @@ const { q, edit, go } = useBoardQuery()
 const storageKey = 'bobae-autohome-complaints-v1'
 const commentKey = 'bobae-autohome-complaint-comments-v1'
 const icons: Record<string, string> = {
-  back: 'assets/reddit-ui/back.svg', share: '../%61ssets/detail/autoscout24-share.svg', chat: 'assets/reactions/comment-outline.svg', like: 'assets/reactions/recommend.svg',
-  bookmark: 'assets/reddit-ui/icon-save-outline.svg', write: 'assets/reddit-ui/write.svg', photo: 'assets/reddit-ui/icon-camera-outline.svg', check: '../%61ssets/register/chotot-v01/check-mark.svg',
+  back: 'assets/reddit-ui/back.svg', share: 'assets/reddit-ui/icon-share-outline.svg', chat: 'assets/reactions/comment-outline.svg', like: 'assets/reactions/recommend.svg',
+  bookmark: 'assets/reddit-ui/icon-save-outline.svg', write: 'assets/reddit-ui/write.svg', photo: 'assets/reddit-ui/icon-camera-outline.svg', check: 'assets/reddit-ui/icon-checkmark-fill.svg',
 }
 const ic = (name: string) => boardSrc(icons[name])
 const localRows = () => readJson<Row[]>(storageKey, []) || []

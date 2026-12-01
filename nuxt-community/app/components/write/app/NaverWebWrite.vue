@@ -11,7 +11,9 @@ import WriteQuoteBar from './WriteQuoteBar.vue'
 const props = defineProps<{ w: CommunityWrite }>()
 const emit = defineEmits<{ body: [el: HTMLElement | null] }>()
 const w = props.w
-const parity = (name: string) => communityAsset(`assets/write-parity/${name}.svg`)
+/* 2026-12-01 커뮤니티 아이콘 레딧 통일: 이름은 그대로, 파일만 레딧 원본 */
+const parityReddit: Record<string, string> = { 'chevron-down': 'caret-down-outline', close: 'close-outline', link: 'link-outline', photo: 'image-post-outline', quote: 'quote-outline', sticker: 'sticker-outline', strike: 'strikethrough-outline', table: 'table-outline', tag: 'tag-outline', text: 'text-outline', video: 'video-post-outline' }
+const parity = (name: string) => communityAsset(`assets/reddit-ui/icon-${parityReddit[name] || name}.svg`)
 const textTools = ref(false)
 const moreSettings = ref(false)
 const photoInput = ref<HTMLInputElement | null>(null)

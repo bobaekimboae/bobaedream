@@ -61,7 +61,7 @@ function chooseHeadword(value: string) {
         <section class="post-options-sheet" role="dialog" aria-modal="true" aria-labelledby="post-options-title">
           <header class="sheet-handle-header" :class="{ 'has-back': panel === 'popular' }">
             <span class="sheet-handle" aria-hidden="true" />
-            <button v-if="panel === 'popular'" type="button" class="sheet-back" aria-label="게시글 옵션으로 돌아가기" @click="panel = 'main'"><img :src="`${iconRoot}/chzzk/back.svg`" alt="" /></button>
+            <button v-if="panel === 'popular'" type="button" class="sheet-back" aria-label="게시글 옵션으로 돌아가기" @click="panel = 'main'"><img :src="communityAsset('assets/reddit-ui/icon-back-outline.svg')" alt="" /></button>
             <h2 id="post-options-title">{{ panel === 'popular' ? '인기' : '게시글 옵션' }}</h2>
             <button type="button" aria-label="닫기" class="sheet-close" @click="emit('close')">×</button>
           </header>
@@ -80,7 +80,7 @@ function chooseHeadword(value: string) {
             <h3>보기</h3>
             <div class="view-choice-grid">
               <button :class="{ 'is-selected': props.view === 'text' }" type="button" @click="chooseView('text')">
-                <img :src="`${iconRoot}/write/text.svg`" alt="" />
+                <img :src="communityAsset('assets/reddit-ui/icon-text-post-outline.svg')" alt="" />
                 <span>텍스트만</span>
               </button>
               <button :class="{ 'is-selected': props.view === 'compact' }" type="button" @click="chooseView('compact')">
@@ -88,11 +88,11 @@ function chooseHeadword(value: string) {
                 <span>간결형</span>
               </button>
               <button :class="{ 'is-selected': props.view === 'list' }" type="button" @click="chooseView('list')">
-                <img :src="`${iconRoot}/view-list.svg`" alt="" />
+                <img :src="communityAsset('assets/reddit-ui/view-list.svg')" alt="" />
                 <span>목록형</span>
               </button>
               <button :class="{ 'is-selected': props.view === 'feed' }" type="button" @click="chooseView('feed')">
-                <img :src="`${iconRoot}/view-feed.svg`" alt="" />
+                <img :src="communityAsset('assets/reddit-ui/view-card.svg')" alt="" />
                 <span>피드형</span>
               </button>
             </div>
