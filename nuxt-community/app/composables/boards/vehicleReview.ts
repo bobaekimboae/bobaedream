@@ -7,7 +7,7 @@ export const vrbStarFilled = '../icons/chotot/chotot-common-review-star-selected
 export const vrbStarEmpty = '../icons/chotot/chotot-common-review-star-button.svg'
 export const vrbIcons: Record<string, string> = {
   back: 'assets/reddit-ui/back.svg', share: '../%61ssets/detail/autoscout24-share.svg', chat: 'assets/reactions/comment-outline.svg',
-  like: 'assets/reactions/recommend.svg', dislike: 'assets/reactions/dislike.svg', bookmark: '../icons/chotot/chotot-common-bookmark.svg',
+  like: 'assets/reactions/recommend.svg', dislike: 'assets/reactions/dislike.svg', bookmark: 'assets/reddit-ui/icon-save-outline.svg',
   write: 'assets/reddit-ui/write.svg', check: '../%61ssets/register/chotot-v01/check-mark.svg',
 }
 const modelMeta: Record<string, Row> = {

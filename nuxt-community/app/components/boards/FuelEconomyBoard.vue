@@ -12,7 +12,7 @@ const storageKey = 'bobae-fuel-economy-posts-v1'
 const commentKey = 'bobae-fuel-economy-comments-v1'
 const icons: Record<string, string> = {
   back: 'assets/reddit-ui/back.svg', share: '../%61ssets/detail/autoscout24-share.svg', chat: 'assets/reactions/comment-outline.svg', like: 'assets/reactions/recommend.svg',
-  bookmark: '../icons/chotot/chotot-common-bookmark.svg', write: 'assets/reddit-ui/write.svg', check: '../%61ssets/register/chotot-v01/check-mark.svg', location: '../icons/chotot/chotot-common-location-icon.svg',
+  bookmark: 'assets/reddit-ui/icon-save-outline.svg', write: 'assets/reddit-ui/write.svg', check: '../%61ssets/register/chotot-v01/check-mark.svg', location: 'assets/reddit-ui/icon-location-outline.svg',
 }
 const ic = (name: string) => boardSrc(icons[name])
 const modelMeta: Record<string, Row> = {

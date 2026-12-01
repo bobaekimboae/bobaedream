@@ -16,6 +16,7 @@ html body .boardOrderBackdrop .boardOrderPanel{
   --bp-ink-fixed:#ababab;    /* S-15 편집 중 고정 칩 글자 */
   --bp-badge:16px;           /* S-16 빼기·추가 원 16, 칩 위 −4 · 오른쪽 +4 */
   --bp-badge-bg:#9a9a9a;
+  --bp-badge-glyph:10px;     /* 원 안 − · + (레딧 원본 20 기준 그림을 10으로, 선 두께 1) */
   --bp-divider:#e7e7e7;      /* S-18 구분선, 마지막 칩 아래 24 */
 }
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeader{height:50px!important;flex:0 0 50px!important;padding:0 calc(var(--bp-side) - 10px) 0 var(--bp-side)!important;grid-template-columns:1fr 44px}
@@ -42,14 +43,16 @@ html body .boardOrderBackdrop:not(.isEditing) .boardOrderPanel .boardOrderItem.s
 html body .boardOrderBackdrop.isEditing .boardOrderPanel .boardOrderItem.selected .boardOrderName{font-weight:400!important}
 /* 끄는 칩(D-07): 크기·그림자 변화 없음 */
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderItem.dragging{background:var(--bp-chip-bg)!important;border:0!important;box-shadow:none!important;opacity:.92;z-index:5}
-/* 빼기 · 추가 원(S-16): CSS 로 그린 원과 흰 막대. 편집 중에만 보인다(D-03 약 80ms 로 나타남). */
+/* 빼기 · 추가 원(S-16): 회색 원은 CSS, 안의 − · + 는 레딧 원본 아이콘(subtract-fill · add-fill)을 흰색으로. 편집 중에만 보인다(D-03 약 80ms 로 나타남). */
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove{right:-18px!important;top:-18px!important;width:44px;height:44px}
-html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove img,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd .boardOrderPlusIcon{display:none!important}
-html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove:before,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd:after{content:""!important;display:block!important;position:absolute;width:var(--bp-badge);height:var(--bp-badge);border-radius:50%;pointer-events:none;background:
-  linear-gradient(#fff,#fff) center/8px 1.5px no-repeat,var(--bp-badge-bg);animation:bpBadgeIn .08s linear}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove img,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd .boardOrderPlusIcon{display:block!important;position:absolute!important;width:var(--bp-badge-glyph)!important;height:var(--bp-badge-glyph)!important;margin:0!important;padding:0!important;background:none!important;border:0!important;border-radius:0!important;opacity:1!important;transform:none!important;filter:brightness(0) invert(1)!important;z-index:1;pointer-events:none;animation:bpBadgeIn .08s linear}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove img{right:calc(14px + (var(--bp-badge) - var(--bp-badge-glyph)) / 2)!important;top:calc(14px + (var(--bp-badge) - var(--bp-badge-glyph)) / 2)!important;left:auto!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd .boardOrderPlusIcon{right:calc(-4px + (var(--bp-badge) - var(--bp-badge-glyph)) / 2)!important;top:calc(-4px + (var(--bp-badge) - var(--bp-badge-glyph)) / 2)!important;left:auto!important}
+html body .boardOrderBackdrop:not(.isEditing) .boardOrderPanel .boardOrderAdd .boardOrderPlusIcon{display:none!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove:before,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd:after{content:""!important;display:block!important;position:absolute;width:var(--bp-badge);height:var(--bp-badge);border-radius:50%;pointer-events:none;background:var(--bp-badge-bg);animation:bpBadgeIn .08s linear}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove:before{right:14px;top:14px}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd{position:relative;display:flex;align-items:center;justify-content:center;gap:0}
-html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd:after{right:-4px;top:-4px;left:auto;background:linear-gradient(#fff,#fff) center/8px 1.5px no-repeat,linear-gradient(#fff,#fff) center/1.5px 8px no-repeat,var(--bp-badge-bg)}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd:after{right:-4px;top:-4px;left:auto}
 html body .boardOrderBackdrop:not(.isEditing) .boardOrderPanel .boardOrderAdd:after{display:none!important}
 @keyframes bpBadgeIn{from{opacity:0}to{opacity:1}}
 /* 구분선(S-18) + 분류 탭(바이두 방식 유지) */
@@ -68,4 +71,4 @@ html body .boardOrderBackdrop .boardOrderPanel .boardOrderSectionEmpty{color:#8c
   html body .boardOrderBackdrop{background:transparent!important;align-items:stretch}
   html body .boardOrderBackdrop .boardOrderPanel{height:100dvh!important;max-width:none;border-radius:0!important;--board-panel-height:100dvh;will-change:transform,opacity}
 }
-@media(prefers-reduced-motion:reduce){html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove:before,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd:after{animation:none}}
+@media(prefers-reduced-motion:reduce){html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove:before,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd:after,html body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove img,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd .boardOrderPlusIcon{animation:none!important}}
