@@ -19,14 +19,14 @@ html body .boardOrderBackdrop .boardOrderPanel{
   --bp-divider:#e7e7e7;      /* S-18 구분선, 마지막 칩 아래 24 */
 }
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeader{height:50px!important;flex:0 0 50px!important;padding:0 calc(var(--bp-side) - 10px) 0 var(--bp-side)!important;grid-template-columns:1fr 44px}
-html body .boardOrderBackdrop .boardOrderPanel #boardOrderTitle{position:static!important;top:auto!important;margin:0;color:var(--bp-ink)!important;font-size:var(--bp-title-size)!important;line-height:28px!important;font-weight:500!important;letter-spacing:-.02em;transform:translateY(1.8px)}
+html body .boardOrderBackdrop .boardOrderPanel #boardOrderTitle{position:static!important;top:auto!important;margin:0;color:var(--bp-ink)!important;font-size:var(--bp-title-size)!important;line-height:28px!important;font-weight:500!important;letter-spacing:-.02em;transform:translateY(.73px)} /* S-02: POCO 크롬 실기기에서 1.07 아래로 재져 1.8 → .73 */
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderClose{transform:translate(-4px,-.9px)!important;width:44px;height:44px}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderClose img{width:15px!important;height:15px!important;opacity:1;filter:brightness(0)}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderBody{padding:0 var(--bp-side) calc(24px + env(safe-area-inset-bottom))!important}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading,html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading:first-child{min-height:46px!important;height:46px;margin:0 0 4px!important;align-items:center}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading>div{align-items:center}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading strong,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAvailableTitle{color:var(--bp-ink)!important;font-size:var(--bp-label-size)!important;line-height:24px!important;font-weight:600!important;letter-spacing:-.02em}
-html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading strong{position:relative;top:.7px}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading strong{position:relative;top:-.37px} /* S-05: POCO 크롬 실기기에서 1.07 아래로 재져 .7 → -.37 */
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeadActions{gap:12px}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderRestore,html body .boardOrderBackdrop .boardOrderPanel .boardOrderEdit{height:44px;gap:2px;color:var(--bp-ink)!important;font-size:var(--bp-action-size)!important;line-height:18px!important;font-weight:400!important;letter-spacing:-.01em}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderRestore img,html body .boardOrderBackdrop .boardOrderPanel .boardOrderEdit img{width:14px!important;height:14px!important;opacity:1;filter:brightness(0)}
