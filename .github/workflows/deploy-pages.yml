@@ -58,6 +58,20 @@ jobs:
         run: |
           mkdir -p dist/client/nuxt-shootkit-lab
           cp -R nuxt-shootkit-lab/.output/public/. dist/client/nuxt-shootkit-lab/
+      - name: Build Nuxt site (/nuxt/)
+        # 2026-12-01: /nuxt/ 는 11-21에 손으로 빌드해 둔 사본(public/nuxt)이라 리액트 판 수정(6칸 푸터 등)이 반영되지 않았다.
+        # 배포마다 nuxt-site 를 새로 빌드해 dist/client/nuxt 를 바꿔 넣는다(사본은 로컬 미리보기용으로만 남음).
+        working-directory: nuxt-site
+        run: |
+          corepack enable
+          corepack prepare pnpm@10.33.0 --activate
+          pnpm install --frozen-lockfile
+          pnpm build
+      - name: Replace /nuxt/ in Pages artifact
+        run: |
+          rm -rf dist/client/nuxt
+          mkdir -p dist/client/nuxt
+          cp -R nuxt-site/.output/public/. dist/client/nuxt/
       - name: Build leh site
         working-directory: leh
         env:
