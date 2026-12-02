@@ -46,6 +46,8 @@
 | (예비) | user-outline.svg / user-fill.svg | 같음 | — | — | profile로 바꾸기 전 것, 지금 안 씀 |
 | 폴더 | public/assets/bbm/footer6/ + CREDITS.md |  |  |  | 새 아이콘은 출처를 CREDITS.md에 적는다 |
 | 커뮤니티 · 전체 게시판 창 빼기 / 추가 | icon-subtract-fill.svg / icon-add-fill.svg | 레딧 공식 reddit/devvit-docs 48655e3 | 10(회색 원 16 안) | img + filter로 흰색 | 원은 CSS #9A9A9A, 값은 --bp-badge-glyph |
+| 커뮤니티 · 전체 게시판 창 「완료」 체크 | icon-checkmark-fill.svg | 레딧 공식 reddit/devvit-docs 48655e3 | 14(아래로 0.26) | img + filter로 검정 | 이전 sort-check.svg(선 그림, 레딧 원본 아님) 대체. 정렬 메뉴 등 다른 곳의 sort-check는 그대로 |
+| 커뮤니티 · 전체 게시판 창 기본값 복원 / 편집 | icon-refresh-outline.svg / icon-edit-outline.svg | 레딧 공식 reddit/devvit-docs | 13 / 13.5 | img + filter로 검정 | 값은 --bp-ico-restore · --bp-ico-edit · --bp-ico-done (board-order-panel.css) |
 | 커뮤니티 · 글만 보기 사진 / 영상 표시 | icon-image-post-outline.svg / icon-video-post-outline.svg | 같음 | 14 | 투명도 .58 | 치지직 media-image · media-video 대체 |
 | 커뮤니티 · 베스트 랭킹 안내 | icon-info-outline.svg | 같음 | 기존 크기 | — | 초톳 info 대체 |
 | 커뮤니티 · 연비·전비 위치 / 저장 | icon-location-outline.svg / icon-save-outline.svg | 같음 | 18 / 기존 크기 | — | 초톳 location · bookmark 대체 |
@@ -77,7 +79,9 @@
 | 2026-12-01 | #1243 b30a0e2 | 실제 폰에서 푸터 안 보이던 문제(100vh → 100dvh) | f3ec6bb에 포함 | POCO 크롬 |
 | 2026-12-01 | f3ec6bb | 부의장 조합(라벨 #707070 · 판매 원 22 · 마이 profile) | f3ec6bb · 번들 assets/main-DPCCGvVP.js | POCO 크롬 08:06 KST 배지 |
 | 2026-12-01 | #1253 | 커뮤니티 전체 게시판 창: 실제 폰(POCO 크롬) 재측정으로 제목·「내 게시판」 글자 1.07 올림, 길게 누르기 400 → 393ms, 사진·파비콘 404 수정 | 배포 전 | 에뮬레이션 360·384·393·412(실제 폰 재측정은 배포 뒤) |
-| 2026-12-01 | #1255 5e82ea8 | 커뮤니티 아이콘 레딧 통일 보강(창 빼기·추가, 사진·영상 표시, 안내, 위치, 저장, 사진, 필터 11곳) | 병합 전 | 로컬 384 전후 비교(넘침 0 · 오류 0) |
+| 2026-12-01 | #1255 2b9d9c3 | 커뮤니티 아이콘 레딧 통일 보강(창 빼기·추가, 사진·영상 표시, 안내, 위치, 저장, 사진, 필터 11곳) | 2b9d9c3 · 번들 assets/main-B6sRaS15.js · 커뮤니티 _nuxt/Djr8qrfT.js | 배포본 384 에뮬레이션(배지 main @ 2b9d9c3 · 15:56 KST, 깨진 그림 0 · 넘침 0 · 오류 0). 실제 폰 확인 전 |
+| 2026-12-01 | #1256 efa3210 | 전체 게시판 창 편집 중 「완료」 체크를 레딧 원본 checkmark-fill로 교체 · 아이콘 균형(기본값 복원 14 → 13, 편집 14 → 13.5, 완료 14) | 병합 전 | 로컬 384 측정(보이는 높이 12.9 · 12.1 · 8.9, 글자 가운데와 차 0.06 이하 · 넘침 0 · 오류 0) |
+| 2026-12-01 | #1256 (추가) | 커뮤니티 넉스트 20개 화면의 레딧 아닌 아이콘 전부 레딧 원본으로(닫기·뒤로·검색·메뉴·찜·공유·체크·마이 메뉴 16줄·PC 글쓰기 도구) + 보이는 크기 보정 | 병합 전 |
 
 ## 5. 평가 요청 · 미확인
 
