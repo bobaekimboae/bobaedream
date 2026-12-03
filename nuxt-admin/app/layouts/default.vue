@@ -64,16 +64,16 @@ const roleKey = computed({
 .logo { width: 30px; height: 30px; border-radius: 50%; background: #306bd9; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; }
 .brand { color: #222; font-size: 17px; }
 .nav { padding: 4px 12px 16px; }
-.group { font-size: 12px; font-weight: 600; color: #8c8c8c; margin: 16px 8px 6px; }
+.group { font-size: 12px; font-weight: 600; color: #707070; margin: 16px 8px 6px; }
 .item {
   display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 10px; border-radius: 8px;
   color: #222; font-size: 14px; font-weight: 500; text-decoration: none;
   &:hover { background: #f4f5f7; }
   &.on { background: #edf3ff; color: #2456b3; font-weight: 700; }
-  &.off { color: #b0b0b0; cursor: default; &:hover { background: none; } }
-  em { margin-left: auto; font-style: normal; font-size: 11px; color: #b0b0b0; }
+  &.off { color: #8c8c8c; cursor: default; &:hover { background: none; } }
+  em { margin-left: auto; font-style: normal; font-size: 12px; color: #8c8c8c; }
 }
 .cnt { margin-left: auto; min-width: 20px; height: 20px; border-radius: 10px; background: #222; color: #fff; font-size: 12px; display: inline-flex; align-items: center; justify-content: center; padding: 0 6px; }
 .role { padding: 12px 16px 16px; border-top: 1px solid #e4e7ec; }
-.role-who { font-size: 12px; color: #8c8c8c; margin: 6px 2px 0; }
+.role-who { font-size: 12px; color: #707070; margin: 6px 2px 0; }
 </style>

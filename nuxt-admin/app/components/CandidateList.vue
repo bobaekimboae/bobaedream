@@ -34,7 +34,7 @@
             <td class="r num">{{ p.cmt }}</td>
             <td class="r num"><strong>{{ score(p) }}</strong></td>
             <td class="r">
-              <v-btn size="small" color="primary" variant="flat" :disabled="!!reason(p) || isUsed(p.id)" @click="$emit('pick', p.id)">{{ placement === 'main' && store.role === 'manager' ? '요청' : '지정' }}</v-btn>
+              <v-btn height="32" color="primary" variant="flat" :disabled="!!reason(p) || isUsed(p.id)" @click="$emit('pick', p.id)">{{ placement === 'main' && store.role === 'manager' ? '요청' : '지정' }}</v-btn>
             </td>
           </tr>
           <tr v-if="!rows.length">

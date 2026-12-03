@@ -40,13 +40,15 @@
           </div>
         </div>
         <div v-if="canEdit" class="acts">
-          <v-btn icon size="small" variant="text" :disabled="i === 0" aria-label="위로" @click="store.move(e.id, -1)"><v-icon :icon="mdiChevronUp" /></v-btn>
-          <v-btn icon size="small" variant="text" :disabled="i === items.length - 1" aria-label="아래로" @click="store.move(e.id, 1)"><v-icon :icon="mdiChevronDown" /></v-btn>
+          <v-btn class="updown" icon size="small" variant="text" :disabled="i === 0" aria-label="위로" @click="store.move(e.id, -1)"><v-icon :icon="mdiChevronUp" /></v-btn>
+          <v-btn class="updown" icon size="small" variant="text" :disabled="i === items.length - 1" aria-label="아래로" @click="store.move(e.id, 1)"><v-icon :icon="mdiChevronDown" /></v-btn>
           <v-menu location="bottom end">
             <template #activator="{ props: p }">
               <v-btn v-bind="p" icon size="small" variant="text" aria-label="더보기"><v-icon :icon="mdiDotsHorizontal" /></v-btn>
             </template>
             <v-list density="compact" min-width="160">
+              <v-list-item class="updown-m" title="위로" :disabled="i === 0" @click="store.move(e.id, -1)" />
+              <v-list-item class="updown-m" title="아래로" :disabled="i === items.length - 1" @click="store.move(e.id, 1)" />
               <v-list-item title="1일 늘리기" @click="extend(e.id, 24)" />
               <v-list-item title="3일 늘리기" @click="extend(e.id, 72)" />
               <v-list-item title="해제" base-color="error" @click="emit('removed', e.id)" />
@@ -124,5 +126,6 @@ function extend(id: number, hours: number) {
 .bar { flex: 0 0 120px; height: 4px; border-radius: 2px; background: #eef0f2; overflow: hidden; span { display: block; height: 100%; background: #306bd9; &.low { background: #d93025; } &.wait { background: #b0b0b0; } } }
 .acts { display: flex; align-items: center; flex-shrink: 0; }
 .empty-slot { border-top-style: dashed; color: #8c8c8c; background: #fcfcfd; cursor: default; }
-@media (max-width: 600px) { .row { flex-wrap: wrap; } .acts { width: 100%; justify-content: flex-end; } .handle { display: none; } }
+.updown-m { display: none; }
+@media (max-width: 600px) { .handle, .updown { display: none; } .updown-m { display: flex; } .acts { align-self: flex-start; } .bar { flex-basis: 64px; } }
 </style>

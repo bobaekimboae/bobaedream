@@ -3,7 +3,7 @@
     <v-card rounded="lg">
       <div class="head">
         <h2 id="dlg-title">인기글 지정</h2>
-        <v-btn icon variant="text" aria-label="닫기" @click="open = false"><v-icon :icon="mdiClose" /></v-btn>
+        <v-btn icon variant="text" width="44" height="44" aria-label="닫기" @click="open = false"><v-icon :icon="mdiClose" size="20" /></v-btn>
       </div>
       <v-divider />
       <v-card-text v-if="post" class="body">
@@ -41,7 +41,7 @@
       <v-divider />
       <div class="foot">
         <button type="button" class="reset" @click="resetForm">초기화</button>
-        <v-btn color="primary" size="large" class="flex-grow-1" :disabled="!!blocked" @click="submit">{{ managerMain ? '메인 검토 요청' : '지정하기' }}</v-btn>
+        <v-btn color="primary" class="flex-grow-1 apply" :height="mobile ? 52 : 48" rounded="lg" :disabled="!!blocked" @click="submit">{{ managerMain ? '메인 검토 요청' : '지정하기' }}</v-btn>
       </div>
     </v-card>
   </v-dialog>
@@ -111,12 +111,18 @@ function submit() {
 </script>
 
 <style scoped lang="scss">
-.head { height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 12px 0 24px; h2 { font-size: 20px; font-weight: 700; margin: 0; } }
+.head { height: 64px; flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 14px 0 24px; h2 { font-size: 20px; font-weight: 700; color: #222; margin: 0; } }
+.apply { border-radius: 12px !important; font-weight: 700 !important; font-size: 16px !important; }
+@media (max-width: 959px) {
+  .head { height: 56px; padding: 0 6px 0 16px; h2 { font-size: 18px; } }
+  .body { padding: 24px 16px !important; }
+  .foot { gap: 12px !important; padding-left: 16px !important; padding-right: 16px !important; }
+}
 .body { padding: 24px !important; }
 .target { font-size: 15px; line-height: 22px; margin-bottom: 16px; }
 .label { font-size: 14px; font-weight: 700; margin-bottom: 8px; }
 .hint { font-size: 12px; color: #595959; }
 .end-at { margin: -8px 0 12px; font-size: 13px; color: #2456b3; }
-.foot { display: flex; gap: 16px; align-items: center; padding: 16px 24px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+.foot { flex-shrink: 0; display: flex; gap: 16px; align-items: center; padding: 16px 24px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
 .reset { min-width: 72px; height: 48px; background: none; border: 0; font-size: 16px; font-weight: 600; color: #222; cursor: pointer; }
 </style>
