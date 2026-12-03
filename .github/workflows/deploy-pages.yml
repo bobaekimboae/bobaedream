@@ -84,6 +84,20 @@ jobs:
         run: |
           mkdir -p dist/client/nuxt-community
           cp -R nuxt-community/.output/public/. dist/client/nuxt-community/
+      - name: Build Nuxt admin (community moderation)
+        working-directory: nuxt-admin
+        env:
+          NUXT_APP_BASE_URL: /bobaedream/nuxt-admin/
+        run: |
+          corepack enable
+          corepack prepare pnpm@10.33.0 --activate
+          pnpm install --frozen-lockfile
+          pnpm test
+          pnpm generate
+      - name: Add Nuxt admin to Pages artifact
+        run: |
+          mkdir -p dist/client/nuxt-admin
+          cp -R nuxt-admin/.output/public/. dist/client/nuxt-admin/
       - name: Prepare project-site paths
         run: find dist/client -type f \( -name '*.html' -o -name '*.js' -o -name '*.css' \) -exec sed -i 's|/assets/|/bobaedream/assets/|g' {} +
       - name: Fix lazy-load preload paths
