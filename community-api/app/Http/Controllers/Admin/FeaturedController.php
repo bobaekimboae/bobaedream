@@ -17,7 +17,10 @@ class FeaturedController extends Controller
     {
         $this->svc->role($r->user());
         $q = FeaturedEntry::with(['post:id,board,title,likes,comments,views,status', 'creator:id,nickname'])->latest('id');
-        foreach (['placement', 'board', 'mode', 'status'] as $k) if ($r->filled($k)) $q->where($k, $r->input($k));
+        foreach (['placement', 'board', 'mode'] as $k) if ($r->filled($k)) $q->where($k, $r->input($k));
+        // status 는 쉼표로 여러 개(status=requested,scheduled,live), active=1 은 살아 있는 지정 전부
+        if ($r->boolean('active')) $q->whereIn('status', ['requested', 'scheduled', 'live']);
+        elseif ($r->filled('status')) $q->whereIn('status', array_filter(explode(',', (string) $r->input('status'))));
         return ['data' => $q->limit(min(200, (int) $r->input('limit', 100)))->get()->map(fn ($e) => $this->shape($e)), 'message' => null];
     }
 
@@ -77,7 +80,10 @@ class FeaturedController extends Controller
             'id' => $e->id, 'post_id' => $e->post_id, 'post_title' => $e->post?->title, 'placement' => $e->placement, 'board' => $e->board,
             'mode' => $e->mode, 'position' => $e->position, 'display_title' => $e->display_title, 'notify_author' => $e->notify_author,
             'starts_at' => $e->starts_at->toIso8601String(), 'ends_at' => $e->ends_at->toIso8601String(), 'status' => $e->status,
-            'created_by' => $e->created_by, 'created_role' => $e->created_role, 'reviewed_by' => $e->reviewed_by, 'removed_reason' => $e->removed_reason,
+            'created_by' => $e->created_by, 'created_by_name' => $e->creator?->nickname, 'created_role' => $e->created_role,
+            'reviewed_by' => $e->reviewed_by, 'removed_reason' => $e->removed_reason,
+            'created_at' => $e->created_at?->toIso8601String(),
+            'post' => $e->post ? ['board' => $e->post->board, 'likes' => $e->post->likes, 'comments' => $e->post->comments, 'views' => $e->post->views, 'status' => $e->post->status] : null,
         ];
     }
 }

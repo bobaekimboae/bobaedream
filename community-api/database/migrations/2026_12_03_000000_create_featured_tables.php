@@ -34,8 +34,8 @@ return new class extends Migration
             $t->unsignedSmallInteger('position')->default(1);
             $t->string('display_title', 60)->default('');
             $t->boolean('notify_author')->default(true);
-            $t->timestamp('starts_at');
-            $t->timestamp('ends_at');
+            $t->timestampTz('starts_at');
+            $t->timestampTz('ends_at');
             $t->string('status', 10);                // requested · scheduled · live · ended · removed · rejected
             $t->foreignId('created_by')->constrained('users');
             $t->string('created_role', 10);

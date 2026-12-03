@@ -77,7 +77,7 @@ export const useFeaturedStore = defineStore('featured', {
     },
     add(input: Omit<DesignateInput, 'actor' | 'role'>) {
       this.now = Date.now()
-      const r = designate(this.entries, this.posts, { ...input, actor: this.actor, role: this.role }, this.now, this.nextId)
+      const r = designate(this.entries, this.posts, { ...input, actor: this.actor, role: this.role, managedBoards: [this.managerBoard] }, this.now, this.nextId)
       if (!r.ok || !r.entry) return r
       this.nextId += 1
       this.entries = r.entries
