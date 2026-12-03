@@ -3,7 +3,7 @@
     <v-card rounded="lg">
       <div class="head">
         <h2 id="dlg-title">인기글 지정</h2>
-        <v-btn icon variant="text" aria-label="닫기" @click="open = false"><v-icon :icon="mdiClose" /></v-btn>
+        <v-btn icon variant="text" width="44" height="44" aria-label="닫기" @click="open = false"><v-icon :icon="mdiClose" size="20" /></v-btn>
       </div>
       <v-divider />
       <v-card-text v-if="post" class="body">
@@ -28,8 +28,9 @@
         <div class="pill-row mb-4" role="group" aria-label="기간">
           <button v-for="h in hourChoices" :key="h" type="button" class="pill" :aria-pressed="hours === h" @click="hours = h">{{ h < 48 ? `${h}시간` : `${h / 24}일` }}</button>
         </div>
+        <p class="hint end-at">{{ endText }}</p>
         <v-switch v-model="scheduled" color="primary" label="시작 시각 예약" hide-details density="compact" />
-        <v-text-field v-if="scheduled" v-model="startLocal" type="datetime-local" label="시작" class="mb-3" />
+        <v-text-field v-if="scheduled" v-model="startLocal" type="datetime-local" label="시작" class="mb-3" :min="minStart" :error-messages="startError ? [startError] : []" />
 
         <v-text-field v-model="displayTitle" label="표시 제목(선택)" :counter="40" maxlength="40" placeholder="비우면 원래 제목" class="mb-2" />
         <v-checkbox v-model="notifyAuthor" label="글쓴이에게 알림 보내기" hide-details density="compact" />
@@ -40,7 +41,7 @@
       <v-divider />
       <div class="foot">
         <button type="button" class="reset" @click="resetForm">초기화</button>
-        <v-btn color="primary" size="large" class="flex-grow-1" :disabled="!!blocked" @click="submit">{{ managerMain ? '메인 검토 요청' : '지정하기' }}</v-btn>
+        <v-btn color="primary" class="flex-grow-1 apply" :height="mobile ? 52 : 48" rounded="lg" :disabled="!!blocked || !!startError" @click="submit">{{ managerMain ? '메인 검토 요청' : '지정하기' }}</v-btn>
       </div>
     </v-card>
   </v-dialog>
@@ -77,6 +78,21 @@ const limit = computed(() => LIMITS[placement.value][mode.value])
 const used = computed(() => activeInSlot(store.entries, slot.value, store.now).length)
 const drop = computed(() => (post.value ? store.preview({ postId: post.value.id, placement: placement.value, boardCode: slot.value.boardCode, mode: mode.value, hours: hours.value }) : null))
 
+const pad = (n: number) => String(n).padStart(2, '0')
+const minStart = computed(() => { const d = new Date(store.now); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}` })
+const startError = computed(() => {
+  if (!scheduled.value) return ''
+  if (!startLocal.value) return '시작 시각을 골라 주세요'
+  if (new Date(startLocal.value).getTime() <= Date.now()) return '지금보다 뒤의 시각을 골라 주세요'
+  return ''
+})
+const endText = computed(() => {
+  if (scheduled.value && !startLocal.value) return '시작 시각을 고르면 끝나는 시각을 알려 드려요'
+  const start = scheduled.value && startLocal.value ? new Date(startLocal.value).getTime() : store.now
+  const d = new Date(start + hours.value * 3_600_000)
+  return `${d.getMonth() + 1}월 ${d.getDate()}일 ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}에 자동으로 내려가요`
+})
+
 function resetForm() {
   placement.value = props.defaultPlacement ?? 'board'
   mode.value = 'featured'
@@ -104,11 +120,18 @@ function submit() {
 </script>
 
 <style scoped lang="scss">
-.head { height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 12px 0 24px; h2 { font-size: 20px; font-weight: 700; margin: 0; } }
+.head { height: 64px; flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 14px 0 24px; h2 { font-size: 20px; font-weight: 700; color: #222; margin: 0; } }
+.apply { border-radius: 12px !important; font-weight: 700 !important; font-size: 16px !important; }
+@media (max-width: 959px) {
+  .head { height: 56px; padding: 0 6px 0 16px; h2 { font-size: 18px; } }
+  .body { padding: 24px 16px !important; }
+  .foot { gap: 12px !important; padding-left: 16px !important; padding-right: 16px !important; }
+}
 .body { padding: 24px !important; }
 .target { font-size: 15px; line-height: 22px; margin-bottom: 16px; }
 .label { font-size: 14px; font-weight: 700; margin-bottom: 8px; }
 .hint { font-size: 12px; color: #595959; }
-.foot { display: flex; gap: 16px; align-items: center; padding: 16px 24px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+.end-at { margin: -8px 0 12px; font-size: 13px; color: #2456b3; }
+.foot { flex-shrink: 0; display: flex; gap: 16px; align-items: center; padding: 16px 24px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
 .reset { min-width: 72px; height: 48px; background: none; border: 0; font-size: 16px; font-weight: 600; color: #222; cursor: pointer; }
 </style>

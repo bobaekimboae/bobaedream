@@ -120,6 +120,14 @@ export const useFeaturedStore = defineStore('featured', {
       this.log('순서 변경', `${this.boardName(e.boardCode)} · #${a.postId} ${dir < 0 ? '위로' : '아래로'}`)
       this.save()
     },
+    /** 끌어서 놓은 순서 그대로(서버 PUT /admin/featured/reorder 와 같은 동작) */
+    reorder(ids: number[]) {
+      const pos = new Map(ids.map((id, i) => [id, i + 1]))
+      this.entries = this.entries.map((x) => (pos.has(x.id) ? { ...x, position: pos.get(x.id)! } : x))
+      const first = this.entries.find((x) => x.id === ids[0])
+      if (first) this.log('순서 변경', `${this.boardName(first.boardCode)} · 끌어서 순서를 바꿨어요`)
+      this.save()
+    },
     approve(id: number) {
       const e = this.entries.find((x) => x.id === id)
       if (!e || e.status !== 'requested') return { ok: false, error: '요청을 찾을 수 없어요' }
@@ -136,10 +144,10 @@ export const useFeaturedStore = defineStore('featured', {
       this.save()
       return r
     },
-    reject(id: number) {
-      this.entries = this.entries.map((x) => (x.id === id ? { ...x, status: 'rejected' as Status, reviewedBy: '운영팀 김보배' } : x))
+    reject(id: number, reason = '') {
+      this.entries = this.entries.map((x) => (x.id === id ? { ...x, status: 'rejected' as Status, reviewedBy: '운영팀 김보배', removedReason: reason || undefined } : x))
       const e = this.entries.find((x) => x.id === id)
-      if (e) this.log('반려', `메인 요청 #${e.postId} 반려 · ${e.createdBy}에게 알림`)
+      if (e) this.log('반려', `메인 요청 #${e.postId} 반려${reason ? ` · 이유: ${reason}` : ''} · ${e.createdBy}에게 알림`)
       this.save()
     },
     setFlag(postId: number, flag: 'report' | 'blind', on: boolean) {

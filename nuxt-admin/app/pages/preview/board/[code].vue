@@ -1,5 +1,10 @@
 <template>
-  <v-container class="py-6" style="max-width: 1000px">
+  <v-container v-if="!board" class="py-10" style="max-width: 560px">
+    <h1 class="page-title">없는 게시판이에요</h1>
+    <p class="muted mt-2 mb-6">「{{ code }}」 게시판을 찾지 못했어요.</p>
+    <v-btn color="primary" to="/preview/board/blackbox">블박 게시판 보기</v-btn>
+  </v-container>
+  <v-container v-else class="py-6" style="max-width: 1000px">
     <p class="crumb muted">사용자 화면 미리보기 · 게시판 <NuxtLink :to="`/community/featured?tab=board&board=${code}`">관리 화면으로</NuxtLink></p>
     <div class="d-flex flex-wrap align-center ga-3 mb-2">
       <h1 class="page-title">{{ board?.name ?? code }}</h1>
@@ -7,7 +12,7 @@
       <v-spacer />
       <v-switch v-if="canManage && !mobile" v-model="manage" color="primary" label="관리 모드" hide-details density="compact" />
     </div>
-    <v-alert v-if="!canManage" type="info" variant="tonal" density="compact" class="mb-3">이 게시판의 지정 권한이 없어요. 위 역할을 운영팀이나 이 게시판 매니저로 바꿔 보세요.</v-alert>
+    <v-alert v-if="!canManage" type="info" variant="tonal" density="compact" class="mb-3">이 게시판의 지정 권한이 없어요. 왼쪽 메뉴 아래 「역할(시험용)」을 운영팀이나 이 게시판 매니저로 바꿔 보세요.</v-alert>
 
     <div v-if="featured.length" class="cards mb-4">
       <article v-for="x in featured" :key="x.entry.id" class="card">

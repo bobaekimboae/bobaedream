@@ -47,3 +47,9 @@ html, body, .v-application {
 .muted { color: $sub; }
 .num { font-variant-numeric: tabular-nums; }
 .admin-card { border: 1px solid $line; border-radius: 12px; background: #fff; }
+
+// 키보드 포커스: 2px 보배드림 파랑(필터 색 체계 2026-11-01)
+:focus-visible { outline: 2px solid $blue !important; outline-offset: 2px; }
+.pill:focus-visible { outline-offset: 1px; }
+// 보조 글자 최소 대비 4.5:1 — 12px 회색은 #707070(4.95:1)
+.muted.small, .small.muted { color: #707070; }
