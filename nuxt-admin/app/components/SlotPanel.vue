@@ -1,6 +1,6 @@
 <template>
   <!-- 칸 = 레딧 「커뮤니티 하이라이트」처럼 정해진 수만큼 자리를 보여 준다: 찬 자리 + 빈 자리(점선). 남은 시간은 막대로 -->
-  <section class="admin-card pa-0 mb-4" :aria-label="`${title} 칸`">
+  <section class="admin-card pa-0 mb-4" :aria-label="`${placement === 'main' ? '메인' : '게시판'} ${title} 칸`">
     <header class="sec-head">
       <div class="d-flex align-center ga-2">
         <h3>{{ title }}</h3>
@@ -49,8 +49,8 @@
             <v-list density="compact" min-width="160">
               <v-list-item class="updown-m" title="위로" :disabled="i === 0" @click="store.move(e.id, -1)" />
               <v-list-item class="updown-m" title="아래로" :disabled="i === items.length - 1" @click="store.move(e.id, 1)" />
-              <v-list-item title="1일 늘리기" @click="extend(e.id, 24)" />
-              <v-list-item title="3일 늘리기" @click="extend(e.id, 72)" />
+              <v-list-item title="1일 늘리기" :disabled="!canExtend(e, 24)" @click="extend(e.id, 24)" />
+              <v-list-item title="3일 늘리기" :disabled="!canExtend(e, 72)" @click="extend(e.id, 72)" />
               <v-list-item title="해제" base-color="error" @click="emit('removed', e.id)" />
             </v-list>
           </v-menu>
@@ -67,7 +67,7 @@
 
 <script setup lang="ts">
 import { mdiChevronDown, mdiChevronUp, mdiDotsHorizontal, mdiDragVertical } from '@mdi/js'
-import { activeInSlot, fmtLeft, HOUR, LIMITS, type Entry, type Mode, type Placement } from '~/lib/featured'
+import { activeInSlot, fmtLeft, HOUR, LIMITS, MAX_HOURS, type Entry, type Mode, type Placement } from '~/lib/featured'
 
 const props = defineProps<{ placement: Placement; boardCode: string | null; mode: Mode; canEdit: boolean }>()
 const emit = defineEmits<{ removed: [entryId: number] }>()
@@ -101,9 +101,11 @@ function fmtTime(t: number) {
 function fmtLeftText(e: Entry) {
   return store.statusOf(e) === 'scheduled' ? `${fmtTime(e.startsAt)} 시작` : `${fmtLeft(e.endsAt, store.now)} · ${fmtTime(e.endsAt)}까지`
 }
+/** 전체 기간은 최대 720시간(30일) — 서버 규칙과 같음 */
+function canExtend(e: Entry, hours: number) { return e.endsAt + hours * HOUR - e.startsAt <= MAX_HOURS * HOUR }
 function extend(id: number, hours: number) {
   const e = store.entries.find((x) => x.id === id)
-  if (e) store.update(id, { endsAt: e.endsAt + hours * HOUR })
+  if (e && canExtend(e, hours)) store.update(id, { endsAt: e.endsAt + hours * HOUR })
 }
 </script>
 

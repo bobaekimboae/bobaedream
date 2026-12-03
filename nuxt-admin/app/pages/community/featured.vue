@@ -101,10 +101,10 @@
       </v-window-item>
     </v-window>
 
-    <v-navigation-drawer v-model="rulesOpen" location="right" temporary width="420">
+    <v-navigation-drawer v-model="rulesOpen" location="right" temporary width="420" role="dialog" aria-modal="true" aria-labelledby="rules-title" @keydown.esc="rulesOpen = false">
       <div class="d-flex align-center justify-space-between px-5" style="height: 64px">
-        <strong style="font-size: 18px">지정 규칙</strong>
-        <v-btn icon variant="text" aria-label="닫기" @click="rulesOpen = false"><v-icon :icon="mdiClose" /></v-btn>
+        <strong id="rules-title" style="font-size: 18px">지정 규칙</strong>
+        <v-btn ref="rulesClose" icon variant="text" aria-label="닫기" @click="rulesOpen = false"><v-icon :icon="mdiClose" /></v-btn>
       </div>
       <v-divider />
       <div class="pa-5">
@@ -161,6 +161,20 @@ const snackText = ref('')
 const undoEntry = ref<Entry | null>(null)
 
 const rulesOpen = ref(false)
+const rulesClose = ref<{ $el: HTMLElement } | null>(null)
+let rulesOpener: HTMLElement | null = null
+function onRulesKey(ev: KeyboardEvent) { if (ev.key === 'Escape') rulesOpen.value = false }
+watch(rulesOpen, (open) => {
+  if (open) {
+    rulesOpener = document.activeElement as HTMLElement | null
+    window.addEventListener('keydown', onRulesKey)
+    nextTick(() => setTimeout(() => rulesClose.value?.$el?.focus({ preventScroll: true }), 50))
+  } else {
+    window.removeEventListener('keydown', onRulesKey)
+    rulesOpener?.focus({ preventScroll: true })
+  }
+})
+onBeforeUnmount(() => window.removeEventListener('keydown', onRulesKey))
 const rejectReason = reactive<Record<number, string>>({})
 const logFilter = ref('전체')
 const logFilters = ['전체', '지정', '해제', '순서 변경', '자동']
@@ -184,7 +198,10 @@ function logTone(a: string) { return /해제|반려/.test(a) ? 'red' : /자동/.
 const isStaff = computed(() => store.role === 'staff')
 const visibleBoards = computed(() => (isStaff.value ? store.boards : store.boards.filter((b) => b.code === store.managerBoard)))
 const canEditBoard = computed(() => isStaff.value || board.value === store.managerBoard)
-const testPosts = computed(() => store.posts.filter((p) => [101, 104, 106].includes(p.id)))
+const testPosts = computed(() => {
+  const ids = [...new Set([...live.value.map((e) => e.postId), 101, 104, 106])].slice(0, 8)
+  return ids.map((id) => store.postById(id)).filter((p): p is NonNullable<typeof p> => !!p)
+})
 
 watch(() => store.role, () => { if (!isStaff.value) board.value = store.managerBoard })
 
@@ -204,8 +221,7 @@ function doApprove(id: number) {
 }
 function doReject(id: number) {
   const why = (rejectReason[id] ?? '').trim()
-  store.reject(id)
-  if (why) store.log('반려 이유', why)
+  store.reject(id, why)
   toast('반려하고 요청한 매니저에게 알렸어요')
 }
 function hasReport(id: number) { return (store.postById(id)?.flags ?? []).includes('report') }

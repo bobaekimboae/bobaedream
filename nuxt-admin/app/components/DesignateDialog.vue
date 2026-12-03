@@ -30,7 +30,7 @@
         </div>
         <p class="hint end-at">{{ endText }}</p>
         <v-switch v-model="scheduled" color="primary" label="시작 시각 예약" hide-details density="compact" />
-        <v-text-field v-if="scheduled" v-model="startLocal" type="datetime-local" label="시작" class="mb-3" />
+        <v-text-field v-if="scheduled" v-model="startLocal" type="datetime-local" label="시작" class="mb-3" :min="minStart" :error-messages="startError ? [startError] : []" />
 
         <v-text-field v-model="displayTitle" label="표시 제목(선택)" :counter="40" maxlength="40" placeholder="비우면 원래 제목" class="mb-2" />
         <v-checkbox v-model="notifyAuthor" label="글쓴이에게 알림 보내기" hide-details density="compact" />
@@ -41,7 +41,7 @@
       <v-divider />
       <div class="foot">
         <button type="button" class="reset" @click="resetForm">초기화</button>
-        <v-btn color="primary" class="flex-grow-1 apply" :height="mobile ? 52 : 48" rounded="lg" :disabled="!!blocked" @click="submit">{{ managerMain ? '메인 검토 요청' : '지정하기' }}</v-btn>
+        <v-btn color="primary" class="flex-grow-1 apply" :height="mobile ? 52 : 48" rounded="lg" :disabled="!!blocked || !!startError" @click="submit">{{ managerMain ? '메인 검토 요청' : '지정하기' }}</v-btn>
       </div>
     </v-card>
   </v-dialog>
@@ -78,7 +78,16 @@ const limit = computed(() => LIMITS[placement.value][mode.value])
 const used = computed(() => activeInSlot(store.entries, slot.value, store.now).length)
 const drop = computed(() => (post.value ? store.preview({ postId: post.value.id, placement: placement.value, boardCode: slot.value.boardCode, mode: mode.value, hours: hours.value }) : null))
 
+const pad = (n: number) => String(n).padStart(2, '0')
+const minStart = computed(() => { const d = new Date(store.now); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}` })
+const startError = computed(() => {
+  if (!scheduled.value) return ''
+  if (!startLocal.value) return '시작 시각을 골라 주세요'
+  if (new Date(startLocal.value).getTime() <= Date.now()) return '지금보다 뒤의 시각을 골라 주세요'
+  return ''
+})
 const endText = computed(() => {
+  if (scheduled.value && !startLocal.value) return '시작 시각을 고르면 끝나는 시각을 알려 드려요'
   const start = scheduled.value && startLocal.value ? new Date(startLocal.value).getTime() : store.now
   const d = new Date(start + hours.value * 3_600_000)
   return `${d.getMonth() + 1}월 ${d.getDate()}일 ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}에 자동으로 내려가요`

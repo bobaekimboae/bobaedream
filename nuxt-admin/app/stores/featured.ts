@@ -144,10 +144,10 @@ export const useFeaturedStore = defineStore('featured', {
       this.save()
       return r
     },
-    reject(id: number) {
-      this.entries = this.entries.map((x) => (x.id === id ? { ...x, status: 'rejected' as Status, reviewedBy: '운영팀 김보배' } : x))
+    reject(id: number, reason = '') {
+      this.entries = this.entries.map((x) => (x.id === id ? { ...x, status: 'rejected' as Status, reviewedBy: '운영팀 김보배', removedReason: reason || undefined } : x))
       const e = this.entries.find((x) => x.id === id)
-      if (e) this.log('반려', `메인 요청 #${e.postId} 반려 · ${e.createdBy}에게 알림`)
+      if (e) this.log('반려', `메인 요청 #${e.postId} 반려${reason ? ` · 이유: ${reason}` : ''} · ${e.createdBy}에게 알림`)
       this.save()
     },
     setFlag(postId: number, flag: 'report' | 'blind', on: boolean) {

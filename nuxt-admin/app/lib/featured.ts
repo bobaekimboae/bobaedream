@@ -50,6 +50,8 @@ export const LIMITS: Record<Placement, Record<Mode, number>> = {
 }
 
 export const DEFAULT_HOURS: Record<Placement, number> = { main: 24, board: 72 }
+/** 지정 기간 상한(시간) — 서버 검증 1~720과 같음 */
+export const MAX_HOURS = 720
 
 export const MODE_LABEL: Record<Mode, string> = { featured: '운영자 추천', pinned: '순위 고정' }
 export const STATUS_LABEL: Record<Status, string> = {
@@ -142,6 +144,7 @@ export function designate(entries: Entry[], posts: Post[], input: DesignateInput
   const reason = blockReason(post, input.placement)
   if (reason) return { ok: false, error: reason, entries }
   if (!(input.hours > 0)) return { ok: false, error: '기간을 정해 주세요', entries }
+  if (input.hours > MAX_HOURS) return { ok: false, error: `기간은 최대 ${MAX_HOURS / 24}일까지예요`, entries }
   const boardCode = input.placement === 'main' ? null : (input.boardCode ?? post.board)
   if (input.role === 'manager' && input.placement === 'board' && boardCode !== post.board) {
     return { ok: false, error: '내 게시판 글만 지정할 수 있어요', entries }
