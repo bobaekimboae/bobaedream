@@ -22,6 +22,7 @@ class CommunityServiceProvider extends ServiceProvider
         RateLimiter::for('community-post', fn (Request $r) => Limit::perMinute(3)->by($r->user()?->id ?: $r->ip()));
         RateLimiter::for('community-comment', fn (Request $r) => Limit::perMinute(10)->by($r->user()?->id ?: $r->ip()));
         RateLimiter::for('community-upload', fn (Request $r) => Limit::perMinute(60)->by($r->user()?->id ?: $r->ip()));
+        RateLimiter::for('community-admin', fn (Request $r) => Limit::perMinute(120)->by($r->user()?->id ?: $r->ip()));
         RateLimiter::for('community-draft', fn (Request $r) => Limit::perMinute(60)->by($r->user()?->id ?: $r->ip()));
     }
 }

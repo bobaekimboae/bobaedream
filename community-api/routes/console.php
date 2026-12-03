@@ -19,3 +19,11 @@ Artisan::command('community:prune-uploads {--hours=24}', function () {
 })->purpose('글에 붙지 않은 오래된 업로드 지우기');
 
 Schedule::command('community:prune-uploads')->hourly();
+
+// 인기글 지정: 예약 → 노출 중 → 기간 끝남 저장, 신고 · 블라인드 · 삭제된 글 자동 해제(1분마다)
+Artisan::command('community:featured-tick', function (\App\Community\Featured\FeaturedService $svc) {
+    $r = $svc->tick();
+    $this->info("시작 {$r['started']} · 끝남 {$r['ended']} · 자동 해제 {$r['removed']}");
+})->purpose('인기글 지정 상태 갱신');
+
+Schedule::command('community:featured-tick')->everyMinute()->withoutOverlapping();
