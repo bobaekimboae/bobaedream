@@ -43,7 +43,7 @@ B=$(req POST /admin/featured "$M" "{\"post_id\":$P1,\"placement\":\"board\",\"mo
 SW=$(req POST /admin/featured "$M" "{\"post_id\":$P1,\"placement\":\"board\",\"mode\":\"pinned\"}"); t '추천 → 고정 바꾸기' '201' "$SW"
 t '예전 지정 해제' 'removed' "$(st $BID)"
 PU=$(req GET '/popular?placement=main')
-t '공개 인기글 200' '"pinned":[{"id":'"$ASK" "$PU"; t '배지' '"badge":"순위 고정"' "$PU"
+t '공개 인기글 200' '"pinned":[{"id":'"$ASK" "$PU"; t '배지' '"badge":"인기"' "$PU"
 t '자동 순위에 정치 없음' 'true' "$(echo "$PU" | sed -E 's/^[0-9]+ //' | php -r '$d=json_decode(stream_get_contents(STDIN),true)["data"]; echo in_array('"$POL"', array_column($d["ranked"],"id"))?"false":"true";')"
 t '72시간 지난 글 없음' 'true' "$(echo "$PU" | sed -E 's/^[0-9]+ //' | php -r '$d=json_decode(stream_get_contents(STDIN),true)["data"]; echo in_array('"$OLD"', array_column($d["ranked"],"id"))?"false":"true";')"
 t '게시판 인기글엔 정치 포함' "\"id\":$POL" "$(req GET '/popular?placement=board&board=dynamic')"

@@ -26,7 +26,7 @@ class FeaturedController extends Controller
         $in = $r->validate([
             'post_id' => 'required|integer', 'placement' => 'required|in:main,board', 'board' => 'nullable|string|max:20',
             'mode' => 'required|in:featured,pinned', 'hours' => 'nullable|numeric', 'starts_at' => 'nullable|date',
-            'display_title' => 'nullable|string|max:60', 'notify_author' => 'nullable|boolean',
+            'display_title' => 'nullable|string|max:40', 'notify_author' => 'nullable|boolean',
         ]);
         $res = $this->svc->designate($r->user(), $in);
         $msg = $res['entry']->status === 'requested' ? '메인 검토 요청을 보냈어요.' : ($res['dropped_id'] ? '지정했어요. 칸이 꽉 차 가장 오래된 지정이 내려갔어요.' : '지정했어요.');
@@ -35,7 +35,7 @@ class FeaturedController extends Controller
 
     public function update(Request $r, FeaturedEntry $entry)
     {
-        $in = $r->validate(['hours' => 'nullable|numeric', 'display_title' => 'nullable|string|max:60', 'notify_author' => 'nullable|boolean']);
+        $in = $r->validate(['hours' => 'nullable|numeric', 'display_title' => 'nullable|string|max:40', 'notify_author' => 'nullable|boolean']);
         return ['data' => $this->shape($this->svc->update($r->user(), $entry, $in)), 'message' => '고쳤어요.'];
     }
 

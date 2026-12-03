@@ -188,7 +188,7 @@ class FeaturedService
             'position' => $x['entry']['position'], 'ends_at' => Carbon::createFromTimestamp($x['entry']['endsAt'])->toIso8601String()], $list);
         return [
             'placement' => $placement, 'board' => $board,
-            'pinned' => $pick($res['pinned'], '순위 고정'),
+            'pinned' => $pick($res['pinned'], '인기'),
             'featured' => $pick($res['featured'], '운영자 추천'),
             'ranked' => array_map(fn ($p) => $card($p), $res['ranked']),
             'generated_at' => now()->toIso8601String(),
