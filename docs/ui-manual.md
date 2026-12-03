@@ -32,6 +32,11 @@
 | 커뮤니티 전체 게시판 창 | 구분선 | 마지막 칩 아래 24 · 0.5px #E7E7E7 | 원본 23.8 | --bp-divider | 캡처 | 배포 전 |
 | 커뮤니티 전체 게시판 창 | 열기·닫기 | 위에서 23.5 · 230ms / 260ms | 원본 120fps 녹화 | nuxt-community/app/composables/list/boardPanelMotion.ts | panel-check.cjs | 배포 전 |
 | 커뮤니티 전체 게시판 창 | 추가·빼기·끌기 | 추가·빼기 움직임 없음 · 끄는 칩 1배 · 비켜나기 300ms · 길게 누르기 393ms(원본 5회 중앙값) | 원본 120fps 녹화 | 같은 파일 | panel-check.cjs | 배포 전 |
+| 관리자 인기글 지정 | 지정 창 | PC 가운데 480 · 모바일 전체 화면, 머리 64 · 아래 버튼 48 | 필터 창 표준(2026-11-01)과 같음 | nuxt-admin/app/components/DesignateDialog.vue | 창 너비·머리 높이 측정 | 배포 전 |
+| 관리자 인기글 지정 | 위치·방식·기간 알약 | 32 · 반경 16 · 1px #E4E7EC · 선택 #222 | 우리 알약칩 규칙 | nuxt-admin/app/assets/admin.scss .pill | aria-pressed 상태 색 | 배포 전 |
+| 관리자 인기글 지정 | 배지 | 인기 #306BD9/흰 · 운영자 추천 #EDF3FF/#2456B3 · 메인 검토 중 #FFF6E5/#8A5300 · 높이 20 · 11/700 | 노션 인기글 통합 명세 | admin.scss .badge | 배지 색 확인 | 배포 전 |
+| 관리자 인기글 지정 | 게시판 PC 관리 모드 | 체크박스 18 · 검정 #222 묶음 막대 반경 12 | 시안 캔버스 BoardPC | nuxt-admin/app/pages/preview/board/[code].vue | 2개 선택 뒤 막대 표시 | 배포 전 |
+| 관리자 인기글 지정 | 게시판 모바일 ⋯ 시트 | 바텀시트(위 둥금), 항목 순위 고정·운영자 추천·메인·기간 지정·해제 | 시안 캔버스 BoardMobile | 같은 파일 v-bottom-sheet | 384에서 시트 열기 | 배포 전 |
 
 ## 2. 아이콘
 

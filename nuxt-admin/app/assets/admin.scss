@@ -1,0 +1,49 @@
+// 보배드림 관리자 공통 모양(SCSS, 관리자 스택 규칙)
+$blue: #306bd9;
+$ink: #222;
+$sub: #595959;
+$line: #e4e7ec;
+
+html, body, .v-application {
+  font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+  color: $ink;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  margin-right: 6px;
+  &.pin { background: $blue; color: #fff; }
+  &.rec { background: #edf3ff; color: #2456b3; }
+  &.req { background: #fff6e5; color: #8a5300; }
+  &.notice { background: #f1f2f4; color: $sub; }
+  &.warn { background: #fdecea; color: #b3261e; }
+}
+
+// 우리 알약칩 규칙(높이 32 · 반경 16 · 1px #E4E7EC · 선택 #222)
+.pill {
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 16px;
+  border: 1px solid $line;
+  background: #fff;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: $ink;
+  cursor: pointer;
+  white-space: nowrap;
+  &[aria-pressed='true'] { background: $ink; border-color: $ink; color: #fff; }
+}
+.pill-row { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+
+.muted { color: $sub; }
+.num { font-variant-numeric: tabular-nums; }
+.admin-card { border: 1px solid $line; border-radius: 12px; background: #fff; }
