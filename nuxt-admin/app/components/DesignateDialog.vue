@@ -28,6 +28,7 @@
         <div class="pill-row mb-4" role="group" aria-label="기간">
           <button v-for="h in hourChoices" :key="h" type="button" class="pill" :aria-pressed="hours === h" @click="hours = h">{{ h < 48 ? `${h}시간` : `${h / 24}일` }}</button>
         </div>
+        <p class="hint end-at">{{ endText }}</p>
         <v-switch v-model="scheduled" color="primary" label="시작 시각 예약" hide-details density="compact" />
         <v-text-field v-if="scheduled" v-model="startLocal" type="datetime-local" label="시작" class="mb-3" />
 
@@ -77,6 +78,12 @@ const limit = computed(() => LIMITS[placement.value][mode.value])
 const used = computed(() => activeInSlot(store.entries, slot.value, store.now).length)
 const drop = computed(() => (post.value ? store.preview({ postId: post.value.id, placement: placement.value, boardCode: slot.value.boardCode, mode: mode.value, hours: hours.value }) : null))
 
+const endText = computed(() => {
+  const start = scheduled.value && startLocal.value ? new Date(startLocal.value).getTime() : store.now
+  const d = new Date(start + hours.value * 3_600_000)
+  return `${d.getMonth() + 1}월 ${d.getDate()}일 ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}에 자동으로 내려가요`
+})
+
 function resetForm() {
   placement.value = props.defaultPlacement ?? 'board'
   mode.value = 'featured'
@@ -109,6 +116,7 @@ function submit() {
 .target { font-size: 15px; line-height: 22px; margin-bottom: 16px; }
 .label { font-size: 14px; font-weight: 700; margin-bottom: 8px; }
 .hint { font-size: 12px; color: #595959; }
+.end-at { margin: -8px 0 12px; font-size: 13px; color: #2456b3; }
 .foot { display: flex; gap: 16px; align-items: center; padding: 16px 24px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
 .reset { min-width: 72px; height: 48px; background: none; border: 0; font-size: 16px; font-weight: 600; color: #222; cursor: pointer; }
 </style>
