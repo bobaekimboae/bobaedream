@@ -43,7 +43,7 @@ B=$(req POST /admin/featured "$M" "{\"post_id\":$P1,\"placement\":\"board\",\"mo
 SW=$(req POST /admin/featured "$M" "{\"post_id\":$P1,\"placement\":\"board\",\"mode\":\"pinned\"}"); t '추천 → 고정 바꾸기' '201' "$SW"
 t '예전 지정 해제' 'removed' "$(st $BID)"
 PU=$(req GET '/popular?placement=main')
-t '공개 인기글 200' '"pinned":[{"id":'"$ASK" "$PU"; t '배지' '"badge":"순위 고정"' "$PU"
+t '공개 인기글 200' '"pinned":[{"id":'"$ASK" "$PU"; t '배지' '"badge":"인기"' "$PU"
 t '자동 순위에 정치 없음' 'true' "$(echo "$PU" | sed -E 's/^[0-9]+ //' | php -r '$d=json_decode(stream_get_contents(STDIN),true)["data"]; echo in_array('"$POL"', array_column($d["ranked"],"id"))?"false":"true";')"
 t '72시간 지난 글 없음' 'true' "$(echo "$PU" | sed -E 's/^[0-9]+ //' | php -r '$d=json_decode(stream_get_contents(STDIN),true)["data"]; echo in_array('"$OLD"', array_column($d["ranked"],"id"))?"false":"true";')"
 t '게시판 인기글엔 정치 포함' "\"id\":$POL" "$(req GET '/popular?placement=board&board=dynamic')"
@@ -57,6 +57,9 @@ t '편집 제목이 공개 화면에' '"title":"편집 제목"' "$(req GET '/pop
 dbphp "App\\Models\\Post::find($P2)->update(['report_pending'=>true]);"
 t '스케줄러 자동 해제' '자동 해제 1' "$(php artisan community:featured-tick)"
 t '해제 기록' '"action":"auto_remove"' "$(req GET /admin/featured/logs "$S")"
+t '0.5시간은 거절' 'invalid_hours' "$(req PATCH /admin/featured/$FIRST "$S" '{"hours":0.5}')"
+ACT=$(req GET '/admin/featured?active=1' "$S"); t '살아 있는 지정 한 번에(active=1)' '"status":"live"' "$ACT"; t '목록에 created_at' '"created_at":"' "$ACT"; t '목록에 글 숫자' '"likes":' "$ACT"
+t '상태 여러 개(쉼표)' '200' "$(req GET '/admin/featured?status=requested,live' "$S")"
 t '관리자 해제' '"status":"removed"' "$(req DELETE /admin/featured/$FIRST "$S" '{"reason":"시험"}')"
 t '매니저 메인 해제 403' '403' "$(req DELETE /admin/featured/$RID "$M")"
 echo "통과 $pass 실패 $fail"; rm -f database/featured-smoke.sqlite; [ $fail -eq 0 ]

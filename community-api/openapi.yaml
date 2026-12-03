@@ -32,7 +32,7 @@ components:
         board: { type: string, nullable: true }
         mode: { type: string, enum: [featured, pinned], description: 'featured 운영자 추천 · pinned 순위 고정' }
         position: { type: integer }
-        display_title: { type: string, maxLength: 60 }
+        display_title: { type: string, maxLength: 40 }
         notify_author: { type: boolean }
         starts_at: { type: string, format: date-time }
         ends_at: { type: string, format: date-time }
@@ -53,7 +53,7 @@ components:
         views: { type: integer }
         recommendation_score: { type: integer, description: '추천×3 + 댓글×2 + 조회÷100, 24시간마다 절반' }
         created_at: { type: string, format: date-time }
-        badge: { type: string, description: '순위 고정 · 운영자 추천(지정 글만)' }
+        badge: { type: string, description: '사용자 화면 딱지 글자 — pinned 「인기」 · featured 「운영자 추천」(지정 글만)' }
         position: { type: integer }
         ends_at: { type: string, format: date-time }
     Error:
@@ -430,7 +430,7 @@ paths:
                 mode: { type: string, enum: [featured, pinned] }
                 hours: { type: number, description: '1~720, 기본 메인 24 · 게시판 72' }
                 starts_at: { type: string, format: date-time, description: 미래면 예약 }
-                display_title: { type: string, maxLength: 60 }
+                display_title: { type: string, maxLength: 40 }
                 notify_author: { type: boolean, default: true }
       responses: { '201': { description: 만듦 }, '403': { description: 권한 없음 }, '404': { description: 글 없음 }, '409': { description: 이미 지정됨(duplicate) }, '422': { description: 'blocked(신고 · 블라인드 · 삭제 · 성인 메인) · invalid_hours · board_mismatch' } }
   /admin/featured/{entry}:

@@ -64,7 +64,7 @@ class FeaturedService
         if (! in_array($e->status, ['requested', 'scheduled', 'live'], true)) throw new CommunityError('끝났거나 해제된 지정은 고칠 수 없어요.', 'not_active', 409);
         if (isset($in['hours'])) {
             $h = (float) $in['hours'];
-            if ($h <= 0 || $h > FeaturedRules::MAX_HOURS) throw new CommunityError('기간을 1~720시간으로 정해 주세요', 'invalid_hours', 422, ['hours']);
+            if ($h < 1 || $h > FeaturedRules::MAX_HOURS) throw new CommunityError('기간을 1~720시간으로 정해 주세요', 'invalid_hours', 422, ['hours']);
             $e->ends_at = $e->starts_at->copy()->addSeconds((int) round($h * 3600));
         }
         if (array_key_exists('display_title', $in)) $e->display_title = trim((string) $in['display_title']);
@@ -188,7 +188,7 @@ class FeaturedService
             'position' => $x['entry']['position'], 'ends_at' => Carbon::createFromTimestamp($x['entry']['endsAt'])->toIso8601String()], $list);
         return [
             'placement' => $placement, 'board' => $board,
-            'pinned' => $pick($res['pinned'], '순위 고정'),
+            'pinned' => $pick($res['pinned'], '인기'),
             'featured' => $pick($res['featured'], '운영자 추천'),
             'ranked' => array_map(fn ($p) => $card($p), $res['ranked']),
             'generated_at' => now()->toIso8601String(),

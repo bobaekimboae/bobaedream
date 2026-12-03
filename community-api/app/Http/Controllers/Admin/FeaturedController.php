@@ -17,7 +17,10 @@ class FeaturedController extends Controller
     {
         $this->svc->role($r->user());
         $q = FeaturedEntry::with(['post:id,board,title,likes,comments,views,status', 'creator:id,nickname'])->latest('id');
-        foreach (['placement', 'board', 'mode', 'status'] as $k) if ($r->filled($k)) $q->where($k, $r->input($k));
+        foreach (['placement', 'board', 'mode'] as $k) if ($r->filled($k)) $q->where($k, $r->input($k));
+        // status 는 쉼표로 여러 개(status=requested,scheduled,live), active=1 은 살아 있는 지정 전부
+        if ($r->boolean('active')) $q->whereIn('status', ['requested', 'scheduled', 'live']);
+        elseif ($r->filled('status')) $q->whereIn('status', array_filter(explode(',', (string) $r->input('status'))));
         return ['data' => $q->limit(min(200, (int) $r->input('limit', 100)))->get()->map(fn ($e) => $this->shape($e)), 'message' => null];
     }
 
@@ -26,7 +29,7 @@ class FeaturedController extends Controller
         $in = $r->validate([
             'post_id' => 'required|integer', 'placement' => 'required|in:main,board', 'board' => 'nullable|string|max:20',
             'mode' => 'required|in:featured,pinned', 'hours' => 'nullable|numeric', 'starts_at' => 'nullable|date',
-            'display_title' => 'nullable|string|max:60', 'notify_author' => 'nullable|boolean',
+            'display_title' => 'nullable|string|max:40', 'notify_author' => 'nullable|boolean',
         ]);
         $res = $this->svc->designate($r->user(), $in);
         $msg = $res['entry']->status === 'requested' ? '메인 검토 요청을 보냈어요.' : ($res['dropped_id'] ? '지정했어요. 칸이 꽉 차 가장 오래된 지정이 내려갔어요.' : '지정했어요.');
@@ -35,7 +38,7 @@ class FeaturedController extends Controller
 
     public function update(Request $r, FeaturedEntry $entry)
     {
-        $in = $r->validate(['hours' => 'nullable|numeric', 'display_title' => 'nullable|string|max:60', 'notify_author' => 'nullable|boolean']);
+        $in = $r->validate(['hours' => 'nullable|numeric', 'display_title' => 'nullable|string|max:40', 'notify_author' => 'nullable|boolean']);
         return ['data' => $this->shape($this->svc->update($r->user(), $entry, $in)), 'message' => '고쳤어요.'];
     }
 
@@ -77,7 +80,10 @@ class FeaturedController extends Controller
             'id' => $e->id, 'post_id' => $e->post_id, 'post_title' => $e->post?->title, 'placement' => $e->placement, 'board' => $e->board,
             'mode' => $e->mode, 'position' => $e->position, 'display_title' => $e->display_title, 'notify_author' => $e->notify_author,
             'starts_at' => $e->starts_at->toIso8601String(), 'ends_at' => $e->ends_at->toIso8601String(), 'status' => $e->status,
-            'created_by' => $e->created_by, 'created_role' => $e->created_role, 'reviewed_by' => $e->reviewed_by, 'removed_reason' => $e->removed_reason,
+            'created_by' => $e->created_by, 'created_by_name' => $e->creator?->nickname, 'created_role' => $e->created_role,
+            'reviewed_by' => $e->reviewed_by, 'removed_reason' => $e->removed_reason,
+            'created_at' => $e->created_at?->toIso8601String(),
+            'post' => $e->post ? ['board' => $e->post->board, 'likes' => $e->post->likes, 'comments' => $e->post->comments, 'views' => $e->post->views, 'status' => $e->post->status] : null,
         ];
     }
 }

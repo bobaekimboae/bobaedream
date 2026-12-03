@@ -95,7 +95,7 @@ final class FeaturedRules
         $fail = fn (string $msg, string $code) => ['ok' => false, 'error' => $msg, 'code' => $code, 'entries' => $entries];
         if (! $post) return $fail('글을 찾을 수 없어요', 'not_found');
         if ($r = self::blockReason($post, $in['placement'])) return $fail($r, 'blocked');
-        if (! ($in['hours'] > 0) || $in['hours'] > self::MAX_HOURS) return $fail('기간을 1~720시간으로 정해 주세요', 'invalid_hours');
+        if (! ($in['hours'] >= 1) || $in['hours'] > self::MAX_HOURS) return $fail('기간을 1~720시간으로 정해 주세요', 'invalid_hours');
         $board = $in['placement'] === 'main' ? null : ($in['board'] ?? $post['board']);
         if ($in['placement'] === 'board' && $board !== $post['board']) return $fail('그 게시판의 글이 아니에요', 'board_mismatch');
         if ($in['role'] === 'manager' && $in['placement'] === 'board' && ! in_array($board, $in['managedBoards'] ?? [], true)) {

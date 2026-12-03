@@ -127,11 +127,15 @@ export interface DesignateInput {
   notifyAuthor?: boolean
   actor: string
   role: Role
+  /** 매니저가 맡은 게시판(서버 managedBoards 와 같음) */
+  managedBoards?: string[]
 }
 
 export interface DesignateResult {
   ok: boolean
   error?: string
+  /** 서버 오류 code 와 같음: not_found · blocked · invalid_hours · board_mismatch · forbidden · duplicate */
+  code?: string
   entry?: Entry
   dropped?: Entry
   entries: Entry[]
@@ -140,18 +144,19 @@ export interface DesignateResult {
 /** 지정. 매니저가 메인에 올리면 「메인 검토 중」 요청이 된다. */
 export function designate(entries: Entry[], posts: Post[], input: DesignateInput, now: number, nextId: number): DesignateResult {
   const post = posts.find((p) => p.id === input.postId)
-  if (!post) return { ok: false, error: '글을 찾을 수 없어요', entries }
+  const fail = (error: string, code: string): DesignateResult => ({ ok: false, error, code, entries })
+  if (!post) return fail('글을 찾을 수 없어요', 'not_found')
   const reason = blockReason(post, input.placement)
-  if (reason) return { ok: false, error: reason, entries }
-  if (!(input.hours > 0)) return { ok: false, error: '기간을 정해 주세요', entries }
-  if (input.hours > MAX_HOURS) return { ok: false, error: `기간은 최대 ${MAX_HOURS / 24}일까지예요`, entries }
+  if (reason) return fail(reason, 'blocked')
+  if (!(input.hours >= 1) || input.hours > MAX_HOURS) return fail(`기간을 1~${MAX_HOURS}시간으로 정해 주세요`, 'invalid_hours')
   const boardCode = input.placement === 'main' ? null : (input.boardCode ?? post.board)
-  if (input.role === 'manager' && input.placement === 'board' && boardCode !== post.board) {
-    return { ok: false, error: '내 게시판 글만 지정할 수 있어요', entries }
+  if (input.placement === 'board' && boardCode !== post.board) return fail('그 게시판의 글이 아니에요', 'board_mismatch')
+  if (input.role === 'manager' && input.placement === 'board' && !(input.managedBoards ?? []).includes(boardCode ?? '')) {
+    return fail('내 게시판 글만 지정할 수 있어요', 'forbidden')
   }
   const dup = entries.find((e) => e.postId === post.id && e.placement === input.placement && e.boardCode === boardCode
     && ['live', 'scheduled', 'requested'].includes(effectiveStatus(e, now)))
-  if (dup && (dup.mode === input.mode || dup.status === 'requested')) return { ok: false, error: '이미 지정된 글이에요', entries }
+  if (dup && (dup.mode === input.mode || dup.status === 'requested')) return fail('이미 지정된 글이에요', 'duplicate')
 
   const startsAt = input.startsAt && input.startsAt > now ? input.startsAt : now
   const slot = { placement: input.placement, boardCode, mode: input.mode }
