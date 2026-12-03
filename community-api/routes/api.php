@@ -1,6 +1,8 @@
 <?php
 
+use App\Http\Controllers\Admin\FeaturedController;
 use App\Http\Controllers\CommentController;
+use App\Http\Controllers\PopularController;
 use App\Http\Controllers\DraftController;
 use App\Http\Controllers\MeController;
 use App\Http\Controllers\PostController;
@@ -13,6 +15,8 @@ use Illuminate\Support\Facades\Route;
 Route::prefix('community')->group(function () {
     Route::get('/health', fn () => ['ok' => true]);
     Route::get('/me', [MeController::class, 'show']);
+    // 인기글: 관리자 지정(순위 고정 · 운영자 추천) + 자동 순위. 명세 docs/featured-posts-api.md
+    Route::get('/popular', PopularController::class);
     Route::get('/{board}/posts', [PostController::class, 'index']);
     Route::get('/{board}/posts/{post}', [PostController::class, 'show'])->whereNumber('post');
 
@@ -35,5 +39,17 @@ Route::prefix('community')->group(function () {
         Route::get('/{board}/draft', [DraftController::class, 'show']);
         Route::put('/{board}/draft', [DraftController::class, 'update'])->middleware('throttle:community-draft');
         Route::delete('/{board}/draft', [DraftController::class, 'destroy']);
+
+        // 관리자 인기글 지정(admin_role = staff · manager). 화면 nuxt-admin 의 스토어 동작과 1:1
+        Route::prefix('admin/featured')->middleware('throttle:community-admin')->group(function () {
+            Route::get('/', [FeaturedController::class, 'index']);
+            Route::post('/', [FeaturedController::class, 'store']);
+            Route::get('/logs', [FeaturedController::class, 'logs']);
+            Route::put('/reorder', [FeaturedController::class, 'reorder']);
+            Route::patch('/{entry}', [FeaturedController::class, 'update'])->whereNumber('entry');
+            Route::delete('/{entry}', [FeaturedController::class, 'destroy'])->whereNumber('entry');
+            Route::post('/{entry}/approve', [FeaturedController::class, 'approve'])->whereNumber('entry');
+            Route::post('/{entry}/reject', [FeaturedController::class, 'reject'])->whereNumber('entry');
+        });
     });
 });

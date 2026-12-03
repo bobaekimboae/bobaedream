@@ -10,6 +10,7 @@ php artisan migrate && php artisan db:seed   # 차종 기준표(database/data/ve
 php artisan serve           # http://localhost:8000/api/community/health
 bash tests/smoke.sh         # SQLite 시험 36개
 bash tests/publish-smoke.sh # 글쓰기 키트 69개 (SMOKE_PG="host db user pw" 로 PostgreSQL)
+bash tests/featured-smoke.sh # 인기글 지정 규칙 25개 + API 35개 (docs/featured-posts-api.md)
 php artisan storage:link    # 올린 사진 · 영상 공개 주소(/storage)
 php artisan schedule:work   # 매시간 community:prune-uploads
 ```

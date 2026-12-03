@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: 보배드림 커뮤니티 리뷰 · 연비 · 글쓰기 키트 API
-  version: 1.1.0
+  version: 1.2.0
   description: |
     Laravel 12 · PHP 8.4 · PostgreSQL 15. 화면 nuxt-review/app/lib/api/client.ts(리뷰 · 연비) · publish-client.ts(글쓰기 키트 6종)와 1:1.
     글쓰기 키트 설명은 docs/community-publish-api.md.
@@ -21,6 +21,41 @@ components:
       content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } }
     NoContent: { description: 처리됨(본문 없음) }
   schemas:
+    FeaturedEntry:
+      type: object
+      description: 인기글 지정 한 건(관리자). status = requested(메인 검토 중) · scheduled · live · ended · removed · rejected
+      properties:
+        id: { type: integer }
+        post_id: { type: integer }
+        post_title: { type: string, nullable: true }
+        placement: { type: string, enum: [main, board] }
+        board: { type: string, nullable: true }
+        mode: { type: string, enum: [featured, pinned], description: 'featured 운영자 추천 · pinned 순위 고정' }
+        position: { type: integer }
+        display_title: { type: string, maxLength: 60 }
+        notify_author: { type: boolean }
+        starts_at: { type: string, format: date-time }
+        ends_at: { type: string, format: date-time }
+        status: { type: string, enum: [requested, scheduled, live, ended, removed, rejected] }
+        created_by: { type: integer }
+        created_role: { type: string, enum: [staff, manager] }
+        reviewed_by: { type: integer, nullable: true }
+        removed_reason: { type: string, nullable: true }
+        dropped_id: { type: integer, nullable: true, description: 칸이 꽉 차 자동으로 내려간 지정 id(등록 · 승인 응답에만) }
+    PopularCard:
+      type: object
+      properties:
+        id: { type: integer }
+        board: { type: string }
+        title: { type: string, description: 표시 제목이 있으면 표시 제목 }
+        likes: { type: integer }
+        comments: { type: integer }
+        views: { type: integer }
+        recommendation_score: { type: integer, description: '추천×3 + 댓글×2 + 조회÷100, 24시간마다 절반' }
+        created_at: { type: string, format: date-time }
+        badge: { type: string, description: '순위 고정 · 운영자 추천(지정 글만)' }
+        position: { type: integer }
+        ends_at: { type: string, format: date-time }
     Error:
       type: object
       required: [ok, error, code]
@@ -343,3 +378,93 @@ paths:
       summary: 내 임시저장 전부(글쓰기 키트 「임시저장함」)
       security: [{ bearer: [] }]
       responses: { '200': { description: OK, content: { application/json: { schema: { type: object, properties: { data: { type: array, items: { $ref: '#/components/schemas/Draft' } } } } } } } }
+
+  /popular:
+    get:
+      summary: 인기글(관리자 지정 pinned · featured + 자동 순위 ranked). BD-APISERVER /v1/articles/popular 확장안
+      parameters:
+        - { name: placement, in: query, schema: { type: string, enum: [main, board], default: main } }
+        - { name: board, in: query, description: placement=board 일 때 필수, schema: { type: string } }
+        - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 30, default: 10 } }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: object
+                    properties:
+                      placement: { type: string }
+                      board: { type: string, nullable: true }
+                      pinned: { type: array, items: { $ref: '#/components/schemas/PopularCard' } }
+                      featured: { type: array, items: { $ref: '#/components/schemas/PopularCard' } }
+                      ranked: { type: array, items: { $ref: '#/components/schemas/PopularCard' } }
+                      generated_at: { type: string, format: date-time }
+  /admin/featured:
+    get:
+      summary: 지정 목록(admin_role staff · manager)
+      security: [{ bearer: [] }]
+      parameters:
+        - { name: placement, in: query, schema: { type: string, enum: [main, board] } }
+        - { name: board, in: query, schema: { type: string } }
+        - { name: mode, in: query, schema: { type: string, enum: [featured, pinned] } }
+        - { name: status, in: query, schema: { type: string } }
+      responses: { '200': { description: OK, content: { application/json: { schema: { type: object, properties: { data: { type: array, items: { $ref: '#/components/schemas/FeaturedEntry' } } } } } } }, '403': { description: 관리자 아님 } }
+    post:
+      summary: 지정. 매니저가 메인에 올리면 requested(검토 요청). 칸이 꽉 차면 가장 오래된 지정이 내려간다(dropped_id)
+      security: [{ bearer: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [post_id, placement, mode]
+              properties:
+                post_id: { type: integer }
+                placement: { type: string, enum: [main, board] }
+                board: { type: string, description: 생략하면 글의 게시판 }
+                mode: { type: string, enum: [featured, pinned] }
+                hours: { type: number, description: '1~720, 기본 메인 24 · 게시판 72' }
+                starts_at: { type: string, format: date-time, description: 미래면 예약 }
+                display_title: { type: string, maxLength: 60 }
+                notify_author: { type: boolean, default: true }
+      responses: { '201': { description: 만듦 }, '403': { description: 권한 없음 }, '404': { description: 글 없음 }, '409': { description: 이미 지정됨(duplicate) }, '422': { description: 'blocked(신고 · 블라인드 · 삭제 · 성인 메인) · invalid_hours · board_mismatch' } }
+  /admin/featured/{entry}:
+    patch:
+      summary: 기간 · 표시 제목 · 작성자 알림 수정
+      security: [{ bearer: [] }]
+      parameters: [{ name: entry, in: path, required: true, schema: { type: integer } }]
+      requestBody: { content: { application/json: { schema: { type: object, properties: { hours: { type: number }, display_title: { type: string }, notify_author: { type: boolean } } } } } }
+      responses: { '200': { description: OK, content: { application/json: { schema: { type: object, properties: { data: { $ref: '#/components/schemas/FeaturedEntry' }, message: { type: string } } } } } } }
+    delete:
+      summary: 해제(reason 선택)
+      security: [{ bearer: [] }]
+      parameters: [{ name: entry, in: path, required: true, schema: { type: integer } }]
+      responses: { '200': { description: OK, content: { application/json: { schema: { type: object, properties: { data: { $ref: '#/components/schemas/FeaturedEntry' }, message: { type: string } } } } } } }
+  /admin/featured/reorder:
+    put:
+      summary: 칸 안 순서 바꾸기. ids 는 그 칸의 노출 중 · 예약 항목 전부(빠지면 409 stale_order)
+      security: [{ bearer: [] }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, required: [placement, mode, ids], properties: { placement: { type: string, enum: [main, board] }, board: { type: string }, mode: { type: string, enum: [featured, pinned] }, ids: { type: array, items: { type: integer } } } } } } }
+      responses: { '200': { description: OK }, '409': { description: stale_order } }
+  /admin/featured/{entry}/approve:
+    post:
+      summary: 메인 검토 요청 승인(staff 만). 승인 시점부터 기간을 다시 센다
+      security: [{ bearer: [] }]
+      parameters: [{ name: entry, in: path, required: true, schema: { type: integer } }]
+      responses: { '200': { description: OK, content: { application/json: { schema: { type: object, properties: { data: { $ref: '#/components/schemas/FeaturedEntry' }, message: { type: string } } } } } } }
+  /admin/featured/{entry}/reject:
+    post:
+      summary: 메인 검토 요청 반려(staff 만)
+      security: [{ bearer: [] }]
+      parameters: [{ name: entry, in: path, required: true, schema: { type: integer } }]
+      responses: { '200': { description: OK, content: { application/json: { schema: { type: object, properties: { data: { $ref: '#/components/schemas/FeaturedEntry' }, message: { type: string } } } } } } }
+  /admin/featured/logs:
+    get:
+      summary: 지정 기록(누가 · 무엇을 · 자동 처리 포함, actor_id null = 스케줄러)
+      security: [{ bearer: [] }]
+      responses: { '200': { description: OK } }
