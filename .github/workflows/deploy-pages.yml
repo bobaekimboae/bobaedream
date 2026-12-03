@@ -97,6 +97,20 @@ jobs:
         run: |
           mkdir -p dist/client/nuxt-admin
           cp -R nuxt-admin/.output/public/. dist/client/nuxt-admin/
+      - name: Build Nuxt admin moderation (신고·제재·금칙어·권한)
+        working-directory: nuxt-admin-mod
+        env:
+          NUXT_APP_BASE_URL: /bobaedream/nuxt-admin-mod/
+        run: |
+          corepack enable
+          corepack prepare pnpm@10.33.0 --activate
+          pnpm install --frozen-lockfile
+          pnpm test
+          pnpm generate
+      - name: Add Nuxt admin moderation to Pages artifact
+        run: |
+          mkdir -p dist/client/nuxt-admin-mod
+          cp -R nuxt-admin-mod/.output/public/. dist/client/nuxt-admin-mod/
       - name: Prepare project-site paths
         run: find dist/client -type f \( -name '*.html' -o -name '*.js' -o -name '*.css' \) -exec sed -i 's|/assets/|/bobaedream/assets/|g' {} +
       - name: Fix lazy-load preload paths
