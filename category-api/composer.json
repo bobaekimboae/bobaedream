@@ -1,0 +1,16 @@
+{
+    "name": "bobaedream/category-api",
+    "description": "보배드림 멀티 차량 카테고리 API (Laravel 12 · PHP 8.4) — 관리자 편집 · 배포 · 사용자 스키마",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "laravel/framework": "^12.0"
+    },
+    "autoload": {
+        "psr-4": { "BbCategory\\": "app/", "BbCategory\\Database\\Seeders\\": "database/seeders/" }
+    },
+    "config": { "optimize-autoloader": true, "preferred-install": "dist", "sort-packages": true },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

@@ -1,0 +1,1443 @@
+{
+ "version": "2026-12-04",
+ "source": "부의장 최종 설계 v1 + 허브 결정 + 사용자 결정(지게차 양쪽)",
+ "fields": [
+  {
+   "key": "maker",
+   "label": "제조사",
+   "type": "select",
+   "options": [
+    {
+     "value": "hyundai",
+     "label": "현대"
+    },
+    {
+     "value": "kia",
+     "label": "기아"
+    },
+    {
+     "value": "genesis",
+     "label": "제네시스"
+    },
+    {
+     "value": "benz",
+     "label": "벤츠"
+    },
+    {
+     "value": "bmw",
+     "label": "BMW"
+    },
+    {
+     "value": "volvo",
+     "label": "볼보"
+    },
+    {
+     "value": "daewoo",
+     "label": "타타대우"
+    },
+    {
+     "value": "doosan",
+     "label": "디벨론"
+    },
+    {
+     "value": "hd",
+     "label": "HD건설기계"
+    },
+    {
+     "value": "honda",
+     "label": "혼다"
+    },
+    {
+     "value": "harley",
+     "label": "할리데이비슨"
+    },
+    {
+     "value": "hymer",
+     "label": "하이머"
+    }
+   ]
+  },
+  {
+   "key": "model",
+   "label": "모델",
+   "type": "select",
+   "parent_key": "maker",
+   "options": [
+    {
+     "value": "grandeur",
+     "label": "그랜저",
+     "parent": "hyundai"
+    },
+    {
+     "value": "porter2",
+     "label": "포터2",
+     "parent": "hyundai"
+    },
+    {
+     "value": "sorento",
+     "label": "쏘렌토",
+     "parent": "kia"
+    },
+    {
+     "value": "e-class",
+     "label": "E클래스",
+     "parent": "benz"
+    },
+    {
+     "value": "fh",
+     "label": "FH",
+     "parent": "volvo"
+    }
+   ]
+  },
+  {
+   "key": "model_year",
+   "label": "연식",
+   "type": "range",
+   "unit": "년"
+  },
+  {
+   "key": "mileage",
+   "label": "주행거리",
+   "type": "range",
+   "unit": "km"
+  },
+  {
+   "key": "price",
+   "label": "가격",
+   "type": "range",
+   "unit": "만원"
+  },
+  {
+   "key": "fuel",
+   "label": "연료",
+   "type": "select",
+   "options": [
+    {
+     "value": "gasoline",
+     "label": "가솔린"
+    },
+    {
+     "value": "diesel",
+     "label": "디젤"
+    },
+    {
+     "value": "lpg",
+     "label": "LPG"
+    },
+    {
+     "value": "hybrid",
+     "label": "하이브리드"
+    },
+    {
+     "value": "electric",
+     "label": "전기"
+    },
+    {
+     "value": "hydrogen",
+     "label": "수소"
+    }
+   ]
+  },
+  {
+   "key": "transmission",
+   "label": "변속기",
+   "type": "select",
+   "options": [
+    {
+     "value": "auto",
+     "label": "오토"
+    },
+    {
+     "value": "manual",
+     "label": "수동"
+    }
+   ]
+  },
+  {
+   "key": "body_type",
+   "label": "바디타입",
+   "type": "select",
+   "options": [
+    {
+     "value": "sedan",
+     "label": "세단"
+    },
+    {
+     "value": "suv",
+     "label": "SUV"
+    },
+    {
+     "value": "hatchback",
+     "label": "해치백"
+    },
+    {
+     "value": "coupe",
+     "label": "쿠페"
+    },
+    {
+     "value": "van",
+     "label": "밴(승합)"
+    },
+    {
+     "value": "pickup",
+     "label": "픽업트럭"
+    }
+   ]
+  },
+  {
+   "key": "region",
+   "label": "지역",
+   "type": "select",
+   "options": [
+    {
+     "value": "seoul",
+     "label": "서울"
+    },
+    {
+     "value": "gyeonggi",
+     "label": "경기"
+    },
+    {
+     "value": "incheon",
+     "label": "인천"
+    },
+    {
+     "value": "busan",
+     "label": "부산"
+    },
+    {
+     "value": "daegu",
+     "label": "대구"
+    }
+   ]
+  },
+  {
+   "key": "truck_format",
+   "label": "형식",
+   "type": "select",
+   "options": [
+    {
+     "value": "cargo",
+     "label": "카고"
+    },
+    {
+     "value": "wing",
+     "label": "윙바디"
+    },
+    {
+     "value": "box",
+     "label": "탑차"
+    },
+    {
+     "value": "dump",
+     "label": "덤프"
+    },
+    {
+     "value": "tank",
+     "label": "탱크로리"
+    },
+    {
+     "value": "tractor",
+     "label": "트렉터"
+    }
+   ]
+  },
+  {
+   "key": "truck_subtype",
+   "label": "세부형식",
+   "type": "select",
+   "parent_key": "truck_format",
+   "options": [
+    {
+     "value": "cargo-standard",
+     "label": "일반 카고",
+     "parent": "cargo"
+    },
+    {
+     "value": "cargo-crane",
+     "label": "카고크레인",
+     "parent": "cargo"
+    },
+    {
+     "value": "wing-standard",
+     "label": "일반 윙바디",
+     "parent": "wing"
+    },
+    {
+     "value": "wing-lift",
+     "label": "상승 윙바디",
+     "parent": "wing"
+    },
+    {
+     "value": "dump-standard",
+     "label": "일반 덤프",
+     "parent": "dump"
+    }
+   ]
+  },
+  {
+   "key": "load_capacity",
+   "label": "적재용량",
+   "type": "range",
+   "unit": "톤"
+  },
+  {
+   "key": "axle",
+   "label": "축 구성",
+   "type": "select",
+   "options": [
+    {
+     "value": "4x2",
+     "label": "4x2"
+    },
+    {
+     "value": "6x2",
+     "label": "6x2"
+    },
+    {
+     "value": "6x4",
+     "label": "6x4"
+    },
+    {
+     "value": "8x4",
+     "label": "8x4"
+    }
+   ]
+  },
+  {
+   "key": "operating_hours",
+   "label": "사용시간",
+   "type": "range",
+   "unit": "시간"
+  },
+  {
+   "key": "bucket_size",
+   "label": "버킷 용량",
+   "type": "range",
+   "unit": "㎥"
+  },
+  {
+   "key": "lift_height",
+   "label": "인상 높이",
+   "type": "range",
+   "unit": "m"
+  },
+  {
+   "key": "engine_cc",
+   "label": "배기량",
+   "type": "range",
+   "unit": "cc"
+  },
+  {
+   "key": "bike_genre",
+   "label": "장르",
+   "type": "select",
+   "options": [
+    {
+     "value": "naked",
+     "label": "네이키드"
+    },
+    {
+     "value": "scooter",
+     "label": "스쿠터"
+    },
+    {
+     "value": "sport",
+     "label": "스포츠"
+    },
+    {
+     "value": "cruiser",
+     "label": "크루저"
+    },
+    {
+     "value": "adventure",
+     "label": "멀티퍼포즈"
+    },
+    {
+     "value": "atv",
+     "label": "ATV"
+    }
+   ]
+  },
+  {
+   "key": "license",
+   "label": "필요 면허",
+   "type": "select",
+   "options": [
+    {
+     "value": "moped",
+     "label": "원동기"
+    },
+    {
+     "value": "class2",
+     "label": "2종 소형"
+    }
+   ]
+  },
+  {
+   "key": "berths",
+   "label": "취침 인원",
+   "type": "number",
+   "unit": "명"
+  },
+  {
+   "key": "seats",
+   "label": "승차 인원",
+   "type": "number",
+   "unit": "명"
+  },
+  {
+   "key": "part_target",
+   "label": "대상 차량",
+   "type": "select",
+   "options": [
+    {
+     "value": "car",
+     "label": "자동차"
+    },
+    {
+     "value": "bike",
+     "label": "바이크"
+    },
+    {
+     "value": "truck",
+     "label": "트럭·특장"
+    },
+    {
+     "value": "camping",
+     "label": "캠핑카"
+    },
+    {
+     "value": "construction",
+     "label": "건설기계"
+    }
+   ]
+  },
+  {
+   "key": "part_group",
+   "label": "부품군",
+   "type": "select",
+   "options": [
+    {
+     "value": "tire-wheel",
+     "label": "타이어·휠"
+    },
+    {
+     "value": "engine",
+     "label": "엔진·미션"
+    },
+    {
+     "value": "body",
+     "label": "외장·차체"
+    },
+    {
+     "value": "interior",
+     "label": "내장"
+    },
+    {
+     "value": "electric",
+     "label": "전기·전장"
+    },
+    {
+     "value": "accessory",
+     "label": "용품·액세서리"
+    }
+   ]
+  },
+  {
+   "key": "compatibility",
+   "label": "호환",
+   "type": "select",
+   "options": [
+    {
+     "value": "universal",
+     "label": "범용"
+    },
+    {
+     "value": "specific",
+     "label": "차종 전용"
+    },
+    {
+     "value": "unknown",
+     "label": "미확인"
+    }
+   ]
+  },
+  {
+   "key": "condition",
+   "label": "상태",
+   "type": "select",
+   "options": [
+    {
+     "value": "new",
+     "label": "새 상품"
+    },
+    {
+     "value": "unused",
+     "label": "미사용"
+    },
+    {
+     "value": "used",
+     "label": "중고"
+    }
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "code": "usedcar",
+   "name": "중고차",
+   "kind": "primary",
+   "vehicle_type": "CAR",
+   "status": "open",
+   "allow_listing": true,
+   "show_main": true,
+   "fields": [
+    {
+     "key": "maker",
+     "usage": "filter",
+     "chip": true,
+     "quick_rail": true
+    },
+    {
+     "key": "model",
+     "usage": "filter"
+    },
+    {
+     "key": "model_year",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "mileage",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "price",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "fuel",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "region",
+     "usage": "filter"
+    },
+    {
+     "key": "maker",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "model",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "model_year",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "mileage",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "price",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "fuel",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "transmission",
+     "usage": "register"
+    },
+    {
+     "key": "model_year",
+     "usage": "list"
+    },
+    {
+     "key": "mileage",
+     "usage": "list"
+    },
+    {
+     "key": "fuel",
+     "usage": "list"
+    },
+    {
+     "key": "transmission",
+     "usage": "detail"
+    },
+    {
+     "key": "body_type",
+     "usage": "detail"
+    }
+   ]
+  },
+  {
+   "code": "domestic",
+   "name": "국산차",
+   "kind": "primary",
+   "parent": "usedcar",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "import",
+   "name": "수입차",
+   "kind": "primary",
+   "parent": "usedcar",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "ev",
+   "name": "전기차",
+   "kind": "query",
+   "status": "pilot",
+   "show_main": true,
+   "rule": {
+    "all": [
+     {
+      "field": "vehicle_type",
+      "op": "=",
+      "value": "CAR"
+     },
+     {
+      "field": "fuel",
+      "op": "in",
+      "value": [
+       "electric",
+       "hydrogen"
+      ]
+     }
+    ]
+   },
+   "description": "허브 결정: 전기차는 독립 1뎁스(소속은 중고차, 조건으로 모아 보기)"
+  },
+  {
+   "code": "truck",
+   "name": "트럭·특장",
+   "kind": "primary",
+   "vehicle_type": "TRUCK",
+   "status": "open",
+   "allow_listing": true,
+   "show_main": true,
+   "fields": [
+    {
+     "key": "truck_format",
+     "usage": "filter",
+     "chip": true,
+     "quick_rail": true
+    },
+    {
+     "key": "truck_subtype",
+     "usage": "filter"
+    },
+    {
+     "key": "load_capacity",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "maker",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "model_year",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "mileage",
+     "usage": "filter"
+    },
+    {
+     "key": "price",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "region",
+     "usage": "filter"
+    },
+    {
+     "key": "truck_format",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "truck_subtype",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "load_capacity",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "maker",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "model_year",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "mileage",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "price",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "axle",
+     "usage": "register"
+    },
+    {
+     "key": "model_year",
+     "usage": "list"
+    },
+    {
+     "key": "mileage",
+     "usage": "list"
+    },
+    {
+     "key": "load_capacity",
+     "usage": "list"
+    },
+    {
+     "key": "axle",
+     "usage": "list"
+    },
+    {
+     "key": "fuel",
+     "usage": "detail"
+    }
+   ]
+  },
+  {
+   "code": "truck-cargo",
+   "name": "카고",
+   "kind": "primary",
+   "parent": "truck",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "truck-wing",
+   "name": "윙바디·탑차",
+   "kind": "primary",
+   "parent": "truck",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "truck-dump",
+   "name": "덤프·믹서",
+   "kind": "primary",
+   "parent": "truck",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "truck-trailer",
+   "name": "트레일러",
+   "kind": "primary",
+   "parent": "truck",
+   "status": "open",
+   "allow_listing": true,
+   "fields": [
+    {
+     "key": "truck_subtype",
+     "usage": "filter",
+     "hidden": true
+    },
+    {
+     "key": "truck_subtype",
+     "usage": "register",
+     "hidden": true
+    },
+    {
+     "key": "axle",
+     "usage": "filter",
+     "chip": true
+    }
+   ]
+  },
+  {
+   "code": "bus",
+   "name": "버스",
+   "kind": "primary",
+   "parent": "truck",
+   "status": "open",
+   "allow_listing": true,
+   "inherit_fields": false,
+   "fields": [
+    {
+     "key": "maker",
+     "usage": "filter",
+     "chip": true,
+     "quick_rail": true
+    },
+    {
+     "key": "seats",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "model_year",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "price",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "maker",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "seats",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "model_year",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "mileage",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "price",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "model_year",
+     "usage": "list"
+    },
+    {
+     "key": "seats",
+     "usage": "list"
+    }
+   ]
+  },
+  {
+   "code": "construction",
+   "name": "건설기계",
+   "kind": "primary",
+   "vehicle_type": "CONSTRUCTION",
+   "status": "open",
+   "allow_listing": true,
+   "show_main": true,
+   "fields": [
+    {
+     "key": "maker",
+     "usage": "filter",
+     "chip": true,
+     "quick_rail": true
+    },
+    {
+     "key": "operating_hours",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "model_year",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "price",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "region",
+     "usage": "filter"
+    },
+    {
+     "key": "bucket_size",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "maker",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "model_year",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "operating_hours",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "price",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "bucket_size",
+     "usage": "register"
+    },
+    {
+     "key": "model_year",
+     "usage": "list"
+    },
+    {
+     "key": "operating_hours",
+     "usage": "list"
+    }
+   ]
+  },
+  {
+   "code": "excavator",
+   "name": "굴착기",
+   "kind": "primary",
+   "parent": "construction",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "loader",
+   "name": "로더",
+   "kind": "primary",
+   "parent": "construction",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "crane",
+   "name": "크레인",
+   "kind": "primary",
+   "parent": "construction",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "construction-forklift",
+   "name": "지게차",
+   "kind": "shortcut",
+   "parent": "construction",
+   "status": "open",
+   "target": "forklift",
+   "description": "사용자 결정(2026-12-04): 지게차는 건설기계와 운반장비 양쪽에 노출 — 소속은 자재운반장비"
+  },
+  {
+   "code": "material-handling",
+   "name": "자재운반장비",
+   "kind": "primary",
+   "vehicle_type": "MATERIAL_HANDLING",
+   "status": "open",
+   "allow_listing": true,
+   "show_main": true,
+   "fields": [
+    {
+     "key": "maker",
+     "usage": "filter",
+     "chip": true,
+     "quick_rail": true
+    },
+    {
+     "key": "operating_hours",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "model_year",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "price",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "region",
+     "usage": "filter"
+    },
+    {
+     "key": "load_capacity",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "lift_height",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "maker",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "model_year",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "operating_hours",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "price",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "load_capacity",
+     "usage": "register"
+    },
+    {
+     "key": "lift_height",
+     "usage": "register"
+    },
+    {
+     "key": "model_year",
+     "usage": "list"
+    },
+    {
+     "key": "operating_hours",
+     "usage": "list"
+    }
+   ]
+  },
+  {
+   "code": "forklift",
+   "name": "지게차",
+   "kind": "primary",
+   "parent": "material-handling",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "aerial-platform",
+   "name": "고소작업대",
+   "kind": "primary",
+   "parent": "material-handling",
+   "status": "prep",
+   "allow_listing": false,
+   "description": "결정 대기: 고소작업대 위치(건설기계 / 자재운반장비)"
+  },
+  {
+   "code": "bike",
+   "name": "바이크",
+   "kind": "primary",
+   "vehicle_type": "BIKE",
+   "status": "open",
+   "allow_listing": true,
+   "show_main": true,
+   "fields": [
+    {
+     "key": "bike_genre",
+     "usage": "filter",
+     "chip": true,
+     "quick_rail": true
+    },
+    {
+     "key": "maker",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "engine_cc",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "model_year",
+     "usage": "filter"
+    },
+    {
+     "key": "mileage",
+     "usage": "filter"
+    },
+    {
+     "key": "price",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "license",
+     "usage": "filter"
+    },
+    {
+     "key": "bike_genre",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "maker",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "engine_cc",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "model_year",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "mileage",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "price",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "model_year",
+     "usage": "list"
+    },
+    {
+     "key": "engine_cc",
+     "usage": "list"
+    },
+    {
+     "key": "mileage",
+     "usage": "list"
+    }
+   ]
+  },
+  {
+   "code": "atv",
+   "name": "ATV",
+   "kind": "primary",
+   "parent": "bike",
+   "status": "pilot",
+   "allow_listing": true,
+   "description": "허브 결정: ATV 는 바이크 필드를 물려받는 별도 노드"
+  },
+  {
+   "code": "camping",
+   "name": "캠핑카",
+   "kind": "primary",
+   "vehicle_type": "CAMPING",
+   "status": "open",
+   "allow_listing": true,
+   "show_main": true,
+   "fields": [
+    {
+     "key": "maker",
+     "usage": "filter",
+     "chip": true,
+     "quick_rail": true
+    },
+    {
+     "key": "berths",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "model_year",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "price",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "region",
+     "usage": "filter"
+    },
+    {
+     "key": "maker",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "model_year",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "price",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "berths",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "seats",
+     "usage": "register"
+    },
+    {
+     "key": "model_year",
+     "usage": "list"
+    },
+    {
+     "key": "berths",
+     "usage": "list"
+    }
+   ]
+  },
+  {
+   "code": "motorhome",
+   "name": "모터홈",
+   "kind": "primary",
+   "parent": "camping",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "caravan",
+   "name": "카라반",
+   "kind": "primary",
+   "parent": "camping",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "camping-trailer",
+   "name": "캠핑 트레일러",
+   "kind": "primary",
+   "parent": "camping",
+   "status": "open",
+   "allow_listing": true
+  },
+  {
+   "code": "parts",
+   "name": "부품·용품",
+   "kind": "primary",
+   "vehicle_type": "PARTS",
+   "status": "open",
+   "allow_listing": true,
+   "show_main": true,
+   "fields": [
+    {
+     "key": "part_target",
+     "usage": "filter",
+     "chip": true,
+     "quick_rail": true
+    },
+    {
+     "key": "part_group",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "compatibility",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "condition",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "price",
+     "usage": "filter",
+     "chip": true
+    },
+    {
+     "key": "part_target",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "part_group",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "compatibility",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "condition",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "price",
+     "usage": "register",
+     "required": true
+    },
+    {
+     "key": "condition",
+     "usage": "list"
+    },
+    {
+     "key": "compatibility",
+     "usage": "list"
+    }
+   ]
+  },
+  {
+   "code": "theme",
+   "name": "테마관",
+   "kind": "collection",
+   "status": "open",
+   "show_main": true,
+   "description": "부의장 설계 v1: 테마관은 1뎁스 묶음"
+  },
+  {
+   "code": "oldcar",
+   "name": "올드카",
+   "kind": "query",
+   "parent": "theme",
+   "status": "open",
+   "rule": {
+    "all": [
+     {
+      "field": "vehicle_type",
+      "op": "=",
+      "value": "CAR"
+     },
+     {
+      "field": "model_year",
+      "op": "<=",
+      "value": "now-25"
+     }
+    ]
+   },
+   "description": "허브 결정: 만 25년(관리자에서 숫자만 바꿈)"
+  },
+  {
+   "code": "supercar",
+   "name": "슈퍼카",
+   "kind": "theme",
+   "parent": "theme",
+   "status": "open",
+   "rule": {
+    "all": [
+     {
+      "field": "vehicle_type",
+      "op": "=",
+      "value": "CAR"
+     },
+     {
+      "field": "price",
+      "op": ">=",
+      "value": 20000
+     }
+    ],
+    "include": [],
+    "exclude": []
+   }
+  },
+  {
+   "code": "trailer",
+   "name": "트레일러",
+   "kind": "shortcut",
+   "status": "open",
+   "target": "truck-trailer",
+   "description": "허브 결정: 소속은 트럭 아래, 1뎁스에는 바로가기"
+  },
+  {
+   "code": "certified",
+   "name": "브랜드 인증중고차",
+   "kind": "query",
+   "status": "prep",
+   "rule": {
+    "all": [
+     {
+      "field": "vehicle_type",
+      "op": "=",
+      "value": "CAR"
+     },
+     {
+      "field": "seller_type",
+      "op": "=",
+      "value": "certified"
+     }
+    ]
+   }
+  },
+  {
+   "code": "boat",
+   "name": "보트·수상레저",
+   "kind": "primary",
+   "vehicle_type": "ETC",
+   "status": "prep"
+  },
+  {
+   "code": "agri",
+   "name": "농기계",
+   "kind": "primary",
+   "vehicle_type": "ETC",
+   "status": "prep"
+  },
+  {
+   "code": "bicycle",
+   "name": "자전거",
+   "kind": "primary",
+   "vehicle_type": "ETC",
+   "status": "prep"
+  },
+  {
+   "code": "e-bike",
+   "name": "전기자전거",
+   "kind": "primary",
+   "vehicle_type": "ETC",
+   "status": "prep"
+  },
+  {
+   "code": "container",
+   "name": "컨테이너",
+   "kind": "primary",
+   "vehicle_type": "ETC",
+   "status": "prep"
+  },
+  {
+   "code": "hobby",
+   "name": "모터스포츠·취미",
+   "kind": "primary",
+   "vehicle_type": "ETC",
+   "status": "prep"
+  },
+  {
+   "code": "aircraft",
+   "name": "항공기",
+   "kind": "primary",
+   "vehicle_type": "ETC",
+   "status": "prep"
+  }
+ ]
+}

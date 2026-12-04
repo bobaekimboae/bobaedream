@@ -31,6 +31,8 @@ export default defineNuxtConfig({
   },
   // GitHub Pages는 하위 폴더의 새로고침 주소를 못 받으므로 #/ 주소를 쓴다(nuxt-community와 같음).
   router: { options: { hashMode: true } },
+  // 멀티 카테고리 목업은 서버 시더와 같은 초기값(../category-api/database/data/seed.json)을 읽는다
+  vite: { server: { fs: { allow: ['..'] } } },
   nitro: { preset: 'static' },
   typescript: { strict: true },
 })

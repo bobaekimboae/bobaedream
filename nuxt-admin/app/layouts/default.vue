@@ -15,6 +15,10 @@
       </NuxtLink>
       <span class="item off" aria-disabled="true"><v-icon :icon="mdiFlagOutline" size="20" /> 신고 처리 <em>준비 중</em></span>
       <span class="item off" aria-disabled="true"><v-icon :icon="mdiBullhornOutline" size="20" /> 공지 관리 <em>준비 중</em></span>
+      <p class="group">멀티 카테고리</p>
+      <NuxtLink to="/category" class="item" :class="{ on: route.path === '/category' }"><v-icon :icon="mdiFileTreeOutline" size="20" /> 카테고리 트리</NuxtLink>
+      <NuxtLink to="/category/fields" class="item" active-class="on"><v-icon :icon="mdiFormatListChecks" size="20" /> 필드 사전</NuxtLink>
+      <NuxtLink to="/category/releases" class="item" active-class="on"><v-icon :icon="mdiRocketLaunchOutline" size="20" /> 배포</NuxtLink>
       <p class="group">사용자 화면 미리보기</p>
       <NuxtLink to="/preview/main" class="item" active-class="on"><v-icon :icon="mdiCellphone" size="20" /> 커뮤니티 메인</NuxtLink>
       <NuxtLink :to="`/preview/board/${store.managerBoard}`" class="item" active-class="on"><v-icon :icon="mdiViewList" size="20" /> 게시판</NuxtLink>
@@ -38,10 +42,11 @@
 </template>
 
 <script setup lang="ts">
-import { mdiBullhornOutline, mdiCellphone, mdiFlagOutline, mdiMenu, mdiStarCircleOutline, mdiViewList } from '@mdi/js'
+import { mdiBullhornOutline, mdiCellphone, mdiFileTreeOutline, mdiFlagOutline, mdiFormatListChecks, mdiMenu, mdiRocketLaunchOutline, mdiStarCircleOutline, mdiViewList } from '@mdi/js'
 import { useDisplay } from 'vuetify'
 
 const store = useFeaturedStore()
+const route = useRoute()
 const { lgAndUp } = useDisplay()
 const drawer = ref(true)
 watch(lgAndUp, (v) => { drawer.value = v }, { immediate: true })

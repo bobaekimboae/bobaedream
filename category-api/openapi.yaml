@@ -1,0 +1,51 @@
+openapi: 3.1.0
+info:
+  title: 보배드림 멀티 차량 카테고리 API
+  version: 0.1.0
+  description: 명세 docs/category-api.md. 관리자 경로는 Bearer 토큰(CATEGORY_ADMIN_TOKEN, 서버 환경변수).
+servers: [{ url: http://127.0.0.1:8790/api }]
+components:
+  securitySchemes: { admin: { type: http, scheme: bearer } }
+  schemas:
+    Error: { type: object, required: [ok, error, code], properties: { ok: { const: false }, error: { type: string }, code: { type: string }, fields: { type: array, items: { type: string } }, issues: { type: array, items: { $ref: '#/components/schemas/Issue' } } } }
+    Issue: { type: object, properties: { level: { enum: [error, warning] }, node: { type: [string, 'null'] }, code: { type: string }, message: { type: string } } }
+    Node: { type: object, properties: { id: { type: integer }, parent_id: { type: [integer, 'null'] }, code: { type: string, pattern: '^[a-z0-9]+(-[a-z0-9]+)*$' }, name: { type: string }, kind: { enum: [primary, query, theme, shortcut, collection] }, vehicle_type: { type: [string, 'null'] }, status: { enum: [prep, pilot, open, closed] }, allow_listing: { type: boolean }, show_main: { type: boolean }, inherit_fields: { type: boolean }, sort_order: { type: integer }, rule: { type: [object, 'null'] }, target_id: { type: [integer, 'null'] }, description: { type: [string, 'null'] } } }
+    Field: { type: object, properties: { id: { type: integer }, key: { type: string }, label: { type: string }, type: { enum: [select, multiselect, range, number, text, boolean] }, unit: { type: [string, 'null'] }, parent_key: { type: [string, 'null'] }, options: { type: array, items: { type: object, properties: { value: { type: string }, label: { type: string }, parent: { type: string } } } } } }
+    PlacementItem: { type: object, required: [field_key, usage], properties: { field_key: { type: string }, usage: { enum: [filter, register, list, detail] }, required: { type: boolean }, chip: { type: boolean }, quick_rail: { type: boolean }, hidden: { type: boolean } } }
+  responses:
+    Err: { description: 오류, content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+paths:
+  /categories:
+    get: { security: [], summary: 배포본 트리, parameters: [{ name: pilot, in: query, schema: { type: boolean } }], responses: { '200': { description: '{ data:{ release, tree } }' }, '503': { $ref: '#/components/responses/Err' } } }
+  /categories/{code}/schema:
+    get: { security: [], summary: 카테고리 스키마(칩 · 퀵필터 · 필드 · 검색 조건), parameters: [{ name: code, in: path, required: true, schema: { type: string } }, { name: pilot, in: query, schema: { type: boolean } }], responses: { '200': { description: '{ data: Schema }' }, '404': { $ref: '#/components/responses/Err' } } }
+  /admin/categories:
+    get: { security: [{ admin: [] }], summary: 편집본 노드, responses: { '200': { description: '{ data: Node[] }' }, '401': { $ref: '#/components/responses/Err' } } }
+    post: { security: [{ admin: [] }], summary: 노드 만들기, requestBody: { content: { application/json: { schema: { $ref: '#/components/schemas/Node' } } } }, responses: { '201': { description: '{ data: Node }' }, '422': { $ref: '#/components/responses/Err' } } }
+  /admin/categories/reorder:
+    put: { security: [{ admin: [] }], summary: 같은 부모 안 순서, requestBody: { content: { application/json: { schema: { type: object, properties: { parent_id: { type: [integer, 'null'] }, ids: { type: array, items: { type: integer } } } } } } }, responses: { '204': { description: 완료 }, '422': { $ref: '#/components/responses/Err' } } }
+  /admin/categories/{id}:
+    patch: { security: [{ admin: [] }], summary: 노드 고치기, parameters: [{ name: id, in: path, required: true, schema: { type: integer } }], responses: { '200': { description: '{ data: Node }' }, '422': { $ref: '#/components/responses/Err' } } }
+    delete: { security: [{ admin: [] }], summary: 노드 지우기, parameters: [{ name: id, in: path, required: true, schema: { type: integer } }], responses: { '204': { description: 완료 }, '409': { $ref: '#/components/responses/Err' } } }
+  /admin/categories/{id}/fields:
+    get: { security: [{ admin: [] }], summary: 배치, parameters: [{ name: id, in: path, required: true, schema: { type: integer } }], responses: { '200': { description: '{ data: PlacementItem[] }' } } }
+    put: { security: [{ admin: [] }], summary: 배치 통째로 바꾸기, parameters: [{ name: id, in: path, required: true, schema: { type: integer } }], requestBody: { content: { application/json: { schema: { type: object, properties: { items: { type: array, items: { $ref: '#/components/schemas/PlacementItem' } } } } } } }, responses: { '200': { description: '{ data: PlacementItem[] }' }, '422': { $ref: '#/components/responses/Err' } } }
+  /admin/preview/{code}/schema:
+    get: { security: [{ admin: [] }], summary: 편집본 스키마, parameters: [{ name: code, in: path, required: true, schema: { type: string } }], responses: { '200': { description: '{ data: Schema }' } } }
+  /admin/fields:
+    get: { security: [{ admin: [] }], summary: 필드 사전, responses: { '200': { description: '{ data: Field[] }' } } }
+    post: { security: [{ admin: [] }], summary: 필드 만들기, requestBody: { content: { application/json: { schema: { $ref: '#/components/schemas/Field' } } } }, responses: { '201': { description: '{ data: Field }' }, '422': { $ref: '#/components/responses/Err' } } }
+  /admin/fields/{id}:
+    patch: { security: [{ admin: [] }], summary: 필드 고치기(key 제외), parameters: [{ name: id, in: path, required: true, schema: { type: integer } }], responses: { '200': { description: '{ data: Field }' } } }
+    delete: { security: [{ admin: [] }], summary: 필드 지우기, parameters: [{ name: id, in: path, required: true, schema: { type: integer } }], responses: { '204': { description: 완료 }, '409': { $ref: '#/components/responses/Err' } } }
+  /admin/validate:
+    get: { security: [{ admin: [] }], summary: 배포 전 검사, responses: { '200': { description: '{ data:{ errors, warnings, issues } }' } } }
+  /admin/diff:
+    get: { security: [{ admin: [] }], summary: 편집본 ↔ 배포본, responses: { '200': { description: '{ data:{ changed, draft, current, release } }' } } }
+  /admin/releases:
+    get: { security: [{ admin: [] }], summary: 배포 기록, responses: { '200': { description: '{ data:{ current_id, releases } }' } } }
+    post: { security: [{ admin: [] }], summary: 배포, requestBody: { content: { application/json: { schema: { type: object, properties: { note: { type: string } } } } } }, responses: { '201': { description: '{ data:{ id, version, published_at, warnings } }' }, '409': { $ref: '#/components/responses/Err' }, '422': { $ref: '#/components/responses/Err' } } }
+  /admin/releases/{id}/activate:
+    post: { security: [{ admin: [] }], summary: 이 배포본으로 되돌리기, parameters: [{ name: id, in: path, required: true, schema: { type: integer } }], responses: { '200': { description: '{ data:{ current_id, version } }' }, '409': { $ref: '#/components/responses/Err' } } }
+  /admin/audit:
+    get: { security: [{ admin: [] }], summary: 작업 기록, parameters: [{ name: limit, in: query, schema: { type: integer } }], responses: { '200': { description: '{ data: AuditRow[] }' } } }

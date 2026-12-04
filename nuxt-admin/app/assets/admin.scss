@@ -53,3 +53,12 @@ html, body, .v-application {
 .pill:focus-visible { outline-offset: 1px; }
 // 보조 글자 최소 대비 4.5:1 — 12px 회색은 #707070(4.95:1)
 .muted.small, .small.muted { color: #707070; }
+
+// 멀티 카테고리 화면 공통(인기글 지정 페이지 머리와 같은 값)
+.cat-page {
+  .page-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
+  .crumb { font-size: 13px; margin: 0 0 2px; }
+  .page-title { font-size: 24px; line-height: 32px; font-weight: 700; margin: 0 0 4px; }
+  .sec-title { font-size: 16px; font-weight: 700; margin: 0; }
+  .small { font-size: 12px; }
+}
