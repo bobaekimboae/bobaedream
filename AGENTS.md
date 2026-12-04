@@ -6,14 +6,16 @@
 - For quick-filter work, also read `docs/quick-filter-spec.md` and `docs/보배드림_차량이미지_로고_에셋지침_v1.md`.
 - Add new quick-filter rules to `docs/quick-filter-spec.md`, not to this file.
 
-## 보배드림 기술 스택 (2026-10-30, 필수)
+## 보배드림 기술 스택 (2026-12-05 갱신, 필수)
 
 - 모든 새 작업(깃허브 시안, 키트 솔루션, 프런트엔드·백엔드·API)은 보배드림 리뉴얼 기술 스택으로 만든다. 리액트로 새 화면·기능을 만들지 않는다. 기존 리액트 시안(`src/`)은 비교·참고용이다.
 - 기준 문서: 노션 「리뉴얼 기술 스택」 https://app.notion.com/p/408ee9c4b60680c3be52caefde283895
-- 프런트엔드: TypeScript 6.0.3 · Nuxt 4.6.2 · Vue 3.5.33 · Node.js 24.22.1 · CSS Custom Properties(SCSS 안 씀) · 상태는 Nuxt `useState` + Vue Composition API(Pinia 안 씀) · 에디터 Tiptap 3.27.3 · 패키지 pnpm 10.33.0
-- 관리자 프런트엔드: TypeScript 5.9.3 · Nuxt 4.5.2 · Vue 3.5.43 · Vuetify 3.10.8 · SCSS/Sass · Pinia · Tiptap 2.27.1 · pnpm 10.33.0
-- 백엔드: PHP 8.4.27(PHP-FPM) · Laravel 12 · PostgreSQL 15.15 · Redis 7.0.15 · 검색 Meilisearch 1.54.3 · Composer
-- 화면이 쓰는 데이터는 Laravel API가 줄 모양(JSON)으로 두고, 검색·필터 대수는 Meilisearch 패싯(항목별 개수)으로 계산될 수 있게 설계한다.
+- 2026-12-05 개발 저장소(bobae-dev/18st-*) main 실제 값으로 갱신(부의장 요청, 의장 확인). 아래가 새 작업의 기준이다.
+- 사용자 프런트엔드: TypeScript 6.0.3 · Nuxt 4.7.1 · Vue 3.5.46 · Node.js 24.22.1 · CSS Custom Properties(SCSS 안 씀) · 상태는 Nuxt `useState` + Vue Composition API(Pinia 안 씀) · 에디터 Tiptap 3.35.1 · 패키지 pnpm 10.33.0 · 브라우저 시험 Playwright 1.64.1(1.65.2 전환 시험 중)
+- 관리자 프런트엔드: TypeScript 6.0.3 · Nuxt 4.7.1 · Vue 3.5.47 · Vuetify 3.13.8 · SCSS/Sass · Pinia 3.0.4 · Tiptap 3.35.1 · pnpm 10.33.0 (Vuetify 4는 관리자 브라우저 시험이 생긴 뒤 맨 마지막에 검토)
+- 백엔드: PHP ^8.4(PHP-FPM) · Laravel 13.45.0(2026-12-05 #13 병합, 개발용 Laravel Boost 2.11.1) · Laravel Scout 11 · PostgreSQL 15(CI에서 18 병행 시험, 18 전환 예정) · Redis · 검색 Elasticsearch(PHP 클라이언트 9.5) · Composer
+- 검색 엔진은 Elasticsearch다. 이전 판에 적혀 있던 Meilisearch 1.54.3은 현재 코드에 쓰이지 않는다(옛 설계 문서에만 남음).
+- 화면이 쓰는 데이터는 Laravel API가 줄 모양(JSON)으로 두고, 검색·필터 대수는 Elasticsearch 집계(aggregation, 항목별 개수)로 계산될 수 있게 설계한다.
 - 2026-11-04 `nuxt-site/`·`nuxt-shootkit/`도 Nuxt 4.6.2 · Vue 3.5.33 · TS 6.0.3 · pnpm 10.33.0으로 올렸다(폴더 배치는 Nuxt 3 그대로 `srcDir: "."`). 모든 넉스트 앱은 pnpm overrides로 vue·@vue/* 를 3.5.33 하나로 고정하고 engines node >=24.22.1을 둔다.
 
 ## Editing Boundary
