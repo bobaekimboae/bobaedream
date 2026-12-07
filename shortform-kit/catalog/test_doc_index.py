@@ -18,7 +18,7 @@ class IndexTest(unittest.TestCase):
     def test_snapshot(self):
         path = 'docs/shortform/listing-reel-pipeline-agents.md'
         old = [idx.HEADER, ['',path,'','keep'],['','deleted.md']]
-        with patch.object(idx,'git',side_effect=[path+'\\0','# title','abc']*2):
+        with patch.object(idx,'git',side_effect=[path+chr(0),'# title','abc']*2):
             rows = idx.build('sha',old)
             self.assertEqual(len(rows),2)
             self.assertEqual(rows[1][3],'keep')
