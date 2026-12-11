@@ -15,11 +15,11 @@ async def main():
         errs = []
         pg.on('pageerror', lambda e: errs.append(str(e)))
         pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' else None)
-        await pg.goto(BASE); await pg.evaluate('localStorage.clear()'); await pg.reload(); await pg.wait_for_timeout(1200)
+        await pg.goto(BASE); await pg.evaluate('localStorage.clear()'); await pg.goto(BASE + '#/featured'); await pg.reload(); await pg.wait_for_timeout(1200)
 
         # 1. 칸 사용량
         t = await pg.locator('.v-main').inner_text()
-        check('메인 운영자 추천 칸 1/1 표시', '1 / 1칸' in t.replace('\n', ' ') or '1 / 1칸' in t)
+        check('메인 운영자 추천 칸 1/1 표시', '운영자 추천 1/1칸' in t)
 
         # 2. 이미 인기글인 글은 고를 수 없음
         await pg.get_by_role('button', name='인기글 지정').click(); await pg.wait_for_timeout(500)
@@ -58,7 +58,7 @@ async def main():
         # 6. 내리기 → 칸 비움, 이력 기록
         await pg.locator('.v-main .v-card').filter(has_text='주차장 문콕').get_by_role('button', name='내리기').click(); await pg.wait_for_timeout(400)
         t = (await pg.locator('.v-main').inner_text()).replace('\n', ' ')
-        check('내리면 메인 추천 칸 0/1', '0 / 1칸' in t)
+        check('내리면 메인 추천 칸 0/1', '운영자 추천 0/1칸' in t)
         await pg.goto(BASE + '#/history'); await pg.wait_for_timeout(600)
         h = await pg.locator('.v-main').inner_text()
         check('이력에 지정 · 교체 · 내림 기록', '지정' in h and '칸이 차서 내림' in h and '에서 내림' in h)
