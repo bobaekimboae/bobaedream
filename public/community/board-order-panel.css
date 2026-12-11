@@ -16,6 +16,9 @@ html body .boardOrderBackdrop .boardOrderPanel{
   --bp-ink-fixed:#ababab;    /* S-15 편집 중 고정 칩 글자 */
   --bp-badge:16px;           /* S-16 빼기·추가 원 16, 칩 위 −4 · 오른쪽 +4 */
   --bp-badge-bg:#9a9a9a;
+  --bp-ico-restore:13px;     /* 기본값 복원: 원본 그림이 세로로 커서 13 (보이는 크기 11.1×12.9) */
+  --bp-ico-edit:13.5px;      /* 편집 연필 (보이는 크기 12.2×12.2) */
+  --bp-ico-done:14px;        /* 완료 체크 checkmark-fill (보이는 크기 12.5×8.9) */
   --bp-badge-glyph:10px;     /* 원 안 − · + (레딧 원본 20 기준 그림을 10으로, 선 두께 1) */
   --bp-divider:#e7e7e7;      /* S-18 구분선, 마지막 칩 아래 24 */
 }
@@ -31,6 +34,9 @@ html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading strong{positio
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderHeadActions{gap:12px}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderRestore,html body .boardOrderBackdrop .boardOrderPanel .boardOrderEdit{height:44px;gap:2px;color:var(--bp-ink)!important;font-size:var(--bp-action-size)!important;line-height:18px!important;font-weight:400!important;letter-spacing:-.01em}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderRestore img,html body .boardOrderBackdrop .boardOrderPanel .boardOrderEdit img{width:14px!important;height:14px!important;opacity:1;filter:brightness(0)}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderRestore img{width:var(--bp-ico-restore)!important;height:var(--bp-ico-restore)!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderEdit img{width:var(--bp-ico-edit)!important;height:var(--bp-ico-edit)!important}
+html body .boardOrderBackdrop .boardOrderPanel .boardOrderEdit[aria-pressed="true"] img{width:var(--bp-ico-done)!important;height:var(--bp-ico-done)!important;transform:translateY(.26px)}
 html body .boardOrderBackdrop.isEditing .boardOrderPanel .boardOrderRestore{display:none}
 html body .boardOrderBackdrop.isEditing .boardOrderPanel .boardOrderEdit{color:var(--bp-ink)!important;font-weight:400!important}
 html body .boardOrderBackdrop .boardOrderPanel .boardOrderMyGrid,html body .boardOrderBackdrop .boardOrderPanel .boardOrderAvailableGrid,html body .boardOrderBackdrop .boardOrderPanel[data-grid-columns] .boardOrderMyGrid,html body .boardOrderBackdrop .boardOrderPanel[data-grid-columns] .boardOrderAvailableGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:var(--bp-chip-gap)!important}

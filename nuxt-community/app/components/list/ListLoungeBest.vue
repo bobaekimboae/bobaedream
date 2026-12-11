@@ -31,7 +31,7 @@ function closeInfo() { infoOpen.value = false; infoBtn.value?.focus() }
 
 <template>
   <section class="loungeBestIntro" aria-labelledby="loungeBestHeading">
-    <div class="loungeBestHead"><h2 id="loungeBestHeading"><em>지금</em> 보배드림 트렌드<img :src="site('assets/bbm/header-notification.svg')" alt=""></h2><button ref="infoBtn" class="loungeBestTime" type="button" data-lounge-best-info :aria-expanded="(infoOpen)" @click="infoOpen = !infoOpen">{{ time }}<span aria-hidden="true">i</span></button></div>
+    <div class="loungeBestHead"><h2 id="loungeBestHeading"><em>지금</em> 보배드림 트렌드<img :src="a('assets/reddit-ui/icon-notification-outline.svg')" alt=""></h2><button ref="infoBtn" class="loungeBestTime" type="button" data-lounge-best-info :aria-expanded="(infoOpen)" @click="infoOpen = !infoOpen">{{ time }}<span aria-hidden="true">i</span></button></div>
     <div class="loungeBestInfo" data-lounge-best-popover :hidden="!infoOpen"><strong>인기 게시글 선정 기준</strong><p>게시글의 조회·댓글·추천 반응을 종합해 순위를 업데이트합니다.</p><button type="button" data-lounge-best-close aria-label="선정 기준 닫기" @click="closeInfo"><img :src="a('assets/reddit-ui/icon-close-outline.svg')" alt=""></button></div>
   </section>
   <div class="loungeBestRows">
