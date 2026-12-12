@@ -1,0 +1,128 @@
+{
+  "manifest": "docs/image/as24test/manifest.csv",
+  "total": 10,
+  "passed": 10,
+  "failed": 0,
+  "results": [
+    {
+      "type_code": "sedan",
+      "file": "public/assets/car/body-types/as24test/bodytype_sedan_512x320_v01.png",
+      "status": "PASS",
+      "errors": [],
+      "bbox": [
+        32,
+        101,
+        480,
+        262
+      ]
+    },
+    {
+      "type_code": "hatchback",
+      "file": "public/assets/car/body-types/as24test/bodytype_hatchback_512x320_v01.png",
+      "status": "PASS",
+      "errors": [],
+      "bbox": [
+        37,
+        38,
+        475,
+        262
+      ]
+    },
+    {
+      "type_code": "wagon",
+      "file": "public/assets/car/body-types/as24test/bodytype_wagon_512x320_v01.png",
+      "status": "PASS",
+      "errors": [],
+      "bbox": [
+        32,
+        126,
+        480,
+        262
+      ]
+    },
+    {
+      "type_code": "coupe",
+      "file": "public/assets/car/body-types/as24test/bodytype_coupe_512x320_v01.png",
+      "status": "PASS",
+      "errors": [],
+      "bbox": [
+        32,
+        126,
+        480,
+        262
+      ]
+    },
+    {
+      "type_code": "convertible",
+      "file": "public/assets/car/body-types/as24test/bodytype_convertible_512x320_v01.png",
+      "status": "PASS",
+      "errors": [],
+      "bbox": [
+        32,
+        118,
+        480,
+        262
+      ]
+    },
+    {
+      "type_code": "suv",
+      "file": "public/assets/car/body-types/as24test/bodytype_suv_512x320_v01.png",
+      "status": "PASS",
+      "errors": [],
+      "bbox": [
+        32,
+        75,
+        480,
+        262
+      ]
+    },
+    {
+      "type_code": "rv",
+      "file": "public/assets/car/body-types/as24test/bodytype_rv_512x320_v01.png",
+      "status": "PASS",
+      "errors": [],
+      "bbox": [
+        32,
+        91,
+        480,
+        262
+      ]
+    },
+    {
+      "type_code": "van",
+      "file": "public/assets/car/body-types/as24test/bodytype_van_512x320_v01.png",
+      "status": "PASS",
+      "errors": [],
+      "bbox": [
+        32,
+        57,
+        480,
+        262
+      ]
+    },
+    {
+      "type_code": "pickup",
+      "file": "public/assets/car/body-types/as24test/bodytype_pickup_512x320_v01.png",
+      "status": "PASS",
+      "errors": [],
+      "bbox": [
+        32,
+        96,
+        480,
+        262
+      ]
+    },
+    {
+      "type_code": "limousine",
+      "file": "public/assets/car/body-types/as24test/bodytype_limousine_512x320_v01.png",
+      "status": "PASS",
+      "errors": [],
+      "bbox": [
+        32,
+        178,
+        480,
+        262
+      ]
+    }
+  ]
+}
