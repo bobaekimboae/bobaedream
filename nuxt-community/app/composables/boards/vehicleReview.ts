@@ -6,9 +6,9 @@ export const vrbCommentStorageKey = 'bobae-community-review-comments-v1'
 export const vrbStarFilled = '../icons/chotot/chotot-common-review-star-selected.svg'
 export const vrbStarEmpty = '../icons/chotot/chotot-common-review-star-button.svg'
 export const vrbIcons: Record<string, string> = {
-  back: 'assets/reddit-ui/back.svg', share: '../%61ssets/detail/autoscout24-share.svg', chat: 'assets/reactions/comment-outline.svg',
+  back: 'assets/reddit-ui/back.svg', share: 'assets/reddit-ui/icon-share-outline.svg', chat: 'assets/reactions/comment-outline.svg',
   like: 'assets/reactions/recommend.svg', dislike: 'assets/reactions/dislike.svg', bookmark: 'assets/reddit-ui/icon-save-outline.svg',
-  write: 'assets/reddit-ui/write.svg', check: '../%61ssets/register/chotot-v01/check-mark.svg',
+  write: 'assets/reddit-ui/write.svg', check: 'assets/reddit-ui/icon-checkmark-fill.svg',
 }
 const modelMeta: Record<string, Row> = {
   'ev-a06': { brand: '현대', model: '아이오닉 6', trim: '2026 롱레인지 2WD', powertrain: 'ev', brandLogo: '../%61ssets/brand/kr/hyundai.png' },

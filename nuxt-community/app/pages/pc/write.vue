@@ -356,7 +356,7 @@ onBeforeUnmount(() => {
 
       <main class="composer-column" data-testid="reddit-write-page">
         <div class="mobile-titlebar">
-          <a :href="backHref" aria-label="닫기"><img :src="communityAsset('assets/write-parity/close.svg')" alt=""></a>
+          <a :href="backHref" aria-label="닫기"><img :src="communityAsset('assets/reddit-ui/icon-close-outline.svg')" alt=""></a>
           <strong>게시물 작성</strong>
           <button id="mobilePostButton" type="button" data-action="publish" :disabled="!ready || !canPublish" @click="publish">게시</button>
         </div>
@@ -386,46 +386,46 @@ onBeforeUnmount(() => {
           <section class="editor-shell" aria-label="본문 편집기">
             <div id="postBody" ref="bodyEl" class="post-body" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="내용을 입력하세요." @input="dirty" @paste="onPaste" @dragover="onDragOver" @drop="onDrop" />
             <div id="attachmentArea" class="attachment-area" :hidden="!state.media.length">
-              <article v-for="item in state.media" :key="item.id" class="media-tile" :data-media-id="item.id"><img v-if="item.kind === 'image'" :src="item.url" :alt="item.name"><video v-else :src="item.url" controls playsinline /><button type="button" :data-remove-media="item.id" aria-label="삭제" @click="removeMedia(item.id)"><img :src="communityAsset('assets/write-parity/close.svg')" alt=""></button><small>{{ item.name }}</small></article>
+              <article v-for="item in state.media" :key="item.id" class="media-tile" :data-media-id="item.id"><img v-if="item.kind === 'image'" :src="item.url" :alt="item.name"><video v-else :src="item.url" controls playsinline /><button type="button" :data-remove-media="item.id" aria-label="삭제" @click="removeMedia(item.id)"><img :src="communityAsset('assets/reddit-ui/icon-close-outline.svg')" alt=""></button><small>{{ item.name }}</small></article>
             </div>
             <div id="linkPanel" class="insert-panel" :hidden="!panels.link">
-              <div class="panel-heading"><img :src="communityAsset('assets/write-parity/link.svg')" alt=""><strong>링크</strong><button type="button" data-close-panel="link" aria-label="닫기" @click="closePanel('link')"><img :src="communityAsset('assets/write-parity/close.svg')" alt=""></button></div>
+              <div class="panel-heading"><img :src="communityAsset('assets/reddit-ui/icon-link-outline.svg')" alt=""><strong>링크</strong><button type="button" data-close-panel="link" aria-label="닫기" @click="closePanel('link')"><img :src="communityAsset('assets/reddit-ui/icon-close-outline.svg')" alt=""></button></div>
               <input id="linkUrl" v-model="linkUrl" type="url" inputmode="url" placeholder="https://" aria-label="링크 주소" @input="dirty">
               <input id="linkLabel" v-model="linkLabel" maxlength="100" placeholder="링크 제목 (선택)" aria-label="링크 제목" @input="dirty">
               <button type="button" data-action="confirm-link" @click="confirmLink">링크 추가</button>
             </div>
             <div id="pollPanel" class="insert-panel" :hidden="!panels.poll">
-              <div class="panel-heading"><img :src="communityAsset('assets/write-parity/table.svg')" alt=""><strong>투표</strong><button type="button" data-close-panel="poll" aria-label="닫기" @click="closePanel('poll')"><img :src="communityAsset('assets/write-parity/close.svg')" alt=""></button></div>
+              <div class="panel-heading"><img :src="communityAsset('assets/reddit-ui/icon-poll-post-outline.svg')" alt=""><strong>투표</strong><button type="button" data-close-panel="poll" aria-label="닫기" @click="closePanel('poll')"><img :src="communityAsset('assets/reddit-ui/icon-close-outline.svg')" alt=""></button></div>
               <div id="pollOptions" class="poll-options"><div v-for="(_, index) in pollOptions" :key="index" class="poll-row"><b>{{ index + 1 }}</b><input v-model="pollOptions[index]" class="poll-option" maxlength="80" :placeholder="'선택지 ' + (index + 1)" @input="dirty"><button type="button" :data-remove-poll="index" aria-label="선택지 삭제" @click="removePollOption(index)">×</button></div></div>
               <button class="add-option" type="button" data-action="add-poll-option" @click="addPollOption">선택지 추가</button>
               <label class="duration-field">투표 기간<select id="pollDuration" v-model="pollDuration" @input="dirty"><option value="1">1일</option><option value="3">3일</option><option value="7">7일</option></select></label>
             </div>
             <div id="amaPanel" class="insert-panel" :hidden="!panels.ama">
-              <div class="panel-heading"><img :src="communityAsset('assets/write-parity/sticker.svg')" alt=""><strong>AMA 설정</strong><button type="button" data-close-panel="ama" aria-label="닫기" @click="closePanel('ama')"><img :src="communityAsset('assets/write-parity/close.svg')" alt=""></button></div>
+              <div class="panel-heading"><img :src="communityAsset('assets/reddit-ui/icon-sticker-outline.svg')" alt=""><strong>AMA 설정</strong><button type="button" data-close-panel="ama" aria-label="닫기" @click="closePanel('ama')"><img :src="communityAsset('assets/reddit-ui/icon-close-outline.svg')" alt=""></button></div>
               <label>시작 시간<input id="amaTime" v-model="amaTime" type="datetime-local" @input="dirty"></label>
               <label>공동 진행자<input id="amaHosts" v-model="amaHosts" maxlength="100" placeholder="닉네임을 쉼표로 구분" @input="dirty"></label>
             </div>
 
             <div class="format-toolbar" role="toolbar" aria-label="텍스트 서식">
-              <button type="button" data-command="bold" aria-label="굵게" @click="format('bold')"><img :src="communityAsset('assets/write-parity/bold.svg')" alt=""></button>
-              <button type="button" data-command="italic" aria-label="기울임" @click="format('italic')"><img :src="communityAsset('assets/write-parity/italic.svg')" alt=""></button>
-              <button type="button" data-command="strikeThrough" aria-label="취소선" @click="format('strikeThrough')"><img :src="communityAsset('assets/write-parity/strike.svg')" alt=""></button>
-              <button type="button" data-action="format-link" aria-label="본문 링크" @click="addBodyLink"><img :src="communityAsset('assets/write-parity/link.svg')" alt=""></button>
+              <button type="button" data-command="bold" aria-label="굵게" @click="format('bold')"><img :src="communityAsset('assets/reddit-ui/icon-bold-outline.svg')" alt=""></button>
+              <button type="button" data-command="italic" aria-label="기울임" @click="format('italic')"><img :src="communityAsset('assets/reddit-ui/icon-italic-outline.svg')" alt=""></button>
+              <button type="button" data-command="strikeThrough" aria-label="취소선" @click="format('strikeThrough')"><img :src="communityAsset('assets/reddit-ui/icon-strikethrough-outline.svg')" alt=""></button>
+              <button type="button" data-action="format-link" aria-label="본문 링크" @click="addBodyLink"><img :src="communityAsset('assets/reddit-ui/icon-link-outline.svg')" alt=""></button>
               <button type="button" data-command="insertUnorderedList" aria-label="글머리 기호" @click="format('insertUnorderedList')"><img :src="communityAsset('assets/reddit-ui/view-list.svg')" alt=""></button>
-              <button type="button" data-command="formatBlock" data-value="blockquote" aria-label="인용" @click="format('formatBlock', 'blockquote')"><img :src="communityAsset('assets/write-parity/quote.svg')" alt=""></button>
+              <button type="button" data-command="formatBlock" data-value="blockquote" aria-label="인용" @click="format('formatBlock', 'blockquote')"><img :src="communityAsset('assets/reddit-ui/icon-quote-outline.svg')" alt=""></button>
             </div>
 
             <div class="insert-toolbar" role="toolbar" aria-label="게시물에 추가">
-              <button type="button" data-action="image" aria-label="이미지 추가" @click="imageInput?.click()"><img :src="communityAsset('assets/write-parity/photo.svg')" alt=""><span>이미지</span></button>
-              <button type="button" data-action="video" aria-label="동영상 추가" @click="videoInput?.click()"><img :src="communityAsset('assets/write-parity/video.svg')" alt=""><span>동영상</span></button>
-              <button type="button" data-action="link" aria-label="링크 추가" :class="{ 'is-active': activeTools.link }" @click="openPanel('link')"><img :src="communityAsset('assets/write-parity/link.svg')" alt=""><span>링크</span></button>
-              <button type="button" data-action="poll" aria-label="투표 추가" :class="{ 'is-active': activeTools.poll }" @click="openPanel('poll')"><img :src="communityAsset('assets/write-parity/table.svg')" alt=""><span>투표</span></button>
-              <button type="button" data-action="ama" aria-label="AMA 추가" :class="{ 'is-active': activeTools.ama }" @click="openPanel('ama')"><img :src="communityAsset('assets/write-parity/sticker.svg')" alt=""><span>AMA</span></button>
+              <button type="button" data-action="image" aria-label="이미지 추가" @click="imageInput?.click()"><img :src="communityAsset('assets/reddit-ui/icon-image-post-outline.svg')" alt=""><span>이미지</span></button>
+              <button type="button" data-action="video" aria-label="동영상 추가" @click="videoInput?.click()"><img :src="communityAsset('assets/reddit-ui/icon-video-post-outline.svg')" alt=""><span>동영상</span></button>
+              <button type="button" data-action="link" aria-label="링크 추가" :class="{ 'is-active': activeTools.link }" @click="openPanel('link')"><img :src="communityAsset('assets/reddit-ui/icon-link-outline.svg')" alt=""><span>링크</span></button>
+              <button type="button" data-action="poll" aria-label="투표 추가" :class="{ 'is-active': activeTools.poll }" @click="openPanel('poll')"><img :src="communityAsset('assets/reddit-ui/icon-poll-post-outline.svg')" alt=""><span>투표</span></button>
+              <button type="button" data-action="ama" aria-label="AMA 추가" :class="{ 'is-active': activeTools.ama }" @click="openPanel('ama')"><img :src="communityAsset('assets/reddit-ui/icon-sticker-outline.svg')" alt=""><span>AMA</span></button>
             </div>
           </section>
 
           <div class="post-options">
-            <button type="button" data-action="flair" @click="openDialog('flair')"><img :src="communityAsset('assets/write-parity/tag.svg')" alt="">플레어 및 태그</button>
+            <button type="button" data-action="flair" @click="openDialog('flair')"><img :src="communityAsset('assets/reddit-ui/icon-tag-outline.svg')" alt="">플레어 및 태그</button>
             <button type="button" data-toggle="spoiler" :aria-pressed="state.spoiler ? 'true' : 'false'" @click="toggle('spoiler')">스포일러</button>
             <button type="button" data-toggle="nsfw" :aria-pressed="state.nsfw ? 'true' : 'false'" @click="toggle('nsfw')">18+</button>
           </div>
@@ -453,12 +453,12 @@ onBeforeUnmount(() => {
 
     <div id="dialogBackdrop" class="dialog-backdrop" :hidden="!dialog" @click.self="closeDialog">
       <section id="communityDialog" class="dialog" role="dialog" aria-modal="true" aria-labelledby="communityDialogTitle" :hidden="dialog !== 'community'">
-        <header><button type="button" data-action="close-dialog" aria-label="닫기" @click="closeDialog"><img :src="communityAsset('assets/write-parity/close.svg')" alt=""></button><h2 id="communityDialogTitle">커뮤니티 선택</h2><span /></header>
+        <header><button type="button" data-action="close-dialog" aria-label="닫기" @click="closeDialog"><img :src="communityAsset('assets/reddit-ui/icon-close-outline.svg')" alt=""></button><h2 id="communityDialogTitle">커뮤니티 선택</h2><span /></header>
         <label class="dialog-search"><img :src="communityAsset('assets/reddit-ui/search.svg')" alt=""><input id="communitySearch" ref="searchEl" placeholder="커뮤니티 검색" @input="communityQuery = ($event.target as HTMLInputElement).value"></label>
         <div id="communityList" class="community-list"><button v-for="item in visibleCommunities" :key="item.name" class="community-option" :class="{ 'is-selected': item.name === state.community }" type="button" :data-community="item.name" @click="pickCommunity(item.name)"><span class="community-avatar">{{ item.letter }}</span><span><strong>{{ item.name }}</strong><small>회원 {{ item.members }}</small></span></button></div>
       </section>
       <section id="flairDialog" class="dialog" role="dialog" aria-modal="true" aria-labelledby="flairDialogTitle" :hidden="dialog !== 'flair'">
-        <header><button type="button" data-action="close-dialog" aria-label="닫기" @click="closeDialog"><img :src="communityAsset('assets/write-parity/close.svg')" alt=""></button><h2 id="flairDialogTitle">플레어 및 태그</h2><button type="button" data-action="apply-flair" @click="applyFlair">적용</button></header>
+        <header><button type="button" data-action="close-dialog" aria-label="닫기" @click="closeDialog"><img :src="communityAsset('assets/reddit-ui/icon-close-outline.svg')" alt=""></button><h2 id="flairDialogTitle">플레어 및 태그</h2><button type="button" data-action="apply-flair" @click="applyFlair">적용</button></header>
         <div id="flairList" class="flair-list"><button v-for="flair in flairs" :key="flair" class="flair-option" type="button" :data-flair="flair" :aria-pressed="pressed.includes(flair) ? 'true' : 'false'" @click="toggleFlair(flair)"><span>{{ flair }}</span></button></div>
       </section>
     </div>

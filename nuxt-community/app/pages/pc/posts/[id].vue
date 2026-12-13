@@ -277,7 +277,7 @@ onBeforeUnmount(() => ui.reset())
     <section class="loungeHero">
       <div class="loungeHeroInner">
         <div class="loungeTitleBlock">
-          <button class="loungeMenuButton" type="button" aria-label="커뮤니티 전체 메뉴"><img :src="communityAsset('assets/lounge-menu.svg')" alt="" aria-hidden="true"></button>
+          <button class="loungeMenuButton" type="button" aria-label="커뮤니티 전체 메뉴"><img :src="communityAsset('assets/reddit-ui/icon-menu-outline.svg')" alt="" aria-hidden="true"></button>
           <a class="loungeBrandHome" :href="siteHref('?qf=guazi&pc=1')" aria-label="보배드림 메인">
             <img class="loungeBrandLogo" :src="siteAsset('assets/bbm/main-home-logo.svg')" alt="보배드림">
           </a>
@@ -285,7 +285,7 @@ onBeforeUnmount(() => ui.reset())
           <h1>커뮤니티</h1>
         </div>
         <form class="loungeSearch" role="search" @submit.prevent="onHeaderSearch">
-          <button class="loungeSearchButton" type="submit" aria-label="커뮤니티 검색"><img :src="communityAsset('assets/lounge-search.svg')" alt="" aria-hidden="true"></button>
+          <button class="loungeSearchButton" type="submit" aria-label="커뮤니티 검색"><img :src="communityAsset('assets/reddit-ui/icon-search-outline.svg')" alt="" aria-hidden="true"></button>
           <input ref="headerInput" v-model="headerQuery" class="loungeSearchInput" type="search" name="q" placeholder="커뮤니티 게시글 검색" autocomplete="off" aria-label="커뮤니티 게시글 검색">
         </form>
       </div>

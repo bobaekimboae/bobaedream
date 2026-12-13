@@ -19,7 +19,7 @@ const iconRoot = `${useRuntimeConfig().app.baseURL}icons/write`
             <section v-for="section in props.sections" :key="section.id" class="board-section">
               <h3>{{ section.name }}</h3>
               <button v-for="board in section.boards" :key="board.id" type="button" :class="{ 'is-selected': board.id === props.selectedId }" @click="emit('select', board.id)">
-                <img :src="`${iconRoot}/community.svg`" alt="" />
+                <img :src="communityAsset('assets/reddit-ui/icon-communities-outline.svg')" alt="" />
                 <span>{{ board.name }}</span>
                 <b v-if="board.id === props.selectedId" aria-label="선택됨">✓</b>
               </button>

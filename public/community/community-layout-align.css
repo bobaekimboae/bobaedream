@@ -95,3 +95,20 @@ body .boardOrderBackdrop .boardOrderPanel .boardOrderAdd .boardOrderPlusIcon{wid
 /* 기본 홈 설정 줄 제거(2026-11-03 「빼는게 좋지 않을까」): 제목 아래 바로 「내 게시판」. */
 body .boardOrderBackdrop .boardOrderPanel .boardOrderHeading:first-child{margin-top:8px}
 body .boardOrderBackdrop .boardOrderPanel .boardOrderRemove img{right:-1px;top:-1px;width:16px;height:16px;opacity:.38}
+
+/* 2026-12-01 커뮤니티 아이콘 레딧 통일(닫기 버튼 포함) — 레딧 원본은 그림이 상자를 더 꽉 채워서
+   예전 아이콘과 보이는 크기가 같도록 그림만 줄인다(상자·간격은 그대로). 값은 384·1440에서 잰 예전 크기 ÷ 새 크기. */
+.appbar .communityHeaderSearchBar img{transform:scale(.82);opacity:.72}
+.appbar .communitySearch img{transform:scale(.82);opacity:.5}
+.appbar .hamburger img{transform:scale(.91)}
+.appbar .back img{transform:scale(.6)}
+.account-header > button img{transform:scale(.69)}
+img.account-chevron{scale:.67}
+img.account-row-icon{transform:scale(.85);opacity:.78}
+.saved-brand-line .saved-icon-button img{transform:scale(.91)}
+.saved-site-search img{transform:scale(.87)}
+.saved-header-heart img{transform:scale(.83)}
+.saved-contact img{transform:scale(.9)}
+.loungeSearchButton img{scale:.82}
+.loungeActionIcon img{transform:scale(.9)}
+.loungeAccountAvatar img{transform:scale(.85)}

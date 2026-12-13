@@ -15,7 +15,9 @@ const activeItem = ref<AccountItem | null>(null)
 const authView = ref<'login' | 'signup' | null>(route.query.initial === 'login' ? 'login' : null)
 const iconRoot = `${useRuntimeConfig().app.baseURL}icons/`
 const siteBase = useRuntimeConfig().app.baseURL.replace(/nuxt-community\/$/, '')
-const icon = (name: string) => `${iconRoot}account/chotot-my-${name}.svg`
+/* 2026-12-01 커뮤니티 아이콘 레딧 통일: 메뉴 이름 → 레딧 원본 */
+const accountReddit: Record<string, string> = { 'account-settings-01': 'settings-outline', 'benefit-promotion-chotot-offer-01': 'tag-outline', 'benefit-promotion-my-offers-02': 'wallet-outline', 'customer-center-02': 'help-outline', 'feedback-03': 'chat-outline', logout: 'logout-outline', 'my-reviews-04': 'star-outline', 'neighborhood-review-05': 'location-outline', 'paid-service-dong-tot-coin-01': 'coins-outline', 'paid-service-partner-channel-03': 'marketplace-outline', 'paid-service-payment-history-04': 'payment-outline', 'paid-service-pro-plan-02': 'premium-outline', 'paid-service-store-pro-05': 'topic-marketplace-outline', 'recent-viewed-listings-03': 'history-outline', 'saved-listings-01': 'heart-outline', 'saved-search-filterset-02': 'search-outline' }
+const icon = (name: string) => accountReddit[name] ? `${siteBase}community/assets/reddit-ui/icon-${accountReddit[name]}.svg` : `${iconRoot}account/chotot-my-${name}.svg`
 const title = computed(() => authView.value === 'login' ? '로그인' : authView.value === 'signup' ? '회원가입' : activeItem.value?.label || '마이')
 
 useHead({ title: '마이 · 보배드림', htmlAttrs: { class: 'account-document' }, bodyAttrs: { class: 'account-body' }, link: [{ rel: 'stylesheet', href: `${siteBase}assets/fonts/pretendard/pretendard-guazi.css` }] })
@@ -71,9 +73,9 @@ watch([activeItem, authView], async () => {
 <template>
   <main class="account-page" :class="{ 'is-popover': popover, 'is-detail': activeItem || authView }">
     <header v-if="!popover || activeItem || authView" class="account-header">
-      <button type="button" :aria-label="activeItem || authView ? '마이 메뉴로 돌아가기' : '마이 닫기'" @click="close"><img :src="`${siteBase}assets/icons/bb/chevron-left.svg`" alt="" /></button>
+      <button type="button" :aria-label="activeItem || authView ? '마이 메뉴로 돌아가기' : '마이 닫기'" @click="close"><img :src="`${siteBase}community/assets/reddit-ui/icon-left-outline.svg`" alt="" /></button>
       <h1 tabindex="-1">{{ title }}</h1>
-      <button v-if="embedded" type="button" aria-label="마이 닫기" @click="send('close')"><img :src="`${iconRoot}write/close.svg`" alt="" /></button>
+      <button v-if="embedded" type="button" aria-label="마이 닫기" @click="send('close')"><img :src="`${siteBase}community/assets/reddit-ui/icon-close-outline.svg`" alt="" /></button>
     </header>
 
     <template v-if="!activeItem && !authView">
@@ -86,7 +88,7 @@ watch([activeItem, authView], async () => {
           <button type="button" class="account-secondary" @click="authView = 'signup'">회원가입</button>
           <button type="button" class="account-primary" @click="authView = 'login'">로그인</button>
         </div>
-        <button v-else type="button" class="account-profile-link" @click="activeItem = accountGroups[3]!.items[0]!">내 프로필 관리<img class="account-chevron" :src="`${siteBase}assets/icons/bb/chevron-left.svg`" alt="" /></button>
+        <button v-else type="button" class="account-profile-link" @click="activeItem = accountGroups[3]!.items[0]!">내 프로필 관리<img class="account-chevron" :src="`${siteBase}community/assets/reddit-ui/icon-left-outline.svg`" alt="" /></button>
         <template v-if="memberPreview"><div class="account-member-tools"><button @click="chooseId('followers')">팔로워 0</button><button @click="chooseId('following')">팔로잉 {{ state.following?.length || 0 }}</button></div><div class="account-member-wallet"><span>체험 포인트<strong>{{ balance.toLocaleString() }} P</strong></span><button class="account-primary" @click="chooseId('points')">포인트 내역·체험</button></div></template>
       </section>
 
@@ -99,7 +101,7 @@ watch([activeItem, authView], async () => {
             <span v-if="item.id === 'favorites' && state.favorites.length" class="account-count">{{ state.favorites.length }}</span>
             <span v-if="item.id === 'searches' && state.searches.length" class="account-count">{{ state.searches.length }}</span>
             <span v-if="item.badge" class="account-badge">{{ item.badge }}</span>
-            <img class="account-chevron" :src="`${siteBase}assets/icons/bb/chevron-left.svg`" alt="" />
+            <img class="account-chevron" :src="`${siteBase}community/assets/reddit-ui/icon-left-outline.svg`" alt="" />
           </button>
         </div>
       </section>

@@ -15,22 +15,22 @@ onBeforeUnmount(()=>document.removeEventListener('keydown',closeMenus))
 <template>
   <header class="saved-site-header">
     <div class="saved-brand-line">
-      <button class="saved-icon-button" aria-label="전체 메뉴" :aria-expanded="menu" @click="menu = !menu"><img :src="`${siteBase}assets/bbm/header-menu.svg`" alt="" /></button>
+      <button class="saved-icon-button" aria-label="전체 메뉴" :aria-expanded="menu" @click="menu = !menu"><img :src="`${siteBase}community/assets/reddit-ui/icon-menu-outline.svg`" alt="" /></button>
       <a :href="root" class="saved-logo" aria-label="보배드림 홈"><img :src="`${siteBase}assets/bbm/main-home-logo.svg`" alt="보배드림" /></a>
       <a :href="`${siteBase}?register=1`" class="saved-mobile-publish">매물등록</a>
     </div>
     <div class="saved-region-wrap">
-      <button class="saved-region" :aria-expanded="regionOpen" @click="regionOpen=!regionOpen"><img :src="`${siteBase}assets/bbm/m-region-location.svg`" alt="" /><span>{{ region }}</span><img :src="`${siteBase}assets/bbm/chip-chevron-down.svg`" alt="" /></button>
+      <button class="saved-region" :aria-expanded="regionOpen" @click="regionOpen=!regionOpen"><img :src="`${siteBase}community/assets/reddit-ui/icon-location-outline.svg`" alt="" /><span>{{ region }}</span><img :src="`${siteBase}community/assets/reddit-ui/icon-caret-down-outline.svg`" alt="" /></button>
       <div v-if="regionOpen" class="saved-region-panel"><a v-for="r in ['전국','서울','경기','인천','부산','대구','광주','대전','울산','세종','강원','충북','충남','전북','전남','경북','경남','제주']" :key="r" :href="r==='전국'?root:`${root}&q=${encodeURIComponent(r)}`">{{ r }}</a></div>
     </div>
     <div class="saved-search-line">
-      <form class="saved-site-search" role="search" @submit.prevent="search"><img :src="`${siteBase}assets/bbm/header-search.svg`" alt="" /><input v-model="query" aria-label="차량 검색" placeholder="어떤 차를 찾으세요?" /><button aria-label="검색" type="submit"><img :src="`${siteBase}assets/bbm/header-search.svg`" alt="" /></button></form>
-      <NuxtLink class="saved-icon-button saved-header-heart" to="/saved" aria-label="저장 목록"><img :src="`${siteBase}assets/bbm/header-heart.svg`" alt="" /></NuxtLink>
-      <NuxtLink class="saved-icon-button saved-notifications" to="/account?initial=searches" aria-label="저장한 검색 알림"><img :src="`${siteBase}assets/bbm/header-notification.svg`" alt="" /></NuxtLink>
-      <NuxtLink class="saved-contact" to="/account?initial=support"><img :src="`${savedIcons}chat.svg`" alt="" /><span>문의하기</span></NuxtLink>
+      <form class="saved-site-search" role="search" @submit.prevent="search"><img :src="`${siteBase}community/assets/reddit-ui/icon-search-outline.svg`" alt="" /><input v-model="query" aria-label="차량 검색" placeholder="어떤 차를 찾으세요?" /><button aria-label="검색" type="submit"><img :src="`${siteBase}community/assets/reddit-ui/icon-search-outline.svg`" alt="" /></button></form>
+      <NuxtLink class="saved-icon-button saved-header-heart" to="/saved" aria-label="저장 목록"><img :src="`${siteBase}community/assets/reddit-ui/icon-heart-outline.svg`" alt="" /></NuxtLink>
+      <NuxtLink class="saved-icon-button saved-notifications" to="/account?initial=searches" aria-label="저장한 검색 알림"><img :src="`${siteBase}community/assets/reddit-ui/icon-notification-outline.svg`" alt="" /></NuxtLink>
+      <NuxtLink class="saved-contact" to="/account?initial=support"><img :src="`${siteBase}community/assets/reddit-ui/icon-chat-outline.svg`" alt="" /><span>문의하기</span></NuxtLink>
       <NuxtLink class="saved-manage" to="/account?initial=dealer">매물관리</NuxtLink>
       <a class="saved-publish" :href="`${siteBase}?register=1`">매물등록</a>
-      <button class="saved-profile bbm-account-button" aria-label="로그인 및 계정 메뉴"><img :src="`${siteBase}assets/bbm/favicon.svg`" alt="" /><img :src="`${siteBase}assets/bbm/chip-chevron-down.svg`" alt="" /></button>
+      <button class="saved-profile bbm-account-button" aria-label="로그인 및 계정 메뉴"><img :src="`${siteBase}assets/bbm/favicon.svg`" alt="" /><img :src="`${siteBase}community/assets/reddit-ui/icon-caret-down-outline.svg`" alt="" /></button>
     </div>
     <nav v-if="menu" class="saved-menu-panel" aria-label="보배드림 바로가기"><a :href="root">전체 차량</a><a :href="`${siteBase}community/naver-cafe-list.html`">커뮤니티</a><NuxtLink to="/saved" @click="menu=false">저장 목록</NuxtLink><NuxtLink to="/account" @click="menu=false">마이</NuxtLink></nav>
   </header>

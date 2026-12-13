@@ -7,7 +7,7 @@ export const czwCommentKey = 'bobae-chezhiwang-complaint-comments-v1'
 export const czwSearchKey = 'bobae-chezhiwang-search-v1'
 export const czwIcons: Record<string, string> = {
   back: 'assets/reddit-ui/back.svg', share: 'assets/chzzk-detail/icons/share-reddit.svg', chat: 'assets/reactions/comment-outline.svg', like: 'assets/reactions/recommend.svg',
-  save: 'assets/reddit-ui/icon-save-outline.svg', write: 'assets/reddit-ui/write.svg', photo: 'assets/reddit-ui/icon-camera-outline.svg', check: '../%61ssets/register/chotot-v01/check-mark.svg',
+  save: 'assets/reddit-ui/icon-save-outline.svg', write: 'assets/reddit-ui/write.svg', photo: 'assets/reddit-ui/icon-camera-outline.svg', check: 'assets/reddit-ui/icon-checkmark-fill.svg',
 }
 export const czsIcons: Record<string, string> = {
   search: 'assets/reddit-ui/search.svg', right: 'assets/reddit-ui/chevron-right.svg', del: 'assets/reddit-ui/delete.svg', chat: 'assets/reactions/comment-outline.svg',

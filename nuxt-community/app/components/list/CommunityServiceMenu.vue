@@ -72,7 +72,7 @@ defineExpose({ openMenu, isOpen: () => open.value })
       <section ref="panel" class="communityMenuPanel" role="dialog" aria-modal="true" aria-label="커뮤니티 메뉴">
         <div class="communityMenuBody">
           <nav class="communityMenuPrimary" aria-label="커뮤니티 주요 메뉴">
-            <button type="button" data-service-board="all" :class="{ selected: nav.selectedId.value === 'all' }" @click="pick('all')"><img :src="a('assets/reddit-rail/latest.svg')" alt=""><span>최신</span></button>
+            <button type="button" data-service-board="all" :class="{ selected: nav.selectedId.value === 'all' }" @click="pick('all')"><img :src="a('assets/reddit-ui/icon-history-outline.svg')" alt=""><span>최신</span></button>
           </nav>
           <div class="communityMenuDivider" />
           <button class="communityMenuUtility communityMenuCreateEntry" type="button" @click="closeMenu(); emit('openPanel')"><img :src="a('assets/reddit-rail/create-community.svg')" alt=""><span>커뮤니티 만들기</span></button>
@@ -95,7 +95,7 @@ defineExpose({ openMenu, isOpen: () => open.value })
               <template v-if="favoriteBoards.length">
                 <div v-for="board in favoriteBoards" :key="board.id" :class="['communityMenuBoardRow', { selected: board.id === nav.selectedId.value }]">
                   <button class="communityMenuBoard" type="button" :data-service-board="board.id" @click="pick(board.id)"><img :src="boardAvatarSrc(board)" alt="" aria-hidden="true"><span>{{ board.displayName }}</span></button>
-                  <button class="communityMenuFavoriteToggle isFavorite" type="button" :data-favorite-board="board.id" :aria-label="board.displayName + ' 즐겨찾기 해제'" aria-pressed="true" @click.stop.prevent="toggleFavorite(board.id)"><img :src="a('assets/reddit-rail/favorite-selected.svg?v=20261102redditdrawer4')" alt="" aria-hidden="true"></button>
+                  <button class="communityMenuFavoriteToggle isFavorite" type="button" :data-favorite-board="board.id" :aria-label="board.displayName + ' 즐겨찾기 해제'" aria-pressed="true" @click.stop.prevent="toggleFavorite(board.id)"><img :src="a('assets/reddit-ui/icon-star-fill.svg')" alt="" aria-hidden="true"></button>
                 </div>
               </template>
               <p v-else class="communityMenuEmpty">게시판 옆 별표를 눌러 추가하세요.</p>
@@ -116,7 +116,7 @@ defineExpose({ openMenu, isOpen: () => open.value })
                     :aria-label="board.displayName + ' 즐겨찾기 ' + (favoriteIds.includes(board.id) ? '해제' : '추가')"
                     :aria-pressed="(favoriteIds.includes(board.id))"
                     @click.stop.prevent="toggleFavorite(board.id)"
-                  ><img :src="a('assets/reddit-rail/' + (favoriteIds.includes(board.id) ? 'favorite-selected.svg?v=20261102redditdrawer4' : 'favorite.svg'))" alt="" aria-hidden="true"></button>
+                  ><img :src="a('assets/reddit-rail/' + (favoriteIds.includes(board.id) ? '../reddit-ui/icon-star-fill.svg' : 'favorite.svg'))" alt="" aria-hidden="true"></button>
                 </div>
               </div>
             </details>

@@ -55,7 +55,7 @@ onMounted(() => { notice.value = ''; error.value = '' })
       <nav v-if="section === 'favorites'" class="af-tabs" aria-label="저장한 콘텐츠 유형"><button v-for="t in [{id:'listing',label:'매물'},{id:'video',label:'영상'},{id:'post',label:'게시글'}]" :key="t.id" :class="{active: tab === t.id}" :aria-pressed="tab === t.id" @click="tab = t.id">{{ t.label }} {{ t.id === 'listing' ? vehicles.length : 0 }}/100</button></nav>
       <div class="af-toolbar"><span>{{ vehicles.length }}개</span><button v-if="section === 'recent' && vehicles.length" @click="confirmDelete = 'recent'">기록 지우기</button><button v-if="section === 'favorites'" @click="d.samples">샘플 매물 담기</button></div>
       <div v-if="confirmDelete === 'recent'" class="af-confirm"><p>이 브라우저의 최근 본 매물 기록을 지울까요?</p><button @click="confirmDelete = ''">취소</button><button @click="d.clearRecent(); confirmDelete = ''">기록 지우기</button></div>
-      <div v-if="!vehicles.length || (section === 'favorites' && tab !== 'listing')" class="af-empty"><img :src="`${siteBase}assets/icons/bb/heart.svg`" alt="" /><h2>저장한 {{ section === 'recent' ? '방문 기록' : tab === 'video' ? '영상' : tab === 'post' ? '게시글' : '매물' }}이 없습니다</h2><p>매물 리스트에서 차량을 열거나 관심 버튼을 누르면 여기에서 다시 볼 수 있습니다.</p><button class="account-primary" @click="emit('navigate','listing')">매물 둘러보기</button></div>
+      <div v-if="!vehicles.length || (section === 'favorites' && tab !== 'listing')" class="af-empty"><img :src="`${siteBase}community/assets/reddit-ui/icon-heart-outline.svg`" alt="" /><h2>저장한 {{ section === 'recent' ? '방문 기록' : tab === 'video' ? '영상' : tab === 'post' ? '게시글' : '매물' }}이 없습니다</h2><p>매물 리스트에서 차량을 열거나 관심 버튼을 누르면 여기에서 다시 볼 수 있습니다.</p><button class="account-primary" @click="emit('navigate','listing')">매물 둘러보기</button></div>
       <article v-for="v in (tab === 'listing' || section === 'recent' ? vehicles : [])" :key="v.id" class="af-vehicle"><button class="af-vehicle-main" @click="openVehicle(v)"><img :src="asset(v.image)" :alt="v.title" /><span><strong>{{ v.title }}</strong><small>{{ v.specs }}</small><b>{{ v.price }}</b></span></button><button v-if="section === 'favorites'" class="af-link" :aria-label="`${v.title} 관심 삭제`" @click="d.removeFavorite(v.id)">삭제</button></article>
     </template>
 
@@ -66,7 +66,7 @@ onMounted(() => { notice.value = ''; error.value = '' })
 
     <template v-else-if="section === 'searches'">
       <div class="af-toolbar"><strong>저장한 검색 {{ state.searches.length }}/10</strong><button @click="d.saveSearch(context.title, context.url || defaultSearch())">현재 조건 저장</button></div>
-      <div v-if="!state.searches.length" class="af-empty"><img :src="`${siteBase}assets/icons/bb/saved-search.svg`" alt="" /><h2>저장한 검색이 없습니다</h2><p>지금 보고 있는 제조사·모델·가격 조건을 저장해 보세요.</p></div>
+      <div v-if="!state.searches.length" class="af-empty"><img :src="`${siteBase}community/assets/reddit-ui/icon-save-outline.svg`" alt="" /><h2>저장한 검색이 없습니다</h2><p>지금 보고 있는 제조사·모델·가격 조건을 저장해 보세요.</p></div>
       <article v-for="s in state.searches" :key="s.id" class="af-card"><button class="af-search-title" @click="openSearch(s.url)">{{ s.title }}</button><label class="af-switch"><input :checked="s.notify" type="checkbox" @change="d.mutate(v => { const item = v.searches.find(x => x.id === s.id); if(item) item.notify = !item.notify }, '샘플 알림 설정을 저장했습니다.')" />새 매물 알림 설정</label><small>샘플 설정이며 실제 푸시를 발송하지 않습니다.</small><button class="af-link" @click="d.mutate(v => { v.searches = v.searches.filter(x => x.id !== s.id) }, '검색 조건을 삭제했습니다.')">삭제</button></article>
     </template>
 

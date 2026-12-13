@@ -151,20 +151,20 @@ void isBestView
           <section class="postOptionSection">
             <h3 class="postOptionHeading">정렬</h3>
             <div class="postOptionRows" role="radiogroup" aria-label="정렬">
-              <button v-for="r in sortRows" :key="r[0]" :class="['postOptionRow', { on: sortSelected === r[0] }]" type="button" role="radio" :aria-checked="(sortSelected === r[0])" :data-option-value="r[0]" @click="pickSort(r[0]!)"><img class="postOptionIcon" :src="optionIcon(r[3]!)" alt="" aria-hidden="true"><span class="postOptionCopy"><b class="postOptionName">{{ r[1] }}</b><small v-if="r[2]" class="postOptionDescription">{{ r[2] }}</small></span><img class="postOptionCheck" :src="a('assets/reddit-ui/sort-check.svg')" alt="" aria-hidden="true"></button>
+              <button v-for="r in sortRows" :key="r[0]" :class="['postOptionRow', { on: sortSelected === r[0] }]" type="button" role="radio" :aria-checked="(sortSelected === r[0])" :data-option-value="r[0]" @click="pickSort(r[0]!)"><img class="postOptionIcon" :src="optionIcon(r[3]!)" alt="" aria-hidden="true"><span class="postOptionCopy"><b class="postOptionName">{{ r[1] }}</b><small v-if="r[2]" class="postOptionDescription">{{ r[2] }}</small></span><img class="postOptionCheck" :src="a('assets/reddit-ui/icon-checkmark-outline.svg')" alt="" aria-hidden="true"></button>
               <button id="popularPeriodEntry" :class="['postOptionRow', { on: page.sortOrder.value === 'popular' && !pressedSort }]" type="button" aria-haspopup="dialog" @click="reopen('popularPeriod')"><img class="postOptionIcon" :src="a('assets/reddit-rail/popular.svg')" alt="" aria-hidden="true"><span class="postOptionCopy"><b class="postOptionName">인기</b><small class="postOptionDescription">{{ popularPeriodLabels[page.popularPeriod.value] || '전체 기간' }}</small></span><img class="postOptionChevron" :src="a('assets/reddit-ui/chevron-right.svg')" alt="" aria-hidden="true"></button>
             </div>
           </section>
           <section class="postOptionSection">
             <h3 class="postOptionHeading">보기</h3>
             <div class="postOptionRows" role="radiogroup" aria-label="보기">
-              <button v-for="r in viewRows" :key="r[0]" :class="['postOptionRow', { on: viewSelected === r[0] }]" type="button" role="radio" :aria-checked="(viewSelected === r[0])" :data-option-value="r[0]" @click="pickView(r[0]!)"><img class="postOptionIcon" :src="optionIcon(r[3]!)" alt="" aria-hidden="true"><span class="postOptionCopy"><b class="postOptionName">{{ r[1] }}</b></span><img class="postOptionCheck" :src="a('assets/reddit-ui/sort-check.svg')" alt="" aria-hidden="true"></button>
+              <button v-for="r in viewRows" :key="r[0]" :class="['postOptionRow', { on: viewSelected === r[0] }]" type="button" role="radio" :aria-checked="(viewSelected === r[0])" :data-option-value="r[0]" @click="pickView(r[0]!)"><img class="postOptionIcon" :src="optionIcon(r[3]!)" alt="" aria-hidden="true"><span class="postOptionCopy"><b class="postOptionName">{{ r[1] }}</b></span><img class="postOptionCheck" :src="a('assets/reddit-ui/icon-checkmark-outline.svg')" alt="" aria-hidden="true"></button>
             </div>
           </section>
           <section class="postOptionSection">
             <h3 class="postOptionHeading">말머리</h3>
             <div class="sheetChoiceChips" role="radiogroup" aria-label="말머리">
-              <button v-for="(topic, i) in page.topics.value" :key="i" :class="['sheetChoiceChip', { on: chipSelected === i }]" type="button" role="radio" :aria-checked="(chipSelected === i)" :data-headword="i" @click="pickChip(i)"><img :src="a('assets/reddit-ui/sort-check.svg')" alt="" aria-hidden="true"><span>{{ topic }}</span></button>
+              <button v-for="(topic, i) in page.topics.value" :key="i" :class="['sheetChoiceChip', { on: chipSelected === i }]" type="button" role="radio" :aria-checked="(chipSelected === i)" :data-headword="i" @click="pickChip(i)"><img :src="a('assets/reddit-ui/icon-checkmark-outline.svg')" alt="" aria-hidden="true"><span>{{ topic }}</span></button>
             </div>
           </section>
         </div>
@@ -174,7 +174,7 @@ void isBestView
         <div class="sheetHead hasBack"><button id="popularPeriodBack" class="sheetBack" aria-label="게시글 옵션으로 돌아가기" @click="page.openPostOptions(); sheetKey++"><img :src="a('assets/reddit-ui/back.svg')" alt="" aria-hidden="true"></button><div class="sheetTitle">인기</div><button id="sheetClose" class="sheetClose" aria-label="닫기" @click="close"><img :src="a('assets/reddit-ui/icon-close-outline.svg')" alt=""></button></div>
         <div class="sheetScroll">
           <div class="postOptionRows popularPeriodRows" role="radiogroup" aria-label="인기 기간">
-            <button v-for="[id, label] in periods" :key="id" :class="['postOptionRow', 'popularPeriodRow', { on: page.popularPeriod.value === id }]" type="button" role="radio" :aria-checked="(page.popularPeriod.value === id)" :data-popular-period="id" @click="pickPeriod(id!)"><span class="postOptionRadio" aria-hidden="true" /><span class="postOptionCopy"><b class="postOptionName">{{ label }}</b></span><img class="postOptionCheck" :src="a('assets/reddit-ui/sort-check.svg')" alt="" aria-hidden="true"></button>
+            <button v-for="[id, label] in periods" :key="id" :class="['postOptionRow', 'popularPeriodRow', { on: page.popularPeriod.value === id }]" type="button" role="radio" :aria-checked="(page.popularPeriod.value === id)" :data-popular-period="id" @click="pickPeriod(id!)"><span class="postOptionRadio" aria-hidden="true" /><span class="postOptionCopy"><b class="postOptionName">{{ label }}</b></span><img class="postOptionCheck" :src="a('assets/reddit-ui/icon-checkmark-outline.svg')" alt="" aria-hidden="true"></button>
           </div>
         </div>
     </template>
