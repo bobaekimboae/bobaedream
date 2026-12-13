@@ -147,3 +147,13 @@
 .marketplace.is-bbm.is-qf-guazi .is-car-body-pill-track .car-body-pill-label {
   min-width: 64px;
 }
+
+/* Isolated AS24 asset trial. The standard body rail retains its existing styles. */
+.as24-body-trial { display:flex; gap:8px; padding:0 16px; overflow-x:auto; scrollbar-width:none; box-sizing:border-box; }
+.as24-body-trial button { display:flex; flex:0 0 76px; height:102px; box-sizing:border-box; flex-direction:column; align-items:center; gap:14px; padding:0; border:0; background:transparent; color:#595959; font-family:inherit; font-size:14px; font-weight:400; line-height:20px; }
+.as24-body-trial img { width:64px; height:40px; object-fit:contain; object-position:center bottom; }
+.as24-body-trial button[aria-pressed=true] span { text-decoration:underline; }
+.marketplace.is-bbm .as24-body-trial { padding-inline:20px; }
+.marketplace.is-bbm .as24-body-trial button { flex-basis:84px; }
+.marketplace.is-bbm .as24-body-trial img { width:76px; }
+.bbm-quick-slot:has(> .as24-body-trial) { height:102px; }

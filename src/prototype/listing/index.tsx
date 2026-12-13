@@ -2184,9 +2184,18 @@ function MarketplaceScreen() {
     (selectedGeneration && (guaziTrimChosen || guaziTrimRailOptions.length <= 1)) || (!hasGenerationDepth && !hasDirectVariantDepth)
   ));
   const categoryTypeBrandList = krTypeTop10(category);
-  const useCarBodyPillRail = Boolean(desktop && isGuaziQuickStyle && !maker && (category === "국산차" || category === "수입차"));
+  const as24Trial = isGuaziQuickStyle && category === "국산차" && new URLSearchParams(window.location.search).get("bodyimg") === "as24test";
+  const useCarBodyPillRail = Boolean(!as24Trial && desktop && isGuaziQuickStyle && !maker && (category === "국산차" || category === "수입차"));
   const showCarBodyTypeRail = Boolean(isGuaziQuickStyle && !maker && (category === "국산차" || category === "수입차") && !useCarBodyPillRail);
   const selectedCarBodyTypes = bbmValue.checks.bodyType ?? [];
+  const trialBodyRail = <section className="as24-body-trial" aria-label="국산차 바디타입 시험">
+                  {carBodyQuickOptions.map(({ label, assetName }) => (
+                    <button type="button" key={assetName} aria-pressed={selectedCarBodyTypes.includes(label)} onClick={() => chooseCarBodyType(label)}>
+                      <img src={asset(`car/body-types/as24test/bodytype_${assetName}_512x320_v01.png`)} alt="" />
+                      <span>{label}</span>
+                    </button>
+                  ))}
+                </section>;
   const selectedCarBodyType = selectedCarBodyTypes[0] ?? null;
   const bodyModelOptions = useMemo(() => {
     const modelsByBodyType = category === "국산차"
@@ -2589,7 +2598,7 @@ function MarketplaceScreen() {
               const logoSource = luxuryLogoSource();
               return (
                 <>
-                  {showCarBodyTypeRail ? <section className={`depth-rail is-car-body-type no-label${brandShadowCard ? " is-brand-shadowcard" : ""}`} aria-label={`${category} 바디타입 빠른 선택`} data-bodyview="side" data-bodybrand={carBodyBrandTheme}>
+                  {as24Trial && showCarBodyTypeRail ? trialBodyRail : showCarBodyTypeRail ? <section className={`depth-rail is-car-body-type no-label${brandShadowCard ? " is-brand-shadowcard" : ""}`} aria-label={`${category} 바디타입 빠른 선택`} data-bodyview="side" data-bodybrand={carBodyBrandTheme}>
                     <QuickRailCarousel ariaLabel={`${category} 바디타입`} className="brand-carousel" contentClassName="depth-rail-track">
                       {carBodyQuickOptions.map((option) => (
                         <DepthCard
@@ -2628,7 +2637,7 @@ function MarketplaceScreen() {
             };
             return (
               <>
-                {showCarBodyTypeRail ? <section className={`depth-rail is-car-body-type no-label${brandShadowCard ? " is-brand-shadowcard" : ""}`} aria-label={`${category} 바디타입 빠른 선택`} data-bodyview="side" data-bodybrand={carBodyBrandTheme}>
+                {as24Trial && showCarBodyTypeRail ? trialBodyRail : showCarBodyTypeRail ? <section className={`depth-rail is-car-body-type no-label${brandShadowCard ? " is-brand-shadowcard" : ""}`} aria-label={`${category} 바디타입 빠른 선택`} data-bodyview="side" data-bodybrand={carBodyBrandTheme}>
                   <QuickRailCarousel ariaLabel={`${category} 바디타입`} className="brand-carousel" contentClassName="depth-rail-track">
                     {carBodyQuickOptions.map((option) => (
                       <DepthCard
