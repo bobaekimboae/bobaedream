@@ -22,13 +22,15 @@ description: "보배드림 매물 사진·영상으로 숏폼을 만들거나 �
 |---|---|---|
 | 매물 사진 → 숏폼(켄번스 이동·자막·끝 명함) | 우리 숏폼 제작기(`nuxt-shootkit` / `src/prototype/dealer-page/shortform/render.ts`, 브라우저 Mediabunny) | Orshot 템플릿 영상, HyperFrames(HTML 템플릿, Apache 2.0) |
 | 무편집 영상 → 짧은 클립 | 우리 쇼츠 만들기(부위별 영상 자동 컷) | OpusClip, AI Producer by OpusClip, Descript |
-| 한국어 남성 내레이션 | ElevenLabs `creative_generate_speech` (`creative_list_voices` languages=['ko'], gender='male'로 고름. 후보: Jubal 영업 톤, Mr.H 크리에이터, Minchul 차분) | vidIQ voiceover, Speko `audio_synthesize`, 오픈소스 Supertonic 3 · MeloTTS-Korean |
-| 음성 → 자막(단어별 시간) | ElevenLabs `creative_transcribe_audio` 또는 Speko `audio_transcribe` | 오픈소스 faster-whisper · WhisperX(large-v3-turbo, 한국어 미세조정판) |
-| 음성 잡음 제거 | Adobe `media_enhance_speech` | AI Producer `enhance_voice` |
+| 한국어 남성 내레이션 | ElevenLabs `creative_generate_speech` (`creative_list_voices` languages=['ko'], gender='male'로 고름. 후보: Jubal 영업 톤, Mr.H 크리에이터, Minchul 차분) | vidIQ voiceover, Speko `audio_synthesize`, 오픈소스 Qwen3-TTS 0.6B/1.7B(Apache-2.0, 한국어 지원, 서버 예비 1순위) |
+| 음성 → 자막(단어별 시간) | ElevenLabs `creative_transcribe_audio` 또는 Speko `audio_transcribe` | 오픈소스 faster-whisper · WhisperX(large-v3-turbo, 한국어 미세조정판), 대본 글자에 시각만 붙일 때 Qwen3-ForcedAligner-0.6B(Apache-2.0, 5분 이하, faster-whisper와 비교 시험 중) |
+| 음성 잡음 제거 | Adobe `media_enhance_speech` | AI Producer `enhance_voice`, 오픈소스 DeepFilterNet3(CPU 실시간) |
+| 배경음 박자 찾기 | 오픈소스 Beat This!(MIT, 코드·가중치) | — (madmom DBN은 특허·비상업이라 금지) |
 | 컷·사진 부위 판정 | 오픈소스 SigLIP 2 base(`scripts/shortform/auto/vlm.py`, Apache-2.0, 2026-11-22 기본) | `BBM_VLM=clip`(옛 CLIP, 비교용만) |
 | 부위 위치·추적 | OWLv2(`part_anchor.py`) + OpenCV VitTrack(`models/vittrack_2023sep.onnx`) | CSRT(모델이 없으면 자동 대체) |
-| 계기판 주행거리 읽기 | RapidOCR 3.x(PP-OCRv6, Apache-2.0, `odometer.py`) | — |
+| 계기판 주행거리 읽기 | RapidOCR 3.x(PP-OCRv6, Apache-2.0, `odometer.py`) — 숫자만 | 한글 글자는 korean_PP-OCRv5_mobile_rec(v6에는 한국어 없음) |
 | 영상 인코딩 | FFmpeg(시스템 6.1.1) | FFmpeg 9.0.2 정적판(BtbN, GPL) — cha13 렌더·검사 통과, 기본 교체는 사용자 승인 후 |
+| 서버(Laravel)에서 영상 처리 | pbmedia/laravel-ffmpeg 8.10(MIT, Laravel 12·13) | — |
 | 9:16 · 1:1 · 16:9 비율 바꾸기 | 우리 제작기 비율 선택 | Adobe `video_resize` |
 | 표지·썸네일 | Canva | vidIQ 썸네일 점수 |
 | 인스타·틱톡·유튜브 게시 | 휴대폰 공유창(우리 제작기) | postiz 스킬(예약), vidIQ 인스타 릴스 게시, OpusClip 예약 |
@@ -37,6 +39,10 @@ description: "보배드림 매물 사진·영상으로 숏폼을 만들거나 �
 
 - Remotion: React 전용이라 스택과 맞지 않음.
 - Edge TTS(비공식): 공식 API가 아니라 서비스에 쓰면 약관 위험.
+- Supertonic 3(2026-07 개발 중단, OpenRAIL-M 사용 제한) · MeloTTS(2024년 이후 멈춤) · Chatterbox(개발 중단) · F5-TTS · XTTS v2(비상업 가중치).
+- EXAONE 3.5 · 4.0(비상업 라이선스). 한국어 문장 다듬기는 Kanana 1.5(Apache-2.0).
+- YOLOE · YOLO-World · Ultralytics(AGPL), Stable Audio 3(연매출 100만 달러 미만만 무료), Hunyuan3D(한국 사용 제외).
+- 라이선스는 9차 재조사(2026-11-25, 노션 오픈소스 전수조사 페이지) 기준. 새 후보는 상업 이용 · 한국어 · CPU 가능 여부를 다시 확인하고 넣는다.
 - 유료 외부 서비스에 딜러 원본 영상을 대량으로 올리는 구조는 서비스 본체로 쓰지 않는다(비용·개인정보). 품질 비교·기획용으로만.
 
 ## 기록
