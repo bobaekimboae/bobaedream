@@ -1,13 +1,11 @@
-"""클로드가 관리·기재하는 숏폼 깃허브 문서 전체 목록(구글 시트 「문서_목록」 탭 사본).
+import argparse
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+from urllib.parse import quote
 
-python3 shortform-kit/catalog/export_doc_index.py > 문서.json
-출력: [[머리줄...], [행...], ...] — 구분 / 파일 / 제목 / 무엇에 쓰나 / 줄 수 / 마지막 커밋 / 깃허브 링크 / 배포 링크
-"""
-import glob, json, os, re, subprocess, sys
-
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-G = 'https://github.com/bobaekimboae/bobaedream/blob/main/'
-P = 'https://bobaekimboae.github.io/bobaedream/'
 USE = {
     'shortform-kit/SKILLS-INDEX.md': '영상 만들기 전 먼저 여는 표: 기준 영상·스킬 13개·규칙 파일',
     'shortform-kit/README.md': '숏폼 키트 운영 규칙(버전 번호·폴더 구조)',
@@ -47,63 +45,69 @@ USE = {
 }
 
 
-def last(f):
-    return subprocess.run(['git', 'log', '-1', '--format=%h %ad', '--date=short', '--', f], cwd=ROOT,
-                          capture_output=True, text=True).stdout.strip()
+ROOT = Path(__file__).resolve().parents[2]
+HEADER = ['구분','파일','제목','무엇에 쓰나','줄 수','마지막 커밋','깃허브 링크','배포 링크']
+def git(*args):
+    return subprocess.check_output(['git', *args], cwd=ROOT).decode('utf8')
 
+def group(f):
+    if '/references/' in f or '/node_modules/' in f:
+        return
+    if f.startswith('shortform-kit/skills/') and f.endswith('SKILL.md'):
+        return '② 스킬'
+    if f.startswith(('shortform-kit/', 'docs/shortform/', 'nuxt-shootkit/')) and f.endswith('.md') or f=='docs/58-shoot-flow-spec.md':
+        return '① 운영 문서'
+    if f.startswith(('scripts/shortform/', 'docs/shortform/', 'shortform-kit/catalog/')) and f.endswith('.json') and re.search('rule|lock|library|stats|techniques',f) or f=='nuxt-shootkit/data/shoot-items-kit.json':
+        return '⑤ 규칙·자료'
+    if f.startswith(('scripts/shortform/', 'shortform-kit/catalog/')) and f.endswith(('.py','.sh','.mjs')):
+        return '⑥ 렌더·검사 코드'
+    if f in ('public/assets/shortform/sfx/README.md','public/assets/shortform/sfx/opensource/manifest.json'):
+        return '⑦ 자산'
+    if f=='public/shortform-kit/index.html' or re.fullmatch('public/shortform-samples/[^/]+/index.html',f):
+        return '⑧ 배포 샘플 페이지'
 
-def title(f):
-    s = open(os.path.join(ROOT, f), encoding='utf-8', errors='ignore').read()
-    if f.endswith('.html'):
-        m = re.search(r'<title>([^<]*)', s); return m.group(1).strip() if m else ''
-    if f.endswith('SKILL.md'):
-        m = re.search(r'^description:\s*"?(.*?)"?$', s, re.M); return m.group(1)[:140] if m else ''
-    if f.endswith('.json'):
-        try:
-            d = json.loads(s)
-            v = d.get('version', '') if isinstance(d, dict) else ''
-            return (f'v{v} ' if v and not str(v).startswith('v') else (f'{v} ' if v else '')) + str(d.get('_what') or d.get('_note') or d.get('note') or '')[:100]
-        except Exception:
-            return ''
-    m = re.search(r'"""(.*?)(\n|""")', s, re.S)
-    if f.endswith('.py') and m: return m.group(1).strip()[:120]
-    for l in s.splitlines():
-        l = l.strip().lstrip('#').strip()
-        if l and not l.startswith(('---', '!', 'import', 'set ', 'usr/bin')): return l[:120]
-    return ''
+def build(sha, old):
+    if old[0]!=HEADER:
+        raise ValueError('열 변경 확인 필요')
+    prior={r[1]:r+['']*8 for r in old[1:] if len(r)>1}
+    rows=[]
+    for f in git('ls-tree','-rz','--name-only',sha).split('\0'):
+        cat=group(f)
+        if not cat:
+            continue
+        s=git('show',sha+':'+f)
+        prev=prior.get(f,['']*8)
+        m=re.search(r'^# (.+)|<title>([^<]+)|^description:\s*(.+)',s,re.M)
+        title=next(filter(None,m.groups())).strip('" ')[:160] if m else prev[2] or Path(f).stem
+        purpose=prev[3] or USE.get(f,'') or title
+        if f=='shortform-kit/SKILLS-INDEX.md':
+            purpose='기존 스킬 색인 · 현재 호출 경로는 main의 skills 폴더 확인'
+        url='https://github.com/bobaekimboae/bobaedream/blob/main/'+quote(f)
+        page=prev[7] or ('https://bobaekimboae.github.io/bobaedream/'+quote(f[7:-10]) if cat.startswith('⑧') else '')
+        rows.append([prev[0] or cat,f,title,purpose,str(len(s.splitlines())),git('log','-1','--format=%h %cs',sha,'--',f).strip(),url,page])
+    if not any(r[1]=='docs/shortform/listing-reel-pipeline-agents.md' for r in rows):
+        raise ValueError('기준 문서 없음')
+    return [HEADER]+sorted(rows)
 
+def batch(rows,n):
+    return {'requests':[{'updateCells':{'range':dict(sheetId=521857380,startRowIndex=0,endRowIndex=max(n,len(rows)),startColumnIndex=0,endColumnIndex=8),'fields':'userEnteredValue','rows':[{'values':[{'userEnteredValue':{'stringValue':v}} for v in r]} for r in rows]}}]}
 
 def main():
-    rows = [['구분', '파일', '제목', '무엇에 쓰나', '줄 수', '마지막 커밋', '깃허브 링크', '배포 링크']]
+    a=argparse.ArgumentParser(description='origin/main 문서 목록. --previous 기존 A:H JSON, --batch Sheets batchUpdate 본문 출력')
+    a.add_argument('--previous',type=Path)
+    a.add_argument('--batch',action='store_true')
+    o=a.parse_args()
+    if o.batch and not o.previous:
+        a.error('기존 시트 필요')
+    old=json.loads(o.previous.read_text(encoding='utf-8-sig')) if o.previous else [HEADER]
+    if git('rev-parse','--is-shallow-repository').strip()!='false':
+        raise ValueError('전체 이력 필요')
+    git('fetch','origin','refs/heads/main:refs/remotes/origin/main')
+    sha=git('rev-parse','refs/remotes/origin/main').strip()
+    print(sha,file=sys.stderr)
+    rows=build(sha,old)
+    sys.stdout.reconfigure(encoding='utf8')
+    json.dump(batch(rows,len(old)) if o.batch else rows,sys.stdout,ensure_ascii=False)
 
-    def add(cat, f, deploy=''):
-        fp = os.path.join(ROOT, f)
-        if not os.path.exists(fp): return
-        n = sum(1 for _ in open(fp, encoding='utf-8', errors='ignore'))
-        rows.append([cat, f, title(f), USE.get(f, ''), n, last(f), G + f, deploy])
-
-    g = lambda p: sorted(os.path.relpath(x, ROOT) for x in glob.glob(os.path.join(ROOT, p), recursive=True))
-    for f in ['shortform-kit/SKILLS-INDEX.md', 'shortform-kit/README.md', 'shortform-kit/CHANGELOG.md', 'shortform-kit/LESSONS.md',
-              'shortform-kit/ROADMAP.md', 'shortform-kit/TOOLS.md']: add('① 운영 문서', f)
-    add('① 운영 문서', 'public/shortform-kit/index.html', P + 'shortform-kit/')
-    for f in ['shortform-kit/catalog/CATALOG.md', 'shortform-kit/catalog/techniques.json'] + g('shortform-kit/catalog/*.py'): add('② 편집 카탈로그', f)
-    for f in g('shortform-kit/skills/*/SKILL.md'): add('③ 스킬(claude.ai 스킬 사본)', f)
-    for f in g('docs/shortform/*.md') + g('docs/shortform/*.json') + g('shortform-kit/research/**/*.md'): add('④ 매뉴얼·연구 문서', f)
-    for f in ['scripts/shortform/be_locked_rules.json', 'scripts/shortform/edition_lock.json', 'scripts/shortform/video_listing/feature_edit_rules.json',
-              'scripts/shortform/photo_listing/option_visual_rules.json', 'scripts/shortform/photo_listing/part_zoom_rules.json',
-              'scripts/shortform/photo_listing/card_routine_rules.json', 'scripts/shortform/as24_edit_rules.json',
-              'scripts/shortform/edit_skills/library_v2.json']: add('⑤ 규칙 파일(값의 단일 기준)', f)
-    for f in ['scripts/shortform/video_listing/g350_v8_render.py', 'scripts/shortform/video_listing/g350_v5_lib.py',
-              'scripts/shortform/video_listing/g350_reproduce.sh', 'scripts/shortform/video_listing/g350_track.py',
-              'scripts/shortform/video_listing/feature_edit_planner.py', 'scripts/shortform/photo_listing/common.py',
-              'scripts/shortform/check_be.py', 'scripts/shortform/edit_gate.py', 'scripts/shortform/sfx_opensource/earshot_check.sh',
-              'scripts/shortform/sfx_opensource/fetch_openverse.py']: add('⑥ 렌더·검사 코드', f)
-    add('⑦ 자산', 'public/assets/shortform/sfx/README.md')
-    add('⑦ 자산', 'public/assets/shortform/sfx/opensource/manifest.json')
-    for f in g('public/shortform-samples/*/index.html'):
-        add('⑧ 배포 샘플 페이지', f, P + 'shortform-samples/' + f.split('/')[2] + '/')
-    json.dump(rows, sys.stdout, ensure_ascii=False)
-
-
-if __name__ == '__main__':
+if __name__=='__main__':
     main()
