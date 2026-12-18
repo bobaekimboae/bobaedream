@@ -8,7 +8,7 @@ import ListHead from "./ListHead.vue";
 import Sheet from "./Sheet.vue";
 import { IC } from "../lib/icons";
 import { asset, site, avatarUrl } from "../lib/site";
-import { avg, fmtScore, scoreWord, ymd, type Review } from "../lib/data";
+import { avg, fmtScore, scoreWord, ymd, reviewSegment, segmentAverage, MIN_REVIEWS, type Review } from "../lib/data";
 import { R, likeCount, toggle } from "../lib/react";
 import { doVote, useReviews } from "../lib/actions";
 import { go } from "../lib/route";
@@ -40,24 +40,28 @@ const list = computed(() => {
   if (sort.value === "like") xs = [...xs].sort((a, b) => b.likes - a.likes);
   return xs;
 });
-const score = computed(() => avg(scope.value.map((r) => r.rating)));
+const enough = computed(() => scope.value.length >= MIN_REVIEWS);
+const score = computed(() => (enough.value ? avg(scope.value.map((r) => r.rating)) : 0));
 const bars = computed(() => {
   const m = new Map<string, number[]>();
   for (const r of scope.value) for (const x of r.ratings) m.set(x.label, [...(m.get(x.label) ?? []), x.score]);
   return [...m.entries()].sort((a, b) => b[1].length - a[1].length).slice(0, 7).map(([label, xs]) => ({ label: label.replace("편의·안전 사양", "사양").replace("동력·핸들링", "동력").replace("주행거리·전비", "주행거리"), v: avg(xs) }));
 });
 const models = computed(() => {
-  const m = new Map<string, { name: string; n: number; s: number[] }>();
-  for (const r of all.value) { const k = `${r.brand} ${r.model}`; const x = m.get(k) ?? { name: k, n: 0, s: [] }; x.n += 1; x.s.push(r.rating); m.set(k, x); }
+  const m = new Map<string, { name: string; seg: string; n: number; s: number[] }>();
+  for (const r of all.value) { const k = `${r.brand} ${r.model}`; const x = m.get(k) ?? { name: k, seg: reviewSegment(r), n: 0, s: [] }; x.n += 1; x.s.push(r.rating); m.set(k, x); }
   return [...m.values()].sort((a, b) => b.n - a.n);
 });
-const rank = computed(() => {
-  if (!model.value) return null;
-  const sorted = [...models.value].sort((a, b) => avg(b.s) - avg(a.s));
-  return sorted.findIndex((x) => x.name === model.value) + 1;
+/** 순위는 같은 차급 안에서만 매긴다(원본 「SUV NO.3」). 차종을 안 골랐으면 전체 순위 목록 */
+const rankList = computed(() => [...models.value].filter((x) => !model.value || x.seg === segment.value).sort((a, b) => avg(b.s) - avg(a.s)));
+const rank = computed(() => (model.value ? rankList.value.findIndex((x) => x.name === model.value) + 1 || null : null));
+const segment = computed(() => {
+  if (!model.value) return "";
+  const n = new Map<string, number>();
+  for (const r of scope.value) { const k = reviewSegment(r); if (k) n.set(k, (n.get(k) ?? 0) + 1); }
+  return [...n.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] || "같은 차급";
 });
-const segment = computed(() => scope.value[0]?.benchmark?.replace(/평균.*/, "").trim() || "같은 차급");
-const segAvg = computed(() => Number((scope.value[0]?.benchmark?.match(/([\d.]+)$/) || [0, avg(all.value.map((r) => r.rating))])[1]));
+const segAvg = computed(() => (model.value ? segmentAverage(all.value, segment.value) : null));
 const hot = (r: Review) => r.commentList[0];
 const share = async (r: Review) => {
   const url = new URL(`?board=review&view=detail&id=${r.id}`, window.location.href).href;
@@ -74,16 +78,17 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
       <div class="score__main">
         <span class="score__brand">보배<br />점수</span>
         <b class="score__num">{{ score ? score.toFixed(2) : "-" }}</b>
-        <div class="score__sub"><Stars :score="score" :size="12" /><span>{{ scoreWord(score) }}</span></div>
+        <div class="score__sub"><template v-if="enough"><Stars :score="score" :size="12" /><span>{{ scoreWord(score) }}</span></template><span v-else>평가 부족</span></div>
         <span class="score__cnt">{{ scope.length.toLocaleString() }}명 평가</span>
       </div>
-      <ul class="score__bars">
+      <ul v-if="enough" class="score__bars">
         <li v-for="b in bars" :key="b.label"><span>{{ b.label }}</span><b>{{ b.v.toFixed(1) }}</b><i><em :style="{ width: `${(b.v / 5) * 100}%` }" /></i></li>
       </ul>
+      <p v-else class="score__few">리뷰가 {{ MIN_REVIEWS }}건 이상 모이면 항목별 점수를 보여 드려요</p>
     </section>
     <div class="score__rank">
-      <button type="button" @click="sheet = 'rank'">{{ segment }} <template v-if="rank">NO.{{ rank }}</template><template v-else>전체 {{ models.length }}개 차종</template><Ico :src="IC.chevron" /></button>
-      <button type="button" @click="sheet = 'rank'">같은 차급 평균 {{ segAvg.toFixed(2) }}<i class="tri" /></button>
+      <button type="button" @click="sheet = 'rank'"><template v-if="model">{{ `${segment} ` }}</template><template v-if="rank">NO.{{ rank }}</template><template v-else>전체 {{ models.length }}개 차종</template><Ico :src="IC.chevron" /></button>
+      <button v-if="model" type="button" @click="sheet = 'rank'">{{ segAvg ? `같은 차급 평균 ${segAvg.score.toFixed(2)}` : "같은 차급 평가 부족" }}<i class="tri" /></button>
     </div>
 
     <div class="filters">
@@ -132,8 +137,8 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
       <button type="button" class="opt" :class="{ on: !model }" @click="model = ''; sheet = ''">전체 차종<span>{{ all.length }}</span></button>
       <button v-for="m in models" :key="m.name" type="button" class="opt" :class="{ on: model === m.name }" @click="model = m.name; sheet = ''">{{ m.name }}<span>{{ m.n }}</span></button>
     </Sheet>
-    <Sheet v-if="sheet === 'rank'" title="평점 순위" @close="sheet = ''">
-      <button v-for="(m, i) in [...models].sort((a, b) => avg(b.s) - avg(a.s))" :key="m.name" type="button" class="opt opt--rank" :class="{ on: model === m.name }" @click="model = m.name; sheet = ''"><em>{{ i + 1 }}</em>{{ m.name }}<span>{{ avg(m.s).toFixed(2) }}</span></button>
+    <Sheet v-if="sheet === 'rank'" :title="model ? `${segment} 평점 순위` : '평점 순위'" @close="sheet = ''">
+      <button v-for="(m, i) in rankList" :key="m.name" type="button" class="opt opt--rank" :class="{ on: model === m.name }" @click="model = m.name; sheet = ''"><em>{{ i + 1 }}</em>{{ m.name }}<span>{{ avg(m.s).toFixed(2) }}</span></button>
     </Sheet>
   </main>
 </template>

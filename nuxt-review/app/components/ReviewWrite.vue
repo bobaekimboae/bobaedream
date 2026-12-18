@@ -10,11 +10,12 @@ import StarInput from "./StarInput.vue";
 import Sheet from "./Sheet.vue";
 import { IC } from "../lib/icons";
 import { asset } from "../lib/site";
-import { ratingCategories, ratingComment, ratingProfiles, SIDO, avg, benchmarkOf, type CarModel, type RatingCategoryId, type Review } from "../lib/data";
+import { ratingCategories, ratingComment, ratingProfiles, SIDO, avg, segmentAverage, segmentOf, type CarModel, type RatingCategoryId, type Review } from "../lib/data";
 import { api } from "../lib/api/client";
 import type { ReviewInput } from "../lib/api/contract";
 import { ask, toast } from "../lib/ui";
 import { back, replace, setLeaveGuard, type Kind } from "../lib/route";
+import { useReviews } from "../lib/actions";
 
 const emit = defineEmits<{ switch: [Kind] }>();
 const LINE_MIN = 2;
@@ -43,9 +44,10 @@ const profile = computed(() => ratingProfiles[car.value?.powertrain ?? "ev"]);
 const required = computed<RatingCategoryId[]>(() => profile.value.required);
 const optional = computed<RatingCategoryId[]>(() => profile.value.optional);
 const shownOptional = computed(() => (more.value ? optional.value : []));
+// 종합 = 점수를 준 필수 항목의 평균(동처띠 「선택한 필수 항목의 평균」). 선택 항목·안 고른 항목은 넣지 않는다.
 const average = computed(() => {
-  const xs = [...required.value, ...shownOptional.value].map((k) => scores[k] ?? 0);
-  return xs.some(Boolean) ? avg(xs) : 0;
+  const xs = required.value.map((k) => scores[k]).filter((v): v is number => !!v);
+  return avg(xs);
 });
 const n = (v: string) => [...v.trim()].length;
 const lineMissing = computed(() => ([["pros", pros.value], ["cons", cons.value], ["line", line.value]] as const).filter(([, v]) => n(v) < LINE_MIN).map(([k]) => k));
@@ -98,7 +100,8 @@ let saveT: ReturnType<typeof setTimeout> | undefined;
 const saveDraft = () => { if (car.value) void api.saveDraft("review", car.value.id, `${car.value.brand} ${car.value.model}`, snapshot()); };
 watch([car, owner, buy, scores, more, body, pros, cons, line], () => { clearTimeout(saveT); saveT = setTimeout(saveDraft, 800); }, { deep: true });
 
-const benchmark = computed(() => (car.value ? benchmarkOf(car.value.brand, car.value.model) : null));
+const allReviews = useReviews();
+const benchmark = computed(() => (car.value ? segmentAverage(allReviews.value, segmentOf(car.value.brand, car.value.model)) : null));
 
 const post = async () => {
   tried.value = true;
@@ -187,7 +190,7 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
         <h2>종합 평점<b v-if="average" class="rate__avg">{{ average.toFixed(2) }}<small>점</small></b></h2>
         <button type="button" class="rate__rule" @click="sheet = 'rule'"><Ico :src="IC.help" />평점 기준</button>
       </div>
-      <p v-if="benchmark" class="rate__bench">{{ car!.model }}은(는) {{ benchmark.segment }}에서 평균 <b>{{ benchmark.score.toFixed(2) }}</b>점이에요. 참고해 주세요.</p>
+      <p v-if="benchmark" class="rate__bench">{{ car!.model }}은(는) {{ benchmark.segment }}에서 리뷰 {{ benchmark.n }}건 평균 <b>{{ benchmark.score.toFixed(2) }}</b>점이에요. 참고해 주세요.</p>
       <div v-for="k in [...required, ...shownOptional]" :key="k" class="rate__row" :class="{ 'is-miss': tried && required.includes(k) && !scores[k], 'is-off': !car }">
         <span class="rate__label">{{ ratingCategories[k].label }}<i v-if="required.includes(k)">*</i></span>
         <span v-if="scores[k]" class="rate__word">{{ ratingComment(k, scores[k]!).korean }}</span>
