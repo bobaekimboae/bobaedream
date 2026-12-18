@@ -1,5 +1,6 @@
 <script setup lang="ts">
-// 리뷰 쓰기(동처띠 懂车分 작성 화면 실측 2026-11-01): 노출 안내 띠 → 차량 선택 → (오너) 구매 정보 → 종합 평점 → 총평 → 대표 사진.
+// 리뷰 쓰기(동처띠 懂车分 작성 화면 실측 2026-11-01): 노출 안내 띠 → 차량 선택 → (오너) 구매 정보 → 종합 평점 → 3줄 평가 → 대표 사진.
+// 2026-12-18: 총평 30자 → 3줄(좋은 점·아쉬운 점·한 줄 총평)+장단점 칩. 긴 리뷰는 안 쓰고 짧은 평을 따로 떼면 저조하다는 조사 결론(시트 「게시판 종류별 판단」 리뷰 행).
 // 평가 항목은 동력 방식에 따라 바뀐다(전기 = 주행감 · 주행거리·전비 + 더 보기 2개, 내연 = 동력·핸들링 · 연비).
 import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from "vue";
 import Ico from "./Ico.vue";
@@ -16,7 +17,10 @@ import { ask, toast } from "../lib/ui";
 import { back, replace, setLeaveGuard, type Kind } from "../lib/route";
 
 const emit = defineEmits<{ switch: [Kind] }>();
-const MIN = 30;
+const LINE_MIN = 2;
+const LINE_MAX = 80;
+const PROS = ["연비가 좋아요", "승차감이 편해요", "실내가 넓어요", "조용해요", "디자인이 좋아요", "옵션이 많아요"];
+const CONS = ["연비가 아쉬워요", "승차감이 딱딱해요", "뒷좌석이 좁아요", "소음이 있어요", "가격이 비싸요", "잔고장이 있어요"];
 const GOOD = 300;
 
 const car = ref<CarModel | null>(null);
@@ -26,6 +30,10 @@ const buy = reactive({ month: "", city: "", price: "", paid: "", metric: "" });
 const scores = reactive<Record<string, number>>({});
 const more = ref(false);
 const body = ref("");
+const pros = ref("");
+const cons = ref("");
+const line = ref("");
+const longOpen = ref(false);
 const photo = ref("");
 const sheet = ref<"" | "month" | "city" | "rule" | "tip">("");
 const tried = ref(false);
@@ -39,10 +47,21 @@ const average = computed(() => {
   const xs = [...required.value, ...shownOptional.value].map((k) => scores[k] ?? 0);
   return xs.some(Boolean) ? avg(xs) : 0;
 });
-const len = computed(() => [...body.value.trim()].length);
+const n = (v: string) => [...v.trim()].length;
+const lineMissing = computed(() => ([["pros", pros.value], ["cons", cons.value], ["line", line.value]] as const).filter(([, v]) => n(v) < LINE_MIN).map(([k]) => k));
+const composed = computed(() => [`좋은 점: ${pros.value.trim()}`, `아쉬운 점: ${cons.value.trim()}`, `총평: ${line.value.trim()}`, body.value.trim()].filter((x) => x && !/: $/.test(x)).join("\n"));
+const len = computed(() => n(pros.value) + n(cons.value) + n(line.value) + n(body.value));
+const toggleChip = (key: "pros" | "cons", chip: string) => {
+  const field = key === "pros" ? pros : cons;
+  const parts = field.value.split(",").map((x) => x.trim()).filter(Boolean);
+  const i = parts.indexOf(chip);
+  if (i >= 0) parts.splice(i, 1); else parts.push(chip);
+  field.value = parts.join(", ").slice(0, LINE_MAX);
+};
+const hasChip = (field: string, chip: string) => field.split(",").map((x) => x.trim()).includes(chip);
 const missingStars = computed(() => required.value.filter((k) => !scores[k]));
 const ownerMissing = computed(() => (owner.value ? (["month", "city", "price", "metric"] as const).filter((k) => !buy[k]) : []));
-const dirty = computed(() => Boolean(car.value || body.value.trim() || Object.keys(scores).length || photo.value));
+const dirty = computed(() => Boolean(car.value || len.value || Object.keys(scores).length || photo.value));
 
 const MONTHS = (() => {
   const out: string[] = [];
@@ -69,15 +88,15 @@ const num = (v: string, dec: number) => {
   return b === undefined ? a ?? "" : `${a}.${b.slice(0, dec)}`;
 };
 
-type DraftBody = { car: CarModel; owner: boolean; buy: typeof buy; scores: Record<string, number>; more: boolean; body: string };
-const snapshot = (): DraftBody => ({ car: car.value!, owner: owner.value, buy: { ...buy }, scores: { ...scores }, more: more.value, body: body.value });
+type DraftBody = { car: CarModel; owner: boolean; buy: typeof buy; scores: Record<string, number>; more: boolean; body: string; pros?: string; cons?: string; line?: string };
+const snapshot = (): DraftBody => ({ car: car.value!, owner: owner.value, buy: { ...buy }, scores: { ...scores }, more: more.value, body: body.value, pros: pros.value, cons: cons.value, line: line.value });
 const restore = (d: DraftBody) => {
-  car.value = d.car; owner.value = d.owner; Object.assign(buy, d.buy); Object.assign(scores, d.scores); more.value = d.more; body.value = d.body;
+  car.value = d.car; owner.value = d.owner; Object.assign(buy, d.buy); Object.assign(scores, d.scores); more.value = d.more; body.value = d.body; pros.value = d.pros ?? ""; cons.value = d.cons ?? ""; line.value = d.line ?? ""; longOpen.value = Boolean(d.body);
 };
 /** 임시저장(원본: 차종마다 초안을 두고, 다시 들어오면 「○○ 리뷰 초안을 불러올까요?」): 차를 고른 뒤 바뀔 때마다 0.8초 뒤 저장 */
 let saveT: ReturnType<typeof setTimeout> | undefined;
 const saveDraft = () => { if (car.value) void api.saveDraft("review", car.value.id, `${car.value.brand} ${car.value.model}`, snapshot()); };
-watch([car, owner, buy, scores, more, body], () => { clearTimeout(saveT); saveT = setTimeout(saveDraft, 800); }, { deep: true });
+watch([car, owner, buy, scores, more, body, pros, cons, line], () => { clearTimeout(saveT); saveT = setTimeout(saveDraft, 800); }, { deep: true });
 
 const benchmark = computed(() => (car.value ? benchmarkOf(car.value.brand, car.value.model) : null));
 
@@ -86,11 +105,11 @@ const post = async () => {
   if (!car.value) { picker.value = true; return toast("차량을 먼저 골라 주세요"); }
   if (ownerMissing.value.length) return toast("구매 정보를 모두 채워 주세요");
   if (missingStars.value.length) return toast("필수 항목에 별점을 매겨 주세요");
-  if (len.value < MIN) { bodyEl.value?.focus(); return toast(`총평을 ${MIN}자 이상 써 주세요`); }
+  if (lineMissing.value.length) { const label = { pros: "좋은 점", cons: "아쉬운 점", line: "한 줄 총평" }[lineMissing.value[0]!]; return toast(`${label}을 써 주세요`); }
   const c = car.value;
   const ratingKeys = [...required.value, ...shownOptional.value].filter((k) => scores[k]);
   const input: ReviewInput = {
-    model_id: c.id, owner: owner.value, body: body.value.trim(), ratings: Object.fromEntries(ratingKeys.map((k) => [k, scores[k]!])),
+    model_id: c.id, owner: owner.value, body: composed.value, ratings: Object.fromEntries(ratingKeys.map((k) => [k, scores[k]!])),
     purchase: owner.value ? { month: buy.month, city: buy.city, price: Number(buy.price), paid: buy.paid ? Number(buy.paid) : null, metric: Number(buy.metric) } : null,
   };
   const r: Review = {
@@ -111,12 +130,12 @@ const post = async () => {
   } catch (e) { toast((e as Error).message || "등록하지 못했어요"); }
 };
 
-/** 닫기: 30자가 안 되면 원본처럼 「N자만 더 쓰면 등록돼요. 그만 쓸까요?」, 그만 쓰면 임시저장하고 나간다 */
+/** 닫기: 3줄이 덜 찼으면 「N줄만 더 쓰면 등록돼요. 그만 쓸까요?」, 그만 쓰면 임시저장하고 나간다 */
 const leave = () => { clearTimeout(saveT); saveDraft(); setLeaveGuard(null); if (car.value) toast("임시저장했어요"); back(); };
 const close = async () => {
   if (!dirty.value) return back();
-  if (len.value >= MIN) return leave();
-  const stay = await ask(`${MIN - len.value}자만 더 쓰면 등록돼요. 그만 쓸까요?`, "그만 쓰기", "계속 쓰기");
+  if (!lineMissing.value.length) return leave();
+  const stay = await ask(`${lineMissing.value.length}줄만 더 쓰면 등록돼요. 그만 쓸까요?`, "그만 쓰기", "계속 쓰기");
   if (!stay) leave();
 };
 onMounted(async () => {
@@ -177,12 +196,27 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
       <button v-if="optional.length" type="button" class="rate__more" :aria-expanded="more" @click="more = !more">{{ more ? "평가 항목 접기" : "평가 항목 더 보기" }}<i :class="{ up: more }" /></button>
     </section>
 
-    <section class="wcard opinion" :class="{ 'is-miss': tried && len < MIN }">
-      <h2 class="wcard__t">총평<i>*</i></h2>
-      <textarea ref="bodyEl" v-model="body" maxlength="5000" aria-label="총평" placeholder="차를 간단히 소개하고 평가해 주세요. 4.5점 넘게 또는 3점 아래로 준 항목은 이유를 자세히 써 주세요." />
+    <section class="wcard opinion" :class="{ 'is-miss': tried && lineMissing.length }">
+      <h2 class="wcard__t">3줄 평가<i>*</i></h2>
+      <label class="three" :class="{ 'is-miss': tried && lineMissing.includes('pros') }">
+        <span class="three__k">좋은 점</span>
+        <input v-model="pros" :maxlength="LINE_MAX" placeholder="이 차의 좋은 점 한 줄" aria-label="좋은 점" />
+      </label>
+      <div class="three__chips" role="group" aria-label="좋은 점 빠르게 넣기"><button v-for="c in PROS" :key="c" type="button" :aria-pressed="hasChip(pros, c)" @click="toggleChip('pros', c)">{{ c }}</button></div>
+      <label class="three" :class="{ 'is-miss': tried && lineMissing.includes('cons') }">
+        <span class="three__k">아쉬운 점</span>
+        <input v-model="cons" :maxlength="LINE_MAX" placeholder="아쉬운 점 한 줄" aria-label="아쉬운 점" />
+      </label>
+      <div class="three__chips" role="group" aria-label="아쉬운 점 빠르게 넣기"><button v-for="c in CONS" :key="c" type="button" :aria-pressed="hasChip(cons, c)" @click="toggleChip('cons', c)">{{ c }}</button></div>
+      <label class="three" :class="{ 'is-miss': tried && lineMissing.includes('line') }">
+        <span class="three__k">한 줄 총평</span>
+        <input v-model="line" :maxlength="LINE_MAX" placeholder="한마디로 이 차는?" aria-label="한 줄 총평" />
+      </label>
+      <button v-if="!longOpen" type="button" class="three__more" @click="longOpen = true">더 자세히 쓰기(선택)</button>
+      <textarea v-else ref="bodyEl" v-model="body" maxlength="5000" aria-label="자세한 리뷰(선택)" placeholder="산 이유, 비교한 차, 4.5점 넘게 또는 3점 아래로 준 이유를 써 주세요." />
       <div class="opinion__foot">
-        <span v-if="len < MIN"><template v-if="!len"><b>{{ MIN }}</b>자 이상 써야 등록돼요</template><template v-else><b>{{ MIN - len }}</b>자 더 써 주세요</template></span>
-        <span v-else-if="len < GOOD"><b>{{ GOOD - len }}</b>자 더 쓰면 더 많이 노출돼요</span>
+        <span v-if="lineMissing.length"><b>{{ lineMissing.length }}</b>줄만 더 쓰면 등록돼요</span>
+        <span v-else-if="len < GOOD">자세히 쓰기로 <b>{{ GOOD - len }}</b>자 더 쓰면 더 많이 노출돼요</span>
         <span v-else>베스트 리뷰 후보가 될 수 있어요</span>
         <button type="button" class="opinion__tip" @click="sheet = 'tip'"><Ico :src="IC.help" />베스트 리뷰 팁</button>
       </div>
