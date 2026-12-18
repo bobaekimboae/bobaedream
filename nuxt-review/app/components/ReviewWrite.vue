@@ -118,7 +118,7 @@ const post = async () => {
     purchase: owner.value ? { month: buy.month, city: buy.city, price: Number(buy.price), paid: buy.paid ? Number(buy.paid) : null, metric: Number(buy.metric) } : null,
   };
   const r: Review = {
-    id: `u${Date.now()}`, modelId: c.id, brand: c.brand, model: c.model, trim: c.trim, year: Number((c.trim.match(/^(\d{4})/) || [0, new Date().getFullYear()])[1]),
+    id: `u${Date.now()}`, modelId: c.id, brand: c.brand, model: c.model, trim: c.trim, year: c.year ?? Number((c.trim.match(/^(\d{4})/) || [0, new Date().getFullYear()])[1]),
     powertrain: c.powertrain, brandLogo: c.brandLogo, title: `${c.brand} ${c.model} 리뷰`, body: input.body, author: "나", avatar: "avatar-01.svg",
     publishedAt: new Date().toISOString(), images: photo.value ? [photo.value] : [], views: 0, comments: 0, likes: 0, rating: Number(average.value.toFixed(2)),
     ratings: ratingKeys.map((k) => ({ label: ratingCategories[k].label, score: scores[k]! })),
