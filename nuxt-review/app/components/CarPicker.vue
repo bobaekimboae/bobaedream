@@ -211,7 +211,7 @@ function applyVehicle() {
     id: `alpha:${maker.value.id}:${group.value.id}:${model.value.id}:${level.value.id}:${vehicleClass.value.id}:${selectedYear.value}`,
     brand: maker.value.name,
     model: group.value.name,
-    trim: [modelLabel, level.value.name, vehicleClass.value.name].join(" "),
+    trim: [modelLabel, level.value.name, vehicleClass.value.name].filter((v) => v && v.trim() !== "-").join(" "), /* 알파 빈 값 「-」는 빼고 붙인다 */
     powertrain: powertrainOf(fuel, level.value.name),
     brandLogo: maker.value.logo ?? "",
     photo: model.value.image_url && !model.value.image_url.endsWith(".") ? model.value.image_url : "",

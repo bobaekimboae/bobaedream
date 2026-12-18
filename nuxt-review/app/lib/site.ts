@@ -2,7 +2,8 @@
 import { sitePath, icon } from "@kit/site";
 export { sitePath, icon };
 /** public/assets 아래 파일 */
-export const asset = (p: string) => (p ? sitePath(["as", "sets"].join(""), p) : "");
+/** 바깥 주소(알파 기준표 로고·차 사진 https://…)는 그대로 쓴다 */
+export const asset = (p: string) => (!p ? "" : /^(https?:)?\/\//.test(p) ? p : sitePath(["as", "sets"].join(""), p));
 /** public 아래 파일(커뮤니티 아바타 등) */
 export const site = (p: string) => (p ? sitePath(p) : "");
 
