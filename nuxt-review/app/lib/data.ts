@@ -93,7 +93,7 @@ export const MIN_REVIEWS = 3;
 /** 같은 차급 평균: 실제 리뷰 점수로 계산(고정 숫자 금지). 리뷰가 MIN_REVIEWS 미만이면 null */
 /** 리뷰의 차급: 리뷰에 적힌 차급 이름(숫자 없는 benchmark) → 없으면 차종 목록에서 찾기 */
 export const reviewSegment = (r: { brand: string; model: string; benchmark?: string }) =>
-  (r.benchmark && !/\d/.test(r.benchmark) ? r.benchmark.trim() : "") || segmentOf(r.brand, r.model);
+  (r.benchmark && !/평균\s*[\d.]+/.test(r.benchmark) ? r.benchmark.trim() : "") || segmentOf(r.brand, r.model);
 export const segmentAverage = (list: readonly { brand: string; model: string; rating: number; benchmark?: string }[], segment: string) => {
   if (!segment) return null;
   const xs = list.filter((r) => reviewSegment(r) === segment).map((r) => r.rating);

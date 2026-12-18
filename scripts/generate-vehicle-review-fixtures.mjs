@@ -17,12 +17,12 @@ const modelIds = {
   17: 'sag-17-ftype', 18: 'sag-18-defender', 19: 'sag-19-macan', 20: 'sag-20-sclass', 21: 'sag-21-avante',
   22: 'sag-22-carnival', 23: 'sag-23-maybach',
 };
-// 차급 이름 = src/prototype/dealer-page/vehicle-review-data.ts reviewSeedVehicles.benchmark 의 「평균」 앞부분
+// 차급 = 동처띠 원본처럼 차체 큰 분류(「揽胜在SUV中…」). 값은 vehicle-review-data.ts reviewSeedVehicles.benchmark 와 같게 둔다.
 const segments = {
-  1: '고성능 세단', 2: '고성능 전기 세단', 3: '대형 SUV', 4: '중형 SUV', 5: '준대형 세단', 6: '하이브리드 SUV', 7: '대형 세단',
-  8: '고성능 소형 SUV', 9: '대형 SUV', 10: '대형 세단', 11: '올드 세단', 12: '4도어 쿠페', 13: '대형 세단', 14: '고성능 쿠페',
-  15: '대형 세단', 16: '럭셔리 세단', 17: '스포츠 쿠페', 18: '대형 SUV', 19: '스포츠 SUV', 20: '대형 세단', 21: '준중형 세단',
-  22: '대형 MPV', 23: '최상위 럭셔리 세단',
+  1: '세단', 2: '세단', 3: 'SUV', 4: 'SUV', 5: '세단', 6: 'SUV', 7: '세단',
+  8: 'SUV', 9: 'SUV', 10: '세단', 11: '세단', 12: '세단', 13: '세단', 14: '스포츠카',
+  15: '세단', 16: '세단', 17: '스포츠카', 18: 'SUV', 19: 'SUV', 20: '세단', 21: '세단',
+  22: 'MPV', 23: '세단',
 };
 const logoSlugs = { BMW: 'bmw', 벤츠: 'mercedes-benz', 포르쉐: 'porsche', 랜드로버: 'land-rover', 렉서스: 'lexus', 벤틀리: 'bentley', 재규어: 'jaguar', 현대: 'hyundai', 기아: 'kia' };
 const authors = ['드라이브로그', '차생활연구소', '주말오너', '매일출근러', '패밀리카유저', '모터다이어리', '서울드라이버', '로드테스터', '와인딩러', '장거리출장러', '초보오너', '세차하는아빠'];
