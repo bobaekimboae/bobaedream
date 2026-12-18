@@ -44,11 +44,14 @@ const expandedLevel = ref<number | null>(null);
 const listRef = ref<HTMLElement | null>(null);
 const root = ref<HTMLElement | null>(null);
 
+const CODE_MAKERS = new Set(["BMW", "벤츠", "포르쉐"]);
 const titles: Record<Step, string> = { maker: "제조사", group: "모델", model: "세부모델", level: "등급", year: "연식" };
 const title = computed(() => titles[step.value]);
 const getModelLabel = (item: Model) => {
   const generation = item.generation ? `${item.generation}세대` : "";
-  return [item.name, generation && !item.name.includes(generation) ? generation : "", item.code && !item.name.includes(item.code) ? item.code : ""].filter(Boolean).join(" ");
+  /* 보배드림 규칙(알파와 다름): 코드네임은 BMW·벤츠·포르쉐만. 검색은 모든 제조사 코드로 된다. */
+  const showCode = !!item.code && CODE_MAKERS.has(maker.value?.name ?? "") && !item.name.includes(item.code);
+  return [item.name, generation && !item.name.includes(generation) ? generation : "", showCode ? item.code : ""].filter(Boolean).join(" ");
 };
 const getFuelGroupLabel = (item: LevelGroup) => [item.fuel, item.drive].filter(Boolean).join(" / ") || item.name;
 const getFuelGroupKey = (item: LevelGroup) => JSON.stringify([item.fuel, item.drive, item.name]);
