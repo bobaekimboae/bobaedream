@@ -8,7 +8,7 @@ import ListHead from "./ListHead.vue";
 import Sheet from "./Sheet.vue";
 import { IC } from "../lib/icons";
 import { asset, site, avatarUrl } from "../lib/site";
-import { avg, fmtScore, scoreWord, ymd, reviewSegment, segmentAverage, MIN_REVIEWS, type Review } from "../lib/data";
+import { avg, fmtScore, scoreWord, ymd, reviewSegment, segmentAverage, MIN_REVIEWS, modelKey, type Review } from "../lib/data";
 import { R, likeCount, toggle } from "../lib/react";
 import { doVote, useReviews } from "../lib/actions";
 import { go } from "../lib/route";
@@ -28,7 +28,9 @@ const TAGS: [string, RegExp][] = [
   ["승차감 좋음", /승차감|편안|부드럽/], ["가속 시원함", /가속|힘이|출력/], ["연비 좋음", /연비|전비|효율/], ["공간 넉넉", /공간|트렁크|넉넉/],
   ["조용함", /정숙|조용/], ["핸들링 좋음", /조향|핸들링|코너/], ["옵션 풍부", /옵션|사양|편의/], ["디자인 만족", /디자인|외관|멋/], ["소음 아쉬움", /소음|시끄/], ["가격 아쉬움", /가격|비싸|부담/],
 ];
-const scope = computed(() => all.value.filter((r) => (!model.value || `${r.brand} ${r.model}` === model.value) && (!ownerOnly.value || r.owner)));
+/** 같은 차를 한 묶음으로: 알파 이름(카니발)과 예전 이름(신형 카니발)을 같은 차종으로 센다 */
+const carKey = (r: { brand: string; model: string }) => `${r.brand}|${modelKey(r.model)}`;
+const scope = computed(() => all.value.filter((r) => (!model.value || carKey(r) === model.value) && (!ownerOnly.value || r.owner)));
 const tags = computed(() => TAGS.map(([t, re]) => ({ t, n: scope.value.filter((r) => re.test(r.body)).length })).filter((x) => x.n).sort((a, b) => b.n - a.n));
 const badPct = computed(() => Math.round((scope.value.filter((r) => r.rating < 3.5).length / (scope.value.length || 1)) * 100));
 const list = computed(() => {
@@ -48,19 +50,20 @@ const bars = computed(() => {
   return [...m.entries()].sort((a, b) => b[1].length - a[1].length).slice(0, 7).map(([label, xs]) => ({ label: label.replace("편의·안전 사양", "사양").replace("동력·핸들링", "동력").replace("주행거리·전비", "주행거리"), v: avg(xs) }));
 });
 const models = computed(() => {
-  const m = new Map<string, { name: string; seg: string; n: number; s: number[] }>();
-  for (const r of all.value) { const k = `${r.brand} ${r.model}`; const x = m.get(k) ?? { name: k, seg: reviewSegment(r), n: 0, s: [] }; x.n += 1; x.s.push(r.rating); m.set(k, x); }
+  const m = new Map<string, { key: string; name: string; seg: string; n: number; s: number[] }>();
+  for (const r of all.value) { const k = carKey(r); const x = m.get(k) ?? { key: k, name: `${r.brand} ${r.model}`, seg: reviewSegment(r), n: 0, s: [] }; x.n += 1; x.s.push(r.rating); m.set(k, x); }
   return [...m.values()].sort((a, b) => b.n - a.n);
 });
 /** 순위는 같은 차급 안에서만 매긴다(원본 「SUV NO.3」). 차종을 안 골랐으면 전체 순위 목록 */
 const rankList = computed(() => [...models.value].filter((x) => !model.value || x.seg === segment.value).sort((a, b) => avg(b.s) - avg(a.s)));
-const rank = computed(() => (model.value ? rankList.value.findIndex((x) => x.name === model.value) + 1 || null : null));
+const rank = computed(() => (model.value ? rankList.value.findIndex((x) => x.key === model.value) + 1 || null : null));
 const segment = computed(() => {
   if (!model.value) return "";
   const n = new Map<string, number>();
   for (const r of scope.value) { const k = reviewSegment(r); if (k) n.set(k, (n.get(k) ?? 0) + 1); }
   return [...n.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] || "같은 차급";
 });
+const modelName = computed(() => models.value.find((x) => x.key === model.value)?.name ?? "");
 const segAvg = computed(() => (model.value ? segmentAverage(all.value, segment.value) : null));
 const hot = (r: Review) => r.commentList[0];
 const share = async (r: Review) => {
@@ -72,7 +75,7 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
 
 <template>
   <main class="list">
-    <ListHead board="review" :title="model || '차량 리뷰'" :q="q" @update:q="q = $event" />
+    <ListHead board="review" :title="modelName || '차량 리뷰'" :q="q" @update:q="q = $event" />
 
     <section class="score">
       <div class="score__main">
@@ -92,7 +95,7 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
     </div>
 
     <div class="filters">
-      <button type="button" class="filters__model" @click="sheet = 'model'">{{ model || "전체 차종" }}<i class="tri" /></button>
+      <button type="button" class="filters__model" @click="sheet = 'model'">{{ modelName || "전체 차종" }}<i class="tri" /></button>
       <label class="switch"><span>오너만 보기</span><input v-model="ownerOnly" type="checkbox" role="switch" /><i /></label>
     </div>
     <div class="sorts" role="tablist" aria-label="정렬">
@@ -135,10 +138,10 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
 
     <Sheet v-if="sheet === 'model'" title="차종 선택" @close="sheet = ''">
       <button type="button" class="opt" :class="{ on: !model }" @click="model = ''; sheet = ''">전체 차종<span>{{ all.length }}</span></button>
-      <button v-for="m in models" :key="m.name" type="button" class="opt" :class="{ on: model === m.name }" @click="model = m.name; sheet = ''">{{ m.name }}<span>{{ m.n }}</span></button>
+      <button v-for="m in models" :key="m.key" type="button" class="opt" :class="{ on: model === m.key }" @click="model = m.key; sheet = ''">{{ m.name }}<span>{{ m.n }}</span></button>
     </Sheet>
     <Sheet v-if="sheet === 'rank'" :title="model ? `${segment} 평점 순위` : '평점 순위'" @close="sheet = ''">
-      <button v-for="(m, i) in rankList" :key="m.name" type="button" class="opt opt--rank" :class="{ on: model === m.name }" @click="model = m.name; sheet = ''"><em>{{ i + 1 }}</em>{{ m.name }}<span>{{ avg(m.s).toFixed(2) }}</span></button>
+      <button v-for="(m, i) in rankList" :key="m.name" type="button" class="opt opt--rank" :class="{ on: model === m.key }" @click="model = m.key; sheet = ''"><em>{{ i + 1 }}</em>{{ m.name }}<span>{{ avg(m.s).toFixed(2) }}</span></button>
     </Sheet>
   </main>
 </template>

@@ -107,6 +107,8 @@ export const SIDO = ["서울", "부산", "대구", "인천", "광주", "대전",
 /** 차급 이름: reviewModels.benchmark 의 「평균」 앞부분(예: 「대형 세단」). 숫자는 쓰지 않는다. */
 /** 모델 이름 비교용: 띄어쓰기·-·세대 머리말(신형·올 뉴·더 뉴·디 올 뉴)을 지운다. 알파 「카니발」 = 리뷰 「신형 카니발」 */
 export const modelKey = (name: string) => name.replace(/[\s\-]/g, "").replace(/^(신형|디올뉴|올뉴|더뉴|뉴)/, "").toLowerCase();
+/** 은/는: 마지막 글자가 한글이면 받침으로 고르고, 영문·숫자로 끝나면 「은(는)」 */
+export const eunNeun = (w: string) => { const c = w.trim().slice(-1).charCodeAt(0) - 0xac00; return c >= 0 && c < 11172 ? (c % 28 ? "은" : "는") : "은(는)"; };
 export const segmentOf = (brand: string, model: string) => {
   const key = modelKey(model);
   const m = (reviewModels as readonly { brand: string; model: string; benchmark: string }[]).find((x) => x.brand === brand && modelKey(x.model) === key);
