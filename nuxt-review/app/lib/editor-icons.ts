@@ -1,9 +1,7 @@
-// 사진 편집기 아이콘: 레딧 · 초톳 원본 파일을 그대로 쓴다(색은 mask)
+// 사진 편집기 아이콘: 레딧 공식 원본 파일을 그대로 쓴다(색은 mask)
 import { icon } from "./site";
 
 const rd = (n: string) => icon("reddit-shoot", `${n}.svg`);
-const ct = (n: string) => icon("chotot", n);
-const ab = (n: string) => icon("airbnb", `${n}.svg`);
 
 export const EIC = {
   back: rd("back-outline-24"),
@@ -16,9 +14,9 @@ export const EIC = {
   text: rd("rich-text-outline"),
   tpl: rd("view-grid-outline"),
   mosaic: rd("mask-outline"),
-  filter: ab("art-easel"),
+  filter: rd("appearance-outline"),
   undo: rd("undo-outline"),
   add: rd("add-outline-24"),
-  ai: ct("chotot-listing-register-ai.svg"),
-  chevron: ct("chotot-listing-register-dropdown.svg"),
+  ai: rd("bot-outline"),
+  chevron: rd("caret-down-outline"),
 };

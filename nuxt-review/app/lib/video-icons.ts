@@ -1,9 +1,7 @@
-// 영상 올리기(동처띠 视频发布 재현)에서 쓰는 아이콘. 원본 파일(레딧 · 초톳)은 고치지 않고 mask로 색만 입힌다.
+// 영상 올리기(동처띠 视频发布 재현)에서 쓰는 아이콘. 레딧 공식 원본 파일은 고치지 않고 mask로 색만 입힌다.
 import { icon } from "./site";
 
 const rd = (n: string) => icon("reddit-shoot", `${n}.svg`);
-const ct = (n: string) => icon("chotot", n);
-const ab = (n: string) => icon("airbnb", `${n}.svg`);
 
 export const VI = {
   back: rd("back-outline-24"),
@@ -17,10 +15,10 @@ export const VI = {
   edit: rd("edit-outline"),
   check: rd("checkmark-fill"),
   speed: rd("powerup-outline"),
-  filter: ab("art-easel"),
-  effect: ab("sparkle"),
+  filter: rd("appearance-outline"),
+  effect: rd("effect-outline"),
   plate: rd("mask-outline"),
-  volume: ab("sound-system"),
+  volume: rd("volume-outline"),
   caption: rd("closed-captioning-outline"),
   cover: rd("image-post-outline"),
   prop: rd("view-grid-outline"),
