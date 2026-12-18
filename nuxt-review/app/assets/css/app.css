@@ -552,3 +552,38 @@ img { display: block; }
 .three__chips button[aria-pressed="true"] { background: #222; border-color: #222; color: #fff; }
 .three__more { display: block; min-height: 44px; margin-top: 8px; font-size: 15px; color: var(--pri); }
 .opinion .three ~ textarea { min-height: 120px; }
+
+/* ── 동처띠 원본 대조 정리(2026-12-18): 원본 캡처 1080px ÷ 2.8125 실측 ── */
+/* 목록: 회색 바탕 위 둥근 흰 카드(원본 카드 좌우 8.5 · 사이 8.5 · 반경 6) */
+.rcard, .fpost { margin: 0 8.5px 8.5px; border-radius: 6px; padding: 12px 14px 6px; }
+/* 상세 머리: 프사 34 · 이름 16 · 점수 카드 줄 간격 22 · 값은 보통 굵기 */
+.rdet__who { grid-template-columns: 34px 1fr auto; padding: 0 4px 12px; }
+.rdet__who img { width: 34px; height: 34px; }
+.rdet__who b { font-size: 16px; line-height: 20px; }
+.rdet__who span { font-size: 12.5px; }
+.rdet__dark { padding: 4px 12px 22px; }
+.rdet__board { padding: 12px 14px 12px; }
+.rdet__line b { font-size: 16.5px; }
+.rdet__trim { min-height: 22px; margin-top: 3px; }
+.rdet__grid { gap: 4px 6px; margin-top: 8px; }
+.rdet__grid dd { font-weight: 500; }
+/* 상세 본문: 어두운 머리 위로 겹치는 둥근 흰 판(반경 12) */
+.rdet__body { position: relative; margin-top: -12px; border-radius: 12px 12px 0 0; }
+.rdet__date { font-size: 13px; }
+.own { background: #f7f8fc; }
+.own__t { font-size: 14px; }
+.own__grid { margin-top: 10px; }
+.own__grid dd { font-size: 14.5px; }
+.own__grid dt { font-size: 12.5px; }
+/* 쓰기 구매 정보: 긴 항목 이름이 안내 글자와 붙지 않게 */
+.buy__row { grid-template-columns: minmax(80px, auto) 1fr auto; }
+/* 댓글: 원본처럼 프사 34 · 공감·비공감은 날짜 줄 오른쪽 · 댓글 사이 선(글자 시작선부터) */
+.cmt { grid-template-columns: 34px 1fr; gap: 6px; padding: 10px 0 0; }
+.cmt__av { width: 34px; height: 34px; }
+.cmt__main { min-width: 0; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.cmt:nth-last-child(2) .cmt__main { border-bottom: 0; }
+.cmt__name { font-size: 13px; line-height: 18px; color: var(--mute); }
+.cmt__body { margin-top: 2px; font-size: 15.5px; line-height: 23px; }
+.cmt__meta { margin-top: 4px; min-height: 32px; }
+.cmt__votes { margin-left: auto; align-self: center; gap: 14px; }
+.cmt__like { align-self: center; }
