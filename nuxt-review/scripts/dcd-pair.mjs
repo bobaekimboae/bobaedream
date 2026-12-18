@@ -11,7 +11,7 @@ const B = process.argv[2] ?? "http://127.0.0.1:4792/bobaedream/nuxt-review/";
 const OUT = resolve(process.argv[3] ?? "/tmp/dcd-pair");
 mkdirSync(OUT, { recursive: true });
 const b = await chromium.launch({ args: ["--no-proxy-server"] });
-const p = await b.newPage({ viewport: { width: 384, height: 814 }, deviceScaleFactor: 2.8125 });
+const p = await b.newPage({ viewport: { width: 384, height: 793 }, deviceScaleFactor: 2.8125 });
 const errs = [];
 p.on("console", (m) => m.type() === "error" && errs.push(m.text()));
 const shot = (n) => p.screenshot({ path: `${OUT}/ours-${n}.png` });

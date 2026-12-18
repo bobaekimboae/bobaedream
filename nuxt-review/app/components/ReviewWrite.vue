@@ -10,7 +10,7 @@ import StarInput from "./StarInput.vue";
 import Sheet from "./Sheet.vue";
 import { IC } from "../lib/icons";
 import { asset } from "../lib/site";
-import { ratingCategories, ratingComment, ratingProfiles, SIDO, avg, segmentAverage, segmentOf, type CarModel, type RatingCategoryId, type Review } from "../lib/data";
+import { ratingCategories, ratingComment, ratingProfiles, SIDO, avg, segmentAverage, segmentOf, carModels, type CarModel, type RatingCategoryId, type Review } from "../lib/data";
 import { api } from "../lib/api/client";
 import type { ReviewInput } from "../lib/api/contract";
 import { ask, toast } from "../lib/ui";
@@ -26,6 +26,8 @@ const GOOD = 300;
 
 const car = ref<CarModel | null>(null);
 const picker = ref(false);
+// 차를 고르기 전 보여 주는 추천 차종 3대(동처띠 「为您推荐以下车系」). 사진이 있는 모델을 앞에서부터.
+const recommended = (() => { const seen = new Set<string>(); return carModels().filter((c) => c.photo && !seen.has(c.brand + c.model) && seen.add(c.brand + c.model)).slice(0, 3); })();
 const owner = ref(false);
 const buy = reactive({ month: "", city: "", price: "", paid: "", metric: "" });
 const scores = reactive<Record<string, number>>({});
@@ -183,6 +185,12 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
           <label class="buy__row" :class="{ 'is-miss': tried && !buy.metric }"><span>{{ profile.ownerMetric.label }}<i>*</i></span><input :value="buy.metric" inputmode="decimal" :placeholder="profile.ownerMetric.placeholder" :aria-label="`${profile.ownerMetric.label}(${profile.ownerMetric.unit})`" @input="buy.metric = num(($event.target as HTMLInputElement).value, 1)" /><u>{{ profile.ownerMetric.unit }}</u></label>
         </div>
       </template>
+    </section>
+    <section v-if="!car && recommended.length" class="wcard reco">
+      <p class="reco__t">이런 차는 어떠세요</p>
+      <div class="reco__row">
+        <button v-for="c in recommended" :key="c.id" type="button" @click="onPick(c)"><img :src="asset(c.photo)" alt="" loading="lazy" /><span>{{ c.model }}</span></button>
+      </div>
     </section>
 
     <section class="wcard rate">

@@ -587,3 +587,15 @@ img { display: block; }
 .cmt__meta { margin-top: 4px; min-height: 32px; }
 .cmt__votes { margin-left: auto; align-self: center; gap: 14px; }
 .cmt__like { align-self: center; }
+/* 쓰기 시작: 추천 차종 3대(원본 카드 높이 약 142 · 사진 3칸 · 이름 가운데) + 「더 보기」 꺾쇠 */
+.reco__t { margin: 0; font-size: 13px; line-height: 18px; color: var(--mute); }
+.reco__row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.reco__row button { display: grid; justify-items: center; gap: 6px; min-width: 0; padding-bottom: 4px; }
+.reco__row img { width: 100%; max-width: 104px; aspect-ratio: 104 / 60; object-fit: contain; }
+.reco__row span { max-width: 100%; font-size: 14px; line-height: 20px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rate__more { gap: 5px; }
+.rate__more i { width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 5px solid currentColor; }
+.rate__more i.up { transform: rotate(180deg); }
+/* 목록 정렬 칩: 원본 높이 26 · 글자 13.5 */
+.sorts button { height: 27px; font-size: 14px; }
+.rcard__body { font-size: 16.5px; line-height: 26px; }
