@@ -1,6 +1,7 @@
 // 게시판 데이터: 기존 커뮤니티 표(scripts/build-data.mjs로 만든 JSON) + 이 브라우저에서 새로 쓴 글(localStorage).
 import reviewSeed from "../data/review.json";
 import fuelSeed from "../data/fuel.json";
+import extraSeed from "../data/models-extra.json";
 import { ratingCategories, ratingComment, ratingProfiles, reviewModels, type Powertrain, type RatingCategoryId } from "@proto/dealer-page/vehicle-review-data";
 
 export type { Powertrain, RatingCategoryId };
@@ -59,6 +60,10 @@ export const carModels = (): CarModel[] => {
     const photo = modelArt(m.brand, m.model) || m.photo;
     art.set(`${m.brand}|${m.model}`, photo);
     map.set(`${m.brand}|${m.model}|${m.trim}`, { ...m, photo });
+  }
+  /* 구글 드라이브 모델 그림으로 더한 차종(등급 확인 전이라 「전체 등급」 한 줄) */
+  for (const m of (extraSeed as { models: CarModel[] }).models) {
+    if (!art.has(`${m.brand}|${m.model}`)) { art.set(`${m.brand}|${m.model}`, m.photo); map.set(`${m.brand}|${m.model}|${m.trim}`, m); }
   }
   for (const r of reviewSeed as Review[]) {
     const k = `${r.brand}|${r.model}|${r.trim}`;

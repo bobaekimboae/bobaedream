@@ -120,7 +120,7 @@ onBeforeUnmount(() => { document.removeEventListener("keydown", onKey); document
     </div>
 
     <div v-else class="picker__body picker__body--trim">
-      <div class="picker__years" role="tablist" aria-label="연식">
+      <div v-if="years.some((y) => y !== '기타')" class="picker__years" role="tablist" aria-label="연식">
         <button type="button" role="tab" :aria-selected="!year" :class="{ on: !year }" @click="year = ''">전체</button>
         <button v-for="y in years" :key="y" type="button" role="tab" :aria-selected="year === y" :class="{ on: year === y }" @click="year = y">{{ y }}</button>
       </div>
