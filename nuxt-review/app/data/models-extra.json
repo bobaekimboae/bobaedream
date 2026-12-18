@@ -1,0 +1,1175 @@
+{
+"note": "구글 드라이브 모델 그림으로 더한 차종. 등급·연식은 확인 전이라 「전체 등급」 한 줄만 둔다.",
+"models": [
+{
+"id": "art-hyundai-sonata",
+"brand": "현대",
+"model": "쏘나타",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/hyundai.png",
+"photo": "cars/review-models-v01/hyundai-sonata.png"
+},
+{
+"id": "art-hyundai-grandeur",
+"brand": "현대",
+"model": "그랜저",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/hyundai.png",
+"photo": "cars/review-models-v01/hyundai-grandeur.png"
+},
+{
+"id": "art-hyundai-tucson",
+"brand": "현대",
+"model": "투싼",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/hyundai.png",
+"photo": "cars/review-models-v01/hyundai-tucson.png"
+},
+{
+"id": "art-hyundai-santa-fe",
+"brand": "현대",
+"model": "싼타페",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/hyundai.png",
+"photo": "cars/review-models-v01/hyundai-santa-fe.png"
+},
+{
+"id": "art-hyundai-palisade",
+"brand": "현대",
+"model": "팰리세이드",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/hyundai.png",
+"photo": "cars/review-models-v01/hyundai-palisade.png"
+},
+{
+"id": "art-kia-k3",
+"brand": "기아",
+"model": "K3",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/kia.png",
+"photo": "cars/review-models-v01/kia-k3.png"
+},
+{
+"id": "art-kia-k9",
+"brand": "기아",
+"model": "K9",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/kia.png",
+"photo": "cars/review-models-v01/kia-k9.png"
+},
+{
+"id": "art-kia-sorento",
+"brand": "기아",
+"model": "쏘렌토",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/kia.png",
+"photo": "cars/review-models-v01/kia-sorento.png"
+},
+{
+"id": "art-kia-seltos",
+"brand": "기아",
+"model": "셀토스",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/kia.png",
+"photo": "cars/review-models-v01/kia-seltos.png"
+},
+{
+"id": "art-kia-niro",
+"brand": "기아",
+"model": "니로",
+"trim": "전체 등급",
+"powertrain": "hybrid",
+"brandLogo": "brand/kr/kia.png",
+"photo": "cars/review-models-v01/kia-niro.png"
+},
+{
+"id": "art-kia-ev6",
+"brand": "기아",
+"model": "EV6",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/kia.png",
+"photo": "cars/review-models-v01/kia-ev6.png"
+},
+{
+"id": "art-kia-ev5",
+"brand": "기아",
+"model": "EV5",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/kia.png",
+"photo": "cars/review-models-v01/kia-ev5.png"
+},
+{
+"id": "art-kia-stinger",
+"brand": "기아",
+"model": "스팅어",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/kia.png",
+"photo": "cars/review-models-v01/kia-stinger.png"
+},
+{
+"id": "art-genesis-g80",
+"brand": "제네시스",
+"model": "G80",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/genesis.png",
+"photo": "cars/review-models-v01/genesis-g80.png"
+},
+{
+"id": "art-genesis-g90",
+"brand": "제네시스",
+"model": "G90",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/genesis.png",
+"photo": "cars/review-models-v01/genesis-g90.png"
+},
+{
+"id": "art-genesis-gv60",
+"brand": "제네시스",
+"model": "GV60",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/genesis.png",
+"photo": "cars/review-models-v01/genesis-gv60.png"
+},
+{
+"id": "art-genesis-gv70",
+"brand": "제네시스",
+"model": "GV70",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/genesis.png",
+"photo": "cars/review-models-v01/genesis-gv70.png"
+},
+{
+"id": "art-genesis-gv80",
+"brand": "제네시스",
+"model": "GV80",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/genesis.png",
+"photo": "cars/review-models-v01/genesis-gv80.png"
+},
+{
+"id": "art-kgm-tivoli",
+"brand": "KGM",
+"model": "티볼리",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/kgm.png",
+"photo": "cars/review-models-v01/kgm-tivoli.png"
+},
+{
+"id": "art-kgm-korando",
+"brand": "KGM",
+"model": "코란도",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/kgm.png",
+"photo": "cars/review-models-v01/kgm-korando.png"
+},
+{
+"id": "art-kgm-rexton",
+"brand": "KGM",
+"model": "렉스턴",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/kgm.png",
+"photo": "cars/review-models-v01/kgm-rexton.png"
+},
+{
+"id": "art-chevrolet-trailblazer",
+"brand": "쉐보레",
+"model": "트레일블레이저",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/chevrolet.png",
+"photo": "cars/review-models-v01/chevrolet-trailblazer.png"
+},
+{
+"id": "art-chevrolet-malibu",
+"brand": "쉐보레",
+"model": "말리부",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/chevrolet.png",
+"photo": "cars/review-models-v01/chevrolet-malibu.png"
+},
+{
+"id": "art-chevrolet-camaro",
+"brand": "쉐보레",
+"model": "카마로",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/chevrolet.png",
+"photo": "cars/review-models-v01/chevrolet-camaro.png"
+},
+{
+"id": "art-chevrolet-colorado",
+"brand": "쉐보레",
+"model": "콜로라도",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/chevrolet.png",
+"photo": "cars/review-models-v01/chevrolet-colorado.png"
+},
+{
+"id": "art-renault-qm6",
+"brand": "르노",
+"model": "QM6",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/renault.png",
+"photo": "cars/review-models-v01/renault-qm6.png"
+},
+{
+"id": "art-renault-captur",
+"brand": "르노",
+"model": "캡처",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/renault.png",
+"photo": "cars/review-models-v01/renault-captur.png"
+},
+{
+"id": "art-audi-a3",
+"brand": "아우디",
+"model": "A3",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/audi.png",
+"photo": "cars/review-models-v01/audi-a3.png"
+},
+{
+"id": "art-audi-a5",
+"brand": "아우디",
+"model": "A5",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/audi.png",
+"photo": "cars/review-models-v01/audi-a5.png"
+},
+{
+"id": "art-audi-a7",
+"brand": "아우디",
+"model": "A7",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/audi.png",
+"photo": "cars/review-models-v01/audi-a7.png"
+},
+{
+"id": "art-audi-a8",
+"brand": "아우디",
+"model": "A8",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/audi.png",
+"photo": "cars/review-models-v01/audi-a8.png"
+},
+{
+"id": "art-audi-q3",
+"brand": "아우디",
+"model": "Q3",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/audi.png",
+"photo": "cars/review-models-v01/audi-q3.png"
+},
+{
+"id": "art-audi-q7",
+"brand": "아우디",
+"model": "Q7",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/audi.png",
+"photo": "cars/review-models-v01/audi-q7.png"
+},
+{
+"id": "art-audi-q8",
+"brand": "아우디",
+"model": "Q8",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/audi.png",
+"photo": "cars/review-models-v01/audi-q8.png"
+},
+{
+"id": "art-audi-q4-e-tron",
+"brand": "아우디",
+"model": "Q4 e-트론",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/audi.png",
+"photo": "cars/review-models-v01/audi-q4-e-tron.png"
+},
+{
+"id": "art-audi-e-tron-gt",
+"brand": "아우디",
+"model": "e-트론 GT",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/audi.png",
+"photo": "cars/review-models-v01/audi-e-tron-gt.png"
+},
+{
+"id": "art-volkswagen-golf",
+"brand": "폭스바겐",
+"model": "골프",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/volkswagen.png",
+"photo": "cars/review-models-v01/volkswagen-golf.png"
+},
+{
+"id": "art-volkswagen-touareg",
+"brand": "폭스바겐",
+"model": "투아렉",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/volkswagen.png",
+"photo": "cars/review-models-v01/volkswagen-touareg.png"
+},
+{
+"id": "art-volvo-s60",
+"brand": "볼보",
+"model": "S60",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/volvo.png",
+"photo": "cars/review-models-v01/volvo-s60.png"
+},
+{
+"id": "art-volvo-s90",
+"brand": "볼보",
+"model": "S90",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/volvo.png",
+"photo": "cars/review-models-v01/volvo-s90.png"
+},
+{
+"id": "art-volvo-v60",
+"brand": "볼보",
+"model": "V60",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/volvo.png",
+"photo": "cars/review-models-v01/volvo-v60.png"
+},
+{
+"id": "art-volvo-v90",
+"brand": "볼보",
+"model": "V90 크로스컨트리",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/volvo.png",
+"photo": "cars/review-models-v01/volvo-v90.png"
+},
+{
+"id": "art-volvo-xc40",
+"brand": "볼보",
+"model": "XC40",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/volvo.png",
+"photo": "cars/review-models-v01/volvo-xc40.png"
+},
+{
+"id": "art-volvo-xc60",
+"brand": "볼보",
+"model": "XC60",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/volvo.png",
+"photo": "cars/review-models-v01/volvo-xc60.png"
+},
+{
+"id": "art-volvo-xc90",
+"brand": "볼보",
+"model": "XC90",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/volvo.png",
+"photo": "cars/review-models-v01/volvo-xc90.png"
+},
+{
+"id": "art-volvo-ex30",
+"brand": "볼보",
+"model": "EX30",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/volvo.png",
+"photo": "cars/review-models-v01/volvo-ex30.png"
+},
+{
+"id": "art-volvo-ex90",
+"brand": "볼보",
+"model": "EX90",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/volvo.png",
+"photo": "cars/review-models-v01/volvo-ex90.png"
+},
+{
+"id": "art-volvo-c40",
+"brand": "볼보",
+"model": "C40 리차지",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/volvo.png",
+"photo": "cars/review-models-v01/volvo-c40.png"
+},
+{
+"id": "art-tesla-model-3",
+"brand": "테슬라",
+"model": "모델 3",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/tesla.png",
+"photo": "cars/review-models-v01/tesla-model-3.png"
+},
+{
+"id": "art-tesla-model-s",
+"brand": "테슬라",
+"model": "모델 S",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/tesla.png",
+"photo": "cars/review-models-v01/tesla-model-s.png"
+},
+{
+"id": "art-tesla-model-x",
+"brand": "테슬라",
+"model": "모델 X",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/tesla.png",
+"photo": "cars/review-models-v01/tesla-model-x.png"
+},
+{
+"id": "art-tesla-model-y",
+"brand": "테슬라",
+"model": "모델 Y",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/tesla.png",
+"photo": "cars/review-models-v01/tesla-model-y.png"
+},
+{
+"id": "art-porsche-911",
+"brand": "포르쉐",
+"model": "911",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/porsche.png",
+"photo": "cars/review-models-v01/porsche-911.png"
+},
+{
+"id": "art-porsche-718",
+"brand": "포르쉐",
+"model": "718",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/porsche.png",
+"photo": "cars/review-models-v01/porsche-718.png"
+},
+{
+"id": "art-porsche-cayenne",
+"brand": "포르쉐",
+"model": "카이엔",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/porsche.png",
+"photo": "cars/review-models-v01/porsche-cayenne.png"
+},
+{
+"id": "art-porsche-panamera",
+"brand": "포르쉐",
+"model": "파나메라",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/porsche.png",
+"photo": "cars/review-models-v01/porsche-panamera.png"
+},
+{
+"id": "art-polestar-2",
+"brand": "폴스타",
+"model": "폴스타 2",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/polestar.png",
+"photo": "cars/review-models-v01/polestar-2.png"
+},
+{
+"id": "art-polestar-4",
+"brand": "폴스타",
+"model": "폴스타 4",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/polestar.png",
+"photo": "cars/review-models-v01/polestar-4.png"
+},
+{
+"id": "art-lexus-es",
+"brand": "렉서스",
+"model": "ES",
+"trim": "전체 등급",
+"powertrain": "hybrid",
+"brandLogo": "brand/kr/lexus.png",
+"photo": "cars/review-models-v01/lexus-es.png"
+},
+{
+"id": "art-lexus-nx",
+"brand": "렉서스",
+"model": "NX",
+"trim": "전체 등급",
+"powertrain": "hybrid",
+"brandLogo": "brand/kr/lexus.png",
+"photo": "cars/review-models-v01/lexus-nx.png"
+},
+{
+"id": "art-lexus-ux",
+"brand": "렉서스",
+"model": "UX",
+"trim": "전체 등급",
+"powertrain": "hybrid",
+"brandLogo": "brand/kr/lexus.png",
+"photo": "cars/review-models-v01/lexus-ux.png"
+},
+{
+"id": "art-lexus-ls",
+"brand": "렉서스",
+"model": "LS",
+"trim": "전체 등급",
+"powertrain": "hybrid",
+"brandLogo": "brand/kr/lexus.png",
+"photo": "cars/review-models-v01/lexus-ls.png"
+},
+{
+"id": "art-lexus-rz",
+"brand": "렉서스",
+"model": "RZ",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/lexus.png",
+"photo": "cars/review-models-v01/lexus-rz.png"
+},
+{
+"id": "art-lexus-lm",
+"brand": "렉서스",
+"model": "LM",
+"trim": "전체 등급",
+"powertrain": "hybrid",
+"brandLogo": "brand/kr/lexus.png",
+"photo": "cars/review-models-v01/lexus-lm.png"
+},
+{
+"id": "art-toyota-camry",
+"brand": "토요타",
+"model": "캠리",
+"trim": "전체 등급",
+"powertrain": "hybrid",
+"brandLogo": "brand/kr/toyota.png",
+"photo": "cars/review-models-v01/toyota-camry.png"
+},
+{
+"id": "art-toyota-rav4",
+"brand": "토요타",
+"model": "RAV4",
+"trim": "전체 등급",
+"powertrain": "hybrid",
+"brandLogo": "brand/kr/toyota.png",
+"photo": "cars/review-models-v01/toyota-rav4.png"
+},
+{
+"id": "art-toyota-sienna",
+"brand": "토요타",
+"model": "시에나",
+"trim": "전체 등급",
+"powertrain": "hybrid",
+"brandLogo": "brand/kr/toyota.png",
+"photo": "cars/review-models-v01/toyota-sienna.png"
+},
+{
+"id": "art-toyota-alphard",
+"brand": "토요타",
+"model": "알파드",
+"trim": "전체 등급",
+"powertrain": "hybrid",
+"brandLogo": "brand/kr/toyota.png",
+"photo": "cars/review-models-v01/toyota-alphard.png"
+},
+{
+"id": "art-honda-cr-v",
+"brand": "혼다",
+"model": "CR-V",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/honda.png",
+"photo": "cars/review-models-v01/honda-cr-v.png"
+},
+{
+"id": "art-honda-civic",
+"brand": "혼다",
+"model": "시빅",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/honda.png",
+"photo": "cars/review-models-v01/honda-civic.png"
+},
+{
+"id": "art-landrover-range-rover",
+"brand": "랜드로버",
+"model": "레인지로버",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/land-rover.png",
+"photo": "cars/review-models-v01/landrover-range-rover.png"
+},
+{
+"id": "art-landrover-range-rover-sport",
+"brand": "랜드로버",
+"model": "레인지로버 스포츠",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/land-rover.png",
+"photo": "cars/review-models-v01/landrover-range-rover-sport.png"
+},
+{
+"id": "art-landrover-range-rover-velar",
+"brand": "랜드로버",
+"model": "레인지로버 벨라",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/land-rover.png",
+"photo": "cars/review-models-v01/landrover-range-rover-velar.png"
+},
+{
+"id": "art-landrover-range-rover-evoque",
+"brand": "랜드로버",
+"model": "레인지로버 이보크",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/land-rover.png",
+"photo": "cars/review-models-v01/landrover-range-rover-evoque.png"
+},
+{
+"id": "art-landrover-discovery",
+"brand": "랜드로버",
+"model": "디스커버리",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/land-rover.png",
+"photo": "cars/review-models-v01/landrover-discovery.png"
+},
+{
+"id": "art-landrover-discovery-sport",
+"brand": "랜드로버",
+"model": "디스커버리 스포츠",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/land-rover.png",
+"photo": "cars/review-models-v01/landrover-discovery-sport.png"
+},
+{
+"id": "art-jeep-wrangler",
+"brand": "지프",
+"model": "랭글러",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/jeep.png",
+"photo": "cars/review-models-v01/jeep-wrangler.png"
+},
+{
+"id": "art-jeep-compass",
+"brand": "지프",
+"model": "컴패스",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/jeep.png",
+"photo": "cars/review-models-v01/jeep-compass.png"
+},
+{
+"id": "art-jeep-renegade",
+"brand": "지프",
+"model": "레니게이드",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/jeep.png",
+"photo": "cars/review-models-v01/jeep-renegade.png"
+},
+{
+"id": "art-ford-mustang",
+"brand": "포드",
+"model": "머스탱",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/ford.png",
+"photo": "cars/review-models-v01/ford-mustang.png"
+},
+{
+"id": "art-ford-bronco",
+"brand": "포드",
+"model": "브롱코",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/ford.png",
+"photo": "cars/review-models-v01/ford-bronco.png"
+},
+{
+"id": "art-cadillac-ct5",
+"brand": "캐딜락",
+"model": "CT5",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/cadillac.png",
+"photo": "cars/review-models-v01/cadillac-ct5.png"
+},
+{
+"id": "art-cadillac-xt4",
+"brand": "캐딜락",
+"model": "XT4",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/cadillac.png",
+"photo": "cars/review-models-v01/cadillac-xt4.png"
+},
+{
+"id": "art-cadillac-xt6",
+"brand": "캐딜락",
+"model": "XT6",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/cadillac.png",
+"photo": "cars/review-models-v01/cadillac-xt6.png"
+},
+{
+"id": "art-cadillac-lyriq",
+"brand": "캐딜락",
+"model": "리릭",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/cadillac.png",
+"photo": "cars/review-models-v01/cadillac-lyriq.png"
+},
+{
+"id": "art-ferrari-296",
+"brand": "페라리",
+"model": "296",
+"trim": "전체 등급",
+"powertrain": "phev",
+"brandLogo": "brand/kr/ferrari.png",
+"photo": "cars/review-models-v01/ferrari-296.png"
+},
+{
+"id": "art-ferrari-812",
+"brand": "페라리",
+"model": "812",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/ferrari.png",
+"photo": "cars/review-models-v01/ferrari-812.png"
+},
+{
+"id": "art-ferrari-roma",
+"brand": "페라리",
+"model": "로마",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/ferrari.png",
+"photo": "cars/review-models-v01/ferrari-roma.png"
+},
+{
+"id": "art-ferrari-purosangue",
+"brand": "페라리",
+"model": "푸로산게",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/ferrari.png",
+"photo": "cars/review-models-v01/ferrari-purosangue.png"
+},
+{
+"id": "art-ferrari-sf90",
+"brand": "페라리",
+"model": "SF90",
+"trim": "전체 등급",
+"powertrain": "phev",
+"brandLogo": "brand/kr/ferrari.png",
+"photo": "cars/review-models-v01/ferrari-sf90.png"
+},
+{
+"id": "art-ferrari-f8",
+"brand": "페라리",
+"model": "F8",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/ferrari.png",
+"photo": "cars/review-models-v01/ferrari-f8.png"
+},
+{
+"id": "art-ferrari-488",
+"brand": "페라리",
+"model": "488",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/ferrari.png",
+"photo": "cars/review-models-v01/ferrari-488.png"
+},
+{
+"id": "art-ferrari-portofino",
+"brand": "페라리",
+"model": "포르토피노",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/ferrari.png",
+"photo": "cars/review-models-v01/ferrari-portofino.png"
+},
+{
+"id": "art-lamborghini-huracan",
+"brand": "람보르기니",
+"model": "우라칸",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/lamborghini.png",
+"photo": "cars/review-models-v01/lamborghini-huracan.png"
+},
+{
+"id": "art-lamborghini-aventador",
+"brand": "람보르기니",
+"model": "아벤타도르",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/lamborghini.png",
+"photo": "cars/review-models-v01/lamborghini-aventador.png"
+},
+{
+"id": "art-lamborghini-revuelto",
+"brand": "람보르기니",
+"model": "레부엘토",
+"trim": "전체 등급",
+"powertrain": "phev",
+"brandLogo": "brand/kr/lamborghini.png",
+"photo": "cars/review-models-v01/lamborghini-revuelto.png"
+},
+{
+"id": "art-chevrolet-equinox",
+"brand": "쉐보레",
+"model": "이쿼녹스",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/chevrolet.png",
+"photo": "cars/review-models-v01/chevrolet-equinox.png"
+},
+{
+"id": "art-bentley-bentayga",
+"brand": "벤틀리",
+"model": "벤테이가",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/bentley.png",
+"photo": "cars/review-models-v01/bentley-bentayga.png"
+},
+{
+"id": "art-bentley-continental-gt",
+"brand": "벤틀리",
+"model": "컨티넨탈 GT",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/bentley.png",
+"photo": "cars/review-models-v01/bentley-continental-gt.png"
+},
+{
+"id": "art-rolls-royce-cullinan",
+"brand": "롤스로이스",
+"model": "컬리넌",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/rolls-royce.png",
+"photo": "cars/review-models-v01/rolls-royce-cullinan.png"
+},
+{
+"id": "art-rolls-royce-ghost",
+"brand": "롤스로이스",
+"model": "고스트",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/rolls-royce.png",
+"photo": "cars/review-models-v01/rolls-royce-ghost.png"
+},
+{
+"id": "art-rolls-royce-phantom",
+"brand": "롤스로이스",
+"model": "팬텀",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/rolls-royce.png",
+"photo": "cars/review-models-v01/rolls-royce-phantom.png"
+},
+{
+"id": "art-rolls-royce-wraith",
+"brand": "롤스로이스",
+"model": "레이스",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/rolls-royce.png",
+"photo": "cars/review-models-v01/rolls-royce-wraith.png"
+},
+{
+"id": "art-rolls-royce-dawn",
+"brand": "롤스로이스",
+"model": "던",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/rolls-royce.png",
+"photo": "cars/review-models-v01/rolls-royce-dawn.png"
+},
+{
+"id": "art-maserati-ghibli",
+"brand": "마세라티",
+"model": "기블리",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/maserati.png",
+"photo": "cars/review-models-v01/maserati-ghibli.png"
+},
+{
+"id": "art-maserati-levante",
+"brand": "마세라티",
+"model": "르반떼",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/maserati.png",
+"photo": "cars/review-models-v01/maserati-levante.png"
+},
+{
+"id": "art-maserati-grecale",
+"brand": "마세라티",
+"model": "그레칼레",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/maserati.png",
+"photo": "cars/review-models-v01/maserati-grecale.png"
+},
+{
+"id": "art-maserati-granturismo",
+"brand": "마세라티",
+"model": "그란투리스모",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/maserati.png",
+"photo": "cars/review-models-v01/maserati-granturismo.png"
+},
+{
+"id": "art-maserati-mc20",
+"brand": "마세라티",
+"model": "MC20",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/maserati.png",
+"photo": "cars/review-models-v01/maserati-mc20.png"
+},
+{
+"id": "art-mclaren-720s",
+"brand": "맥라렌",
+"model": "720S",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/mclaren.png",
+"photo": "cars/review-models-v01/mclaren-720s.png"
+},
+{
+"id": "art-mclaren-artura",
+"brand": "맥라렌",
+"model": "아투라",
+"trim": "전체 등급",
+"powertrain": "phev",
+"brandLogo": "brand/kr/mclaren.png",
+"photo": "cars/review-models-v01/mclaren-artura.png"
+},
+{
+"id": "art-mclaren-gt",
+"brand": "맥라렌",
+"model": "GT",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/mclaren.png",
+"photo": "cars/review-models-v01/mclaren-gt.png"
+},
+{
+"id": "art-aston-martin-db11",
+"brand": "애스턴마틴",
+"model": "DB11",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/aston-martin.png",
+"photo": "cars/review-models-v01/aston-martin-db11.png"
+},
+{
+"id": "art-aston-martin-db12",
+"brand": "애스턴마틴",
+"model": "DB12",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/aston-martin.png",
+"photo": "cars/review-models-v01/aston-martin-db12.png"
+},
+{
+"id": "art-aston-martin-dbx",
+"brand": "애스턴마틴",
+"model": "DBX",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/aston-martin.png",
+"photo": "cars/review-models-v01/aston-martin-dbx.png"
+},
+{
+"id": "art-aston-martin-vantage",
+"brand": "애스턴마틴",
+"model": "밴티지",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/aston-martin.png",
+"photo": "cars/review-models-v01/aston-martin-vantage.png"
+},
+{
+"id": "art-jaguar-xe",
+"brand": "재규어",
+"model": "XE",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/jaguar.png",
+"photo": "cars/review-models-v01/jaguar-xe.png"
+},
+{
+"id": "art-jaguar-xf",
+"brand": "재규어",
+"model": "XF",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/jaguar.png",
+"photo": "cars/review-models-v01/jaguar-xf.png"
+},
+{
+"id": "art-jaguar-xj",
+"brand": "재규어",
+"model": "XJ",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/jaguar.png",
+"photo": "cars/review-models-v01/jaguar-xj.png"
+},
+{
+"id": "art-jaguar-f-pace",
+"brand": "재규어",
+"model": "F-페이스",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/jaguar.png",
+"photo": "cars/review-models-v01/jaguar-f-pace.png"
+},
+{
+"id": "art-jaguar-e-pace",
+"brand": "재규어",
+"model": "E-페이스",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/jaguar.png",
+"photo": "cars/review-models-v01/jaguar-e-pace.png"
+},
+{
+"id": "art-jaguar-i-pace",
+"brand": "재규어",
+"model": "I-페이스",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/jaguar.png",
+"photo": "cars/review-models-v01/jaguar-i-pace.png"
+},
+{
+"id": "art-peugeot-2008",
+"brand": "푸조",
+"model": "2008",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/peugeot.png",
+"photo": "cars/review-models-v01/peugeot-2008.png"
+},
+{
+"id": "art-peugeot-5008",
+"brand": "푸조",
+"model": "5008",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/peugeot.png",
+"photo": "cars/review-models-v01/peugeot-5008.png"
+},
+{
+"id": "art-peugeot-308",
+"brand": "푸조",
+"model": "308",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/peugeot.png",
+"photo": "cars/review-models-v01/peugeot-308.png"
+},
+{
+"id": "art-peugeot-508",
+"brand": "푸조",
+"model": "508",
+"trim": "전체 등급",
+"powertrain": "ice",
+"brandLogo": "brand/kr/peugeot.png",
+"photo": "cars/review-models-v01/peugeot-508.png"
+},
+{
+"id": "art-byd-seal",
+"brand": "BYD",
+"model": "씰",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/byd.png",
+"photo": "cars/review-models-v01/byd-seal.png"
+},
+{
+"id": "art-byd-dolphin",
+"brand": "BYD",
+"model": "돌핀",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/byd.png",
+"photo": "cars/review-models-v01/byd-dolphin.png"
+},
+{
+"id": "art-byd-atto-3",
+"brand": "BYD",
+"model": "아토 3",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/byd.png",
+"photo": "cars/review-models-v01/byd-atto-3.png"
+},
+{
+"id": "art-byd-sealion-7",
+"brand": "BYD",
+"model": "씨라이언 7",
+"trim": "전체 등급",
+"powertrain": "ev",
+"brandLogo": "brand/kr/byd.png",
+"photo": "cars/review-models-v01/byd-sealion-7.png"
+}
+]
+}

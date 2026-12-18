@@ -4,7 +4,7 @@
 // (2026-11-03 실측: poll-post 2.0px → 75%, rich-text 2.06px → 73%).
 import { computed } from "vue";
 const p = defineProps<{ src: string }>();
-const SCALE: Record<string, number> = { "poll-post-outline.svg": 0.75, "rich-text-outline.svg": 0.73, "close-outline.svg": 0.8 };
+const SCALE: Record<string, number> = { "poll-post-outline.svg": 0.75, "rich-text-outline.svg": 0.73, "close-outline.svg#ui": 0.6 };
 const k = computed(() => SCALE[p.src.split("/").pop() ?? ""] ?? 1);
 </script>
 <template><span class="ico" aria-hidden="true" :style="{ '--src': `url('${src}')`, ...(k !== 1 ? { '-webkit-mask-size': `${k * 100}%`, 'mask-size': `${k * 100}%` } : {}) }" /></template>

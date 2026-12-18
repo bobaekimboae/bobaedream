@@ -1,6 +1,7 @@
 // 게시판 데이터: 기존 커뮤니티 표(scripts/build-data.mjs로 만든 JSON) + 이 브라우저에서 새로 쓴 글(localStorage).
 import reviewSeed from "../data/review.json";
 import fuelSeed from "../data/fuel.json";
+import extraSeed from "../data/models-extra.json";
 import { ratingCategories, ratingComment, ratingProfiles, reviewModels, type Powertrain, type RatingCategoryId } from "@proto/dealer-page/vehicle-review-data";
 
 export type { Powertrain, RatingCategoryId };
@@ -40,13 +41,33 @@ export const removeMine = (board: "review" | "fuel", id: string) => {
   write(k, read<{ id: string }>(k).filter((x) => x.id !== id));
 };
 
-/** 차량 고르기 목록: 리뷰 · 연비 표의 차종을 합친다(같은 이름은 하나로) */
+/** 모델 대표 그림(배경 없는 차 그림). 구글 드라이브 「모델이미지_승용_글로벌」 원본을 그대로 쓴다 */
+const ART = "cars/review-models-v01/";
+const MODEL_ART: Record<string, string> = {
+  "포르쉐|타이칸": "porsche-taycan.png", "포르쉐|마칸": "porsche-macan.png", "람보르기니|우루스 SE": "lamborghini-urus.png",
+  "렉서스|RX": "lexus-rx.png", "랜드로버|올 뉴 디펜더": "landrover-defender.png", "벤틀리|플라잉스퍼": "bentley-flying-spur.png",
+  "재규어|F-타입": "jaguar-f-type.png", "현대|더 뉴아반떼": "hyundai-avante.png", "기아|신형 카니발": "kia-carnival.png",
+  "벤츠|GLS클래스": "mercedes-gls.png", "벤츠|GLC클래스": "mercedes-glc.png", "벤츠|E클래스": "mercedes-e-class.png",
+  "벤츠|S클래스": "mercedes-s-class.png", "벤츠|GLA클래스": "mercedes-gla.png", "벤츠|CLS클래스": "mercedes-cls.png",
+};
+export const modelArt = (brand: string, model: string) => { const f = MODEL_ART[`${brand}|${model}`]; return f ? ART + f : ""; };
+
+/** 차량 고르기 목록: 리뷰 · 연비 표의 차종을 합친다(같은 이름은 하나로). 사진은 모델 대표 그림 → 같은 모델의 그림 → 매물 사진 순 */
 export const carModels = (): CarModel[] => {
   const map = new Map<string, CarModel>();
-  for (const m of (fuelSeed as { models: CarModel[] }).models) map.set(`${m.brand}|${m.model}|${m.trim}`, m);
+  const art = new Map<string, string>();
+  for (const m of (fuelSeed as { models: CarModel[] }).models) {
+    const photo = modelArt(m.brand, m.model) || m.photo;
+    art.set(`${m.brand}|${m.model}`, photo);
+    map.set(`${m.brand}|${m.model}|${m.trim}`, { ...m, photo });
+  }
+  /* 구글 드라이브 모델 그림으로 더한 차종(등급 확인 전이라 「전체 등급」 한 줄) */
+  for (const m of (extraSeed as { models: CarModel[] }).models) {
+    if (!art.has(`${m.brand}|${m.model}`)) { art.set(`${m.brand}|${m.model}`, m.photo); map.set(`${m.brand}|${m.model}|${m.trim}`, m); }
+  }
   for (const r of reviewSeed as Review[]) {
     const k = `${r.brand}|${r.model}|${r.trim}`;
-    if (!map.has(k)) map.set(k, { id: r.modelId, brand: r.brand, model: r.model, trim: r.trim, powertrain: r.powertrain, brandLogo: r.brandLogo, photo: r.images[0] ?? "" });
+    if (!map.has(k)) map.set(k, { id: r.modelId, brand: r.brand, model: r.model, trim: r.trim, powertrain: r.powertrain, brandLogo: r.brandLogo, photo: modelArt(r.brand, r.model) || art.get(`${r.brand}|${r.model}`) || (r.images[0] ?? "") });
   }
   return [...map.values()];
 };

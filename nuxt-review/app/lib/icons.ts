@@ -6,7 +6,7 @@ const nv = (n: string) => site(`community/${["as", "sets"].join("")}/reactions/$
 
 export const IC = {
   back: rd("back-fill"),
-  close: rd("close-outline"),
+  close: `${rd("close-outline")}#ui`,
   search: rd("search-outline"),
   share: rd("share-new-outline"),
   comment: nv("comment-outline"),
@@ -49,5 +49,6 @@ export const IC = {
   eye: rd("views-outline"),
   powerup: rd("powerup-outline"),
   delete: rd("delete-outline"),
-  car: rd("topic-cars-outline"),
+  /** 차량: 레딧에 자동차 모양이 없어 보배드림 내비 아이콘(중고차)을 쓴다 */
+  car: asset("bbm/nav-icons/used-car.svg"),
 };

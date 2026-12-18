@@ -59,17 +59,17 @@ const send = async () => {
             <span>{{ c.daysAgo ? daysAgo(c.daysAgo) : "방금" }}<template v-if="c.region"> · {{ c.region }}</template></span>
             <button v-if="c.author === '나'" type="button" @click="doUncomment(board, postId, c.id)">삭제</button>
             <button v-else type="button" @click="compose">답글</button>
-          </div>
-          <ul v-if="openReplies[c.id]" class="cmt__replies">
-            <li v-for="(t, j) in REPLY.slice(0, c.replies)" :key="j"><b>{{ REPLY_NAMES[(j + c.likes) % REPLY_NAMES.length] }}</b>{{ t }}</li>
-          </ul>
-          <button v-if="c.replies" type="button" class="cmt__more" :aria-expanded="Boolean(openReplies[c.id])" @click="openReplies[c.id] = !openReplies[c.id]">{{ openReplies[c.id] ? "답글 접기" : `답글 ${c.replies}개 더 보기` }}<i :class="{ up: openReplies[c.id] }" /></button>
-        </div>
         <div class="cmt__votes">
         <button type="button" class="cmt__like" :class="{ on: R.cLike[c.id] }" :aria-pressed="Boolean(R.cLike[c.id])" :aria-label="`공감 ${c.likes + (R.cLike[c.id] ? 1 : 0)}`" @click="toggle('cLike', c.id)">
           <Ico :src="IC.like" /><span>{{ c.likes + (R.cLike[c.id] ? 1 : 0) || "공감" }}</span>
         </button>
         <button type="button" class="cmt__like" :class="{ on: R.cLike['x' + c.id] }" :aria-pressed="Boolean(R.cLike['x' + c.id])" aria-label="비공감" @click="toggle('cLike', 'x' + c.id)"><Ico :src="IC.dislike" /></button>
+        </div>
+          </div>
+          <ul v-if="openReplies[c.id]" class="cmt__replies">
+            <li v-for="(t, j) in REPLY.slice(0, c.replies)" :key="j"><b>{{ REPLY_NAMES[(j + c.likes) % REPLY_NAMES.length] }}</b>{{ t }}</li>
+          </ul>
+          <button v-if="c.replies" type="button" class="cmt__more" :aria-expanded="Boolean(openReplies[c.id])" @click="openReplies[c.id] = !openReplies[c.id]">{{ openReplies[c.id] ? "답글 접기" : `답글 ${c.replies}개 더 보기` }}<i :class="{ up: openReplies[c.id] }" /></button>
         </div>
       </li>
       <li class="cmts__end">더 이상 댓글이 없어요</li>
