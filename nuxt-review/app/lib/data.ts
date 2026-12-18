@@ -21,7 +21,7 @@ export type FuelPost = {
   city: string; odometer: number; fuel: number | null; energy: number | null; range: number | null; temperature: number | null; ownerYears: number;
   commentList: Comment[]; mine?: boolean; can?: { update: boolean; delete: boolean; report: boolean };
 };
-export type CarModel = { id: string; brand: string; model: string; trim: string; powertrain: Powertrain; brandLogo: string; photo: string };
+export type CarModel = { id: string; brand: string; model: string; trim: string; powertrain: Powertrain; brandLogo: string; photo: string; year?: number };
 
 const KEY_REVIEW = "bbm-nuxt-review-posts-v1";
 const KEY_FUEL = "bbm-nuxt-fuel-posts-v1";
@@ -105,8 +105,13 @@ export const SIDO = ["서울", "부산", "대구", "인천", "광주", "대전",
 
 /** 원본 「揽胜在SUV中综合评分为 4.36，可供参考」: 차종의 차급 평균(기준표 benchmark)이 있으면 평점 칸 위에 보여 준다 */
 /** 차급 이름: reviewModels.benchmark 의 「평균」 앞부분(예: 「대형 세단」). 숫자는 쓰지 않는다. */
+/** 모델 이름 비교용: 띄어쓰기·-·세대 머리말(신형·올 뉴·더 뉴·디 올 뉴)을 지운다. 알파 「카니발」 = 리뷰 「신형 카니발」 */
+export const modelKey = (name: string) => name.replace(/[\s\-]/g, "").replace(/^(신형|디올뉴|올뉴|더뉴|뉴)/, "").toLowerCase();
+/** 은/는: 마지막 글자가 한글이면 받침으로 고르고, 영문·숫자로 끝나면 「은(는)」 */
+export const eunNeun = (w: string) => { const c = w.trim().slice(-1).charCodeAt(0) - 0xac00; return c >= 0 && c < 11172 ? (c % 28 ? "은" : "는") : "은(는)"; };
 export const segmentOf = (brand: string, model: string) => {
-  const m = (reviewModels as readonly { brand: string; model: string; benchmark: string }[]).find((x) => x.brand === brand && x.model === model);
+  const key = modelKey(model);
+  const m = (reviewModels as readonly { brand: string; model: string; benchmark: string }[]).find((x) => x.brand === brand && modelKey(x.model) === key);
   return m?.benchmark.replace(/\s*평균.*$/, "").trim() || "";
 };
 /** 평가가 이보다 적으면 평균을 보이지 않고 「평가 부족」 */
