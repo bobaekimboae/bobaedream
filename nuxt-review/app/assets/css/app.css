@@ -538,3 +538,16 @@ img { display: block; }
 .fields__temp input { width: 30px; text-align: right; font-size: 16px; font-weight: 400; color: var(--text); }
 .rate__bench { margin: -2px 0 6px; padding: 8px 10px; border-radius: 4px; background: var(--fill); font-size: 13px; line-height: 19px; color: var(--sub); }
 .rate__bench b { color: #e53c22; }
+
+/* 3줄 평가(2026-12-18): 좋은 점 · 아쉬운 점 · 한 줄 총평 + 장단점 칩 */
+.three { display: flex; align-items: center; gap: 12px; min-height: 48px; margin-top: 12px; padding: 0 12px; border: 1px solid #E4E7EC; border-radius: 10px; }
+.three.is-miss { border-color: #E5484D; }
+.three__k { flex: none; width: 72px; font-size: 15px; font-weight: 600; color: #222; }
+.three input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font-size: 16px; line-height: 22px; color: #222; }
+.three input::placeholder { color: var(--ph); }
+.three__chips { display: flex; gap: 8px; overflow-x: auto; margin-top: 8px; scrollbar-width: none; }
+.three__chips::-webkit-scrollbar { display: none; }
+.three__chips button { flex: none; height: 32px; padding: 0 12px; border: 1px solid #E4E7EC; border-radius: 16px; background: #fff; font-size: 14px; font-weight: 500; color: #222; }
+.three__chips button[aria-pressed="true"] { background: #222; border-color: #222; color: #fff; }
+.three__more { display: block; min-height: 44px; margin-top: 8px; font-size: 15px; color: var(--pri); }
+.opinion .three ~ textarea { min-height: 120px; }
