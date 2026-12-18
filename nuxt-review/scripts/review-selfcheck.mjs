@@ -101,8 +101,9 @@ for (const w of [384, 1440]) {
   if (w === 384) { // 코드네임 규칙: 현대에는 코드가 안 보임
     await d.locator(".crm__back").click(); await s(); await d.locator(".crm__back").click(); await s(); await d.locator(".crm__back").click(); await s(); await d.locator(".crm__back").click(); await s();
     await d.getByText("현대", { exact: true }).first().click(); await s(); await d.getByText("그랜저", { exact: true }).first().click(); await s();
-    // 이름 자체에 든 코드(그랜저IG)는 알파 이름이라 둔다. 「N세대」 뒤에 덧붙이는 코드만 본다.
-    check("[384] 현대 세부모델에 덧붙인 코드 없음", !/세대 (GN7|IG|HG|TG)/.test(await d.innerText()));
+    // 코드네임은 BMW·벤츠·포르쉐만: 덧붙인 코드도, 알파 이름 끝의 코드(그랜저IG)도 보이면 안 됨
+    const hy = await d.innerText();
+    check("[384] 현대 세부모델에 코드 없음(덧붙임·이름 끝)", !/세대 (GN7|IG|HG|TG)/.test(hy) && !/그랜저(IG|HG|TG|XG)/.test(hy));
     await d.locator(".crm__back").click(); await s(); await d.locator(".crm__back").click(); await s();
     await d.getByText("벤츠", { exact: true }).first().click(); await s(); await d.getByText("E클래스", { exact: true }).first().click(); await s();
     await d.locator(".crm__item").first().click(); await s(); await d.locator(".crm__fuel > .crm__toggle").first().click(); await s();
@@ -119,7 +120,7 @@ for (const w of [384, 1440]) {
   // 필수 별점: 행마다 4점
   const rows = p.locator(".rate__row").filter({ has: p.locator(".rate__label i") });
   const n = await rows.count();
-  for (let i = 0; i < n; i++) { await rows.nth(i).locator('[aria-label="4점"]').first().click({ force: true }); await p.waitForTimeout(120); const pop = p.locator('.star-pop [aria-label="4점"]'); if (await pop.count()) { await pop.first().click(); await p.waitForTimeout(120); } }
+  for (let i = 0; i < n; i++) { await rows.nth(i).locator('[aria-label="4점"]').first().click({ force: true }); await p.waitForTimeout(120); const pop = p.locator('.star-pop [aria-label="4점"]'); if (await pop.count()) { await pop.first().click(); await p.waitForTimeout(120); if (i === 0) check(`[${w}] 반 별 상자에서 고르면 바로 닫힘`, (await p.locator(".star-pop").count()) === 0); } }
   body = await p.locator("body").innerText();
   check(`[${w}] 필수 ${n}개 4점 → 종합 4.00`, /종합 평점\s*4\.00/.test(body), `필수 ${n}개`);
   await p.locator('[aria-label="좋은 점"]').fill("승차감이 편하고 조용해요");

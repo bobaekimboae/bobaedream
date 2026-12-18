@@ -50,9 +50,18 @@ const title = computed(() => titles[step.value]);
 const getModelLabel = (item: Model) => {
   const generation = item.generation ? `${item.generation}세대` : "";
   /* 보배드림 규칙(알파와 다름): 코드네임은 BMW·벤츠·포르쉐만. 검색은 모든 제조사 코드로 된다. */
-  const showCode = !!item.code && CODE_MAKERS.has(maker.value?.name ?? "") && !item.name.includes(item.code);
-  return [item.name, generation && !item.name.includes(generation) ? generation : "", showCode ? item.code : ""].filter(Boolean).join(" ");
+  const codeMaker = CODE_MAKERS.has(maker.value?.name ?? "");
+  const showCode = !!item.code && codeMaker && !item.name.includes(item.code);
+  /* 그 밖 제조사는 알파 이름에 붙은 코드도 뗀다(그랜저IG 하이브리드 → 그랜저 하이브리드, i30 PD → i30). */
+  const stripped = !codeMaker && item.code
+    ? item.name.replace(new RegExp(`(?:(?<=[가-힣])|\\s)${item.code.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?=\\s|$)`), "").replace(/\s+/g, " ").trim()
+    : item.name;
+  const name = stripped || item.name;
+  return [name, generation && !item.name.includes(generation) ? generation : "", showCode ? item.code : ""].filter(Boolean).join(" ");
 };
+/* 알파의 빈 이름 「-」는 화면에서 뜻이 보이게 바꾼다(저장 값에는 넣지 않음). */
+const levelName = (n: string) => (n.trim() === "-" ? "등급 구분 없음" : n);
+const className = (n: string) => (n.trim() === "-" ? "세부등급 구분 없음" : n);
 const getFuelGroupLabel = (item: LevelGroup) => [item.fuel, item.drive].filter(Boolean).join(" / ") || item.name;
 const getFuelGroupKey = (item: LevelGroup) => JSON.stringify([item.fuel, item.drive, item.name]);
 const matches = (...values: (string | null | undefined)[]) => {
@@ -301,12 +310,12 @@ onBeforeUnmount(() => {
               <div v-if="keyword || expandedFuel === getFuelGroupKey(fuel)" class="crm__levels">
                 <div v-for="entry in fuel.levels" :key="entry.id" class="crm__level">
                   <button type="button" class="crm__item crm__toggle" :aria-expanded="!!keyword || expandedLevel === entry.id" @click="expandedLevel = expandedLevel === entry.id ? null : entry.id">
-                    <span class="crm__label">{{ entry.name }}</span>
+                    <span class="crm__label">{{ levelName(entry.name) }}</span>
                     <img :src="icon(keyword || expandedLevel === entry.id ? 'car-review-up_20' : 'car-review-down_20')" class="crm__chevron" alt="" />
                   </button>
                   <div v-if="keyword || expandedLevel === entry.id" class="crm__classes">
                     <button v-for="option in entry.classes" :key="option.id" type="button" class="crm__item" @click="selectClass(fuel, entry, option)">
-                      <span class="crm__label">{{ option.name }}</span>
+                      <span class="crm__label">{{ className(option.name) }}</span>
                       <img :src="icon('car-review-next_20')" class="crm__next" alt="" />
                     </button>
                     <p v-if="!entry.classes.length" class="crm__message">선택 가능한 세부등급이 없습니다.</p>
