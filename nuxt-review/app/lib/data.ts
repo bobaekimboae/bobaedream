@@ -83,8 +83,19 @@ export const fuelText = (p: Pick<FuelPost, "fuel" | "energy" | "powertrain">) =>
 export const SIDO = ["서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원", "충북", "충남", "전북", "전남", "경북", "경남", "제주"];
 
 /** 원본 「揽胜在SUV中综合评分为 4.36，可供参考」: 차종의 차급 평균(기준표 benchmark)이 있으면 평점 칸 위에 보여 준다 */
-export const benchmarkOf = (brand: string, model: string) => {
+/** 차급 이름: reviewModels.benchmark 의 「평균」 앞부분(예: 「대형 세단」). 숫자는 쓰지 않는다. */
+export const segmentOf = (brand: string, model: string) => {
   const m = (reviewModels as readonly { brand: string; model: string; benchmark: string }[]).find((x) => x.brand === brand && x.model === model);
-  const hit = m?.benchmark.match(/^(.*?)\s*평균\s*([\d.]+)$/);
-  return hit ? { segment: hit[1]!, score: Number(hit[2]) } : null;
+  return m?.benchmark.replace(/\s*평균.*$/, "").trim() || "";
+};
+/** 평가가 이보다 적으면 평균을 보이지 않고 「평가 부족」 */
+export const MIN_REVIEWS = 3;
+/** 같은 차급 평균: 실제 리뷰 점수로 계산(고정 숫자 금지). 리뷰가 MIN_REVIEWS 미만이면 null */
+/** 리뷰의 차급: 리뷰에 적힌 차급 이름(숫자 없는 benchmark) → 없으면 차종 목록에서 찾기 */
+export const reviewSegment = (r: { brand: string; model: string; benchmark?: string }) =>
+  (r.benchmark && !/\d/.test(r.benchmark) ? r.benchmark.trim() : "") || segmentOf(r.brand, r.model);
+export const segmentAverage = (list: readonly { brand: string; model: string; rating: number; benchmark?: string }[], segment: string) => {
+  if (!segment) return null;
+  const xs = list.filter((r) => reviewSegment(r) === segment).map((r) => r.rating);
+  return xs.length >= MIN_REVIEWS ? { segment, score: avg(xs), n: xs.length } : null;
 };

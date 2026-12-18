@@ -8,7 +8,7 @@ import ListHead from "./ListHead.vue";
 import Sheet from "./Sheet.vue";
 import { IC } from "../lib/icons";
 import { asset, site, avatarUrl } from "../lib/site";
-import { avg, fmtScore, scoreWord, ymd, type Review } from "../lib/data";
+import { avg, fmtScore, scoreWord, ymd, reviewSegment, segmentAverage, MIN_REVIEWS, type Review } from "../lib/data";
 import { R, likeCount, toggle } from "../lib/react";
 import { doVote, useReviews } from "../lib/actions";
 import { go } from "../lib/route";
@@ -40,7 +40,8 @@ const list = computed(() => {
   if (sort.value === "like") xs = [...xs].sort((a, b) => b.likes - a.likes);
   return xs;
 });
-const score = computed(() => avg(scope.value.map((r) => r.rating)));
+const enough = computed(() => scope.value.length >= MIN_REVIEWS);
+const score = computed(() => (enough.value ? avg(scope.value.map((r) => r.rating)) : 0));
 const bars = computed(() => {
   const m = new Map<string, number[]>();
   for (const r of scope.value) for (const x of r.ratings) m.set(x.label, [...(m.get(x.label) ?? []), x.score]);
@@ -56,8 +57,13 @@ const rank = computed(() => {
   const sorted = [...models.value].sort((a, b) => avg(b.s) - avg(a.s));
   return sorted.findIndex((x) => x.name === model.value) + 1;
 });
-const segment = computed(() => scope.value[0]?.benchmark?.replace(/평균.*/, "").trim() || "같은 차급");
-const segAvg = computed(() => Number((scope.value[0]?.benchmark?.match(/([\d.]+)$/) || [0, avg(all.value.map((r) => r.rating))])[1]));
+const segment = computed(() => {
+  if (!model.value) return "";
+  const n = new Map<string, number>();
+  for (const r of scope.value) { const k = reviewSegment(r); if (k) n.set(k, (n.get(k) ?? 0) + 1); }
+  return [...n.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] || "같은 차급";
+});
+const segAvg = computed(() => (model.value ? segmentAverage(all.value, segment.value) : null));
 const hot = (r: Review) => r.commentList[0];
 const share = async (r: Review) => {
   const url = new URL(`?board=review&view=detail&id=${r.id}`, window.location.href).href;
@@ -74,7 +80,7 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
       <div class="score__main">
         <span class="score__brand">보배<br />점수</span>
         <b class="score__num">{{ score ? score.toFixed(2) : "-" }}</b>
-        <div class="score__sub"><Stars :score="score" :size="12" /><span>{{ scoreWord(score) }}</span></div>
+        <div class="score__sub"><template v-if="enough"><Stars :score="score" :size="12" /><span>{{ scoreWord(score) }}</span></template><span v-else>평가 부족</span></div>
         <span class="score__cnt">{{ scope.length.toLocaleString() }}명 평가</span>
       </div>
       <ul class="score__bars">
@@ -82,8 +88,8 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
       </ul>
     </section>
     <div class="score__rank">
-      <button type="button" @click="sheet = 'rank'">{{ segment }} <template v-if="rank">NO.{{ rank }}</template><template v-else>전체 {{ models.length }}개 차종</template><Ico :src="IC.chevron" /></button>
-      <button type="button" @click="sheet = 'rank'">같은 차급 평균 {{ segAvg.toFixed(2) }}<i class="tri" /></button>
+      <button type="button" @click="sheet = 'rank'"><template v-if="model">{{ `${segment} ` }}</template><template v-if="rank">NO.{{ rank }}</template><template v-else>전체 {{ models.length }}개 차종</template><Ico :src="IC.chevron" /></button>
+      <button v-if="model" type="button" @click="sheet = 'rank'">{{ segAvg ? `같은 차급 평균 ${segAvg.score.toFixed(2)}` : "같은 차급 평가 부족" }}<i class="tri" /></button>
     </div>
 
     <div class="filters">
