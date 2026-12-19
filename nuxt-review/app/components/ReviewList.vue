@@ -142,3 +142,16 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
     </Sheet>
   </main>
 </template>
+
+<style scoped>
+.score:has(.score__bars) { grid-template-columns: minmax(96px, 28%) minmax(0, 1fr); padding: 12px; background: #f8f9fc; }
+.score__main { column-gap: 4px; }
+.score__bars { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, 18px); column-gap: 8px; }
+.score__bars li:nth-child(n) { grid-column: auto; grid-template-columns: auto auto minmax(8px,1fr); margin: 0; gap: 3px; }
+.score__bars li span { letter-spacing: -.04em; }
+.score__bars li:nth-child(n+5) { grid-column:auto; margin-left:0; }
+.score__bars i { height: 4px; }
+.filters { height: 40px; }
+.sorts { padding-block: 12px; }
+.sorts button { height: 28px; padding-inline: 12px; }
+</style>
