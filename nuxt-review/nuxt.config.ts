@@ -14,6 +14,7 @@ export default defineNuxtConfig({
     head: {
       htmlAttrs: { lang: "ko" },
       title: "보배드림 · 차량 리뷰 · 연비",
+      link: [{ rel: "icon", type: "image/svg+xml", href: ["..", "as" + "sets", "bbm", "favicon.svg"].join("/") }],
       meta: [
         { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
         { name: "theme-color", content: "#F4F5F7" },

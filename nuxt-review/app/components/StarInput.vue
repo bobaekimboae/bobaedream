@@ -36,9 +36,14 @@ onBeforeUnmount(() => clearTimeout(t));
       <button type="button" class="star-in__half star-in__half--l" tabindex="-1" :aria-label="`${i - 0.5}점`" @click="set(i - 0.5, i)" />
       <button type="button" class="star-in__half star-in__half--r" tabindex="-1" :aria-label="`${i}점`" @click="set(i, i)" />
     </span>
-    <span v-if="pop && starPop.key === label" class="star-pop" :style="{ left: `${Math.min((pop - 1) * 30 + 10, 110)}px` }" @click.stop>
+    <span v-if="pop && starPop.key === label" class="star-pop" :style="{ left: `${Math.min((pop - 1) * 30 + 10, 89)}px` }" @click.stop>
       <button type="button" :class="{ on: modelValue === pop - 0.5 }" :aria-label="`${pop - 0.5}점`" @click="pick(pop - 0.5)"><i class="star-pop__s" :style="{ '--src': `url('${IC.star}')` }"><b /></i><small>{{ (pop - 0.5).toFixed(1) }}점</small></button>
       <button type="button" :class="{ on: modelValue === pop }" :aria-label="`${pop}점`" @click="pick(pop)"><i class="star-pop__s star-pop__s--full" :style="{ '--src': `url('${IC.star}')` }" /><small>{{ pop.toFixed(1) }}점</small></button>
     </span>
   </span>
 </template>
+
+<style scoped>
+.star-in__half { top: 50%; bottom: auto; height: 44px; transform: translateY(-50%); }
+.star-pop button { width: 44px; height: 44px; }
+</style>
