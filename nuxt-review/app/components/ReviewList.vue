@@ -18,7 +18,7 @@ const { list: allRef, status, reload } = useReviewFeed();
 const all = computed(() => allRef.value);
 // 상세에서 뒤로 올 때만 해당 목록의 조건을 복원한다. 스크롤은 route.ts가 담당한다.
 type ListState = {
-  model: string; ownerOnly: boolean; sort: "all" | "new" | "bad" | "like";
+  model: string; trim?: string; trimYear?: number; ownerOnly: boolean; sort: "all" | "new" | "bad" | "like";
   tag: string; tagsOpen: boolean; q: string; search?: boolean;
 };
 const saved: ListState | undefined = window.history.state?.reviewList;
@@ -34,15 +34,42 @@ const TAGS: [string, RegExp][] = [
   ["승차감 좋음", /승차감|편안|부드럽/], ["가속 시원함", /가속|힘이|출력/], ["연비 좋음", /연비|전비|효율/], ["공간 넉넉", /공간|트렁크|넉넉/],
   ["조용함", /정숙|조용/], ["핸들링 좋음", /조향|핸들링|코너/], ["옵션 풍부", /옵션|사양|편의/], ["디자인 만족", /디자인|외관|멋/], ["소음 아쉬움", /소음|시끄/], ["가격 아쉬움", /가격|비싸|부담/],
 ];
-const scope = computed(() => all.value.filter((r) => (!model.value || `${r.brand} ${r.model}` === model.value) && (!ownerOnly.value || r.owner)));
+const trim = ref(saved?.trim ?? "");
+const trimYear = ref(saved?.trimYear);
+const year = ref<number>();
+const modelRows = computed(() => all.value.filter(r => r.brand + " " + r.model === model.value && r.trim));
+const years = computed(() => [...new Set(modelRows.value.map(r => r.year))].sort((a,b) => b-a));
+const trims = computed(() => {
+  const counts = new Map<string,number>();
+  for (const r of modelRows.value) {
+    if (r.year === year.value) counts.set(r.trim,(counts.get(r.trim) ?? 0)+1);
+  }
+  return Array.from(counts, ([name,n]) => ({name,n}));
+});
+function chooseTrim(value: string) {
+  trim.value = value;
+  trimYear.value = value ? year.value : undefined;
+  sheet.value = "";
+}
+function chooseModel(value: string) {
+  model.value = value;
+  chooseTrim("");
+}
+function openModel() {
+  year.value = trimYear.value ?? years.value[0];
+  sheet.value = "model";
+}
+const scope = computed(() => all.value.filter((r) => (!model.value || `${r.brand} ${r.model}` === model.value) && (!trim.value || (r.trim === trim.value && r.year === trimYear.value)) && (!ownerOnly.value || r.owner)));
 const tags = computed(() => TAGS.map(([t, re]) => ({ t, n: scope.value.filter((r) => re.test(r.body)).length })).filter((x) => x.n).sort((a, b) => b.n - a.n));
-const badPct = computed(() => Math.round((scope.value.filter((r) => r.rating < 3.5).length / (scope.value.length || 1)) * 100));
+// Native criticism can include high scores. Local rows have no sentiment metadata.
+const lowScore = (r: Review) => r.rating < 3.5;
+const badPct = computed(() => Math.round((scope.value.filter(lowScore).length / (scope.value.length || 1)) * 100));
 const list = computed(() => {
   const re = TAGS.find(([t]) => t === tag.value)?.[1];
   const k = q.value.replace(/\s/g, "").toLowerCase();
   let xs = scope.value.filter((r) => (!re || re.test(r.body)) && (!k || `${r.brand}${r.model}${r.title}${r.body}`.replace(/\s/g, "").toLowerCase().includes(k)));
   if (sort.value === "new") xs = [...xs].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
-  if (sort.value === "bad") xs = xs.filter((r) => r.rating < 3.5);
+  if (sort.value === "bad") xs = xs.filter(lowScore);
   if (sort.value === "like") xs = [...xs].sort((a, b) => likeCount(b.id,b.likes) - likeCount(a.id,a.likes));
   return xs;
 });
@@ -106,9 +133,10 @@ watch(tagBox, (el,prev) => {
   if (el) observer?.observe(el);
 });
 watch([tags,status],measureTags,{flush:"post"});
-watch([model,ownerOnly], () => { tag.value = ""; tagsOpen.value = false; });
+watch([model,trim,trimYear,ownerOnly], () => { tag.value = ""; tagsOpen.value = false; });
 function reset() {
-  model.value = q.value = tag.value = "";
+  trimYear.value = undefined;
+  trim.value = model.value = q.value = tag.value = "";
   ownerOnly.value = tagsOpen.value = false;
   sort.value = "all";
 }
@@ -118,7 +146,7 @@ const share = async (r: Review) => {
 };
 const open = (r: Review) => {
   const reviewList: ListState = {
-    model: model.value, ownerOnly: ownerOnly.value, sort: sort.value,
+    model: model.value, trim: trim.value, trimYear: trimYear.value, ownerOnly: ownerOnly.value, sort: sort.value,
     tag: tag.value, tagsOpen: tagsOpen.value, q: q.value,
   };
   window.history.replaceState({ ...window.history.state, reviewList }, "");
@@ -156,12 +184,13 @@ const open = (r: Review) => {
     </div>
 
     <div class="filters">
-      <button type="button" class="filters__model" @click="sheet = 'model'">{{ model || "전체 차종" }}<i class="tri" /></button>
+      <button type="button" class="filters__model" :class="{ selected:trim }" @click="openModel">{{ trim || model || "전체 차종" }}<i class="tri" /></button>
       <label class="switch"><span>오너만 보기</span><input v-model="ownerOnly" type="checkbox" role="switch" /><i /></label>
     </div>
     <div class="sorts" role="tablist" aria-label="정렬">
       <button v-for="s in ([['all', '전체'], ['new', '최신순'], ['bad', `혹평(${badPct}%)`], ['like', '공감 많은 순']] as const)" :key="s[0]" type="button" role="tab" :aria-selected="sort === s[0]" :class="{ on: sort === s[0] }" @click="sort = s[0]">{{ s[1] }}</button>
     </div>
+    <p v-if="sort === 'bad'" class="score-note">이 시안에서는 3.5점 미만 리뷰를 모아 보여줘요.</p>
     <div ref="tagBox" class="tags" :class="{ open: tagsOpen }">
       <button v-for="x in tags" :key="x.t" type="button" :class="{ on: tag === x.t }" :aria-pressed="tag === x.t" @click="tag = tag === x.t ? '' : x.t">{{ x.t }}({{ x.n }})</button>
     </div>
@@ -173,11 +202,11 @@ const open = (r: Review) => {
           <header class="rcard__who">
             <img :src="avatarUrl(r.avatar)" alt="" class="rcard__av" />
             <div><b>{{ r.author }}</b><span><img v-if="r.brandLogo" :src="asset(r.brandLogo)" alt="" />{{ r.model }} {{ r.owner ? "오너" : "시승" }}<strong v-if="r.owner && r.ownerVerified === true" class="owner-badge">인증</strong></span></div>
-            <button type="button" class="follow" :class="{ on: R.follow[r.author] }" @click.stop="toggle('follow', r.author)">{{ R.follow[r.author] ? "팔로잉" : "팔로우" }}</button>
+            <button type="button" class="follow" :aria-pressed="!!R.follow[r.author]" :class="{ on: R.follow[r.author] }" @click.stop="toggle('follow', r.author)">{{ R.follow[r.author] ? "팔로잉" : "팔로우" }}</button>
           </header>
           <div class="rcard__score"><Stars :score="r.rating" :size="13" /><b>{{ fmtScore(r.rating) }}</b><span>“{{ scoreWord(r.rating) }}”</span><span>{{ r.year }}년식</span><span v-if="r.owner" class="rcard__own">{{ r.ownership }}</span></div>
           <p class="rcard__body">{{ r.body }}</p>
-          <div v-if="r.images.length" class="rcard__imgs" :class="{ single: r.images.length === 1 }">
+          <div v-if="r.images.length" class="rcard__imgs" :class="{ single: r.images.length === 1, pair: r.images.length === 2 }">
             <span v-if="r.images.length > 3" class="extra">+{{ r.images.length - 3 }}</span><img v-for="(src, j) in r.images.slice(0, 3)" :key="j" :src="src.startsWith('data:') ? src : asset(src)" alt="" loading="lazy" /></div>
           <time class="rcard__date">{{ ymd(r.publishedAt) }}</time>
           <div v-if="hot(r)" class="rcard__hot"><span><img :src="avatarUrl(hot(r)!.avatar)" alt="" />{{ hot(r)!.author }}</span><p>{{ hot(r)!.body }}</p><Ico :src="IC.like" /></div>
@@ -201,18 +230,36 @@ const open = (r: Review) => {
     </template>
     <button type="button" class="fab" @click="go({ board: 'review', view: 'write' })"><Ico :src="IC.edit" />리뷰 쓰기</button>
 
-    <Sheet v-if="sheet === 'model'" title="차종 선택" @close="sheet = ''">
-      <button type="button" class="opt" :class="{ on: !model }" @click="model = ''; sheet = ''">전체 차종<span>{{ all.length }}</span></button>
-      <button v-for="m in models" :key="m.name" type="button" class="opt" :class="{ on: model === m.name }" @click="model = m.name; sheet = ''">{{ m.name }}<span>{{ m.n }}</span></button>
+    <Sheet v-if="sheet === 'model'" title="차종 선택" full @close="sheet = ''">
+      <template v-if="model && years.length">
+        <button class="opt" :class="{ on:!trim }" @click="chooseTrim('')">{{ model }} 전체 트림</button>
+        <div class="year-tabs" aria-label="연식">
+          <button v-for="y in years" :key="y" :aria-pressed="year === y" @click="year = y">{{ y }}</button>
+        </div>
+        <button v-for="t in trims" :key="t.name" class="opt trim-opt" :class="{ on:trim === t.name && trimYear === year }" @click="chooseTrim(t.name)">{{ t.name }}<small>리뷰 {{ t.n }}개</small></button>
+        <h3 class="other-model">다른 차종 선택</h3>
+      </template>
+      <button type="button" class="opt" :class="{ on: !model }" @click="chooseModel('')">전체 차종<span>{{ all.length }}</span></button>
+      <button v-for="m in models" :key="m.name" type="button" class="opt" :class="{ on: model === m.name }" @click="chooseModel(m.name)">{{ m.name }}<span>{{ m.n }}</span></button>
     </Sheet>
     <Sheet v-if="sheet === 'rank' && comparison" title="동일 가격대 순위" @close="sheet = ''">
       <p class="basis">선택한 차종의 구매가 중앙값 ±20% · 같은 동력 그룹 · 차종별 3건 이상 · 시안 기준</p>
-      <button v-for="m in comparison.ranked" :key="m.name" type="button" class="opt opt--rank" :class="{ on: model === m.name }" @click="model = m.name; sheet = ''"><em>{{ 1 + comparison.ranked.filter(x => avg(x.s) > avg(m.s)).length }}</em>{{ m.name }}<span>{{ avg(m.s).toFixed(2) }}</span></button>
+      <button v-for="m in comparison.ranked" :key="m.name" type="button" class="opt opt--rank" :class="{ on: model === m.name }" @click="chooseModel(m.name)"><em>{{ 1 + comparison.ranked.filter(x => avg(x.s) > avg(m.s)).length }}</em>{{ m.name }}<span>{{ avg(m.s).toFixed(2) }}</span></button>
     </Sheet>
   </main>
 </template>
 
 <style scoped>
+.score-note { margin:0 12px 10px; color:#646b77; font-size:12px; }
+.filters__model { min-width:0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; text-align:left; }
+.filters__model.selected { color:#a95100; }
+.switch { flex:none; }
+.year-tabs { display:flex; overflow-x:auto; padding:0 12px; border-top:1px solid #eee; }
+.year-tabs button { flex:none; min-width:60px; height:44px; color:#515665; }
+.year-tabs button[aria-pressed="true"] { font-weight:700; color:#17181b; border-bottom:3px solid; }
+.trim-opt { display:grid; gap:6px; padding-block:14px; overflow-wrap:anywhere; }
+.trim-opt small { color:#666e7a; }
+.other-model { padding:16px; font-size:14px; background:#f6f7fa; }
 .owner-badge { margin-left: 4px; padding: 1px 4px; border-radius: 4px; color: #1552a4; background: #edf5ff; font-size: 12px; }
 .score:has(.score__bars) { grid-template-columns: minmax(96px, 28%) minmax(0, 1fr); padding: 12px; background: #f8f9fc; }
 .score__main { column-gap: 4px; }
@@ -231,13 +278,23 @@ const open = (r: Review) => {
 .tags__more { min-height:40px; height:40px; }
 .feed { padding-inline:8px; background:white; }
 .rcard { margin:0; border-radius:0; padding:8px 0 6px; border-bottom:1px solid #eceef2; }
-.rcard__who { min-height:42px; }
+.rcard__who { margin-inline:16px; min-height:42px; grid-template-columns:32px minmax(0,1fr) auto; gap:8px; }
+.rcard__who b,.rcard__who span { overflow-wrap:anywhere; }
+.rcard__who span { flex-wrap:wrap; }
+.rcard__score { margin:6px 15px 0; font-size:12px; }
+.rcard__date { margin:12px 16px 0; line-height:16px; font-size:12px; }
 .rcard__who .follow { color:#b75700; background:transparent; }
 .rcard__body { font-size:16px; line-height:25px; }
-.rcard__imgs { position:relative; }
-.rcard__imgs.single img { aspect-ratio:1; }
+/* 384px reference: 324px strip, a separate 171×113 frame for one image. */
+.rcard__imgs { position:relative; margin:12px 15px 0; width:min(324px, calc(100% - 30px)); gap:2px; border-radius:4px; }
+.rcard__imgs img { aspect-ratio:4/3; }
+.rcard__imgs.pair { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.rcard__imgs.single { grid-template-columns:1fr; width:min(171px, calc(100% - 30px)); }
+.rcard__imgs.single img { aspect-ratio:171/113; }
 .extra { position:absolute; right:6px; bottom:6px; background:#000a; color:#fff; padding:4px 7px; border-radius:4px; }
-.rcard__act { min-height:36px; }
+.rcard__act { min-height:40px; height:auto; margin-inline:12px; gap:16px; flex-wrap:wrap; font-size:13px; }
+.rcard__act .vote { height:26px; background:#fff6d9; }
+.rcard__act .vote button { min-width:40px; }
 .fab { background:#fc3; color:#17181b; height:48px; min-width:145px; justify-content:center; border-radius:24px; box-shadow:0 4px 12px #3925001a; }
 .basis,.empty button { padding:12px 16px; font-size:14px; }
 .empty button { color:#2658a4; }

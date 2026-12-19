@@ -3,6 +3,7 @@
 // → 작성일 → 보유 기간 상자(구매 시기 · 차량 가격 · 구매 지역 · 실연비) → 본문 → 사진 → 댓글 → 아래 고정 막대.
 // 스크롤하면 머리가 흰색으로 바뀌고 작성자 이름이 머리에 붙는다(원본 상세 머리 동작).
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
+import Sheet from "./Sheet.vue";
 import Ico from "./Ico.vue";
 import Stars from "./Stars.vue";
 import Comments from "./Comments.vue";
@@ -20,6 +21,7 @@ import { useReviews, reviewCount } from "../lib/actions";
 const p = defineProps<{ id: string }>();
 const list = useReviews();
 const r = ref<Review>();
+const vehicleOpen = ref(false);
 const phase = ref<"loading" | "ready" | "failed">("loading");
 async function loadDetail() {
   phase.value = "loading";
@@ -95,20 +97,20 @@ const del = async () => {
         <img :src="avatarUrl(r.avatar)" alt="" />
         <div><b>{{ r.author }}</b><span>{{ r.model }} {{ r.owner ? "오너" : "시승" }}<template v-if="r.location"> · {{ r.location }}</template></span></div>
         <button v-if="r.can?.delete ?? r.mine" type="button" class="rdet__del" @click="del">삭제</button>
-        <button v-else type="button" class="follow follow--dark" :class="{ on: R.follow[r.author] }" @click="toggle('follow', r.author)">{{ R.follow[r.author] ? "팔로잉" : "+ 팔로우" }}</button>
+        <button v-else type="button" class="follow follow--dark" :aria-pressed="!!R.follow[r.author]" :class="{ on: R.follow[r.author] }" @click="toggle('follow', r.author)">{{ R.follow[r.author] ? "팔로잉" : "+ 팔로우" }}</button>
       </div>
-      <div class="rdet__board">
+      <div class="rdet__board" :class="{ compact:r.ratings.length <= 4 }">
         <div class="rdet__line"><b>{{ r.brand }} {{ r.model }} 평가</b><Stars :score="r.rating" :size="12" /><em>{{ fmtScore(r.rating) }}</em><span>“{{ scoreWord(r.rating) }}”</span></div>
-        <button type="button" class="rdet__trim" @click="browse()">차종: {{ r.trim }}<i class="tri tri--r" /></button>
+        <button type="button" class="rdet__trim" @click="vehicleOpen = true">차종: {{ r.trim }}<i class="tri tri--r" /></button>
         <dl class="rdet__grid"><div v-for="x in r.ratings" :key="x.label"><dt>{{ x.label }}</dt><dd>{{ x.score.toFixed(1) }}</dd></div></dl>
       </div>
     </section>
 
     <section class="rdet__body">
       <time class="rdet__date">{{ ymd(r.publishedAt) }} 리뷰 작성</time>
-      <div v-if="r.owner" class="own">
+      <div v-if="r.owner && r.purchase" class="own">
         <b class="own__t"><Ico :src="IC.odometer" />{{ r.ownership }}</b>
-        <dl v-if="r.purchase" class="own__grid" :class="{ wide: (r.purchase.city?.length ?? 0) > 5 || (r.purchase.metric?.length ?? 0) > 9 || r.purchase.price >= 10000 }">
+        <dl class="own__grid" :class="{ wide: (r.purchase.city?.length ?? 0) > 5 || (r.purchase.metric?.length ?? 0) > 9 || r.purchase.price >= 10000 }">
           <div><dd>{{ r.purchase.month }}</dd><dt>구매 시기</dt></div>
           <div><dd>{{ r.purchase.price.toLocaleString() }}만원</dd><dt>차량 가격</dt></div>
           <div><dd>{{ r.purchase.city }}</dd><dt>구매 지역</dt></div>
@@ -139,6 +141,16 @@ const del = async () => {
         </span>
       </button>
     </section>
+    <Sheet v-if="vehicleOpen" :title="r.brand + ' ' + r.model" full @close="vehicleOpen = false">
+      <section class="vehicle-summary">
+        <h2>{{ r.trim }}</h2>
+        <dl>
+          <div><dt>연식</dt><dd>{{ r.year }}년</dd></div>
+          <div><dt>동력원</dt><dd>{{ ({ ev:'전기', phev:'플러그인 하이브리드', erev:'주행거리 연장형 전기', hybrid:'하이브리드', ice:'내연기관' })[r.powertrain] }}</dd></div>
+        </dl>
+        <button type="button" @click="vehicleOpen = false; browse()">이 차종 리뷰 더 보기 ›</button>
+      </section>
+    </Sheet>
     <Comments threaded @added="added" @removed="removed" ref="cmts" board="review" :post-id="r.id" :list="r.commentList" :total="reviewCount(r)" />
     <DetailBar board="review" :id="r.id" :likes="r.likes" :comments="reviewCount(r)" dislike @comment="cmts?.compose()" />
   </main>
@@ -147,7 +159,26 @@ const del = async () => {
 
 <style scoped>
 .rdet__dark { padding-inline: 16px; padding-bottom: 12px; }
-.rdet__who { padding-inline: 0; padding-bottom: 18px; }
+.vehicle-summary { padding:20px 16px; overflow-wrap:anywhere; }
+.vehicle-summary h2 { font-size:18px; }
+.vehicle-summary dl { display:flex; flex-wrap:wrap; gap:24px; margin-block:24px; }
+.vehicle-summary dt { color:#646b77; font-size:13px; }
+.vehicle-summary dd { margin:4px 0; font-weight:600; }
+.vehicle-summary button { min-height:44px; color:#1552a4; }
+.rdet__who { padding-inline:0; padding-bottom:22px; grid-template-columns:32px minmax(0,1fr) auto; gap:8px; }
+.rdet__who img { width:32px; height:32px; }
+.rdet__who b,.rdet__who span { display:block; overflow-wrap:anywhere; }
+.rdet__who b { font-size:15px; line-height:18px; }
+.rdet__who span { line-height:17px; }
+.rdet__who .follow--dark { min-height:28px; height:28px; padding-inline:10px; background:#fc3; border-radius:2px; }
+.rdet__who .follow--dark.on { background:#43454d; color:white; }
+.rdet__line b,.rdet__trim { max-width:100%; overflow-wrap:anywhere; white-space:normal; }
+.rdet__body { border-radius:16px 16px 0 0; }
+.rdet__date { line-height:16px; }
+.rdet__head:not(.solid) { background:linear-gradient(125deg,#555862,#42444d); }
+.rdet :deep(.dbar) { height:calc(48px + env(safe-area-inset-bottom)); }
+.rdet :deep(.dbar__input) { height:36px; }
+.rdet :deep(.dbar__btn) { min-width:44px; height:44px; padding-top:2px; }
 .rdet__grid { display:flex; flex-wrap:wrap; gap:6px 12px; }
 .rdet__grid dt { white-space:nowrap; }
 .rdet__grid div { flex:0 0 auto; min-width:calc(25% - 9px); gap:4px; }
@@ -159,13 +190,17 @@ const del = async () => {
 .photos dialog::backdrop { background:rgb(0 0 0 / 85%); }
 .photos dialog img { max-width:90vw; max-height:78dvh; display:block; object-fit:contain; }
 .photos dialog button { width:100%; min-height:44px; color:white; }
-.rdet__dark { background:linear-gradient(155deg,#575862,#303139 60%,#26272b); }
+.rdet__dark { background:linear-gradient(125deg,#555862,#383943 70%,#2d2e35); }
 .rdet__mini { min-width:0; max-width:40%; }
 .rdet__mini b,.related strong,.related small { display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .rdet__head .follow { flex:none; color:#c45b00; }
-.rdet__board { min-height:129px; padding:16px 12px; background:#202127aa; }
+.rdet__board { min-height:129px; padding:16px 12px; background:repeating-linear-gradient(45deg,#ffffff05 0 2px,transparent 2px 5px),#20212788; }
+.rdet__board.compact { min-height:104px; }
+.compact .rdet__grid { gap:6px; }
+.compact .rdet__grid div { flex:1 0 auto; min-width:0; font-size:12px; }
 .rdet__grid { margin-top:14px; }
 .own { padding:12px; min-height:99px; }
+.own__grid dd { font-size:14px; }
 .own__grid { gap:6px; }
 .own__grid.wide { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:12px; }
 .own__grid dd { font-variant-numeric:tabular-nums; }
