@@ -25,6 +25,12 @@ const onScroll = () => (solid.value = window.scrollY > 140);
 onMounted(() => window.addEventListener("scroll", onScroll, { passive: true }));
 onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
 /** 점수판 4열에 맞춘 짧은 이름(원본 外观 · 内饰 · 空间 · 配置 · 驾驶感受 · 续航能耗) */
+const gallery = ref<HTMLDialogElement | null>(null);
+const selected = ref(0);
+function openPhoto(i: number) {
+  selected.value = i;
+  gallery.value?.showModal();
+}
 const img = (s: string) => (s.startsWith("data:") ? s : asset(s));
 const share = async () => {
   try { if (navigator.share) await navigator.share({ title: r.value?.title, url: window.location.href }); else { await navigator.clipboard.writeText(window.location.href); toast("링크를 복사했어요"); } } catch { /* 취소 */ }
@@ -72,7 +78,15 @@ const del = async () => {
         </dl>
       </div>
       <p class="rdet__text">{{ r.body }}</p>
-      <img v-for="(s, i) in r.images" :key="i" class="rdet__img" :src="img(s)" alt="" loading="lazy" />
+      <div v-if="r.images.length" class="photos">
+        <button v-for="(s, i) in r.images" :key="i" type="button" class="photo-open" :aria-label="(i+1)+'번 사진 확대'" @click="openPhoto(i)">
+          <img :src="img(s)" alt="" loading="lazy" />
+        </button>
+        <dialog ref="gallery" aria-label="리뷰 사진" @click.self="gallery?.close()">
+          <img v-if="r.images[selected]" :src="img(r.images[selected]!)" :alt="'리뷰 사진 '+(selected+1)" />
+          <button type="button" autofocus @click="gallery?.close()">닫기</button>
+        </dialog>
+      </div>
       <p class="rdet__views">조회 {{ r.views.toLocaleString() }}</p>
     </section>
 
@@ -81,3 +95,19 @@ const del = async () => {
   </main>
   <main v-else class="gone"><p>지워졌거나 없는 리뷰예요</p><button type="button" @click="replace({ board: 'review', view: 'list' })">목록으로</button></main>
 </template>
+
+<style scoped>
+.rdet__dark { padding-inline: 16px; padding-bottom: 12px; }
+.rdet__who { padding-inline: 0; padding-bottom: 18px; }
+.rdet__grid { display:flex; flex-wrap:wrap; gap:6px 12px; }
+.rdet__grid dt { white-space:nowrap; }
+.rdet__grid div { flex:0 0 auto; min-width:calc(25% - 9px); gap:4px; }
+.photos { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; margin-top: 10px; }
+.photo-open img { display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:4px; }
+.photo-open:only-of-type { grid-column: 1/-1; }
+.photo-open:only-of-type img { aspect-ratio:auto; }
+.photos dialog { padding:0; margin:auto; border:0; background:#111; color:white; }
+.photos dialog::backdrop { background:rgb(0 0 0 / 85%); }
+.photos dialog img { max-width:90vw; max-height:78dvh; display:block; object-fit:contain; }
+.photos dialog button { width:100%; min-height:44px; color:white; }
+</style>
