@@ -42,6 +42,7 @@ const list = computed(() => {
 });
 const enough = computed(() => scope.value.length >= MIN_REVIEWS);
 const score = computed(() => (enough.value ? avg(scope.value.map((r) => r.rating)) : 0));
+const short = (l: string) => ({ "편의·안전 사양": "사양", "동력·핸들링": "동력", "주행거리·전비": "주행거리", "인포테인먼트": "인포", "주행 보조": "주행보조" } as Record<string, string>)[l] ?? l;
 const bars = computed(() => {
   const m = new Map<string, number[]>();
   for (const r of scope.value) for (const x of r.ratings) m.set(x.label, [...(m.get(x.label) ?? []), x.score]);
@@ -82,7 +83,7 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
         <span class="score__cnt">{{ scope.length.toLocaleString() }}명 평가</span>
       </div>
       <ul v-if="enough" class="score__bars">
-        <li v-for="b in bars" :key="b.label"><span>{{ b.label }}</span><b>{{ b.v.toFixed(1) }}</b><i><em :style="{ width: `${(b.v / 5) * 100}%` }" /></i></li>
+        <li v-for="b in bars" :key="b.label"><span :title="b.label" :aria-label="b.label">{{ short(b.label) }}</span><b>{{ b.v.toFixed(1) }}</b><i><em :style="{ width: `${(b.v / 5) * 100}%` }" /></i></li>
       </ul>
       <p v-else class="score__few">리뷰가 {{ MIN_REVIEWS }}건 이상 모이면 항목별 점수를 보여 드려요</p>
     </section>
@@ -142,3 +143,15 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
     </Sheet>
   </main>
 </template>
+
+<style scoped>
+.score:has(.score__bars) { grid-template-columns: minmax(100px, 30%) minmax(0, 1fr); padding: 12px; background: #f8f9fc; }
+.score__main { column-gap: 4px; }
+.score__bars { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, 18px); column-gap: 8px; }
+.score__bars li:nth-child(n) { grid-column: auto; grid-template-columns: auto auto minmax(8px,1fr); margin: 0; gap: 3px; }
+.score__bars li span { letter-spacing: -.04em; }
+.score__bars i { height: 4px; }
+.filters { height: 40px; }
+.sorts { padding-block: 12px; }
+.sorts button { height: 28px; padding-inline: 12px; }
+</style>
