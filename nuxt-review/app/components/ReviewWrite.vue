@@ -76,10 +76,23 @@ const MONTHS = (() => {
   return out;
 })();
 
-const onPick = (c: CarModel) => {
-  car.value = c;
+const onPick = async (c: CarModel) => {
   picker.value = false;
-  for (const k of Object.keys(scores)) if (![...ratingProfiles[c.powertrain].required, ...ratingProfiles[c.powertrain].optional].includes(k as RatingCategoryId)) delete scores[k];
+  const previous = car.value;
+  if (previous) {
+    if (previous.id === c.id && previous.trim === c.trim) return;
+    // AskDialog resolves true on Escape and backdrop. Keep that path non-destructive.
+    const keep = await ask("차량을 변경할까요?", "초기화", "취소", {
+      sub: "구매 정보·별점·글·사진이 초기화돼요.",
+    });
+    if (keep) return;
+    clearTimeout(saveT);
+    owner.value = more.value = tried.value = longOpen.value = false;
+    Object.assign(buy, { month: "", city: "", price: "", paid: "", metric: "" });
+    for (const k of Object.keys(scores)) delete scores[k];
+    body.value = pros.value = cons.value = line.value = photo.value = "";
+  }
+  car.value = c;
 };
 const onPhoto = (e: Event) => {
   const f = (e.target as HTMLInputElement).files?.[0];
@@ -279,11 +292,11 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
   white-space:normal; overflow-wrap:anywhere; font-size:14px; color:#606370;
 }
 .rate.is-ui-b .rate__word::before { display:none; }
-.rate.is-ui-b .rate__row:has(.rate__word) { grid-template-rows:30px auto; }
+.rate.is-ui-b .rate__row:has(.rate__word) { grid-template-rows:44px auto; }
 </style>
 
 <style scoped>
 .rate.is-ui-b .rate__row:not(:has(.rate__word)) {
-  display:flex; padding:0; min-height:37.7px;
+  display:flex; padding:0; min-height:44px;
 }
 </style>
