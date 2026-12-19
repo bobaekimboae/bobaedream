@@ -203,7 +203,7 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
       <p v-if="benchmark" class="rate__bench">{{ car!.model }}{{ eunNeun(car!.model) }} {{ benchmark.segment }}에서 리뷰 {{ benchmark.n }}건 평균 <b>{{ benchmark.score.toFixed(2) }}</b>점이에요. 참고해 주세요.</p>
       <div v-for="k in [...required, ...shownOptional]" :key="k" class="rate__row" :class="{ 'is-miss': tried && required.includes(k) && !scores[k], 'is-off': !car }">
         <span class="rate__label">{{ ratingCategories[k].label }}<i v-if="required.includes(k)">*</i></span>
-        <span v-if="scores[k]" class="rate__word">{{ ratingComment(k, scores[k]!).korean }}</span>
+        <span v-if="scores[k]" class="rate__word" aria-live="polite">{{ ratingComment(k, scores[k]!).korean }}</span>
         <StarInput :model-value="scores[k] ?? 0" :label="ratingCategories[k].label" :disabled="!car" @update:model-value="scores[k] = $event" @blocked="toast('차량을 먼저 골라 주세요'); picker = true" />
       </div>
       <button v-if="optional.length" type="button" class="rate__more" :aria-expanded="more" @click="more = !more">{{ more ? "평가 항목 접기" : "평가 항목 더 보기" }}<i :class="{ up: more }" /></button>
@@ -266,3 +266,24 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
     </Sheet>
   </main>
 </template>
+
+<style scoped>
+.write .addcar { height:80px; }
+.write .reco__t { font-size:14px; }
+.rate.is-ui-b .rate__row {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
+}
+.rate.is-ui-b .star-in { grid-column:2; grid-row:1; }
+.rate.is-ui-b .rate__word {
+  grid-column:1 / -1; grid-row:2; justify-self:end; margin:0; padding:0;
+  white-space:normal; overflow-wrap:anywhere; font-size:14px; color:#606370;
+}
+.rate.is-ui-b .rate__word::before { display:none; }
+.rate.is-ui-b .rate__row:has(.rate__word) { grid-template-rows:30px auto; }
+</style>
+
+<style scoped>
+.rate.is-ui-b .rate__row:not(:has(.rate__word)) {
+  display:flex; padding:0; min-height:37.7px;
+}
+</style>
