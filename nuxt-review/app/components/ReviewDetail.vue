@@ -10,15 +10,48 @@ import DetailBar from "./DetailBar.vue";
 import { IC } from "../lib/icons";
 import { asset, site, avatarUrl } from "../lib/site";
 import { fmtScore, scoreWord, ymd } from "../lib/data";
-import { R, toggle } from "../lib/react";
+import { R, toggle, likeCount } from "../lib/react";
 import { back, go, replace } from "../lib/route";
 import { ask, toast } from "../lib/ui";
-import { api } from "../lib/api/client";
-import { useReviews } from "../lib/actions";
+import { api, apiMode, ApiError } from "../lib/api/client";
+import type { Review, Comment } from "../lib/data";
+import { useReviews, reviewCount } from "../lib/actions";
 
 const p = defineProps<{ id: string }>();
 const list = useReviews();
-const r = computed(() => list.value.find((x) => x.id === p.id));
+const r = ref<Review>();
+const phase = ref<"loading" | "ready" | "failed">("loading");
+async function loadDetail() {
+  phase.value = "loading";
+  try {
+    r.value = apiMode === "mock" ? list.value.find(x => x.id === p.id) : await api.getReview(p.id);
+    phase.value = "ready";
+  } catch (e) {
+    phase.value = e instanceof ApiError && e.status === 404 ? "ready" : "failed";
+  }
+}
+void loadDetail();
+function added(c: Comment) {
+  if (!r.value || r.value.commentList.some(x => x.id === c.id)) return;
+  r.value.commentList.unshift(c);
+  r.value.comments++;
+}
+function removed(id: string) {
+  if (!r.value) return;
+  r.value.commentList = r.value.commentList.filter(c => c.id !== id);
+  r.value.comments = Math.max(0, r.value.comments - 1);
+}
+const related = computed(() => {
+  const current = r.value;
+  if (!current) return [];
+  return list.value.filter(x => x.id !== current.id && x.brand === current.brand && x.model === current.model)
+    .sort((a,b) => b.likes - a.likes).slice(0,3);
+});
+function browse(search = false) {
+  go({ board: "review", view: "list" });
+  const name = r.value ? r.value.brand + " " + r.value.model : "";
+  window.history.replaceState({ ...window.history.state, reviewList: search ? { search: true } : { model: name } }, "");
+}
 const cmts = ref<InstanceType<typeof Comments> | null>(null);
 const solid = ref(false);
 const onScroll = () => (solid.value = window.scrollY > 140);
@@ -43,12 +76,17 @@ const del = async () => {
 </script>
 
 <template>
-  <main v-if="r" class="rdet">
+  <main v-if="phase !== 'ready'" class="gone" role="status">
+    <p>{{ phase === 'loading' ? '리뷰를 불러오는 중이에요' : '리뷰를 불러오지 못했어요' }}</p>
+    <button v-if="phase === 'failed'" @click="loadDetail">다시 시도</button>
+  </main>
+  <main v-else-if="r" class="rdet">
     <header class="rdet__head" :class="{ solid }">
       <button type="button" class="hicon" aria-label="뒤로" @click="back"><Ico :src="IC.back" /></button>
-      <span v-if="solid" class="rdet__mini"><img :src="avatarUrl(r.avatar)" alt="" />{{ r.author }}</span>
+      <span v-if="solid" class="rdet__mini"><img :src="avatarUrl(r.avatar)" alt="" /><b>{{ r.author }}</b></span>
+      <button v-if="solid && !(r.can?.delete ?? r.mine)" class="follow" :aria-pressed="!!R.follow[r.author]" @click="toggle('follow', r.author)">{{ R.follow[r.author] ? "팔로잉" : "+ 팔로우" }}</button>
       <span class="sp" />
-      <button type="button" class="hicon" aria-label="게시판 검색" @click="go({ board: 'review', view: 'list' })"><Ico :src="IC.search" /></button>
+      <button type="button" class="hicon" aria-label="게시판 검색" @click="browse(true)"><Ico :src="IC.search" /></button>
       <button type="button" class="hicon" aria-label="공유" @click="share"><Ico :src="IC.share" /></button>
     </header>
 
@@ -61,7 +99,7 @@ const del = async () => {
       </div>
       <div class="rdet__board">
         <div class="rdet__line"><b>{{ r.brand }} {{ r.model }} 평가</b><Stars :score="r.rating" :size="12" /><em>{{ fmtScore(r.rating) }}</em><span>“{{ scoreWord(r.rating) }}”</span></div>
-        <button type="button" class="rdet__trim" @click="go({ board: 'review', view: 'list' })">차종: {{ r.trim }}<i class="tri tri--r" /></button>
+        <button type="button" class="rdet__trim" @click="browse()">차종: {{ r.trim }}<i class="tri tri--r" /></button>
         <dl class="rdet__grid"><div v-for="x in r.ratings" :key="x.label"><dt>{{ x.label }}</dt><dd>{{ x.score.toFixed(1) }}</dd></div></dl>
       </div>
     </section>
@@ -70,7 +108,7 @@ const del = async () => {
       <time class="rdet__date">{{ ymd(r.publishedAt) }} 리뷰 작성</time>
       <div v-if="r.owner" class="own">
         <b class="own__t"><Ico :src="IC.odometer" />{{ r.ownership }}</b>
-        <dl v-if="r.purchase" class="own__grid">
+        <dl v-if="r.purchase" class="own__grid" :class="{ wide: (r.purchase.city?.length ?? 0) > 5 || (r.purchase.metric?.length ?? 0) > 9 || r.purchase.price >= 10000 }">
           <div><dd>{{ r.purchase.month }}</dd><dt>구매 시기</dt></div>
           <div><dd>{{ r.purchase.price.toLocaleString() }}만원</dd><dt>차량 가격</dt></div>
           <div><dd>{{ r.purchase.city }}</dd><dt>구매 지역</dt></div>
@@ -90,8 +128,19 @@ const del = async () => {
       <p class="rdet__views">조회 {{ r.views.toLocaleString() }}</p>
     </section>
 
-    <Comments threaded ref="cmts" board="review" :post-id="r.id" :list="r.commentList" :total="r.comments" />
-    <DetailBar board="review" :id="r.id" :likes="r.likes" :comments="r.comments" dislike @comment="cmts?.compose()" />
+    <button class="model-link" type="button" @click="browse()">{{ r.brand }} {{ r.model }} 리뷰 더 보기 <span>›</span></button>
+    <section v-if="related.length" class="related">
+      <h2>관련 리뷰</h2>
+      <button v-for="item in related" :key="item.id" @click="go({ view: 'detail', id: item.id })">
+        <img v-if="item.images[0]" :src="img(item.images[0])" alt="">
+        <span><strong>{{ item.title || item.body }}</strong>
+          <b>★ {{ fmtScore(item.rating) }}</b> {{ scoreWord(item.rating) }}
+          <small>{{ item.author }}　댓글 {{ reviewCount(item) }}　공감 {{ likeCount(item.id,item.likes) }}</small>
+        </span>
+      </button>
+    </section>
+    <Comments threaded @added="added" @removed="removed" ref="cmts" board="review" :post-id="r.id" :list="r.commentList" :total="reviewCount(r)" />
+    <DetailBar board="review" :id="r.id" :likes="r.likes" :comments="reviewCount(r)" dislike @comment="cmts?.compose()" />
   </main>
   <main v-else class="gone"><p>지워졌거나 없는 리뷰예요</p><button type="button" @click="replace({ board: 'review', view: 'list' })">목록으로</button></main>
 </template>
@@ -104,10 +153,33 @@ const del = async () => {
 .rdet__grid div { flex:0 0 auto; min-width:calc(25% - 9px); gap:4px; }
 .photos { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; margin-top: 10px; }
 .photo-open img { display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:4px; }
-.photo-open:only-of-type { grid-column: 1/-1; }
+.photo-open:only-of-type { grid-column:auto; }
 .photo-open:only-of-type img { aspect-ratio:auto; }
 .photos dialog { padding:0; margin:auto; border:0; background:#111; color:white; }
 .photos dialog::backdrop { background:rgb(0 0 0 / 85%); }
 .photos dialog img { max-width:90vw; max-height:78dvh; display:block; object-fit:contain; }
 .photos dialog button { width:100%; min-height:44px; color:white; }
+.rdet__dark { background:linear-gradient(155deg,#575862,#303139 60%,#26272b); }
+.rdet__mini { min-width:0; max-width:40%; }
+.rdet__mini b,.related strong,.related small { display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.rdet__head .follow { flex:none; color:#c45b00; }
+.rdet__board { min-height:129px; padding:16px 12px; background:#202127aa; }
+.rdet__grid { margin-top:14px; }
+.own { padding:12px; min-height:99px; }
+.own__grid { gap:6px; }
+.own__grid.wide { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:12px; }
+.own__grid dd { font-variant-numeric:tabular-nums; }
+.own__grid div { min-width:0; overflow-wrap:anywhere; }
+.own__grid dt { margin-top:auto; padding-top:3px; }
+.photo-open:only-of-type img { max-height:180px; object-fit:contain; }
+.model-link,.related button { width:100%; display:flex; align-items:center; gap:12px; text-align:left; }
+.model-link { justify-content:space-between; background:#f7f8fc; padding:14px 16px; font-weight:600; color:#3a455c; }
+.related { padding:16px; border-bottom:8px solid #f5f6fa; }
+.related h2 { margin:0 0 6px; font-size:17px; }
+.related button { padding:10px 0; font-size:14px; }
+.related img { width:96px; height:72px; object-fit:cover; border-radius:5px; }
+.related span { min-width:0; }
+.related strong { font-size:16px; font-weight:500; margin-bottom:6px; }
+.related b { color:#9b5900; }
+.related small { margin-top:6px; color:#656a76; }
 </style>

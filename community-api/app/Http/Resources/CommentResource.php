@@ -15,6 +15,7 @@ class CommentResource extends JsonResource
             'author' => $this->author->nickname,
             'avatar' => $this->author->avatar,
             'body' => $this->body,
+            'parentId' => $this->when($this->parent_id !== null, (string) $this->parent_id),
             'likes' => $this->likes,
             'region' => $this->region,
             'daysAgo' => (int) $this->created_at->startOfDay()->diffInDays(now()->startOfDay()),

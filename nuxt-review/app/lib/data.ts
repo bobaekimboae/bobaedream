@@ -7,7 +7,7 @@ import { ratingCategories, ratingComment, ratingProfiles, reviewModels, type Pow
 export type { Powertrain, RatingCategoryId };
 export { ratingCategories, ratingComment, ratingProfiles };
 
-export type Comment = { id: string; parentId?: string; author: string; avatar: string; body: string; likes: number; region: string; daysAgo: number; replies: number };
+export type Comment = { can?: { delete: boolean }; id: string; parentId?: string; author: string; avatar: string; body: string; likes: number; region: string; daysAgo: number; replies: number };
 export type Review = {
   id: string; modelId: string; brand: string; model: string; trim: string; year: number; powertrain: Powertrain; brandLogo: string;
   title: string; body: string; author: string; avatar: string; publishedAt: string; images: string[];
