@@ -16,12 +16,18 @@ import { toast } from "../lib/ui";
 
 const allRef = useReviews();
 const all = computed(() => allRef.value);
-const model = ref("");
-const ownerOnly = ref(false);
-const sort = ref<"all" | "new" | "bad" | "like">("all");
-const tag = ref("");
-const tagsOpen = ref(false);
-const q = ref("");
+// 상세에서 뒤로 올 때만 해당 목록의 조건을 복원한다. 스크롤은 route.ts가 담당한다.
+type ListState = {
+  model: string; ownerOnly: boolean; sort: "all" | "new" | "bad" | "like";
+  tag: string; tagsOpen: boolean; q: string;
+};
+const saved: ListState | undefined = window.history.state?.reviewList;
+const model = ref(saved?.model ?? "");
+const ownerOnly = ref(saved?.ownerOnly ?? false);
+const sort = ref<ListState["sort"]>(saved?.sort ?? "all");
+const tag = ref(saved?.tag ?? "");
+const tagsOpen = ref(saved?.tagsOpen ?? false);
+const q = ref(saved?.q ?? "");
 const sheet = ref<"" | "model" | "rank">("");
 
 const TAGS: [string, RegExp][] = [
@@ -67,7 +73,14 @@ const share = async (r: Review) => {
   const url = new URL(`?board=review&view=detail&id=${r.id}`, window.location.href).href;
   try { if (navigator.share) await navigator.share({ title: r.title, url }); else { await navigator.clipboard.writeText(url); toast("링크를 복사했어요"); } } catch { /* 취소 */ }
 };
-const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
+const open = (r: Review) => {
+  const reviewList: ListState = {
+    model: model.value, ownerOnly: ownerOnly.value, sort: sort.value,
+    tag: tag.value, tagsOpen: tagsOpen.value, q: q.value,
+  };
+  window.history.replaceState({ ...window.history.state, reviewList }, "");
+  go({ board: "review", view: "detail", id: r.id });
+};
 </script>
 
 <template>
@@ -108,7 +121,7 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
         <article class="rcard" @click="open(r)">
           <header class="rcard__who">
             <img :src="avatarUrl(r.avatar)" alt="" class="rcard__av" />
-            <div><b>{{ r.author }}</b><span><img v-if="r.brandLogo" :src="asset(r.brandLogo)" alt="" />{{ r.model }} {{ r.owner ? "오너 · 인증" : "시승" }}</span></div>
+            <div><b>{{ r.author }}</b><span><img v-if="r.brandLogo" :src="asset(r.brandLogo)" alt="" />{{ r.model }} {{ r.owner ? "오너" : "시승" }}<strong v-if="r.owner && r.ownerVerified === true" class="owner-badge">인증</strong></span></div>
             <button type="button" class="follow" :class="{ on: R.follow[r.author] }" @click.stop="toggle('follow', r.author)">{{ R.follow[r.author] ? "팔로잉" : "팔로우" }}</button>
           </header>
           <div class="rcard__score"><Stars :score="r.rating" :size="13" /><b>{{ fmtScore(r.rating) }}</b><span>“{{ scoreWord(r.rating) }}”</span><span>{{ r.year }}년식</span><span v-if="r.owner" class="rcard__own">{{ r.ownership }}</span></div>
@@ -142,3 +155,17 @@ const open = (r: Review) => go({ board: "review", view: "detail", id: r.id });
     </Sheet>
   </main>
 </template>
+
+<style scoped>
+.owner-badge { margin-left: 4px; padding: 1px 4px; border-radius: 4px; color: #1552a4; background: #edf5ff; font-size: 12px; }
+.score:has(.score__bars) { grid-template-columns: minmax(96px, 28%) minmax(0, 1fr); padding: 12px; background: #f8f9fc; }
+.score__main { column-gap: 4px; }
+.score__bars { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, 18px); column-gap: 8px; }
+.score__bars li:nth-child(n) { grid-column: auto; grid-template-columns: auto auto minmax(8px,1fr); margin: 0; gap: 3px; }
+.score__bars li span { letter-spacing: -.04em; }
+.score__bars li:nth-child(n+5) { grid-column:auto; margin-left:0; }
+.score__bars i { height: 4px; }
+.filters { height: 40px; }
+.sorts { padding-block: 12px; }
+.sorts button { height: 28px; padding-inline: 12px; }
+</style>
