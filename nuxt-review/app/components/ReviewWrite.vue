@@ -40,6 +40,9 @@ const longOpen = ref(false);
 const photo = ref("");
 const sheet = ref<"" | "month" | "city" | "rule" | "tip">("");
 const tried = ref(false);
+// 평가 문구 배치 비교 시안(미리보기 전용): ?rateui=a 두 줄 행 · b 문구를 별 아래 · c 문구를 머리에 한 번만. 없으면 기존 한 줄.
+const rateUi = ref<"" | "a" | "b" | "c">("");
+const lastKey = ref<RatingCategoryId | null>(null);
 const bodyEl = ref<HTMLTextAreaElement | null>(null);
 
 const profile = computed(() => ratingProfiles[car.value?.powertrain ?? "ev"]);
@@ -144,6 +147,8 @@ const close = async () => {
   if (!stay) leave();
 };
 onMounted(async () => {
+  const ui = new URLSearchParams(location.search).get("rateui");
+  if (ui === "a" || ui === "b" || ui === "c") rateUi.value = ui;
   setLeaveGuard(() => { if (!dirty.value) return true; void close(); return false; });
   const d = await api.getDraft<DraftBody>("review");
   if (!d) return;
@@ -193,16 +198,17 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
       </div>
     </section>
 
-    <section class="wcard rate">
+    <section class="wcard rate" :class="rateUi && `is-ui-${rateUi}`">
       <div class="rate__head">
         <h2>종합 평점<b v-if="average" class="rate__avg">{{ average.toFixed(2) }}<small>점</small></b></h2>
         <button type="button" class="rate__rule" @click="sheet = 'rule'"><Ico :src="IC.help" />평점 기준</button>
       </div>
+      <p v-if="rateUi === 'c'" class="rate__now" aria-live="polite"><template v-if="lastKey && scores[lastKey]"><b>{{ ratingCategories[lastKey].label }} {{ scores[lastKey]!.toFixed(1) }}점</b>{{ ratingComment(lastKey, scores[lastKey]!).korean }}</template><template v-else>별을 누르면 평가 문구가 여기에 보여요</template></p>
       <p v-if="benchmark" class="rate__bench">{{ car!.model }}은(는) {{ benchmark.segment }}에서 리뷰 {{ benchmark.n }}건 평균 <b>{{ benchmark.score.toFixed(2) }}</b>점이에요. 참고해 주세요.</p>
       <div v-for="k in [...required, ...shownOptional]" :key="k" class="rate__row" :class="{ 'is-miss': tried && required.includes(k) && !scores[k], 'is-off': !car }">
         <span class="rate__label">{{ ratingCategories[k].label }}<i v-if="required.includes(k)">*</i></span>
         <span v-if="scores[k]" class="rate__word">{{ ratingComment(k, scores[k]!).korean }}</span>
-        <StarInput :model-value="scores[k] ?? 0" :label="ratingCategories[k].label" :disabled="!car" @update:model-value="scores[k] = $event" @blocked="toast('차량을 먼저 골라 주세요'); picker = true" />
+        <StarInput :model-value="scores[k] ?? 0" :label="ratingCategories[k].label" :disabled="!car" @update:model-value="scores[k] = $event; lastKey = k" @blocked="toast('차량을 먼저 골라 주세요'); picker = true" />
       </div>
       <button v-if="optional.length" type="button" class="rate__more" :aria-expanded="more" @click="more = !more">{{ more ? "평가 항목 접기" : "평가 항목 더 보기" }}<i :class="{ up: more }" /></button>
     </section>
