@@ -51,4 +51,14 @@ export const IC = {
   delete: rd("delete-outline"),
   /** 차량: 레딧에 자동차 모양이 없어 보배드림 내비 아이콘(중고차)을 쓴다 */
   car: asset("bbm/nav-icons/used-car.svg"),
+  /** 차량 사양(2026-12-19 부의장 판단): 레딧·네이버에 없는 자동차 전용 아이콘은 오토스카우트24 원본(상세 페이지와 같은 파일). 화면 연결은 개발 2가 원본 대조 뒤에. */
+  as24Maker: asset("bbm/detail-icons/maker-autoscout.svg"),
+  as24Mileage: asset("bbm/detail-icons/mileage.svg"),
+  as24Year: asset("bbm/detail-icons/year.svg"),
+  as24Fuel: asset("bbm/detail-icons/fuel.svg"),
+  as24Price: asset("bbm/detail-icons/price.svg"),
+  as24Engine: asset("bbm/detail-icons/engine.svg"),
+  as24Seats: asset("bbm/detail-icons/seats.svg"),
+  as24Trunk: asset("bbm/detail-icons/trunk-as24.svg"),
+  as24Tyre: asset("bbm/detail-icons/tyre-as24.svg"),
 };

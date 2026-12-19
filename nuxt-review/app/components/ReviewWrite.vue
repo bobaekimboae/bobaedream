@@ -195,7 +195,7 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
       </div>
     </section>
 
-    <section class="wcard rate">
+    <section class="wcard rate is-ui-b">
       <div class="rate__head">
         <h2>종합 평점<b v-if="average" class="rate__avg">{{ average.toFixed(2) }}<small>점</small></b></h2>
         <button type="button" class="rate__rule" @click="sheet = 'rule'"><Ico :src="IC.help" />평점 기준</button>
