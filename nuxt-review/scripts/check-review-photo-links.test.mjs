@@ -34,3 +34,6 @@ test('재생성 자료가 모델 그룹, 기간, 세부모델과 일치하고 �
   }
   for(const [id,x] of Object.entries(mapping))assert.deepEqual(x,{...models[id],photo:photos[id].photo},id);
 });
+test('F44 그란쿠페에 G42 2도어 사진이 연결되지 않음',()=>{
+  assert.match(photos[2258].photo,/danawa-3130\.png$/);
+});
