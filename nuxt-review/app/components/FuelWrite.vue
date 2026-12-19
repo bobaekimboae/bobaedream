@@ -120,7 +120,7 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
 
     <section class="fcard fbind">
       <div class="fbind__row">
-        <span class="fbind__label"><Ico :src="IC.car" /><span>차량 연결<i>*</i></span></span>
+        <span class="fbind__label" :role="car ? undefined : 'button'" :tabindex="car ? undefined : 0" @click="!car && (picker = true)" @keydown.enter="!car && (picker = true)"><Ico :src="IC.car" /><span>차량 연결<i>*</i></span></span>
         <span v-if="car" class="fbind__chip"><b>{{ car.model }}</b><span>{{ car.brand }} {{ car.model }} {{ car.trim }}</span><button type="button" aria-label="연결한 차량 빼기" @click="car = null"><Ico :src="IC.close" /></button></span>
         <button v-else type="button" class="fbind__go" aria-label="차량 고르기" @click="picker = true"><Ico :src="IC.chevron" /></button>
       </div>

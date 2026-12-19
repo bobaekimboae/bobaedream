@@ -120,3 +120,6 @@ export const segmentAverage = (list: readonly { brand: string; model: string; ra
   const xs = list.filter((r) => reviewSegment(r) === segment).map((r) => r.rating);
   return xs.length >= MIN_REVIEWS ? { segment, score: avg(xs), n: xs.length } : null;
 };
+
+/** 받침 보고 「은/는」(영문·숫자로 끝나면 「은(는)」) */
+export const eunNeun = (w: string) => { const c = w.trim().slice(-1).charCodeAt(0) - 0xac00; return c >= 0 && c < 11172 ? (c % 28 ? "은" : "는") : "은(는)"; };

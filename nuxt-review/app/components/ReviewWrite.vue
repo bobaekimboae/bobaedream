@@ -10,7 +10,7 @@ import StarInput from "./StarInput.vue";
 import Sheet from "./Sheet.vue";
 import { IC } from "../lib/icons";
 import { asset } from "../lib/site";
-import { ratingCategories, ratingComment, ratingProfiles, SIDO, avg, segmentAverage, segmentOf, carModels, type CarModel, type RatingCategoryId, type Review } from "../lib/data";
+import { ratingCategories, ratingComment, ratingProfiles, SIDO, avg, segmentAverage, segmentOf, carModels, eunNeun, type CarModel, type RatingCategoryId, type Review } from "../lib/data";
 import { api } from "../lib/api/client";
 import type { ReviewInput } from "../lib/api/contract";
 import { ask, toast } from "../lib/ui";
@@ -43,8 +43,10 @@ const tried = ref(false);
 const bodyEl = ref<HTMLTextAreaElement | null>(null);
 
 const profile = computed(() => ratingProfiles[car.value?.powertrain ?? "ev"]);
-const required = computed<RatingCategoryId[]>(() => profile.value.required);
-const optional = computed<RatingCategoryId[]>(() => profile.value.optional);
+/* 차를 고르기 전에는 동력원과 상관없는 공통 4항목만 보인다(동력·주행거리 항목은 차를 고른 뒤). */
+const COMMON: RatingCategoryId[] = ["exterior", "interior", "space", "features"];
+const required = computed<RatingCategoryId[]>(() => (car.value ? profile.value.required : COMMON));
+const optional = computed<RatingCategoryId[]>(() => (car.value ? profile.value.optional : []));
 const shownOptional = computed(() => (more.value ? optional.value : []));
 // 종합 = 점수를 준 필수 항목의 평균(동처띠 「선택한 필수 항목의 평균」). 선택 항목·안 고른 항목은 넣지 않는다.
 const average = computed(() => {
@@ -198,7 +200,7 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
         <h2>종합 평점<b v-if="average" class="rate__avg">{{ average.toFixed(2) }}<small>점</small></b></h2>
         <button type="button" class="rate__rule" @click="sheet = 'rule'"><Ico :src="IC.help" />평점 기준</button>
       </div>
-      <p v-if="benchmark" class="rate__bench">{{ car!.model }}은(는) {{ benchmark.segment }}에서 리뷰 {{ benchmark.n }}건 평균 <b>{{ benchmark.score.toFixed(2) }}</b>점이에요. 참고해 주세요.</p>
+      <p v-if="benchmark" class="rate__bench">{{ car!.model }}{{ eunNeun(car!.model) }} {{ benchmark.segment }}에서 리뷰 {{ benchmark.n }}건 평균 <b>{{ benchmark.score.toFixed(2) }}</b>점이에요. 참고해 주세요.</p>
       <div v-for="k in [...required, ...shownOptional]" :key="k" class="rate__row" :class="{ 'is-miss': tried && required.includes(k) && !scores[k], 'is-off': !car }">
         <span class="rate__label">{{ ratingCategories[k].label }}<i v-if="required.includes(k)">*</i></span>
         <span v-if="scores[k]" class="rate__word">{{ ratingComment(k, scores[k]!).korean }}</span>

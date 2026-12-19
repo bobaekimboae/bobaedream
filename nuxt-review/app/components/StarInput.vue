@@ -20,6 +20,8 @@ const set = (v: number, from?: number) => {
     t = setTimeout(() => (pop.value = 0), 1500);
   }
 };
+/* 고르기 상자에서 고르면 바로 닫는다. */
+const pick = (v: number) => { set(v); clearTimeout(t); pop.value = 0; };
 const onKey = (e: KeyboardEvent) => {
   const map: Record<string, number> = { ArrowRight: p.modelValue + 0.5, ArrowUp: p.modelValue + 0.5, ArrowLeft: p.modelValue - 0.5, ArrowDown: p.modelValue - 0.5, Home: 0.5, End: 5 };
   if (e.key in map) { e.preventDefault(); set(map[e.key]!); }
@@ -35,8 +37,8 @@ onBeforeUnmount(() => clearTimeout(t));
       <button type="button" class="star-in__half star-in__half--r" tabindex="-1" :aria-label="`${i}점`" @click="set(i, i)" />
     </span>
     <span v-if="pop && starPop.key === label" class="star-pop" :style="{ left: `${Math.min((pop - 1) * 30 + 10, 110)}px` }" @click.stop>
-      <button type="button" :class="{ on: modelValue === pop - 0.5 }" :aria-label="`${pop - 0.5}점`" @click="set(pop - 0.5, pop)"><i class="star-pop__s" :style="{ '--src': `url('${IC.star}')` }"><b /></i><small>{{ (pop - 0.5).toFixed(1) }}점</small></button>
-      <button type="button" :class="{ on: modelValue === pop }" :aria-label="`${pop}점`" @click="set(pop, pop)"><i class="star-pop__s star-pop__s--full" :style="{ '--src': `url('${IC.star}')` }" /><small>{{ pop.toFixed(1) }}점</small></button>
+      <button type="button" :class="{ on: modelValue === pop - 0.5 }" :aria-label="`${pop - 0.5}점`" @click="pick(pop - 0.5)"><i class="star-pop__s" :style="{ '--src': `url('${IC.star}')` }"><b /></i><small>{{ (pop - 0.5).toFixed(1) }}점</small></button>
+      <button type="button" :class="{ on: modelValue === pop }" :aria-label="`${pop}점`" @click="pick(pop)"><i class="star-pop__s star-pop__s--full" :style="{ '--src': `url('${IC.star}')` }" /><small>{{ pop.toFixed(1) }}점</small></button>
     </span>
   </span>
 </template>
