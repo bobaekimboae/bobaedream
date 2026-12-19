@@ -1,0 +1,8521 @@
+{
+  "18": {
+    "brand": "기아",
+    "model": "옵티마",
+    "name": "옵티마 리갈",
+    "period": "02~05년",
+    "photo": "models/review-selected/daangn-108.png"
+  },
+  "19": {
+    "brand": "기아",
+    "model": "옵티마",
+    "name": "옵티마",
+    "period": "00~05년",
+    "photo": "models/review-selected/daangn-107.png"
+  },
+  "29": {
+    "brand": "기아",
+    "model": "아벨라",
+    "name": "아벨라",
+    "period": "94~99년",
+    "photo": "models/review-selected/daangn-1028.png"
+  },
+  "31": {
+    "brand": "기아",
+    "model": "리오",
+    "name": "리오",
+    "period": "99~02년",
+    "photo": "models/review-selected/daangn-110.png"
+  },
+  "32": {
+    "brand": "기아",
+    "model": "비스토",
+    "name": "비스토",
+    "period": "99~04년",
+    "photo": "models/review-selected/daangn-116.png"
+  },
+  "33": {
+    "brand": "기아",
+    "model": "카렌스",
+    "name": "카렌스2",
+    "period": "02~06년",
+    "photo": "models/review-selected/daangn-119.png"
+  },
+  "34": {
+    "brand": "기아",
+    "model": "카렌스",
+    "name": "카렌스",
+    "period": "99~02년",
+    "photo": "models/review-selected/daangn-118.png"
+  },
+  "36": {
+    "brand": "기아",
+    "model": "카니발",
+    "name": "카니발2",
+    "period": "01~05년",
+    "photo": "models/review-selected/daangn-161.png"
+  },
+  "37": {
+    "brand": "기아",
+    "model": "카니발",
+    "name": "카니발",
+    "period": "98~01년",
+    "photo": "models/review-selected/daangn-117.png"
+  },
+  "38": {
+    "brand": "기아",
+    "model": "스포티지",
+    "name": "스포티지",
+    "period": "93~02년",
+    "photo": "models/review-selected/daangn-972.png"
+  },
+  "41": {
+    "brand": "기아",
+    "model": "쏘렌토",
+    "name": "쏘렌토",
+    "period": "02~06년",
+    "photo": "models/review-selected/daangn-123.png"
+  },
+  "45": {
+    "brand": "기아",
+    "model": "스펙트라",
+    "name": "스펙트라",
+    "period": "00~01년",
+    "photo": "models/review-selected/daangn-112.png"
+  },
+  "46": {
+    "brand": "기아",
+    "model": "레토나",
+    "name": "레토나",
+    "period": "98~03년",
+    "photo": "models/review-selected/daangn-173.png"
+  },
+  "49": {
+    "brand": "기아",
+    "model": "스펙트라",
+    "name": "스펙트라윙",
+    "period": "00~01년",
+    "photo": "models/review-selected/daangn-113.png"
+  },
+  "62": {
+    "brand": "기아",
+    "model": "트레이드",
+    "name": "트레이드",
+    "period": "",
+    "photo": "models/review-selected/daangn-1020.png"
+  },
+  "64": {
+    "brand": "기아",
+    "model": "세레스",
+    "name": "세레스",
+    "period": "83~00년",
+    "photo": "models/review-selected/daangn-1009.png"
+  },
+  "65": {
+    "brand": "기아",
+    "model": "라이노",
+    "name": "라이노",
+    "period": "88~04년",
+    "photo": "models/review-selected/daangn-129.png"
+  },
+  "66": {
+    "brand": "기아",
+    "model": "리오",
+    "name": "리오SF",
+    "period": "02~05년",
+    "photo": "models/review-selected/daangn-111.png"
+  },
+  "67": {
+    "brand": "기아",
+    "model": "오피러스",
+    "name": "오피러스",
+    "period": "03~06년",
+    "photo": "models/review-selected/daangn-103.png"
+  },
+  "73": {
+    "brand": "닛산",
+    "model": "휘가로",
+    "name": "휘가로",
+    "period": "91~91년",
+    "photo": "models/review-selected/daangn-452.png"
+  },
+  "74": {
+    "brand": "닛산",
+    "model": "파오",
+    "name": "파오",
+    "period": "89~91년",
+    "photo": "models/review-selected/daangn-3039.png"
+  },
+  "86": {
+    "brand": "닛산",
+    "model": "패스파인더",
+    "name": "패스파인더",
+    "period": "04~12년",
+    "photo": "models/review-selected/daangn-1345.png"
+  },
+  "87": {
+    "brand": "닛산",
+    "model": "240SX",
+    "name": "240SX",
+    "period": "89~98년",
+    "photo": "models/review-selected/daangn-663.png"
+  },
+  "89": {
+    "brand": "닛산",
+    "model": "무라노",
+    "name": "무라노",
+    "period": "08~14년",
+    "photo": "models/review-selected/danawa-2303.png"
+  },
+  "95": {
+    "brand": "닷지",
+    "model": "바이퍼",
+    "name": "바이퍼",
+    "period": "91년~현재",
+    "photo": "models/review-selected/daangn-519.png"
+  },
+  "99": {
+    "brand": "닷지",
+    "model": "램 밴",
+    "name": "램 밴",
+    "period": "71년~현재",
+    "photo": "models/review-selected/daangn-516.png"
+  },
+  "103": {
+    "brand": "쉐보레(국산)",
+    "model": "아카디아",
+    "name": "아카디아",
+    "period": "94~99년",
+    "photo": "models/review-selected/danawa-1585.png"
+  },
+  "105": {
+    "brand": "쉐보레(국산)",
+    "model": "브로엄",
+    "name": "브로엄",
+    "period": "91~00년",
+    "photo": "models/review-selected/daangn-275.png"
+  },
+  "110": {
+    "brand": "쉐보레(국산)",
+    "model": "레간자",
+    "name": "레간자",
+    "period": "97~02년",
+    "photo": "models/review-selected/danawa-1562.png"
+  },
+  "111": {
+    "brand": "쉐보레(국산)",
+    "model": "누비라",
+    "name": "누비라2",
+    "period": "99~02년",
+    "photo": "models/review-selected/daangn-136.png"
+  },
+  "112": {
+    "brand": "쉐보레(국산)",
+    "model": "누비라",
+    "name": "누비라",
+    "period": "97~99년",
+    "photo": "models/review-selected/daangn-193.png"
+  },
+  "113": {
+    "brand": "쉐보레(국산)",
+    "model": "라노스",
+    "name": "라노스2",
+    "period": "00~02년",
+    "photo": "models/review-selected/daangn-135.png"
+  },
+  "114": {
+    "brand": "쉐보레(국산)",
+    "model": "라노스",
+    "name": "라노스",
+    "period": "96~00년",
+    "photo": "models/review-selected/daangn-134.png"
+  },
+  "116": {
+    "brand": "쉐보레(국산)",
+    "model": "에스페로",
+    "name": "에스페로",
+    "period": "90~97년",
+    "photo": "models/review-selected/danawa-1587.png"
+  },
+  "117": {
+    "brand": "쉐보레(국산)",
+    "model": "칼로스",
+    "name": "칼로스",
+    "period": "02~03년",
+    "photo": "models/review-selected/daangn-141.png"
+  },
+  "118": {
+    "brand": "쉐보레(국산)",
+    "model": "르망",
+    "name": "르망",
+    "period": "86~97년",
+    "photo": "models/review-selected/daangn-195.png"
+  },
+  "119": {
+    "brand": "쉐보레(국산)",
+    "model": "마티즈",
+    "name": "마티즈2",
+    "period": "00~05년",
+    "photo": "models/review-selected/daangn-133.png"
+  },
+  "120": {
+    "brand": "쉐보레(국산)",
+    "model": "마티즈",
+    "name": "마티즈",
+    "period": "98~00년",
+    "photo": "models/review-selected/daangn-132.png"
+  },
+  "121": {
+    "brand": "쉐보레(국산)",
+    "model": "레조",
+    "name": "레조",
+    "period": "00~07년",
+    "photo": "models/review-selected/danawa-1813.png"
+  },
+  "122": {
+    "brand": "쉐보레(국산)",
+    "model": "티코",
+    "name": "티코",
+    "period": "91~01년",
+    "photo": "models/review-selected/danawa-1593.png"
+  },
+  "123": {
+    "brand": "쉐보레(국산)",
+    "model": "매그너스",
+    "name": "매그너스",
+    "period": "99~06년",
+    "photo": "models/review-selected/danawa-1810.png"
+  },
+  "124": {
+    "brand": "쉐보레(국산)",
+    "model": "다마스",
+    "name": "다마스",
+    "period": "91~93년",
+    "photo": "models/review-selected/daangn-196.png"
+  },
+  "125": {
+    "brand": "쉐보레(국산)",
+    "model": "라보",
+    "name": "라보",
+    "period": "91~07년",
+    "photo": "models/review-selected/daangn-291.png"
+  },
+  "127": {
+    "brand": "쉐보레(국산)",
+    "model": "라세티",
+    "name": "뉴 라세티",
+    "period": "04~09년",
+    "photo": "models/review-selected/daangn-142.png"
+  },
+  "128": {
+    "brand": "토요타",
+    "model": "수프라",
+    "name": "수프라",
+    "period": "78~02년",
+    "photo": "models/review-selected/daangn-475.png"
+  },
+  "132": {
+    "brand": "토요타",
+    "model": "아발론",
+    "name": "아발론",
+    "period": "13~18년",
+    "photo": "models/review-selected/danawa-3109.png"
+  },
+  "134": {
+    "brand": "토요타",
+    "model": "툰드라",
+    "name": "툰드라",
+    "period": "07~21년",
+    "photo": "models/review-selected/daangn-488.png"
+  },
+  "135": {
+    "brand": "토요타",
+    "model": "셀리카",
+    "name": "셀리카",
+    "period": "70~06년",
+    "photo": "models/review-selected/daangn-470.png"
+  },
+  "140": {
+    "brand": "토요타",
+    "model": "랜드크루저",
+    "name": "랜드크루저",
+    "period": "51년~현재",
+    "photo": "models/review-selected/daangn-2911.png"
+  },
+  "141": {
+    "brand": "토요타",
+    "model": "해리어",
+    "name": "해리어",
+    "period": "97년~현재",
+    "photo": "models/review-selected/daangn-495.png"
+  },
+  "142": {
+    "brand": "토요타",
+    "model": "크라운",
+    "name": "크라운",
+    "period": "55년~03년",
+    "photo": "models/review-selected/daangn-487.png"
+  },
+  "144": {
+    "brand": "토요타",
+    "model": "셀시오",
+    "name": "셀시오",
+    "period": "89년~현재",
+    "photo": "models/review-selected/daangn-472.png"
+  },
+  "145": {
+    "brand": "토요타",
+    "model": "알테자",
+    "name": "알테자",
+    "period": "98~05년",
+    "photo": "models/review-selected/daangn-478.png"
+  },
+  "146": {
+    "brand": "토요타",
+    "model": "라브4",
+    "name": "라브4",
+    "period": "12~18년",
+    "photo": "models/review-selected/daangn-459.png"
+  },
+  "150": {
+    "brand": "토요타",
+    "model": "세라",
+    "name": "세라",
+    "period": "90~96년",
+    "photo": "models/review-selected/daangn-471.png"
+  },
+  "151": {
+    "brand": "토요타",
+    "model": "MR",
+    "name": "MR-2",
+    "period": "84~07년",
+    "photo": "models/review-selected/daangn-457.png"
+  },
+  "152": {
+    "brand": "토요타",
+    "model": "MR",
+    "name": "MR-S",
+    "period": "99~07년",
+    "photo": "models/review-selected/daangn-458.png"
+  },
+  "158": {
+    "brand": "토요타",
+    "model": "세콰이어",
+    "name": "세콰이어",
+    "period": "00년~현재",
+    "photo": "models/review-selected/daangn-469.png"
+  },
+  "161": {
+    "brand": "란치아",
+    "model": "카파",
+    "name": "카파",
+    "period": "94~00년",
+    "photo": "models/review-selected/daangn-896.png"
+  },
+  "164": {
+    "brand": "람보르기니",
+    "model": "디아블로",
+    "name": "디아블로",
+    "period": "90~02년",
+    "photo": "models/review-selected/daangn-528.png"
+  },
+  "165": {
+    "brand": "랜드로버",
+    "model": "프리랜더",
+    "name": "프리랜더",
+    "period": "97~04년",
+    "photo": "models/review-selected/daangn-540.png"
+  },
+  "166": {
+    "brand": "랜드로버",
+    "model": "디스커버리",
+    "name": "디스커버리1",
+    "period": "89~99년",
+    "photo": "models/review-selected/daangn-532.png"
+  },
+  "167": {
+    "brand": "랜드로버",
+    "model": "레인지로버",
+    "name": "레인지로버",
+    "period": "02~12년",
+    "photo": "models/review-selected/daangn-534.png"
+  },
+  "168": {
+    "brand": "랜드로버",
+    "model": "디펜더",
+    "name": "디펜더",
+    "period": "83~16년",
+    "photo": "models/review-selected/daangn-539.png"
+  },
+  "169": {
+    "brand": "렉서스",
+    "model": "ES",
+    "name": "ES",
+    "period": "06~12년",
+    "photo": "models/review-selected/danawa-2229.png"
+  },
+  "170": {
+    "brand": "렉서스",
+    "model": "LS",
+    "name": "LS",
+    "period": "00~06년",
+    "photo": "models/review-selected/danawa-2896.png"
+  },
+  "171": {
+    "brand": "렉서스",
+    "model": "GS",
+    "name": "GS",
+    "period": "05~12년",
+    "photo": "models/review-selected/danawa-3065.png"
+  },
+  "172": {
+    "brand": "렉서스",
+    "model": "SC",
+    "name": "SC",
+    "period": "01~10년",
+    "photo": "models/review-selected/daangn-505.png"
+  },
+  "173": {
+    "brand": "렉서스",
+    "model": "IS",
+    "name": "IS",
+    "period": "05~13년",
+    "photo": "models/review-selected/danawa-2232.png"
+  },
+  "174": {
+    "brand": "렉서스",
+    "model": "RX",
+    "name": "RX",
+    "period": "09~16년",
+    "photo": "models/review-selected/danawa-2234.png"
+  },
+  "176": {
+    "brand": "로버",
+    "model": "MGF",
+    "name": "MGF",
+    "period": "95~05년",
+    "photo": "models/review-selected/daangn-545.png"
+  },
+  "177": {
+    "brand": "로버",
+    "model": "미니",
+    "name": "미니",
+    "period": "",
+    "photo": "models/review-selected/daangn-544.png"
+  },
+  "180": {
+    "brand": "로터스",
+    "model": "엘리스",
+    "name": "엘리스",
+    "period": "96년~현재",
+    "photo": "models/review-selected/daangn-551.png"
+  },
+  "183": {
+    "brand": "링컨",
+    "model": "타운카",
+    "name": "타운카",
+    "period": "81~11년",
+    "photo": "models/review-selected/daangn-573.png"
+  },
+  "184": {
+    "brand": "링컨",
+    "model": "컨티넨탈",
+    "name": "컨티넨탈",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2568.png"
+  },
+  "185": {
+    "brand": "링컨",
+    "model": "LS",
+    "name": "LS",
+    "period": "99~06년",
+    "photo": "models/review-selected/daangn-565.png"
+  },
+  "188": {
+    "brand": "마쯔다",
+    "model": "AZ",
+    "name": "AZ-1",
+    "period": "92~94년",
+    "photo": "models/review-selected/daangn-583.png"
+  },
+  "189": {
+    "brand": "마쯔다",
+    "model": "유노스",
+    "name": "유노스",
+    "period": "89~97년",
+    "photo": "models/review-selected/daangn-1505.png"
+  },
+  "191": {
+    "brand": "마쯔다",
+    "model": "RX",
+    "name": "RX-7",
+    "period": "78~02년",
+    "photo": "models/review-selected/daangn-591.png"
+  },
+  "195": {
+    "brand": "미쓰비시",
+    "model": "이클립스",
+    "name": "이클립스",
+    "period": "90~12년",
+    "photo": "models/review-selected/daangn-610.png"
+  },
+  "202": {
+    "brand": "미쓰비시",
+    "model": "파제로",
+    "name": "파제로",
+    "period": "82~19년",
+    "photo": "models/review-selected/daangn-608.png"
+  },
+  "204": {
+    "brand": "벤츠",
+    "model": "A클래스",
+    "name": "A클래스",
+    "period": "04~12년",
+    "photo": "models/review-selected/daangn-1096.png"
+  },
+  "205": {
+    "brand": "벤츠",
+    "model": "C클래스",
+    "name": "C클래스",
+    "period": "00~07년",
+    "photo": "models/review-selected/daangn-1106.png"
+  },
+  "211": {
+    "brand": "벤츠",
+    "model": "SLK클래스",
+    "name": "SLK클래스",
+    "period": "96~04년",
+    "photo": "models/review-selected/daangn-1148.png"
+  },
+  "212": {
+    "brand": "벤츠",
+    "model": "M클래스",
+    "name": "M클래스",
+    "period": "05~11년",
+    "photo": "models/review-selected/daangn-1103.png"
+  },
+  "223": {
+    "brand": "볼보",
+    "model": "940",
+    "name": "940",
+    "period": "90~98년",
+    "photo": "models/review-selected/daangn-419.png"
+  },
+  "225": {
+    "brand": "볼보",
+    "model": "850",
+    "name": "850",
+    "period": "92~97년",
+    "photo": "models/review-selected/daangn-418.png"
+  },
+  "235": {
+    "brand": "뷰익",
+    "model": "파크애비뉴",
+    "name": "파크애비뉴",
+    "period": "91~12년",
+    "photo": "models/review-selected/daangn-632.png"
+  },
+  "237": {
+    "brand": "뷰익",
+    "model": "르사블",
+    "name": "르사블",
+    "period": "59~05년",
+    "photo": "models/review-selected/daangn-629.png"
+  },
+  "238": {
+    "brand": "뷰익",
+    "model": "리비에라",
+    "name": "리비에라",
+    "period": "63~99년",
+    "photo": "models/review-selected/daangn-631.png"
+  },
+  "239": {
+    "brand": "사브",
+    "model": "900",
+    "name": "900",
+    "period": "78~98년",
+    "photo": "models/review-selected/daangn-1370.png"
+  },
+  "240": {
+    "brand": "사브",
+    "model": "9000",
+    "name": "9000",
+    "period": "84~97년",
+    "photo": "models/review-selected/daangn-638.png"
+  },
+  "241": {
+    "brand": "사브",
+    "model": "9-3",
+    "name": "9-3",
+    "period": "98~08년",
+    "photo": "models/review-selected/daangn-1367.png"
+  },
+  "242": {
+    "brand": "사브",
+    "model": "9-5",
+    "name": "9-5",
+    "period": "97~09년",
+    "photo": "models/review-selected/daangn-1369.png"
+  },
+  "243": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM5",
+    "name": "SM5",
+    "period": "98~05년",
+    "photo": "models/review-selected/danawa-1781.png"
+  },
+  "244": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM3",
+    "name": "SM3",
+    "period": "02~05년",
+    "photo": "models/review-selected/daangn-146.png"
+  },
+  "247": {
+    "brand": "스바루",
+    "model": "임프레자",
+    "name": "임프레자",
+    "period": "93년~현재",
+    "photo": "models/review-selected/daangn-654.png"
+  },
+  "249": {
+    "brand": "스즈키",
+    "model": "카푸치노",
+    "name": "카푸치노",
+    "period": "91~97년",
+    "photo": "models/review-selected/daangn-670.png"
+  },
+  "250": {
+    "brand": "스즈키",
+    "model": "사이드킥",
+    "name": "사이드킥",
+    "period": "89년~현재",
+    "photo": "models/review-selected/daangn-660.png"
+  },
+  "251": {
+    "brand": "쉐보레",
+    "model": "콜벳",
+    "name": "콜벳",
+    "period": "52년~현재",
+    "photo": "models/review-selected/daangn-690.png"
+  },
+  "253": {
+    "brand": "쉐보레",
+    "model": "아스트로밴",
+    "name": "아스트로밴",
+    "period": "95~05년",
+    "photo": "models/review-selected/daangn-686.png"
+  },
+  "254": {
+    "brand": "쉐보레",
+    "model": "기타",
+    "name": "루미나밴",
+    "period": "90~96년",
+    "photo": "models/review-selected/daangn-3425.png"
+  },
+  "255": {
+    "brand": "쉐보레",
+    "model": "블레이저",
+    "name": "블레이저",
+    "period": "83~05년",
+    "photo": "models/review-selected/daangn-681.png"
+  },
+  "257": {
+    "brand": "쉐보레",
+    "model": "체비밴",
+    "name": "체비밴",
+    "period": "64년~현재",
+    "photo": "models/review-selected/daangn-688.png"
+  },
+  "258": {
+    "brand": "쉐보레",
+    "model": "기타",
+    "name": "캐벌리어",
+    "period": "",
+    "photo": "models/review-selected/daangn-3733.png"
+  },
+  "263": {
+    "brand": "시트로엥",
+    "model": "잔티아",
+    "name": "잔티아",
+    "period": "93~01년",
+    "photo": "models/review-selected/daangn-3006.png"
+  },
+  "265": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "무쏘",
+    "name": "무쏘 스포츠",
+    "period": "02~06년",
+    "photo": "models/review-selected/daangn-157.png"
+  },
+  "266": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "체어맨",
+    "name": "체어맨",
+    "period": "97~03년",
+    "photo": "models/review-selected/daangn-148.png"
+  },
+  "267": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "렉스턴",
+    "period": "01~03년",
+    "photo": "models/review-selected/daangn-150.png"
+  },
+  "268": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "무쏘",
+    "name": "무쏘",
+    "period": "93~98년",
+    "photo": "models/review-selected/daangn-203.png"
+  },
+  "269": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "코란도",
+    "name": "뉴코란도",
+    "period": "96~05년",
+    "photo": "models/review-selected/daangn-158.png"
+  },
+  "273": {
+    "brand": "아우디",
+    "model": "A3",
+    "name": "A3",
+    "period": "03~13년",
+    "photo": "models/review-selected/daangn-1182.png"
+  },
+  "274": {
+    "brand": "아우디",
+    "model": "A4",
+    "name": "A4",
+    "period": "05~08년",
+    "photo": "models/review-selected/danawa-2850.png"
+  },
+  "275": {
+    "brand": "아우디",
+    "model": "A6",
+    "name": "A6",
+    "period": "98~04년",
+    "photo": "models/review-selected/daangn-1189.png"
+  },
+  "276": {
+    "brand": "아우디",
+    "model": "A8",
+    "name": "A8",
+    "period": "02~10년",
+    "photo": "models/review-selected/daangn-1197.png"
+  },
+  "278": {
+    "brand": "아우디",
+    "model": "TT",
+    "name": "TT",
+    "period": "98~06년",
+    "photo": "models/review-selected/danawa-2861.png"
+  },
+  "283": {
+    "brand": "아우디",
+    "model": "올로드콰트로",
+    "name": "올로드콰트로",
+    "period": "99~05년",
+    "photo": "models/review-selected/daangn-360.png"
+  },
+  "288": {
+    "brand": "오펠",
+    "model": "티그라",
+    "name": "티그라",
+    "period": "94~09년",
+    "photo": "models/review-selected/daangn-733.png"
+  },
+  "289": {
+    "brand": "오펠",
+    "model": "비타",
+    "name": "비타",
+    "period": "82년~현재",
+    "photo": "models/review-selected/daangn-1524.png"
+  },
+  "290": {
+    "brand": "오펠",
+    "model": "벡트라",
+    "name": "벡트라",
+    "period": "88~08년",
+    "photo": "models/review-selected/daangn-728.png"
+  },
+  "292": {
+    "brand": "오펠",
+    "model": "스피드스터",
+    "name": "스피드스터",
+    "period": "01~06년",
+    "photo": "models/review-selected/daangn-730.png"
+  },
+  "296": {
+    "brand": "올즈모빌",
+    "model": "실루엣",
+    "name": "실루엣",
+    "period": "90~04년",
+    "photo": "models/review-selected/daangn-734.png"
+  },
+  "300": {
+    "brand": "재규어",
+    "model": "XJ6",
+    "name": "XJ6",
+    "period": "68~07년",
+    "photo": "models/review-selected/daangn-1529.png"
+  },
+  "301": {
+    "brand": "재규어",
+    "model": "XJ8",
+    "name": "XJ8",
+    "period": "97~09년",
+    "photo": "models/review-selected/daangn-1530.png"
+  },
+  "302": {
+    "brand": "재규어",
+    "model": "XK",
+    "name": "XK8",
+    "period": "96~07년",
+    "photo": "models/review-selected/daangn-783.png"
+  },
+  "303": {
+    "brand": "재규어",
+    "model": "XJS",
+    "name": "XJS",
+    "period": "75~96년",
+    "photo": "models/review-selected/daangn-1532.png"
+  },
+  "304": {
+    "brand": "재규어",
+    "model": "다임러",
+    "name": "다임러",
+    "period": "68~09년",
+    "photo": "models/review-selected/daangn-1541.png"
+  },
+  "305": {
+    "brand": "재규어",
+    "model": "X타입",
+    "name": "X타입",
+    "period": "01~09년",
+    "photo": "models/review-selected/daangn-784.png"
+  },
+  "306": {
+    "brand": "재규어",
+    "model": "S타입",
+    "name": "S타입",
+    "period": "99~08년",
+    "photo": "models/review-selected/daangn-785.png"
+  },
+  "307": {
+    "brand": "캐딜락",
+    "model": "드빌",
+    "name": "드빌",
+    "period": "49~05년",
+    "photo": "models/review-selected/daangn-803.png"
+  },
+  "311": {
+    "brand": "캐딜락",
+    "model": "CTS",
+    "name": "CTS",
+    "period": "02~08년",
+    "photo": "models/review-selected/daangn-1391.png"
+  },
+  "314": {
+    "brand": "크라이슬러",
+    "model": "PT크루저",
+    "name": "PT크루저",
+    "period": "00~10년",
+    "photo": "models/review-selected/daangn-815.png"
+  },
+  "316": {
+    "brand": "크라이슬러",
+    "model": "스트라투스",
+    "name": "스트라투스",
+    "period": "95~00년",
+    "photo": "models/review-selected/daangn-820.png"
+  },
+  "317": {
+    "brand": "크라이슬러",
+    "model": "300M",
+    "name": "300M",
+    "period": "99~04년",
+    "photo": "models/review-selected/danawa-2961.png"
+  },
+  "318": {
+    "brand": "크라이슬러",
+    "model": "LHS",
+    "name": "LHS",
+    "period": "94년~현재",
+    "photo": "models/review-selected/daangn-1436.png"
+  },
+  "324": {
+    "brand": "크라이슬러",
+    "model": "세브링",
+    "name": "세브링",
+    "period": "95~07년",
+    "photo": "models/review-selected/daangn-1432.png"
+  },
+  "332": {
+    "brand": "포드",
+    "model": "브롱코",
+    "name": "브롱코",
+    "period": "66~96년",
+    "photo": "models/review-selected/daangn-3109.png"
+  },
+  "336": {
+    "brand": "포드",
+    "model": "윈드스타",
+    "name": "윈드스타",
+    "period": "94~04년",
+    "photo": "models/review-selected/daangn-857.png"
+  },
+  "337": {
+    "brand": "포드",
+    "model": "익스플로러",
+    "name": "익스플로러",
+    "period": "06~11년",
+    "photo": "models/review-selected/daangn-1384.png"
+  },
+  "338": {
+    "brand": "포드",
+    "model": "몬데오",
+    "name": "몬데오",
+    "period": "00~07년",
+    "photo": "models/review-selected/danawa-2936.png"
+  },
+  "339": {
+    "brand": "포드",
+    "model": "토러스",
+    "name": "토러스",
+    "period": "07~09년",
+    "photo": "models/review-selected/danawa-2931.png"
+  },
+  "341": {
+    "brand": "포드",
+    "model": "이스케이프",
+    "name": "이스케이프",
+    "period": "01~07년",
+    "photo": "models/review-selected/daangn-1388.png"
+  },
+  "342": {
+    "brand": "포드",
+    "model": "머스탱",
+    "name": "머스탱",
+    "period": "14~24년",
+    "photo": "models/review-selected/daangn-854.png"
+  },
+  "351": {
+    "brand": "폭스바겐",
+    "model": "비틀",
+    "name": "뉴비틀",
+    "period": "98~12년",
+    "photo": "models/review-selected/daangn-1171.png"
+  },
+  "352": {
+    "brand": "폭스바겐",
+    "model": "제타",
+    "name": "제타",
+    "period": "11~17년",
+    "photo": "models/review-selected/daangn-1165.png"
+  },
+  "353": {
+    "brand": "폭스바겐",
+    "model": "벤토",
+    "name": "벤토",
+    "period": "92~99년",
+    "photo": "models/review-selected/daangn-2991.png"
+  },
+  "354": {
+    "brand": "폭스바겐",
+    "model": "골프",
+    "name": "골프",
+    "period": "13~19년",
+    "photo": "models/review-selected/daangn-372.png"
+  },
+  "356": {
+    "brand": "폭스바겐",
+    "model": "파사트",
+    "name": "파사트",
+    "period": "12~19년",
+    "photo": "models/review-selected/daangn-1145.png"
+  },
+  "359": {
+    "brand": "폭스바겐",
+    "model": "보라",
+    "name": "보라",
+    "period": "99~05년",
+    "photo": "models/review-selected/daangn-381.png"
+  },
+  "361": {
+    "brand": "폰티악",
+    "model": "파이어버드",
+    "name": "파이어버드",
+    "period": "67~02년",
+    "photo": "models/review-selected/daangn-886.png"
+  },
+  "368": {
+    "brand": "폰티악",
+    "model": "트랜스포트",
+    "name": "트랜스포트",
+    "period": "89~98년",
+    "photo": "models/review-selected/daangn-881.png"
+  },
+  "371": {
+    "brand": "푸조",
+    "model": "306",
+    "name": "306",
+    "period": "93~02년",
+    "photo": "models/review-selected/daangn-391.png"
+  },
+  "372": {
+    "brand": "푸조",
+    "model": "405",
+    "name": "405",
+    "period": "87~97년",
+    "photo": "models/review-selected/daangn-3428.png"
+  },
+  "373": {
+    "brand": "푸조",
+    "model": "406",
+    "name": "406",
+    "period": "95~04년",
+    "photo": "models/review-selected/daangn-395.png"
+  },
+  "374": {
+    "brand": "푸조",
+    "model": "605",
+    "name": "605",
+    "period": "89~99년",
+    "photo": "models/review-selected/daangn-2964.png"
+  },
+  "375": {
+    "brand": "푸조",
+    "model": "607",
+    "name": "607",
+    "period": "99~10년",
+    "photo": "models/review-selected/daangn-399.png"
+  },
+  "376": {
+    "brand": "푸조",
+    "model": "806",
+    "name": "806",
+    "period": "94~02년",
+    "photo": "models/review-selected/daangn-3338.png"
+  },
+  "379": {
+    "brand": "피아트",
+    "model": "쿠페",
+    "name": "쿠페",
+    "period": "93~00년",
+    "photo": "models/review-selected/daangn-892.png"
+  },
+  "380": {
+    "brand": "피아트",
+    "model": "바르게타",
+    "name": "바르게타",
+    "period": "95~05년",
+    "photo": "models/review-selected/daangn-891.png"
+  },
+  "387": {
+    "brand": "피아트",
+    "model": "푼토",
+    "name": "푼토",
+    "period": "93~18년",
+    "photo": "models/review-selected/daangn-1309.png"
+  },
+  "392": {
+    "brand": "현대",
+    "model": "그랜저",
+    "name": "뉴그랜저XG",
+    "period": "02~05년",
+    "photo": "models/review-selected/daangn-66.png"
+  },
+  "393": {
+    "brand": "현대",
+    "model": "그랜저",
+    "name": "그랜저XG",
+    "period": "98~02년",
+    "photo": "models/review-selected/daangn-72.png"
+  },
+  "394": {
+    "brand": "현대",
+    "model": "그랜저",
+    "name": "뉴그랜져",
+    "period": "92~98년",
+    "photo": "models/review-selected/daangn-71.png"
+  },
+  "396": {
+    "brand": "현대",
+    "model": "마르샤",
+    "name": "마르샤",
+    "period": "95~98년",
+    "photo": "models/review-selected/daangn-236.png"
+  },
+  "397": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "name": "뉴EF쏘나타",
+    "period": "01~04년",
+    "photo": "models/review-selected/daangn-75.png"
+  },
+  "398": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "name": "EF쏘나타",
+    "period": "98~01년",
+    "photo": "models/review-selected/daangn-74.png"
+  },
+  "399": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "name": "쏘나타3",
+    "period": "96~98년",
+    "photo": "models/review-selected/daangn-979.png"
+  },
+  "400": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "name": "쏘나타2",
+    "period": "93~96년",
+    "photo": "models/review-selected/danawa-1707.png"
+  },
+  "401": {
+    "brand": "현대",
+    "model": "아반떼",
+    "name": "아반떼XD",
+    "period": "00~03년",
+    "photo": "models/review-selected/daangn-78.png"
+  },
+  "402": {
+    "brand": "현대",
+    "model": "아반떼",
+    "name": "아반떼",
+    "period": "95~98년",
+    "photo": "models/review-selected/daangn-164.png"
+  },
+  "403": {
+    "brand": "현대",
+    "model": "베르나",
+    "name": "베르나",
+    "period": "99~02년",
+    "photo": "models/review-selected/daangn-84.png"
+  },
+  "404": {
+    "brand": "현대",
+    "model": "클릭",
+    "name": "클릭",
+    "period": "02~05년",
+    "photo": "models/review-selected/daangn-65.png"
+  },
+  "405": {
+    "brand": "현대",
+    "model": "아토스",
+    "name": "아토스",
+    "period": "97~02년",
+    "photo": "models/review-selected/daangn-86.png"
+  },
+  "406": {
+    "brand": "현대",
+    "model": "싼타모",
+    "name": "싼타모",
+    "period": "95~02년",
+    "photo": "models/review-selected/danawa-1733.png"
+  },
+  "407": {
+    "brand": "현대",
+    "model": "스타렉스",
+    "name": "스타렉스",
+    "period": "97~04년",
+    "photo": "models/review-selected/daangn-95.png"
+  },
+  "408": {
+    "brand": "현대",
+    "model": "싼타페",
+    "name": "싼타페",
+    "period": "00~05년",
+    "photo": "models/review-selected/daangn-90.png"
+  },
+  "409": {
+    "brand": "현대",
+    "model": "트라제XG",
+    "name": "트라제XG",
+    "period": "99~07년",
+    "photo": "models/review-selected/daangn-88.png"
+  },
+  "411": {
+    "brand": "현대",
+    "model": "갤로퍼",
+    "name": "갤로퍼2",
+    "period": "97~03년",
+    "photo": "models/review-selected/daangn-92.png"
+  },
+  "416": {
+    "brand": "현대",
+    "model": "라비타",
+    "name": "라비타",
+    "period": "01~07년",
+    "photo": "models/review-selected/daangn-83.png"
+  },
+  "417": {
+    "brand": "현대",
+    "model": "엑센트",
+    "name": "엑센트",
+    "period": "94~97년",
+    "photo": "models/review-selected/daangn-1001.png"
+  },
+  "418": {
+    "brand": "현대",
+    "model": "엘란트라",
+    "name": "뉴 엘란트라",
+    "period": "93~95년",
+    "photo": "models/review-selected/danawa-1710.png"
+  },
+  "420": {
+    "brand": "현대",
+    "model": "스쿠프",
+    "name": "스쿠프",
+    "period": "90~92년",
+    "photo": "models/review-selected/daangn-3019.png"
+  },
+  "422": {
+    "brand": "현대",
+    "model": "그레이스",
+    "name": "뉴 그레이스",
+    "period": "93~04년",
+    "photo": "models/review-selected/daangn-100.png"
+  },
+  "423": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "name": "쏘나타",
+    "period": "85~96년",
+    "photo": "models/review-selected/daangn-1036.png"
+  },
+  "429": {
+    "brand": "현대",
+    "model": "포니",
+    "name": "포니",
+    "period": "75~85",
+    "photo": "models/review-selected/daangn-1640.png"
+  },
+  "430": {
+    "brand": "혼다",
+    "model": "어코드",
+    "name": "어코드",
+    "period": "13~17년",
+    "photo": "models/review-selected/daangn-915.png"
+  },
+  "431": {
+    "brand": "혼다",
+    "model": "레전드",
+    "name": "레전드",
+    "period": "85~12년",
+    "photo": "models/review-selected/daangn-1253.png"
+  },
+  "433": {
+    "brand": "혼다",
+    "model": "인테그라",
+    "name": "인테그라",
+    "period": "85~06년",
+    "photo": "models/review-selected/daangn-921.png"
+  },
+  "434": {
+    "brand": "혼다",
+    "model": "프렐류드",
+    "name": "프렐류드",
+    "period": "78~01년",
+    "photo": "models/review-selected/daangn-926.png"
+  },
+  "435": {
+    "brand": "혼다",
+    "model": "비트",
+    "name": "비트",
+    "period": "91~95년",
+    "photo": "models/review-selected/daangn-2775.png"
+  },
+  "437": {
+    "brand": "혼다",
+    "model": "S2000",
+    "name": "S2000",
+    "period": "99~09년",
+    "photo": "models/review-selected/daangn-909.png"
+  },
+  "438": {
+    "brand": "혼다",
+    "model": "CRX 델솔",
+    "name": "CRX 델솔",
+    "period": "",
+    "photo": "models/review-selected/daangn-910.png"
+  },
+  "449": {
+    "brand": "닛산",
+    "model": "알티마",
+    "name": "알티마",
+    "period": "12~18년",
+    "photo": "models/review-selected/daangn-444.png"
+  },
+  "450": {
+    "brand": "닛산",
+    "model": "Z시리즈",
+    "name": "350Z",
+    "period": "02~09년",
+    "photo": "models/review-selected/daangn-665.png"
+  },
+  "458": {
+    "brand": "란치아",
+    "model": "테마",
+    "name": "테마",
+    "period": "84~94년",
+    "photo": "models/review-selected/daangn-897.png"
+  },
+  "470": {
+    "brand": "롤스로이스",
+    "model": "팬텀",
+    "name": "팬텀",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2621.png"
+  },
+  "473": {
+    "brand": "마세라티",
+    "model": "스파이더",
+    "name": "스파이더",
+    "period": "",
+    "photo": "models/review-selected/danawa-3032.png"
+  },
+  "476": {
+    "brand": "마세라티",
+    "model": "기블리",
+    "name": "기블리",
+    "period": "13년~현재",
+    "photo": "models/review-selected/danawa-3102.png"
+  },
+  "483": {
+    "brand": "볼보",
+    "model": "XC90",
+    "name": "XC90",
+    "period": "03~15년",
+    "photo": "models/review-selected/daangn-1387.png"
+  },
+  "488": {
+    "brand": "벤틀리",
+    "model": "터보 R",
+    "name": "터보 R",
+    "period": "",
+    "photo": "models/review-selected/daangn-2942.png"
+  },
+  "498": {
+    "brand": "쉐보레",
+    "model": "S10 픽업",
+    "name": "S10 픽업",
+    "period": "82~04년",
+    "photo": "models/review-selected/daangn-3034.png"
+  },
+  "501": {
+    "brand": "시트로엥",
+    "model": "C",
+    "name": "C5",
+    "period": "01년~현재",
+    "photo": "models/review-selected/daangn-1307.png"
+  },
+  "515": {
+    "brand": "머큐리",
+    "model": "세이블",
+    "name": "세이블",
+    "period": "85~09년",
+    "photo": "models/review-selected/daangn-600.png"
+  },
+  "516": {
+    "brand": "머큐리",
+    "model": "미스틱",
+    "name": "미스틱",
+    "period": "95~00년",
+    "photo": "models/review-selected/daangn-598.png"
+  },
+  "517": {
+    "brand": "머큐리",
+    "model": "그랜드마퀴스",
+    "name": "그랜드마퀴스",
+    "period": "83~11년",
+    "photo": "models/review-selected/daangn-597.png"
+  },
+  "518": {
+    "brand": "머큐리",
+    "model": "빌리저",
+    "name": "빌리저",
+    "period": "93~02년",
+    "photo": "models/review-selected/daangn-599.png"
+  },
+  "526": {
+    "brand": "크라이슬러",
+    "model": "네온",
+    "name": "네온",
+    "period": "95~06년",
+    "photo": "models/review-selected/daangn-816.png"
+  },
+  "528": {
+    "brand": "크라이슬러",
+    "model": "캐러밴",
+    "name": "캐러밴",
+    "period": "84년~현재",
+    "photo": "models/review-selected/daangn-825.png"
+  },
+  "535": {
+    "brand": "페라리",
+    "model": "엔초",
+    "name": "엔초",
+    "period": "02~04년",
+    "photo": "models/review-selected/daangn-847.png"
+  },
+  "536": {
+    "brand": "페라리",
+    "model": "456",
+    "name": "456",
+    "period": "92~03년",
+    "photo": "models/review-selected/daangn-833.png"
+  },
+  "538": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "체어맨",
+    "name": "뉴체어맨",
+    "period": "03~08년",
+    "photo": "models/review-selected/daangn-149.png"
+  },
+  "542": {
+    "brand": "폭스바겐",
+    "model": "투아렉",
+    "name": "투아렉",
+    "period": "02~10년",
+    "photo": "models/review-selected/daangn-1157.png"
+  },
+  "555": {
+    "brand": "크라이슬러",
+    "model": "보이저",
+    "name": "보이저",
+    "period": "00년~현재",
+    "photo": "models/review-selected/daangn-817.png"
+  },
+  "556": {
+    "brand": "크라이슬러",
+    "model": "캐러밴",
+    "name": "그랜드캐러밴",
+    "period": "84년~현재",
+    "photo": "models/review-selected/daangn-826.png"
+  },
+  "557": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "무쏘",
+    "name": "뉴 무쏘",
+    "period": "98~04년",
+    "photo": "models/review-selected/daangn-155.png"
+  },
+  "559": {
+    "brand": "혼다",
+    "model": "오딧세이",
+    "name": "오딧세이",
+    "period": "95~17년",
+    "photo": "models/review-selected/daangn-1281.png"
+  },
+  "562": {
+    "brand": "쉐보레(국산)",
+    "model": "칼로스",
+    "name": "뉴칼로스",
+    "period": "03~07년",
+    "photo": "models/review-selected/daangn-284.png"
+  },
+  "564": {
+    "brand": "쉐보레(국산)",
+    "model": "다마스",
+    "name": "다마스2",
+    "period": "03~07년",
+    "photo": "models/review-selected/daangn-1055.png"
+  },
+  "568": {
+    "brand": "현대",
+    "model": "베르나",
+    "name": "뉴 베르나",
+    "period": "02~05년",
+    "photo": "models/review-selected/daangn-85.png"
+  },
+  "573": {
+    "brand": "현대",
+    "model": "스텔라",
+    "name": "스텔라",
+    "period": "83~97년",
+    "photo": "models/review-selected/daangn-1044.png"
+  },
+  "574": {
+    "brand": "현대",
+    "model": "아반떼",
+    "name": "올뉴아반떼",
+    "period": "98~00년",
+    "photo": "models/review-selected/daangn-80.png"
+  },
+  "576": {
+    "brand": "기아",
+    "model": "X-트렉",
+    "name": "X-트렉",
+    "period": "03~06년",
+    "photo": "models/review-selected/danawa-1881.png"
+  },
+  "581": {
+    "brand": "허머",
+    "model": "H1",
+    "name": "H1",
+    "period": "92~06년",
+    "photo": "models/review-selected/daangn-901.png"
+  },
+  "582": {
+    "brand": "허머",
+    "model": "H2",
+    "name": "H2",
+    "period": "02~09년",
+    "photo": "models/review-selected/daangn-902.png"
+  },
+  "585": {
+    "brand": "애스턴마틴",
+    "model": "뱅퀴시",
+    "name": "뱅퀴시",
+    "period": "01~07년",
+    "photo": "models/review-selected/daangn-716.png"
+  },
+  "588": {
+    "brand": "르노",
+    "model": "라구나",
+    "name": "라구나",
+    "period": "93~15년",
+    "photo": "models/review-selected/daangn-557.png"
+  },
+  "592": {
+    "brand": "닷지",
+    "model": "램 픽업",
+    "name": "램 픽업",
+    "period": "81년~현재",
+    "photo": "models/review-selected/daangn-517.png"
+  },
+  "597": {
+    "brand": "기아",
+    "model": "쎄라토",
+    "name": "쎄라토",
+    "period": "03~06년",
+    "photo": "models/review-selected/daangn-109.png"
+  },
+  "602": {
+    "brand": "토요타",
+    "model": "프리우스",
+    "name": "프리우스",
+    "period": "09~15년",
+    "photo": "models/review-selected/danawa-2243.png"
+  },
+  "610": {
+    "brand": "오펠",
+    "model": "코르사",
+    "name": "코르사",
+    "period": "82년~현재",
+    "photo": "models/review-selected/daangn-732.png"
+  },
+  "611": {
+    "brand": "란치아",
+    "model": "테시스",
+    "name": "테시스",
+    "period": "01~09년",
+    "photo": "models/review-selected/daangn-898.png"
+  },
+  "618": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "뉴렉스턴",
+    "period": "03~06년",
+    "photo": "models/review-selected/daangn-151.png"
+  },
+  "623": {
+    "brand": "링컨",
+    "model": "에비에이터",
+    "name": "에비에이터",
+    "period": "02~05년",
+    "photo": "models/review-selected/daangn-571.png"
+  },
+  "631": {
+    "brand": "기아",
+    "model": "모닝",
+    "name": "모닝",
+    "period": "04~08년",
+    "photo": "models/review-selected/daangn-176.png"
+  },
+  "633": {
+    "brand": "현대",
+    "model": "포터",
+    "name": "포터2",
+    "period": "04년~현재",
+    "photo": "models/review-selected/danawa-1901.png"
+  },
+  "634": {
+    "brand": "기아",
+    "model": "봉고",
+    "name": "봉고3",
+    "period": "04~19년",
+    "photo": "models/review-selected/danawa-1907.png"
+  },
+  "635": {
+    "brand": "캐딜락",
+    "model": "SRX",
+    "name": "SRX",
+    "period": "04~09년",
+    "photo": "models/review-selected/daangn-1397.png"
+  },
+  "636": {
+    "brand": "캐딜락",
+    "model": "에스컬레이드",
+    "name": "에스컬레이드",
+    "period": "07~14년",
+    "photo": "models/review-selected/daangn-1401.png"
+  },
+  "637": {
+    "brand": "마세라티",
+    "model": "콰트로포르테",
+    "name": "콰트로포르테",
+    "period": "13년~현재",
+    "photo": "models/review-selected/danawa-3100.png"
+  },
+  "640": {
+    "brand": "람보르기니",
+    "model": "가야르도",
+    "name": "가야르도",
+    "period": "04~14년",
+    "photo": "models/review-selected/daangn-1371.png"
+  },
+  "641": {
+    "brand": "포르쉐",
+    "model": "카레라 GT",
+    "name": "카레라 GT",
+    "period": "04~06년",
+    "photo": "models/review-selected/daangn-877.png"
+  },
+  "648": {
+    "brand": "GMC",
+    "model": "벤츄라",
+    "name": "벤츄라밴",
+    "period": "71~95년",
+    "photo": "models/review-selected/daangn-424.png"
+  },
+  "649": {
+    "brand": "GMC",
+    "model": "지미",
+    "name": "지미",
+    "period": "83~94년",
+    "photo": "models/review-selected/daangn-3446.png"
+  },
+  "651": {
+    "brand": "GMC",
+    "model": "사바나",
+    "name": "사바나밴",
+    "period": "96년~현재",
+    "photo": "models/review-selected/daangn-422.png"
+  },
+  "654": {
+    "brand": "GMC",
+    "model": "사파리",
+    "name": "사파리밴",
+    "period": "95~05년",
+    "photo": "models/review-selected/daangn-423.png"
+  },
+  "701": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "로디우스",
+    "name": "로디우스",
+    "period": "04~07년",
+    "photo": "models/review-selected/daangn-160.png"
+  },
+  "702": {
+    "brand": "크라이슬러",
+    "model": "크로스파이어",
+    "name": "크로스파이어",
+    "period": "04~07년",
+    "photo": "models/review-selected/daangn-828.png"
+  },
+  "703": {
+    "brand": "스즈키",
+    "model": "케이",
+    "name": "케이",
+    "period": "98~09년",
+    "photo": "models/review-selected/daangn-675.png"
+  },
+  "704": {
+    "brand": "쉐보레",
+    "model": "아발란치",
+    "name": "아발란치",
+    "period": "02~13년",
+    "photo": "models/review-selected/daangn-685.png"
+  },
+  "707": {
+    "brand": "폭스바겐",
+    "model": "코라도",
+    "name": "코라도",
+    "period": "88년~95년",
+    "photo": "models/review-selected/daangn-3475.png"
+  },
+  "709": {
+    "brand": "기아",
+    "model": "스포티지",
+    "name": "뉴 스포티지",
+    "period": "04~10년",
+    "photo": "models/review-selected/daangn-37.png"
+  },
+  "712": {
+    "brand": "마쯔다",
+    "model": "RX",
+    "name": "RX-8",
+    "period": "03~12년",
+    "photo": "models/review-selected/daangn-592.png"
+  },
+  "713": {
+    "brand": "토요타",
+    "model": "윌",
+    "name": "윌",
+    "period": "01~05년",
+    "photo": "models/review-selected/daangn-460.png"
+  },
+  "716": {
+    "brand": "크라이슬러",
+    "model": "300C",
+    "name": "300C",
+    "period": "05~10년",
+    "photo": "models/review-selected/daangn-1435.png"
+  },
+  "718": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM7",
+    "name": "SM7",
+    "period": "04~08년",
+    "photo": "models/review-selected/daangn-208.png"
+  },
+  "721": {
+    "brand": "닛산",
+    "model": "프론티어",
+    "name": "프론티어",
+    "period": "97~04년",
+    "photo": "models/review-selected/daangn-451.png"
+  },
+  "730": {
+    "brand": "쉐보레(국산)",
+    "model": "마티즈",
+    "name": "All New 마티즈",
+    "period": "05~11년",
+    "photo": "models/review-selected/daangn-42.png"
+  },
+  "731": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM5",
+    "name": "뉴 SM5",
+    "period": "05~07년",
+    "photo": "models/review-selected/daangn-207.png"
+  },
+  "740": {
+    "brand": "현대",
+    "model": "그랜저",
+    "name": "그랜저TG",
+    "period": "05~08년",
+    "photo": "models/review-selected/daangn-225.png"
+  },
+  "742": {
+    "brand": "허머",
+    "model": "H3",
+    "name": "H3",
+    "period": "05~10년",
+    "photo": "models/review-selected/daangn-904.png"
+  },
+  "743": {
+    "brand": "벤츠",
+    "model": "SLR 맥라렌",
+    "name": "SLR 맥라렌",
+    "period": "03~10년",
+    "photo": "models/review-selected/daangn-338.png"
+  },
+  "746": {
+    "brand": "포드",
+    "model": "파이브 헌드레드",
+    "name": "파이브 헌드레드",
+    "period": "05~07년",
+    "photo": "models/review-selected/daangn-864.png"
+  },
+  "747": {
+    "brand": "쉐보레",
+    "model": "SSR",
+    "name": "SSR",
+    "period": "03~06년",
+    "photo": "models/review-selected/daangn-693.png"
+  },
+  "760": {
+    "brand": "폭스바겐",
+    "model": "페이톤",
+    "name": "페이톤",
+    "period": "02~16년",
+    "photo": "models/review-selected/daangn-378.png"
+  },
+  "761": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "카이런",
+    "name": "카이런",
+    "period": "05~07년",
+    "photo": "models/review-selected/daangn-205.png"
+  },
+  "763": {
+    "brand": "재규어",
+    "model": "소버린",
+    "name": "소버린",
+    "period": "68~09년",
+    "photo": "models/review-selected/daangn-1542.png"
+  },
+  "764": {
+    "brand": "랜드로버",
+    "model": "디스커버리",
+    "name": "디스커버리3",
+    "period": "04~09년",
+    "photo": "models/review-selected/danawa-2993.png"
+  },
+  "766": {
+    "brand": "크라이슬러",
+    "model": "퍼시피카",
+    "name": "퍼시피카",
+    "period": "04~08년",
+    "photo": "models/review-selected/daangn-824.png"
+  },
+  "769": {
+    "brand": "토요타",
+    "model": "bB",
+    "name": "bB",
+    "period": "06~16년",
+    "photo": "models/review-selected/daangn-454.png"
+  },
+  "771": {
+    "brand": "캐딜락",
+    "model": "STS",
+    "name": "STS",
+    "period": "05~07년",
+    "photo": "models/review-selected/daangn-1398.png"
+  },
+  "774": {
+    "brand": "푸조",
+    "model": "807",
+    "name": "807",
+    "period": "02~10년",
+    "photo": "models/review-selected/daangn-400.png"
+  },
+  "775": {
+    "brand": "렉서스",
+    "model": "GX",
+    "name": "GX",
+    "period": "09년~현재",
+    "photo": "models/review-selected/daangn-501.png"
+  },
+  "777": {
+    "brand": "기아",
+    "model": "프라이드",
+    "name": "뉴 프라이드",
+    "period": "05~11년",
+    "photo": "models/review-selected/danawa-1938.png"
+  },
+  "778": {
+    "brand": "기아",
+    "model": "로체",
+    "name": "로체",
+    "period": "05~07년",
+    "photo": "models/review-selected/daangn-174.png"
+  },
+  "779": {
+    "brand": "미쯔오카",
+    "model": "라세드",
+    "name": "라세드",
+    "period": "90~06년",
+    "photo": "models/review-selected/daangn-618.png"
+  },
+  "780": {
+    "brand": "페라리",
+    "model": "348",
+    "name": "348",
+    "period": "90~95년",
+    "photo": "models/review-selected/daangn-831.png"
+  },
+  "785": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "액티언",
+    "name": "액티언",
+    "period": "05~11년",
+    "photo": "models/review-selected/daangn-56.png"
+  },
+  "787": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM3",
+    "name": "뉴 SM3",
+    "period": "09~14년",
+    "photo": "models/review-selected/daangn-98.png"
+  },
+  "789": {
+    "brand": "알파로메오",
+    "model": "147",
+    "name": "147",
+    "period": "00~10년",
+    "photo": "models/review-selected/daangn-701.png"
+  },
+  "792": {
+    "brand": "벤틀리",
+    "model": "브룩랜즈",
+    "name": "브룩랜즈",
+    "period": "92~11년",
+    "photo": "models/review-selected/daangn-622.png"
+  },
+  "793": {
+    "brand": "토요타",
+    "model": "4러너",
+    "name": "4러너",
+    "period": "84~02년",
+    "photo": "models/review-selected/daangn-496.png"
+  },
+  "796": {
+    "brand": "닛산",
+    "model": "엘그란드",
+    "name": "엘그란드",
+    "period": "97년~현재",
+    "photo": "models/review-selected/daangn-445.png"
+  },
+  "797": {
+    "brand": "혼다",
+    "model": "엘리먼트",
+    "name": "엘리먼트",
+    "period": "03~11년",
+    "photo": "models/review-selected/daangn-917.png"
+  },
+  "798": {
+    "brand": "쉐보레(국산)",
+    "model": "토스카",
+    "name": "토스카",
+    "period": "06~08년",
+    "photo": "models/review-selected/danawa-1972.png"
+  },
+  "799": {
+    "brand": "알파로메오",
+    "model": "156",
+    "name": "156",
+    "period": "97~07년",
+    "photo": "models/review-selected/daangn-702.png"
+  },
+  "800": {
+    "brand": "애스턴마틴",
+    "model": "밴티지",
+    "name": "V8 밴티지",
+    "period": "05~17년",
+    "photo": "models/review-selected/daangn-715.png"
+  },
+  "801": {
+    "brand": "랜드로버",
+    "model": "레인지로버 스포츠",
+    "name": "레인지로버 스포츠",
+    "period": "05~14년",
+    "photo": "models/review-selected/daangn-535.png"
+  },
+  "802": {
+    "brand": "닛산",
+    "model": "큐브",
+    "name": "큐브",
+    "period": "09~19년",
+    "photo": "models/review-selected/daangn-447.png"
+  },
+  "803": {
+    "brand": "포드",
+    "model": "프리스타일",
+    "name": "프리스타일",
+    "period": "05~09년",
+    "photo": "models/review-selected/daangn-867.png"
+  },
+  "804": {
+    "brand": "캐딜락",
+    "model": "DTS",
+    "name": "DTS",
+    "period": "06~11년",
+    "photo": "models/review-selected/daangn-798.png"
+  },
+  "805": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "렉스턴2",
+    "period": "06~07년",
+    "photo": "models/review-selected/daangn-202.png"
+  },
+  "809": {
+    "brand": "폰티악",
+    "model": "솔스티스",
+    "name": "솔스티스",
+    "period": "06~09년",
+    "photo": "models/review-selected/daangn-885.png"
+  },
+  "810": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "액티언",
+    "name": "액티언 스포츠",
+    "period": "06~11년",
+    "photo": "models/review-selected/daangn-57.png"
+  },
+  "812": {
+    "brand": "기아",
+    "model": "카렌스",
+    "name": "뉴 카렌스",
+    "period": "06~08년",
+    "photo": "models/review-selected/daangn-34.png"
+  },
+  "814": {
+    "brand": "미쓰비시",
+    "model": "아웃랜더",
+    "name": "아웃랜더",
+    "period": "01년~현재",
+    "photo": "models/review-selected/daangn-609.png"
+  },
+  "822": {
+    "brand": "파가니",
+    "model": "존다",
+    "name": "존다",
+    "period": "99~11년",
+    "photo": "models/review-selected/daangn-829.png"
+  },
+  "827": {
+    "brand": "쉐보레(국산)",
+    "model": "윈스톰",
+    "name": "윈스톰",
+    "period": "06~10년",
+    "photo": "models/review-selected/danawa-1995.png"
+  },
+  "828": {
+    "brand": "토요타",
+    "model": "FJ크루져",
+    "name": "FJ크루져",
+    "period": "06~14년",
+    "photo": "models/review-selected/daangn-455.png"
+  },
+  "829": {
+    "brand": "혼다",
+    "model": "리지라인",
+    "name": "리지라인",
+    "period": "06년~현재",
+    "photo": "models/review-selected/daangn-912.png"
+  },
+  "830": {
+    "brand": "애스턴마틴",
+    "model": "뱅퀴시",
+    "name": "뱅퀴시",
+    "period": "12~18년",
+    "photo": "models/review-selected/daangn-1523.png"
+  },
+  "831": {
+    "brand": "기아",
+    "model": "카니발",
+    "name": "뉴 카니발",
+    "period": "06~10년",
+    "photo": "models/review-selected/daangn-35.png"
+  },
+  "832": {
+    "brand": "벤츠",
+    "model": "GL클래스",
+    "name": "GL클래스",
+    "period": "06~12년",
+    "photo": "models/review-selected/daangn-1100.png"
+  },
+  "834": {
+    "brand": "아우디",
+    "model": "Q7",
+    "name": "Q7",
+    "period": "05~15년",
+    "photo": "models/review-selected/daangn-356.png"
+  },
+  "838": {
+    "brand": "르노",
+    "model": "메간",
+    "name": "메간",
+    "period": "95년~현재",
+    "photo": "models/review-selected/daangn-558.png"
+  },
+  "841": {
+    "brand": "현대",
+    "model": "투스카니",
+    "name": "뉴 투스카니",
+    "period": "06~08년",
+    "photo": "models/review-selected/daangn-242.png"
+  },
+  "845": {
+    "brand": "캐딜락",
+    "model": "BLS",
+    "name": "BLS",
+    "period": "05~09년",
+    "photo": "models/review-selected/daangn-795.png"
+  },
+  "849": {
+    "brand": "폭스바겐",
+    "model": "파사트",
+    "name": "파사트 바리안트",
+    "period": "73년~현재",
+    "photo": "models/review-selected/daangn-377.png"
+  },
+  "851": {
+    "brand": "닷지",
+    "model": "캘리버",
+    "name": "캘리버",
+    "period": "06~12년",
+    "photo": "models/review-selected/daangn-525.png"
+  },
+  "853": {
+    "brand": "캐딜락",
+    "model": "XLR",
+    "name": "XLR",
+    "period": "04~09년",
+    "photo": "models/review-selected/daangn-801.png"
+  },
+  "854": {
+    "brand": "랜드로버",
+    "model": "디스커버리",
+    "name": "디스커버리2",
+    "period": "99~05년",
+    "photo": "models/review-selected/daangn-533.png"
+  },
+  "855": {
+    "brand": "허머",
+    "model": "H2",
+    "name": "H2 SUT",
+    "period": "02~09년",
+    "photo": "models/review-selected/daangn-903.png"
+  },
+  "856": {
+    "brand": "알파로메오",
+    "model": "159",
+    "name": "159",
+    "period": "06~12년",
+    "photo": "models/review-selected/daangn-703.png"
+  },
+  "857": {
+    "brand": "알파로메오",
+    "model": "브레라",
+    "name": "브레라",
+    "period": "05~11년",
+    "photo": "models/review-selected/daangn-709.png"
+  },
+  "874": {
+    "brand": "아우디",
+    "model": "R8",
+    "name": "R8",
+    "period": "06~15년",
+    "photo": "models/review-selected/daangn-357.png"
+  },
+  "877": {
+    "brand": "링컨",
+    "model": "MKX",
+    "name": "MKX",
+    "period": "15~18년",
+    "photo": "models/review-selected/danawa-3307.png"
+  },
+  "882": {
+    "brand": "벤츠",
+    "model": "B클래스 (마이비)",
+    "name": "B클래스",
+    "period": "05~11년",
+    "photo": "models/review-selected/daangn-1101.png"
+  },
+  "883": {
+    "brand": "폭스바겐",
+    "model": "이오스",
+    "name": "이오스",
+    "period": "06~15년",
+    "photo": "models/review-selected/daangn-371.png"
+  },
+  "885": {
+    "brand": "푸조",
+    "model": "1007",
+    "name": "1007",
+    "period": "04~09년",
+    "photo": "models/review-selected/daangn-888.png"
+  },
+  "886": {
+    "brand": "현대",
+    "model": "에어로",
+    "name": "e-에어로타운",
+    "period": "04년~현재",
+    "photo": "models/review-selected/daangn-23.png"
+  },
+  "888": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "카이런",
+    "name": "뉴카이런",
+    "period": "07~11년",
+    "photo": "models/review-selected/daangn-55.png"
+  },
+  "891": {
+    "brand": "토요타",
+    "model": "노아",
+    "name": "노아",
+    "period": "01년~현재",
+    "photo": "models/review-selected/daangn-3138.png"
+  },
+  "894": {
+    "brand": "랜드로버",
+    "model": "프리랜더",
+    "name": "프리랜더2",
+    "period": "06~15년",
+    "photo": "models/review-selected/daangn-541.png"
+  },
+  "898": {
+    "brand": "토요타",
+    "model": "시에나",
+    "name": "시에나",
+    "period": "10~20년",
+    "photo": "models/review-selected/daangn-476.png"
+  },
+  "902": {
+    "brand": "볼보",
+    "model": "S90",
+    "name": "S90",
+    "period": "97~98년",
+    "photo": "models/review-selected/daangn-408.png"
+  },
+  "903": {
+    "brand": "현대",
+    "model": "i30",
+    "name": "i30",
+    "period": "07~11년",
+    "photo": "models/review-selected/daangn-3.png"
+  },
+  "904": {
+    "brand": "시트로엥",
+    "model": "C",
+    "name": "C3",
+    "period": "02년~현재",
+    "photo": "models/review-selected/daangn-1304.png"
+  },
+  "905": {
+    "brand": "미쯔오카",
+    "model": "뷰트",
+    "name": "뷰트",
+    "period": "93년~현재",
+    "photo": "models/review-selected/daangn-619.png"
+  },
+  "910": {
+    "brand": "닷지",
+    "model": "니트로",
+    "name": "니트로",
+    "period": "06~12년",
+    "photo": "models/review-selected/daangn-513.png"
+  },
+  "912": {
+    "brand": "아우디",
+    "model": "TT",
+    "name": "TT [8J]",
+    "period": "06~14년",
+    "photo": "models/review-selected/daangn-1219.png"
+  },
+  "914": {
+    "brand": "쉐보레(국산)",
+    "model": "G2X",
+    "name": "G2X",
+    "period": "07~08년",
+    "photo": "models/review-selected/danawa-2021.png"
+  },
+  "915": {
+    "brand": "쉐보레(국산)",
+    "model": "젠트라",
+    "name": "젠트라",
+    "period": "05~11년",
+    "photo": "models/review-selected/danawa-1964.png"
+  },
+  "916": {
+    "brand": "현대",
+    "model": "클릭",
+    "name": "뉴 클릭",
+    "period": "05~10년",
+    "photo": "models/review-selected/daangn-1.png"
+  },
+  "917": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM5",
+    "name": "SM5 뉴 임프레션",
+    "period": "07~10년",
+    "photo": "models/review-selected/daangn-63.png"
+  },
+  "920": {
+    "brand": "기아",
+    "model": "쎄라토",
+    "name": "뉴 쎄라토",
+    "period": "06~08년",
+    "photo": "models/review-selected/daangn-276.png"
+  },
+  "921": {
+    "brand": "기아",
+    "model": "로체",
+    "name": "로체 어드밴스",
+    "period": "07~08년",
+    "photo": "models/review-selected/daangn-247.png"
+  },
+  "924": {
+    "brand": "닷지",
+    "model": "차저",
+    "name": "차저",
+    "period": "06년~현재",
+    "photo": "models/review-selected/daangn-1489.png"
+  },
+  "927": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM7",
+    "name": "SM7 뉴 아트",
+    "period": "08~11년",
+    "photo": "models/review-selected/daangn-64.png"
+  },
+  "930": {
+    "brand": "쉐보레",
+    "model": "HHR",
+    "name": "HHR",
+    "period": "05~11년",
+    "photo": "models/review-selected/daangn-692.png"
+  },
+  "932": {
+    "brand": "르노코리아(삼성)",
+    "model": "QM5",
+    "name": "QM5",
+    "period": "07~11년",
+    "photo": "models/review-selected/daangn-61.png"
+  },
+  "936": {
+    "brand": "현대",
+    "model": "에어로",
+    "name": "에어로타운",
+    "period": "94~04년",
+    "photo": "models/review-selected/daangn-983.png"
+  },
+  "938": {
+    "brand": "로터스",
+    "model": "유로파",
+    "name": "유로파",
+    "period": "06~10년",
+    "photo": "models/review-selected/daangn-552.png"
+  },
+  "941": {
+    "brand": "부가티",
+    "model": "베이론",
+    "name": "베이론",
+    "period": "05~15년",
+    "photo": "models/review-selected/daangn-1519.png"
+  },
+  "942": {
+    "brand": "포드",
+    "model": "레인져",
+    "name": "레인져",
+    "period": "83년~현재",
+    "photo": "models/review-selected/daangn-853.png"
+  },
+  "946": {
+    "brand": "다이하쓰",
+    "model": "마테리아",
+    "name": "마테리아",
+    "period": "06년~현재",
+    "photo": "models/review-selected/daangn-506.png"
+  },
+  "948": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "체어맨",
+    "name": "체어맨W",
+    "period": "08~11년",
+    "photo": "models/review-selected/daangn-59.png"
+  },
+  "953": {
+    "brand": "사브",
+    "model": "9-5",
+    "name": "뉴 9-5",
+    "period": "09~12년",
+    "photo": "models/review-selected/daangn-635.png"
+  },
+  "955": {
+    "brand": "마세라티",
+    "model": "그란투리스모",
+    "name": "그란투리스모",
+    "period": "07~19년",
+    "photo": "models/review-selected/daangn-577.png"
+  },
+  "956": {
+    "brand": "로터스",
+    "model": "엑시지",
+    "name": "엑시지",
+    "period": "00년~현재",
+    "photo": "models/review-selected/daangn-550.png"
+  },
+  "958": {
+    "brand": "쉐보레",
+    "model": "타호",
+    "name": "타호",
+    "period": "95년~현재",
+    "photo": "models/review-selected/daangn-694.png"
+  },
+  "959": {
+    "brand": "기아",
+    "model": "쏘렌토",
+    "name": "뉴 쏘렌토",
+    "period": "06~09년",
+    "photo": "models/review-selected/daangn-189.png"
+  },
+  "961": {
+    "brand": "쉐보레(국산)",
+    "model": "토스카",
+    "name": "토스카 프리미엄6",
+    "period": "08~11년",
+    "photo": "models/review-selected/daangn-47.png"
+  },
+  "964": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "체어맨",
+    "name": "체어맨H",
+    "period": "08~11년",
+    "photo": "models/review-selected/daangn-58.png"
+  },
+  "965": {
+    "brand": "재규어",
+    "model": "XF",
+    "name": "XF",
+    "period": "08~15년",
+    "photo": "models/review-selected/daangn-772.png"
+  },
+  "966": {
+    "brand": "포드",
+    "model": "몬데오",
+    "name": "몬데오",
+    "period": "15~22년",
+    "photo": "models/review-selected/danawa-3256.png"
+  },
+  "968": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "로디우스",
+    "name": "뉴 로디우스",
+    "period": "07~12년",
+    "photo": "models/review-selected/daangn-60.png"
+  },
+  "969": {
+    "brand": "쉐보레(국산)",
+    "model": "라세티",
+    "name": "라세티",
+    "period": "02~04년",
+    "photo": "models/review-selected/daangn-143.png"
+  },
+  "970": {
+    "brand": "닛산",
+    "model": "타이탄",
+    "name": "타이탄",
+    "period": "04~16년",
+    "photo": "models/review-selected/daangn-2744.png"
+  },
+  "977": {
+    "brand": "폭스바겐",
+    "model": "티구안",
+    "name": "티구안",
+    "period": "07~17년",
+    "photo": "models/review-selected/daangn-380.png"
+  },
+  "978": {
+    "brand": "포드",
+    "model": "S-MAX",
+    "name": "S-MAX",
+    "period": "06~15년",
+    "photo": "models/review-selected/daangn-852.png"
+  },
+  "983": {
+    "brand": "다이하쓰",
+    "model": "분",
+    "name": "분",
+    "period": "04년~현재",
+    "photo": "models/review-selected/daangn-511.png"
+  },
+  "985": {
+    "brand": "토요타",
+    "model": "매트릭스",
+    "name": "매트릭스",
+    "period": "03~08년",
+    "photo": "models/review-selected/daangn-466.png"
+  },
+  "994": {
+    "brand": "쉐보레(국산)",
+    "model": "윈스톰",
+    "name": "윈스톰 맥스",
+    "period": "08~10년",
+    "photo": "models/review-selected/danawa-3052.png"
+  },
+  "995": {
+    "brand": "현대",
+    "model": "트럭",
+    "name": "메가트럭",
+    "period": "",
+    "photo": "models/review-selected/daangn-19.png"
+  },
+  "998": {
+    "brand": "포드",
+    "model": "퓨전",
+    "name": "퓨전",
+    "period": "06~12년",
+    "photo": "models/review-selected/danawa-3059.png"
+  },
+  "999": {
+    "brand": "애스턴마틴",
+    "model": "DBS",
+    "name": "DBS",
+    "period": "07년~현재",
+    "photo": "models/review-selected/daangn-714.png"
+  },
+  "1010": {
+    "brand": "쉐보레(국산)",
+    "model": "베리타스",
+    "name": "베리타스",
+    "period": "08~10년",
+    "photo": "models/review-selected/danawa-2063.png"
+  },
+  "1011": {
+    "brand": "아우디",
+    "model": "A3",
+    "name": "A3",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-348.png"
+  },
+  "1013": {
+    "brand": "크라이슬러",
+    "model": "세브링",
+    "name": "뉴 세브링",
+    "period": "07~10년",
+    "photo": "models/review-selected/danawa-2967.png"
+  },
+  "1014": {
+    "brand": "스바루",
+    "model": "R1",
+    "name": "R1",
+    "period": "05~10년",
+    "photo": "models/review-selected/daangn-651.png"
+  },
+  "1016": {
+    "brand": "캐딜락",
+    "model": "CTS",
+    "name": "CTS",
+    "period": "08~14년",
+    "photo": "models/review-selected/daangn-1392.png"
+  },
+  "1017": {
+    "brand": "마쯔다",
+    "model": "6 (아텐자)",
+    "name": "6 (아텐자)",
+    "period": "02~19년",
+    "photo": "models/review-selected/daangn-596.png"
+  },
+  "1018": {
+    "brand": "허머",
+    "model": "H3",
+    "name": "H3T",
+    "period": "05~10년",
+    "photo": "models/review-selected/daangn-905.png"
+  },
+  "1021": {
+    "brand": "포드",
+    "model": "이스케이프",
+    "name": "이스케이프",
+    "period": "08~12년",
+    "photo": "models/review-selected/daangn-1389.png"
+  },
+  "1022": {
+    "brand": "크라이슬러",
+    "model": "보이저",
+    "name": "뉴 그랜드보이저",
+    "period": "08년~현재",
+    "photo": "models/review-selected/daangn-818.png"
+  },
+  "1023": {
+    "brand": "인피니티",
+    "model": "FX",
+    "name": "올 뉴 FX",
+    "period": "09~13년",
+    "photo": "models/review-selected/daangn-766.png"
+  },
+  "1028": {
+    "brand": "링컨",
+    "model": "MKS",
+    "name": "MKS",
+    "period": "08년~현재",
+    "photo": "models/review-selected/daangn-566.png"
+  },
+  "1033": {
+    "brand": "미쓰비시",
+    "model": "아이",
+    "name": "아이",
+    "period": "06~13년",
+    "photo": "models/review-selected/daangn-611.png"
+  },
+  "1034": {
+    "brand": "스바루",
+    "model": "아웃백",
+    "name": "아웃백",
+    "period": "95~12년",
+    "photo": "models/review-selected/daangn-653.png"
+  },
+  "1037": {
+    "brand": "혼다",
+    "model": "댓츠",
+    "name": "댓츠",
+    "period": "02~07년",
+    "photo": "models/review-selected/daangn-3054.png"
+  },
+  "1039": {
+    "brand": "혼다",
+    "model": "파일럿",
+    "name": "파일럿",
+    "period": "03~15년",
+    "photo": "models/review-selected/daangn-1291.png"
+  },
+  "1040": {
+    "brand": "닛산",
+    "model": "GT-R",
+    "name": "GT-R",
+    "period": "07년~현재",
+    "photo": "models/review-selected/daangn-453.png"
+  },
+  "1041": {
+    "brand": "닛산",
+    "model": "로그",
+    "name": "로그",
+    "period": "07년~16년",
+    "photo": "models/review-selected/daangn-428.png"
+  },
+  "1042": {
+    "brand": "아우디",
+    "model": "A4",
+    "name": "A4",
+    "period": "09~16년",
+    "photo": "models/review-selected/daangn-349.png"
+  },
+  "1044": {
+    "brand": "쉐보레(국산)",
+    "model": "라세티",
+    "name": "라세티 프리미어",
+    "period": "08~11년",
+    "photo": "models/review-selected/daangn-45.png"
+  },
+  "1055": {
+    "brand": "아우디",
+    "model": "Q5",
+    "name": "Q5",
+    "period": "08~16년",
+    "photo": "models/review-selected/daangn-355.png"
+  },
+  "1060": {
+    "brand": "미쓰비시",
+    "model": "랜서",
+    "name": "랜서",
+    "period": "73년~현재",
+    "photo": "models/review-selected/daangn-606.png"
+  },
+  "1061": {
+    "brand": "로터스",
+    "model": "2-일레븐",
+    "name": "2-일레븐",
+    "period": "07~11년",
+    "photo": "models/review-selected/daangn-547.png"
+  },
+  "1070": {
+    "brand": "현대",
+    "model": "아반떼",
+    "name": "아반떼 LPi 하이브리드",
+    "period": "09~13년",
+    "photo": "models/review-selected/daangn-97.png"
+  },
+  "1071": {
+    "brand": "아우디",
+    "model": "A6",
+    "name": "A6",
+    "period": "05~11년",
+    "photo": "models/review-selected/daangn-1190.png"
+  },
+  "1072": {
+    "brand": "새턴",
+    "model": "뷰",
+    "name": "뷰",
+    "period": "02~10년",
+    "photo": "models/review-selected/daangn-645.png"
+  },
+  "1073": {
+    "brand": "새턴",
+    "model": "스카이",
+    "name": "스카이",
+    "period": "07~10년",
+    "photo": "models/review-selected/daangn-646.png"
+  },
+  "1076": {
+    "brand": "어큐라",
+    "model": "RL",
+    "name": "RL",
+    "period": "96~12년",
+    "photo": "models/review-selected/daangn-724.png"
+  },
+  "1077": {
+    "brand": "어큐라",
+    "model": "TL",
+    "name": "TL",
+    "period": "96~14년",
+    "photo": "models/review-selected/daangn-726.png"
+  },
+  "1078": {
+    "brand": "어큐라",
+    "model": "CL",
+    "name": "CL",
+    "period": "97~03년",
+    "photo": "models/review-selected/daangn-720.png"
+  },
+  "1079": {
+    "brand": "어큐라",
+    "model": "TSX",
+    "name": "TSX",
+    "period": "04~14년",
+    "photo": "models/review-selected/daangn-727.png"
+  },
+  "1080": {
+    "brand": "어큐라",
+    "model": "RSX",
+    "name": "RSX",
+    "period": "02~06년",
+    "photo": "models/review-selected/daangn-725.png"
+  },
+  "1082": {
+    "brand": "어큐라",
+    "model": "MDX",
+    "name": "MDX",
+    "period": "01년~현재",
+    "photo": "models/review-selected/daangn-721.png"
+  },
+  "1085": {
+    "brand": "지프",
+    "model": "랭글러",
+    "name": "랭글러",
+    "period": "07~17년",
+    "photo": "models/review-selected/daangn-791.png"
+  },
+  "1087": {
+    "brand": "지프",
+    "model": "그랜드 체로키",
+    "name": "그랜드 체로키",
+    "period": "05~10년",
+    "photo": "models/review-selected/danawa-2975.png"
+  },
+  "1088": {
+    "brand": "지프",
+    "model": "컴패스",
+    "name": "컴패스",
+    "period": "07~17년",
+    "photo": "models/review-selected/daangn-788.png"
+  },
+  "1089": {
+    "brand": "지프",
+    "model": "커맨더",
+    "name": "커맨더",
+    "period": "06~10년",
+    "photo": "models/review-selected/daangn-792.png"
+  },
+  "1091": {
+    "brand": "미니",
+    "model": "쿠퍼",
+    "name": "쿠퍼",
+    "period": "14~24년",
+    "photo": "models/review-selected/daangn-383.png"
+  },
+  "1104": {
+    "brand": "새턴",
+    "model": "아스트라",
+    "name": "아스트라",
+    "period": "08~09년",
+    "photo": "models/review-selected/daangn-647.png"
+  },
+  "1105": {
+    "brand": "새턴",
+    "model": "아웃룩",
+    "name": "아웃룩",
+    "period": "07~10년",
+    "photo": "models/review-selected/daangn-649.png"
+  },
+  "1106": {
+    "brand": "새턴",
+    "model": "아우라",
+    "name": "아우라",
+    "period": "07~10년",
+    "photo": "models/review-selected/daangn-648.png"
+  },
+  "1108": {
+    "brand": "지프",
+    "model": "패트리어트",
+    "name": "패트리어트",
+    "period": "07~16년",
+    "photo": "models/review-selected/daangn-794.png"
+  },
+  "1109": {
+    "brand": "지프",
+    "model": "리버티",
+    "name": "리버티",
+    "period": "02~12년",
+    "photo": "models/review-selected/daangn-2779.png"
+  },
+  "1133": {
+    "brand": "쉐보레(국산)",
+    "model": "마티즈",
+    "name": "마티즈 크리에이티브",
+    "period": "09~11년",
+    "photo": "models/review-selected/daangn-114.png"
+  },
+  "1135": {
+    "brand": "닷지",
+    "model": "챌린저",
+    "name": "챌린저",
+    "period": "70년~현재",
+    "photo": "models/review-selected/daangn-523.png"
+  },
+  "1136": {
+    "brand": "닷지",
+    "model": "캐러밴",
+    "name": "그랜드캐러밴",
+    "period": "84년~현재",
+    "photo": "models/review-selected/daangn-526.png"
+  },
+  "1140": {
+    "brand": "닛산",
+    "model": "Z시리즈",
+    "name": "370Z",
+    "period": "08년~현재",
+    "photo": "models/review-selected/daangn-666.png"
+  },
+  "1143": {
+    "brand": "아우디",
+    "model": "TT",
+    "name": "TTS",
+    "period": "06~14년",
+    "photo": "models/review-selected/daangn-359.png"
+  },
+  "1152": {
+    "brand": "쉐보레",
+    "model": "블레이저",
+    "name": "트레일블레이저",
+    "period": "02년~현재",
+    "photo": "models/review-selected/daangn-682.png"
+  },
+  "1155": {
+    "brand": "닷지",
+    "model": "매그넘",
+    "name": "매그넘",
+    "period": "05~08년",
+    "photo": "models/review-selected/daangn-518.png"
+  },
+  "1156": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM3",
+    "name": "SM3 뉴 제너레이션",
+    "period": "05~11년",
+    "photo": "models/review-selected/danawa-1955.png"
+  },
+  "1159": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "슈퍼 렉스턴",
+    "period": "08~12년",
+    "photo": "models/review-selected/daangn-54.png"
+  },
+  "1162": {
+    "brand": "닛산",
+    "model": "윙로드",
+    "name": "윙로드",
+    "period": "06년~현재",
+    "photo": "models/review-selected/daangn-446.png"
+  },
+  "1164": {
+    "brand": "랜드로버",
+    "model": "디스커버리",
+    "name": "디스커버리4",
+    "period": "09~16년",
+    "photo": "models/review-selected/daangn-543.png"
+  },
+  "1190": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "렉스턴2 유로",
+    "period": "07~08년",
+    "photo": "models/review-selected/daangn-202.png"
+  },
+  "1200": {
+    "brand": "포드",
+    "model": "토러스",
+    "name": "뉴 토러스",
+    "period": "09~18년",
+    "photo": "models/review-selected/daangn-863.png"
+  },
+  "1202": {
+    "brand": "현대",
+    "model": "베르나",
+    "name": "베르나 트랜스폼",
+    "period": "09~10년",
+    "photo": "models/review-selected/daangn-94.png"
+  },
+  "1205": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "무쏘",
+    "name": "무쏘 밴",
+    "period": "98~04년",
+    "photo": "models/review-selected/danawa-1607.png"
+  },
+  "1207": {
+    "brand": "르노",
+    "model": "에스빠스",
+    "name": "에스빠스",
+    "period": "84년~현재",
+    "photo": "models/review-selected/daangn-562.png"
+  },
+  "1208": {
+    "brand": "르노",
+    "model": "벨사티스",
+    "name": "벨사티스",
+    "period": "",
+    "photo": "models/review-selected/daangn-563.png"
+  },
+  "1209": {
+    "brand": "마세라티",
+    "model": "MC12",
+    "name": "MC12",
+    "period": "04~05년",
+    "photo": "models/review-selected/daangn-576.png"
+  },
+  "1220": {
+    "brand": "피아트",
+    "model": "500",
+    "name": "500",
+    "period": "07년~현재",
+    "photo": "models/review-selected/daangn-890.png"
+  },
+  "1223": {
+    "brand": "재규어",
+    "model": "XJ",
+    "name": "XJ",
+    "period": "10년~현재",
+    "photo": "models/review-selected/danawa-2562.png"
+  },
+  "1225": {
+    "brand": "알파로메오",
+    "model": "미토",
+    "name": "미토",
+    "period": "08~18년",
+    "photo": "models/review-selected/daangn-707.png"
+  },
+  "1226": {
+    "brand": "토요타",
+    "model": "IQ",
+    "name": "IQ",
+    "period": "08~16년",
+    "photo": "models/review-selected/daangn-2747.png"
+  },
+  "1227": {
+    "brand": "렉서스",
+    "model": "HS",
+    "name": "HS",
+    "period": "09년~17년",
+    "photo": "models/review-selected/daangn-2764.png"
+  },
+  "1230": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM5",
+    "name": "뉴 SM5 (신형)",
+    "period": "10~12년",
+    "photo": "models/review-selected/daangn-163.png"
+  },
+  "1234": {
+    "brand": "닷지",
+    "model": "캐러밴",
+    "name": "캐러밴",
+    "period": "84년~현재",
+    "photo": "models/review-selected/daangn-524.png"
+  },
+  "1242": {
+    "brand": "인피니티",
+    "model": "M",
+    "name": "올 뉴 M",
+    "period": "10~13년",
+    "photo": "models/review-selected/daangn-759.png"
+  },
+  "1243": {
+    "brand": "푸조",
+    "model": "3008",
+    "name": "3008",
+    "period": "09~17년",
+    "photo": "models/review-selected/daangn-394.png"
+  },
+  "1245": {
+    "brand": "캐딜락",
+    "model": "SRX",
+    "name": "올 뉴 SRX",
+    "period": "09~16년",
+    "photo": "models/review-selected/daangn-799.png"
+  },
+  "1246": {
+    "brand": "마세라티",
+    "model": "그란카브리오",
+    "name": "그란카브리오",
+    "period": "07~23년",
+    "photo": "models/review-selected/daangn-578.png"
+  },
+  "1249": {
+    "brand": "BMW",
+    "model": "그란투리스모 (GT)",
+    "name": "5시리즈 GT",
+    "period": "10~17년",
+    "photo": "models/review-selected/daangn-321.png"
+  },
+  "1250": {
+    "brand": "스바루",
+    "model": "포레스터",
+    "name": "포레스터",
+    "period": "97년~현재",
+    "photo": "models/review-selected/daangn-659.png"
+  },
+  "1251": {
+    "brand": "푸조",
+    "model": "107",
+    "name": "107",
+    "period": "05~14년",
+    "photo": "models/review-selected/daangn-887.png"
+  },
+  "1255": {
+    "brand": "마쯔다",
+    "model": "CX",
+    "name": "CX-9",
+    "period": "07년~현재",
+    "photo": "models/review-selected/daangn-587.png"
+  },
+  "1256": {
+    "brand": "애스턴마틴",
+    "model": "라피드",
+    "name": "라피드",
+    "period": "10년~현재",
+    "photo": "models/review-selected/daangn-718.png"
+  },
+  "1277": {
+    "brand": "인피니티",
+    "model": "M",
+    "name": "M",
+    "period": "03~10년",
+    "photo": "models/review-selected/daangn-1463.png"
+  },
+  "1279": {
+    "brand": "인피니티",
+    "model": "EX",
+    "name": "EX",
+    "period": "08~13년",
+    "photo": "models/review-selected/daangn-765.png"
+  },
+  "1280": {
+    "brand": "인피니티",
+    "model": "FX",
+    "name": "FX",
+    "period": "03~09년",
+    "photo": "models/review-selected/daangn-1465.png"
+  },
+  "1283": {
+    "brand": "푸조",
+    "model": "206",
+    "name": "206",
+    "period": "98~10년",
+    "photo": "models/review-selected/daangn-389.png"
+  },
+  "1284": {
+    "brand": "푸조",
+    "model": "207",
+    "name": "207",
+    "period": "06~13년",
+    "photo": "models/review-selected/daangn-390.png"
+  },
+  "1286": {
+    "brand": "푸조",
+    "model": "307",
+    "name": "307",
+    "period": "01~09년",
+    "photo": "models/review-selected/daangn-392.png"
+  },
+  "1287": {
+    "brand": "푸조",
+    "model": "308",
+    "name": "308",
+    "period": "07~14년",
+    "photo": "models/review-selected/daangn-1457.png"
+  },
+  "1288": {
+    "brand": "푸조",
+    "model": "407",
+    "name": "407",
+    "period": "04~10년",
+    "photo": "models/review-selected/daangn-396.png"
+  },
+  "1295": {
+    "brand": "닛산",
+    "model": "Z시리즈",
+    "name": "300ZX",
+    "period": "89~01년",
+    "photo": "models/review-selected/daangn-664.png"
+  },
+  "1297": {
+    "brand": "로터스",
+    "model": "에보라",
+    "name": "에보라",
+    "period": "09년~현재",
+    "photo": "models/review-selected/daangn-548.png"
+  },
+  "1306": {
+    "brand": "현대",
+    "model": "트라고",
+    "name": "트라고",
+    "period": "06~13년",
+    "photo": "models/review-selected/daangn-21.png"
+  },
+  "1308": {
+    "brand": "쉐보레(국산)",
+    "model": "마티즈",
+    "name": "마티즈 클래식",
+    "period": "09~11년",
+    "photo": "models/review-selected/daangn-139.png"
+  },
+  "1309": {
+    "brand": "쉐보레(국산)",
+    "model": "알페온",
+    "name": "알페온",
+    "period": "10~15년",
+    "photo": "models/review-selected/daangn-188.png"
+  },
+  "1316": {
+    "brand": "아우디",
+    "model": "A8",
+    "name": "A8",
+    "period": "11~17년",
+    "photo": "models/review-selected/daangn-353.png"
+  },
+  "1317": {
+    "brand": "지프",
+    "model": "그랜드 체로키",
+    "name": "그랜드 체로키",
+    "period": "10~21년",
+    "photo": "models/review-selected/daangn-1540.png"
+  },
+  "1329": {
+    "brand": "토요타",
+    "model": "복시",
+    "name": "복시",
+    "period": "01~13년",
+    "photo": "models/review-selected/daangn-3015.png"
+  },
+  "1333": {
+    "brand": "쉐보레",
+    "model": "기타",
+    "name": "코발트",
+    "period": "04~10년",
+    "photo": "models/review-selected/daangn-2861.png"
+  },
+  "1334": {
+    "brand": "포드",
+    "model": "포커스",
+    "name": "포커스",
+    "period": "98~10년",
+    "photo": "models/review-selected/daangn-1395.png"
+  },
+  "1335": {
+    "brand": "혼다",
+    "model": "CR-Z",
+    "name": "CR-Z",
+    "period": "10년~현재",
+    "photo": "models/review-selected/daangn-907.png"
+  },
+  "1337": {
+    "brand": "어큐라",
+    "model": "ZDX",
+    "name": "ZDX",
+    "period": "10~13년",
+    "photo": "models/review-selected/daangn-2946.png"
+  },
+  "1340": {
+    "brand": "쉐보레",
+    "model": "기타",
+    "name": "트래버스",
+    "period": "09년~현재",
+    "photo": "models/review-selected/daangn-3098.png"
+  },
+  "1342": {
+    "brand": "포드",
+    "model": "플렉스",
+    "name": "플렉스",
+    "period": "09~19년",
+    "photo": "models/review-selected/daangn-2816.png"
+  },
+  "1346": {
+    "brand": "링컨",
+    "model": "MKT",
+    "name": "MKT",
+    "period": "09~19년",
+    "photo": "models/review-selected/daangn-567.png"
+  },
+  "1347": {
+    "brand": "마쯔다",
+    "model": "트리뷰트",
+    "name": "트리뷰트",
+    "period": "00~11년",
+    "photo": "models/review-selected/daangn-3284.png"
+  },
+  "1348": {
+    "brand": "머큐리",
+    "model": "마운티니어",
+    "name": "마운티니어",
+    "period": "",
+    "photo": "models/review-selected/daangn-2994.png"
+  },
+  "1351": {
+    "brand": "쉐보레",
+    "model": "콜로라도",
+    "name": "콜로라도",
+    "period": "04년~현재",
+    "photo": "models/review-selected/daangn-691.png"
+  },
+  "1357": {
+    "brand": "닛산",
+    "model": "퀘스트",
+    "name": "퀘스트",
+    "period": "93~16년",
+    "photo": "models/review-selected/daangn-448.png"
+  },
+  "1360": {
+    "brand": "푸조",
+    "model": "RCZ",
+    "name": "RCZ",
+    "period": "10~15년",
+    "photo": "models/review-selected/danawa-2534.png"
+  },
+  "1366": {
+    "brand": "기아",
+    "model": "모닝",
+    "name": "올 뉴 모닝",
+    "period": "11~15년",
+    "photo": "models/review-selected/daangn-210.png"
+  },
+  "1374": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "코란도",
+    "name": "코란도 C",
+    "period": "11~13년",
+    "photo": "models/review-selected/daangn-219.png"
+  },
+  "1384": {
+    "brand": "미니",
+    "model": "클럽맨",
+    "name": "쿠퍼 클럽맨",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-1585.png"
+  },
+  "1385": {
+    "brand": "미니",
+    "model": "컨트리맨",
+    "name": "쿠퍼 컨트리맨",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2589.png"
+  },
+  "1391": {
+    "brand": "현대",
+    "model": "벨로스터",
+    "name": "벨로스터",
+    "period": "11~15년",
+    "photo": "models/review-selected/daangn-221.png"
+  },
+  "1397": {
+    "brand": "쉐보레(국산)",
+    "model": "다마스",
+    "name": "뉴 다마스",
+    "period": "08년~현재",
+    "photo": "models/review-selected/daangn-50.png"
+  },
+  "1398": {
+    "brand": "기아",
+    "model": "K7",
+    "name": "더 프레스티지 K7",
+    "period": "11~12년",
+    "photo": "models/review-selected/daangn-971.png"
+  },
+  "1404": {
+    "brand": "쉐보레(국산)",
+    "model": "아베오",
+    "name": "아베오",
+    "period": "11~16년",
+    "photo": "models/review-selected/daangn-212.png"
+  },
+  "1405": {
+    "brand": "쉐보레(국산)",
+    "model": "크루즈",
+    "name": "크루즈",
+    "period": "10~14년",
+    "photo": "models/review-selected/daangn-213.png"
+  },
+  "1406": {
+    "brand": "쉐보레(국산)",
+    "model": "스파크",
+    "name": "스파크",
+    "period": "11~15년",
+    "photo": "models/review-selected/daangn-211.png"
+  },
+  "1407": {
+    "brand": "쉐보레(국산)",
+    "model": "캡티바",
+    "name": "캡티바",
+    "period": "11~18년",
+    "photo": "models/review-selected/daangn-224.png"
+  },
+  "1408": {
+    "brand": "쉐보레(국산)",
+    "model": "올란도",
+    "name": "올란도",
+    "period": "11~18년",
+    "photo": "models/review-selected/daangn-214.png"
+  },
+  "1412": {
+    "brand": "닛산",
+    "model": "NV밴",
+    "name": "NV 밴",
+    "period": "11년~현재",
+    "photo": "models/review-selected/daangn-440.png"
+  },
+  "1418": {
+    "brand": "쉐보레(국산)",
+    "model": "라보",
+    "name": "뉴 라보",
+    "period": "08년~현재",
+    "photo": "models/review-selected/daangn-51.png"
+  },
+  "1421": {
+    "brand": "폭스바겐",
+    "model": "마이크로버스",
+    "name": "마이크로버스",
+    "period": "50년~79년",
+    "photo": "models/review-selected/daangn-3324.png"
+  },
+  "1422": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "체어맨",
+    "name": "체어맨H 뉴 클래식",
+    "period": "11~14년",
+    "photo": "models/review-selected/daangn-974.png"
+  },
+  "1423": {
+    "brand": "르노코리아(삼성)",
+    "model": "QM5",
+    "name": "뉴 QM5",
+    "period": "11~14년",
+    "photo": "models/review-selected/daangn-227.png"
+  },
+  "1424": {
+    "brand": "폭스바겐",
+    "model": "투아렉",
+    "name": "투아렉",
+    "period": "10년~18년",
+    "photo": "models/review-selected/daangn-1158.png"
+  },
+  "1425": {
+    "brand": "푸조",
+    "model": "508",
+    "name": "508",
+    "period": "11~18년",
+    "photo": "models/review-selected/danawa-2528.png"
+  },
+  "1427": {
+    "brand": "아우디",
+    "model": "A7",
+    "name": "A7",
+    "period": "10~17년",
+    "photo": "models/review-selected/daangn-352.png"
+  },
+  "1430": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "체어맨",
+    "name": "뉴 체어맨W",
+    "period": "11~17년",
+    "photo": "models/review-selected/daangn-975.png"
+  },
+  "1431": {
+    "brand": "크라이슬러",
+    "model": "300C",
+    "name": "올 뉴 300C",
+    "period": "11~12년",
+    "photo": "models/review-selected/danawa-2957.png"
+  },
+  "1437": {
+    "brand": "포드",
+    "model": "포커스",
+    "name": "포커스",
+    "period": "10~18년",
+    "photo": "models/review-selected/daangn-865.png"
+  },
+  "1438": {
+    "brand": "기아",
+    "model": "프라이드",
+    "name": "올 뉴 프라이드",
+    "period": "11~15년",
+    "photo": "models/review-selected/daangn-230.png"
+  },
+  "1439": {
+    "brand": "쉐보레(국산)",
+    "model": "말리부",
+    "name": "말리부",
+    "period": "11~16년",
+    "photo": "models/review-selected/danawa-2180.png"
+  },
+  "1445": {
+    "brand": "마쯔다",
+    "model": "MPV",
+    "name": "MPV",
+    "period": "88~16년",
+    "photo": "models/review-selected/daangn-588.png"
+  },
+  "1446": {
+    "brand": "현대",
+    "model": "i30",
+    "name": "뉴 i30",
+    "period": "11~15년",
+    "photo": "models/review-selected/daangn-1003.png"
+  },
+  "1454": {
+    "brand": "포드",
+    "model": "익스플로러",
+    "name": "익스플로러",
+    "period": "12~19년",
+    "photo": "models/review-selected/daangn-860.png"
+  },
+  "1457": {
+    "brand": "랜드로버",
+    "model": "레인지로버 이보크",
+    "name": "레인지로버 이보크",
+    "period": "11년~19년",
+    "photo": "models/review-selected/daangn-538.png"
+  },
+  "1459": {
+    "brand": "미니",
+    "model": "쿠페",
+    "name": "쿠퍼 쿠페",
+    "period": "11~15년",
+    "photo": "models/review-selected/daangn-385.png"
+  },
+  "1460": {
+    "brand": "혼다",
+    "model": "시빅",
+    "name": "뉴 시빅",
+    "period": "11~16년",
+    "photo": "models/review-selected/daangn-914.png"
+  },
+  "1463": {
+    "brand": "현대",
+    "model": "제네시스",
+    "name": "더 뉴 제네시스 쿠페",
+    "period": "11~16년",
+    "photo": "models/review-selected/danawa-2186.png"
+  },
+  "1469": {
+    "brand": "토요타",
+    "model": "아이고",
+    "name": "아이고",
+    "period": "15~21년",
+    "photo": "models/review-selected/daangn-2669.png"
+  },
+  "1471": {
+    "brand": "혼다",
+    "model": "CR-V",
+    "name": "CR-V",
+    "period": "12~17년",
+    "photo": "models/review-selected/daangn-906.png"
+  },
+  "1476": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "코란도",
+    "name": "코란도 스포츠",
+    "period": "12~16년",
+    "photo": "models/review-selected/daangn-240.png"
+  },
+  "1478": {
+    "brand": "기아",
+    "model": "콤비",
+    "name": "파워콤비",
+    "period": "93~02년",
+    "photo": "models/review-selected/daangn-994.png"
+  },
+  "1482": {
+    "brand": "토요타",
+    "model": "캠리",
+    "name": "캠리",
+    "period": "12~17년",
+    "photo": "models/review-selected/danawa-2240.png"
+  },
+  "1485": {
+    "brand": "닛산",
+    "model": "티아나",
+    "name": "티아나",
+    "period": "03년~현재",
+    "photo": "models/review-selected/daangn-449.png"
+  },
+  "1486": {
+    "brand": "포드",
+    "model": "E-시리즈",
+    "name": "이코노라인",
+    "period": "61년~현재",
+    "photo": "models/review-selected/daangn-859.png"
+  },
+  "1487": {
+    "brand": "폭스바겐",
+    "model": "시로코",
+    "name": "시로코",
+    "period": "08년~현재",
+    "photo": "models/review-selected/daangn-373.png"
+  },
+  "1491": {
+    "brand": "렉서스",
+    "model": "GS",
+    "name": "GS",
+    "period": "12~20년",
+    "photo": "models/review-selected/daangn-500.png"
+  },
+  "1500": {
+    "brand": "어울림모터스",
+    "model": "스피라",
+    "name": "스피라",
+    "period": "08년~현재",
+    "photo": "models/review-selected/daangn-3049.png"
+  },
+  "1504": {
+    "brand": "시트로엥",
+    "model": "DS",
+    "name": "DS3",
+    "period": "10~15년",
+    "photo": "models/review-selected/daangn-695.png"
+  },
+  "1506": {
+    "brand": "아우디",
+    "model": "Q3",
+    "name": "Q3",
+    "period": "12년~16년",
+    "photo": "models/review-selected/danawa-2423.png"
+  },
+  "1507": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "렉스턴W",
+    "period": "12~17년",
+    "photo": "models/review-selected/daangn-285.png"
+  },
+  "1510": {
+    "brand": "토요타",
+    "model": "86",
+    "name": "86",
+    "period": "12년~현재",
+    "photo": "models/review-selected/daangn-438.png"
+  },
+  "1523": {
+    "brand": "푸조",
+    "model": "5008",
+    "name": "5008",
+    "period": "12~16년",
+    "photo": "models/review-selected/daangn-398.png"
+  },
+  "1528": {
+    "brand": "인피니티",
+    "model": "JX",
+    "name": "JX",
+    "period": "12~13년",
+    "photo": "models/review-selected/daangn-770.png"
+  },
+  "1530": {
+    "brand": "페라리",
+    "model": "F12",
+    "name": "F12",
+    "period": "12~17년",
+    "photo": "models/review-selected/daangn-846.png"
+  },
+  "1532": {
+    "brand": "폭스바겐",
+    "model": "비틀",
+    "name": "더 비틀",
+    "period": "12년~현재",
+    "photo": "models/review-selected/daangn-374.png"
+  },
+  "1533": {
+    "brand": "시트로엥",
+    "model": "DS",
+    "name": "DS4",
+    "period": "10~15년",
+    "photo": "models/review-selected/daangn-696.png"
+  },
+  "1534": {
+    "brand": "크라이슬러",
+    "model": "200",
+    "name": "200",
+    "period": "10~14년",
+    "photo": "models/review-selected/daangn-1434.png"
+  },
+  "1535": {
+    "brand": "혼다",
+    "model": "에딕스",
+    "name": "에딕스",
+    "period": "",
+    "photo": "models/review-selected/daangn-3308.png"
+  },
+  "1537": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM5",
+    "name": "뉴SM5 플래티넘",
+    "period": "12~15년",
+    "photo": "models/review-selected/daangn-536.png"
+  },
+  "1538": {
+    "brand": "렉서스",
+    "model": "ES",
+    "name": "ES",
+    "period": "12~18년",
+    "photo": "models/review-selected/danawa-2591.png"
+  },
+  "1539": {
+    "brand": "토요타",
+    "model": "벤자",
+    "name": "벤자",
+    "period": "09~15년",
+    "photo": "models/review-selected/danawa-2679.png"
+  },
+  "1541": {
+    "brand": "푸조",
+    "model": "208",
+    "name": "208",
+    "period": "13~19년",
+    "photo": "models/review-selected/daangn-889.png"
+  },
+  "1544": {
+    "brand": "포드",
+    "model": "퓨전",
+    "name": "퓨전",
+    "period": "12~20년",
+    "photo": "models/review-selected/daangn-868.png"
+  },
+  "1546": {
+    "brand": "렉서스",
+    "model": "RX",
+    "name": "RX",
+    "period": "16년~현재",
+    "photo": "models/review-selected/danawa-3340.png"
+  },
+  "1547": {
+    "brand": "맥라렌",
+    "model": "MP4-12C",
+    "name": "MP4-12C",
+    "period": "11~14년",
+    "photo": "models/review-selected/daangn-2664.png"
+  },
+  "1548": {
+    "brand": "시트로엥",
+    "model": "DS",
+    "name": "DS5",
+    "period": "11~15년",
+    "photo": "models/review-selected/daangn-953.png"
+  },
+  "1549": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "코란도",
+    "name": "코란도 투리스모",
+    "period": "13~19년",
+    "photo": "models/review-selected/daangn-927.png"
+  },
+  "1550": {
+    "brand": "랜드로버",
+    "model": "레인지로버",
+    "name": "레인지로버",
+    "period": "13년~현재",
+    "photo": "models/review-selected/danawa-3075.png"
+  },
+  "1551": {
+    "brand": "다이하쓰",
+    "model": "미라",
+    "name": "미라",
+    "period": "80년~현재",
+    "photo": "models/review-selected/daangn-508.png"
+  },
+  "1552": {
+    "brand": "렉서스",
+    "model": "LS",
+    "name": "LS",
+    "period": "06~17년",
+    "photo": "models/review-selected/danawa-2713.png"
+  },
+  "1553": {
+    "brand": "쉐보레(국산)",
+    "model": "트랙스",
+    "name": "트랙스",
+    "period": "13~16년",
+    "photo": "models/review-selected/daangn-928.png"
+  },
+  "1557": {
+    "brand": "현대",
+    "model": "아반떼",
+    "name": "아반떼 쿠페",
+    "period": "13~15년",
+    "photo": "models/review-selected/daangn-931.png"
+  },
+  "1563": {
+    "brand": "캐딜락",
+    "model": "ATS",
+    "name": "ATS",
+    "period": "13년~현재",
+    "photo": "models/review-selected/daangn-958.png"
+  },
+  "1565": {
+    "brand": "렉서스",
+    "model": "IS",
+    "name": "IS",
+    "period": "13년~현재",
+    "photo": "models/review-selected/danawa-3098.png"
+  },
+  "1568": {
+    "brand": "재규어",
+    "model": "F타입",
+    "name": "F타입",
+    "period": "13년~현재",
+    "photo": "models/review-selected/daangn-944.png"
+  },
+  "1569": {
+    "brand": "피아트",
+    "model": "프리몬트",
+    "name": "프리몬트",
+    "period": "11년~현재",
+    "photo": "models/review-selected/daangn-900.png"
+  },
+  "1570": {
+    "brand": "혼다",
+    "model": "크로스투어",
+    "name": "크로스투어",
+    "period": "10~15년",
+    "photo": "models/review-selected/daangn-923.png"
+  },
+  "1571": {
+    "brand": "아우디",
+    "model": "SQ5",
+    "name": "SQ5",
+    "period": "13~17년",
+    "photo": "models/review-selected/daangn-940.png"
+  },
+  "1572": {
+    "brand": "폭스바겐",
+    "model": "CC",
+    "name": "뉴 CC",
+    "period": "12~16년",
+    "photo": "models/review-selected/danawa-2331.png"
+  },
+  "1575": {
+    "brand": "미니",
+    "model": "페이스맨",
+    "name": "쿠퍼 페이스맨",
+    "period": "13~16년",
+    "photo": "models/review-selected/daangn-959.png"
+  },
+  "1577": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "코란도",
+    "name": "뉴 코란도 C",
+    "period": "13~17년",
+    "photo": "models/review-selected/daangn-937.png"
+  },
+  "1583": {
+    "brand": "르노코리아(삼성)",
+    "model": "QM3",
+    "name": "QM3",
+    "period": "13~17년",
+    "photo": "models/review-selected/daangn-949.png"
+  },
+  "1595": {
+    "brand": "랜드로버",
+    "model": "레인지로버 스포츠",
+    "name": "레인지로버 스포츠",
+    "period": "13~22년",
+    "photo": "models/review-selected/danawa-3122.png"
+  },
+  "1598": {
+    "brand": "현대",
+    "model": "아반떼",
+    "name": "더 뉴 아반떼",
+    "period": "13~15년",
+    "photo": "models/review-selected/daangn-976.png"
+  },
+  "1599": {
+    "brand": "닛산",
+    "model": "쥬크",
+    "name": "쥬크",
+    "period": "11년~현재",
+    "photo": "models/review-selected/daangn-942.png"
+  },
+  "1602": {
+    "brand": "BMW",
+    "model": "2시리즈",
+    "name": "2시리즈",
+    "period": "13~16년",
+    "photo": "models/review-selected/daangn-973.png"
+  },
+  "1603": {
+    "brand": "아우디",
+    "model": "RS7",
+    "name": "RS7",
+    "period": "14~17년",
+    "photo": "models/review-selected/daangn-977.png"
+  },
+  "1604": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM3",
+    "name": "SM3 네오",
+    "period": "14~19년",
+    "photo": "models/review-selected/daangn-1024.png"
+  },
+  "1605": {
+    "brand": "BMW",
+    "model": "i3",
+    "name": "i3",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-1026.png"
+  },
+  "1607": {
+    "brand": "렉서스",
+    "model": "CT",
+    "name": "CT",
+    "period": "10년~현재",
+    "photo": "models/review-selected/daangn-498.png"
+  },
+  "1610": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM7",
+    "name": "SM7 노바",
+    "period": "14년~현재",
+    "photo": "models/review-selected/danawa-3210.png"
+  },
+  "1611": {
+    "brand": "르노코리아(삼성)",
+    "model": "QM5",
+    "name": "QM5 네오",
+    "period": "14~16년",
+    "photo": "models/review-selected/daangn-967.png"
+  },
+  "1612": {
+    "brand": "캐딜락",
+    "model": "에스컬레이드",
+    "name": "에스컬레이드",
+    "period": "15~20년",
+    "photo": "models/review-selected/daangn-805.png"
+  },
+  "1615": {
+    "brand": "란치아",
+    "model": "델타",
+    "name": "델타",
+    "period": "79~99년",
+    "photo": "models/review-selected/daangn-3353.png"
+  },
+  "1616": {
+    "brand": "벤틀리",
+    "model": "플라잉스퍼",
+    "name": "플라잉스퍼",
+    "period": "14~18년",
+    "photo": "models/review-selected/daangn-1062.png"
+  },
+  "1617": {
+    "brand": "알파로메오",
+    "model": "4C",
+    "name": "4C",
+    "period": "13~20년",
+    "photo": "models/review-selected/daangn-2665.png"
+  },
+  "1618": {
+    "brand": "맥라렌",
+    "model": "650S",
+    "name": "650S",
+    "period": "14~17년",
+    "photo": "models/review-selected/danawa-3266.png"
+  },
+  "1620": {
+    "brand": "테슬라",
+    "model": "모델 S",
+    "name": "모델 S",
+    "period": "12년~현재",
+    "photo": "models/review-selected/daangn-1091.png"
+  },
+  "1621": {
+    "brand": "캐딜락",
+    "model": "CTS",
+    "name": "CTS",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-796.png"
+  },
+  "1622": {
+    "brand": "렉서스",
+    "model": "NX",
+    "name": "NX",
+    "period": "14~21년",
+    "photo": "models/review-selected/daangn-1039.png"
+  },
+  "1626": {
+    "brand": "스즈키",
+    "model": "허슬러",
+    "name": "허슬러",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-1520.png"
+  },
+  "1632": {
+    "brand": "알파로메오",
+    "model": "줄리에타",
+    "name": "줄리에타",
+    "period": "10~20년",
+    "photo": "models/review-selected/daangn-708.png"
+  },
+  "1635": {
+    "brand": "링컨",
+    "model": "MKC",
+    "name": "MKC",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-1037.png"
+  },
+  "1637": {
+    "brand": "혼다",
+    "model": "N-ONE",
+    "name": "N-ONE",
+    "period": "12년~현재",
+    "photo": "models/review-selected/daangn-2948.png"
+  },
+  "1639": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "티볼리",
+    "name": "티볼리",
+    "period": "15~17년",
+    "photo": "models/review-selected/daangn-1052.png"
+  },
+  "1640": {
+    "brand": "푸조",
+    "model": "2008",
+    "name": "2008",
+    "period": "13~20년",
+    "photo": "models/review-selected/daangn-1040.png"
+  },
+  "1642": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM5",
+    "name": "SM5 노바",
+    "period": "15~19년",
+    "photo": "models/review-selected/daangn-1051.png"
+  },
+  "1643": {
+    "brand": "기아",
+    "model": "모닝",
+    "name": "더 뉴 모닝",
+    "period": "15~17년",
+    "photo": "models/review-selected/daangn-1053.png"
+  },
+  "1649": {
+    "brand": "현대",
+    "model": "i40",
+    "name": "더 뉴 i40",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-1057.png"
+  },
+  "1651": {
+    "brand": "렉서스",
+    "model": "RC",
+    "name": "RC",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-1087.png"
+  },
+  "1652": {
+    "brand": "닛산",
+    "model": "캐시카이",
+    "name": "캐시카이",
+    "period": "14년~현재",
+    "photo": "models/review-selected/danawa-3196.png"
+  },
+  "1654": {
+    "brand": "토요타",
+    "model": "프리우스",
+    "name": "프리우스V",
+    "period": "12년~현재",
+    "photo": "models/review-selected/daangn-1089.png"
+  },
+  "1655": {
+    "brand": "혼다",
+    "model": "N-BOX",
+    "name": "N-BOX",
+    "period": "12년~현재",
+    "photo": "models/review-selected/daangn-2407.png"
+  },
+  "1658": {
+    "brand": "다이하쓰",
+    "model": "웨이크",
+    "name": "웨이크",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-2731.png"
+  },
+  "1659": {
+    "brand": "기아",
+    "model": "프라이드",
+    "name": "더 뉴 프라이드",
+    "period": "15~17년",
+    "photo": "models/review-selected/daangn-1050.png"
+  },
+  "1662": {
+    "brand": "기아",
+    "model": "K5",
+    "name": "K5 2세대",
+    "period": "15~18년",
+    "photo": "models/review-selected/daangn-1560.png"
+  },
+  "1663": {
+    "brand": "혼다",
+    "model": "S660",
+    "name": "S660",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-2666.png"
+  },
+  "1665": {
+    "brand": "포톤",
+    "model": "툰랜드",
+    "name": "툰랜드",
+    "period": "12년~현재",
+    "photo": "models/review-selected/daangn-2578.png"
+  },
+  "1666": {
+    "brand": "랜드로버",
+    "model": "디스커버리 스포츠",
+    "name": "디스커버리 스포츠",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-1475.png"
+  },
+  "1667": {
+    "brand": "쉐보레(국산)",
+    "model": "스파크",
+    "name": "더 넥스트 스파크",
+    "period": "15~18년",
+    "photo": "models/review-selected/danawa-3255.png"
+  },
+  "1669": {
+    "brand": "쉐보레(국산)",
+    "model": "임팔라",
+    "name": "임팔라",
+    "period": "15년~현재",
+    "photo": "models/review-selected/danawa-3277.png"
+  },
+  "1675": {
+    "brand": "기아",
+    "model": "스포티지",
+    "name": "스포티지 4세대",
+    "period": "15~18년",
+    "photo": "models/review-selected/daangn-1574.png"
+  },
+  "1677": {
+    "brand": "재규어",
+    "model": "XE",
+    "name": "XE",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-1533.png"
+  },
+  "1678": {
+    "brand": "크라이슬러",
+    "model": "300C",
+    "name": "더 뉴 300C",
+    "period": "12년~현재",
+    "photo": "models/review-selected/danawa-2460.png"
+  },
+  "1679": {
+    "brand": "아우디",
+    "model": "TT",
+    "name": "뉴 TTS",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-3435.png"
+  },
+  "1683": {
+    "brand": "쉐보레(국산)",
+    "model": "크루즈",
+    "name": "어메이징 뉴 크루즈",
+    "period": "15~17년",
+    "photo": "models/review-selected/daangn-1549.png"
+  },
+  "1687": {
+    "brand": "포드",
+    "model": "쿠가",
+    "name": "쿠가",
+    "period": "12~19년",
+    "photo": "models/review-selected/daangn-1591.png"
+  },
+  "1689": {
+    "brand": "기아",
+    "model": "K3",
+    "name": "더 뉴 K3",
+    "period": "15~18년",
+    "photo": "models/review-selected/daangn-1588.png"
+  },
+  "1693": {
+    "brand": "맥라렌",
+    "model": "570S",
+    "name": "570S",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-1650.png"
+  },
+  "1694": {
+    "brand": "지프",
+    "model": "레니게이드",
+    "name": "레니게이드",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-1573.png"
+  },
+  "1697": {
+    "brand": "현대",
+    "model": "포니",
+    "name": "포니2",
+    "period": "82~90",
+    "photo": "models/review-selected/daangn-1644.png"
+  },
+  "1698": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM6",
+    "name": "SM6",
+    "period": "16~20년",
+    "photo": "models/review-selected/danawa-3319.png"
+  },
+  "1699": {
+    "brand": "제네시스",
+    "model": "EQ900",
+    "name": "EQ900",
+    "period": "15~18년",
+    "photo": "models/review-selected/daangn-1594.png"
+  },
+  "1701": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "티볼리",
+    "name": "티볼리 에어",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-1604.png"
+  },
+  "1703": {
+    "brand": "아우디",
+    "model": "Q7",
+    "name": "Q7",
+    "period": "16년~현재",
+    "photo": "models/review-selected/danawa-3344.png"
+  },
+  "1709": {
+    "brand": "아우디",
+    "model": "A4",
+    "name": "A4",
+    "period": "16년~현재",
+    "photo": "models/review-selected/danawa-3363.png"
+  },
+  "1710": {
+    "brand": "벤츠",
+    "model": "GLS클래스",
+    "name": "GLS클래스",
+    "period": "16~19년",
+    "photo": "models/review-selected/daangn-1590.png"
+  },
+  "1715": {
+    "brand": "벤츠",
+    "model": "V클래스",
+    "name": "V클래스",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-3146.png"
+  },
+  "1716": {
+    "brand": "볼보",
+    "model": "XC90",
+    "name": "XC90",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-1390.png"
+  },
+  "1718": {
+    "brand": "다이하쓰",
+    "model": "캐스트",
+    "name": "캐스트",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-3129.png"
+  },
+  "1720": {
+    "brand": "제네시스",
+    "model": "G80",
+    "name": "G80",
+    "period": "16년~20년",
+    "photo": "models/review-selected/daangn-2515.png"
+  },
+  "1721": {
+    "brand": "재규어",
+    "model": "XF",
+    "name": "뉴 XF",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-1597.png"
+  },
+  "1725": {
+    "brand": "폭스바겐",
+    "model": "업!",
+    "name": "업!",
+    "period": "11~현재",
+    "photo": "models/review-selected/daangn-2818.png"
+  },
+  "1729": {
+    "brand": "기아",
+    "model": "K5",
+    "name": "K5 하이브리드 2세대",
+    "period": "15~18년",
+    "photo": "models/review-selected/daangn-1592.png"
+  },
+  "1730": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "코란도",
+    "name": "더 뉴 코란도 스포츠",
+    "period": "16~18년",
+    "photo": "models/review-selected/daangn-2520.png"
+  },
+  "1731": {
+    "brand": "재규어",
+    "model": "F페이스",
+    "name": "F페이스",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-1595.png"
+  },
+  "1735": {
+    "brand": "캐딜락",
+    "model": "CT6",
+    "name": "CT6",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2525.png"
+  },
+  "1736": {
+    "brand": "혼다",
+    "model": "HR-V",
+    "name": "HR-V",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2508.png"
+  },
+  "1738": {
+    "brand": "포르쉐",
+    "model": "718",
+    "name": "718 박스터",
+    "period": "16년~현재",
+    "photo": "models/review-selected/danawa-3336.png"
+  },
+  "1739": {
+    "brand": "크라이슬러",
+    "model": "200",
+    "name": "200",
+    "period": "15~17년",
+    "photo": "models/review-selected/daangn-811.png"
+  },
+  "1740": {
+    "brand": "맥라렌",
+    "model": "675LT",
+    "name": "675LT",
+    "period": "15~17년",
+    "photo": "models/review-selected/daangn-2667.png"
+  },
+  "1742": {
+    "brand": "기아",
+    "model": "쏘울",
+    "name": "더 뉴 쏘울",
+    "period": "16~19년",
+    "photo": "models/review-selected/daangn-2527.png"
+  },
+  "1743": {
+    "brand": "르노코리아(삼성)",
+    "model": "QM6",
+    "name": "QM6",
+    "period": "16년~19년",
+    "photo": "models/review-selected/danawa-3364.png"
+  },
+  "1744": {
+    "brand": "시트로엥",
+    "model": "C",
+    "name": "C4 피카소",
+    "period": "13년~현재",
+    "photo": "models/review-selected/danawa-3227.png"
+  },
+  "1745": {
+    "brand": "시트로엥",
+    "model": "C",
+    "name": "그랜드 C4 피카소",
+    "period": "13~18년",
+    "photo": "models/review-selected/danawa-3136.png"
+  },
+  "1746": {
+    "brand": "시트로엥",
+    "model": "C",
+    "name": "C4 칵투스",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2522.png"
+  },
+  "1748": {
+    "brand": "쉐보레(국산)",
+    "model": "아베오",
+    "name": "더 뉴 아베오",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2556.png"
+  },
+  "1754": {
+    "brand": "인피니티",
+    "model": "QX",
+    "name": "QX70",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-964.png"
+  },
+  "1755": {
+    "brand": "인피니티",
+    "model": "QX",
+    "name": "QX60",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-969.png"
+  },
+  "1756": {
+    "brand": "인피니티",
+    "model": "QX",
+    "name": "QX50",
+    "period": "14~18년",
+    "photo": "models/review-selected/daangn-966.png"
+  },
+  "1758": {
+    "brand": "인피니티",
+    "model": "Q",
+    "name": "Q70",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-963.png"
+  },
+  "1759": {
+    "brand": "인피니티",
+    "model": "Q",
+    "name": "Q60",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-962.png"
+  },
+  "1760": {
+    "brand": "인피니티",
+    "model": "Q",
+    "name": "Q50",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-968.png"
+  },
+  "1761": {
+    "brand": "인피니티",
+    "model": "Q",
+    "name": "Q30",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2524.png"
+  },
+  "1763": {
+    "brand": "벤츠",
+    "model": "SLC클래스",
+    "name": "SLC클래스",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2530.png"
+  },
+  "1764": {
+    "brand": "아우디",
+    "model": "TT",
+    "name": "뉴 TT [8S]",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-1581.png"
+  },
+  "1765": {
+    "brand": "볼보",
+    "model": "S90",
+    "name": "S90",
+    "period": "16년~현재",
+    "photo": "models/review-selected/danawa-3399.png"
+  },
+  "1768": {
+    "brand": "아우디",
+    "model": "A6",
+    "name": "A6",
+    "period": "12~18년",
+    "photo": "models/review-selected/daangn-351.png"
+  },
+  "1772": {
+    "brand": "쉐보레(국산)",
+    "model": "트랙스",
+    "name": "더 뉴 트랙스",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2560.png"
+  },
+  "1773": {
+    "brand": "벤츠",
+    "model": "B클래스 (마이비)",
+    "name": "B클래스",
+    "period": "12~18년",
+    "photo": "models/review-selected/daangn-1102.png"
+  },
+  "1776": {
+    "brand": "벤츠",
+    "model": "SLK클래스",
+    "name": "SLK클래스",
+    "period": "11~16년",
+    "photo": "models/review-selected/daangn-1156.png"
+  },
+  "1782": {
+    "brand": "캐딜락",
+    "model": "XT5",
+    "name": "XT5",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2526.png"
+  },
+  "1785": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "코란도",
+    "name": "뉴 스타일 코란도 C",
+    "period": "17~18년",
+    "photo": "models/review-selected/daangn-2572.png"
+  },
+  "1786": {
+    "brand": "마세라티",
+    "model": "르반떼",
+    "name": "르반떼",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2566.png"
+  },
+  "1787": {
+    "brand": "피아트",
+    "model": "500",
+    "name": "500X",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-1608.png"
+  },
+  "1788": {
+    "brand": "쉐보레(국산)",
+    "model": "크루즈",
+    "name": "올 뉴 크루즈",
+    "period": "17년~현재",
+    "photo": "models/review-selected/danawa-3441.png"
+  },
+  "1793": {
+    "brand": "쉐보레(국산)",
+    "model": "볼트(VOLT) ",
+    "name": "볼트 (VOLT)",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2577.png"
+  },
+  "1795": {
+    "brand": "인피니티",
+    "model": "I",
+    "name": "I35",
+    "period": "01~04년",
+    "photo": "models/review-selected/daangn-3439.png"
+  },
+  "1798": {
+    "brand": "포드",
+    "model": "이스케이프",
+    "name": "뉴 이스케이프",
+    "period": "13~20년",
+    "photo": "models/review-selected/daangn-858.png"
+  },
+  "1821": {
+    "brand": "볼보",
+    "model": "V90",
+    "name": "V90 크로스컨트리",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2581.png"
+  },
+  "1822": {
+    "brand": "포르쉐",
+    "model": "718",
+    "name": "718 카이맨",
+    "period": "16년~현재",
+    "photo": "models/review-selected/danawa-3361.png"
+  },
+  "1825": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "G4 렉스턴",
+    "period": "17~20년",
+    "photo": "models/review-selected/daangn-2595.png"
+  },
+  "1826": {
+    "brand": "토요타",
+    "model": "프리우스",
+    "name": "프리우스 프라임",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2594.png"
+  },
+  "1828": {
+    "brand": "애스턴마틴",
+    "model": "DB11",
+    "name": "DB11",
+    "period": "17년~현재",
+    "photo": "models/review-selected/danawa-3545.png"
+  },
+  "1831": {
+    "brand": "혼다",
+    "model": "CR-V",
+    "name": "CR-V",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2592.png"
+  },
+  "1834": {
+    "brand": "혼다",
+    "model": "시빅",
+    "name": "올 뉴 시빅",
+    "period": "17~18년",
+    "photo": "models/review-selected/danawa-3481.png"
+  },
+  "1837": {
+    "brand": "푸조",
+    "model": "3008",
+    "name": "3008",
+    "period": "17년~현재",
+    "photo": "models/review-selected/danawa-3432.png"
+  },
+  "1838": {
+    "brand": "랜드로버",
+    "model": "레인지로버 벨라",
+    "name": "레인지로버 벨라",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2587.png"
+  },
+  "1839": {
+    "brand": "북기은상",
+    "model": "켄보600",
+    "name": "켄보600",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2575.png"
+  },
+  "1842": {
+    "brand": "랜드로버",
+    "model": "디스커버리",
+    "name": "디스커버리5",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2590.png"
+  },
+  "1844": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "티볼리",
+    "name": "티볼리 아머",
+    "period": "17~19년",
+    "photo": "models/review-selected/daangn-2610.png"
+  },
+  "1845": {
+    "brand": "렉서스",
+    "model": "LC",
+    "name": "LC",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2599.png"
+  },
+  "1851": {
+    "brand": "아우디",
+    "model": "S8",
+    "name": "S8",
+    "period": "13~18년",
+    "photo": "models/review-selected/daangn-366.png"
+  },
+  "1869": {
+    "brand": "르노코리아(삼성)",
+    "model": "트위지",
+    "name": "트위지",
+    "period": "17년~현재",
+    "photo": "models/review-selected/danawa-3446.png"
+  },
+  "1870": {
+    "brand": "맥라렌",
+    "model": "570GT",
+    "name": "570GT",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2727.png"
+  },
+  "1871": {
+    "brand": "현대",
+    "model": "아이오닉",
+    "name": "아이오닉 플러그인",
+    "period": "16~19년",
+    "photo": "models/review-selected/daangn-2585.png"
+  },
+  "1872": {
+    "brand": "BMW",
+    "model": "그란투리스모 (GT)",
+    "name": "3시리즈 GT",
+    "period": "13년~현재",
+    "photo": "models/review-selected/daangn-2620.png"
+  },
+  "1874": {
+    "brand": "르노코리아(삼성)",
+    "model": "QM3",
+    "name": "뉴 QM3",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2612.png"
+  },
+  "1875": {
+    "brand": "제네시스",
+    "model": "G70",
+    "name": "G70",
+    "period": "17~20년",
+    "photo": "models/review-selected/daangn-2615.png"
+  },
+  "1877": {
+    "brand": "맥라렌",
+    "model": "720S",
+    "name": "720S",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2600.png"
+  },
+  "1878": {
+    "brand": "토요타",
+    "model": "캠리",
+    "name": "캠리",
+    "period": "17~24년",
+    "photo": "models/review-selected/danawa-3486.png"
+  },
+  "1880": {
+    "brand": "아우디",
+    "model": "R8",
+    "name": "R8",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2625.png"
+  },
+  "1882": {
+    "brand": "혼다",
+    "model": "오딧세이",
+    "name": "올 뉴 오딧세이",
+    "period": "17년~현재",
+    "photo": "models/review-selected/danawa-3518.png"
+  },
+  "1884": {
+    "brand": "푸조",
+    "model": "5008",
+    "name": "5008",
+    "period": "17년~현재",
+    "photo": "models/review-selected/danawa-3514.png"
+  },
+  "1885": {
+    "brand": "페라리",
+    "model": "812",
+    "name": "812",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2605.png"
+  },
+  "1886": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM3",
+    "name": "SM3 Z.E",
+    "period": "13년~현재",
+    "photo": "models/review-selected/daangn-950.png"
+  },
+  "1889": {
+    "brand": "렉서스",
+    "model": "LS",
+    "name": "LS",
+    "period": "17년~현재",
+    "photo": "models/review-selected/danawa-3534.png"
+  },
+  "1892": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "렉스턴 스포츠",
+    "period": "18~21년",
+    "photo": "models/review-selected/daangn-2633.png"
+  },
+  "1893": {
+    "brand": "기아",
+    "model": "K5",
+    "name": "더 뉴 K5 2세대",
+    "period": "18~20년",
+    "photo": "models/review-selected/daangn-2635.png"
+  },
+  "1894": {
+    "brand": "토요타",
+    "model": "벨파이어",
+    "name": "벨파이어",
+    "period": "08~현재",
+    "photo": "models/review-selected/daangn-3201.png"
+  },
+  "1895": {
+    "brand": "폭스바겐",
+    "model": "파사트",
+    "name": "파사트 GT",
+    "period": "18년~현재",
+    "photo": "models/review-selected/danawa-3553.png"
+  },
+  "1901": {
+    "brand": "토요타",
+    "model": "프리우스",
+    "name": "프리우스C",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2648.png"
+  },
+  "1904": {
+    "brand": "현대",
+    "model": "엘란트라",
+    "name": "엘란트라",
+    "period": "90~93년",
+    "photo": "models/review-selected/daangn-1008.png"
+  },
+  "1905": {
+    "brand": "재규어",
+    "model": "E페이스",
+    "name": "E페이스",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2609.png"
+  },
+  "1906": {
+    "brand": "폭스바겐",
+    "model": "티구안",
+    "name": "티구안",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2641.png"
+  },
+  "1907": {
+    "brand": "아우디",
+    "model": "A8",
+    "name": "A8",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2825.png"
+  },
+  "1909": {
+    "brand": "혼다",
+    "model": "어코드",
+    "name": "어코드",
+    "period": "18~22년",
+    "photo": "models/review-selected/daangn-2671.png"
+  },
+  "1910": {
+    "brand": "르노코리아(삼성)",
+    "model": "클리오",
+    "name": "클리오",
+    "period": "18년~현재",
+    "photo": "models/review-selected/danawa-3421.png"
+  },
+  "1912": {
+    "brand": "기아",
+    "model": "K5",
+    "name": "더 뉴 K5 하이브리드 2세대",
+    "period": "18~19년",
+    "photo": "models/review-selected/daangn-2672.png"
+  },
+  "1914": {
+    "brand": "쉐보레(국산)",
+    "model": "스파크",
+    "name": "더 뉴 스파크",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2673.png"
+  },
+  "1915": {
+    "brand": "쉐보레(국산)",
+    "model": "이쿼녹스",
+    "name": "이쿼녹스",
+    "period": "18년~현재",
+    "photo": "models/review-selected/danawa-3552.png"
+  },
+  "1916": {
+    "brand": "아우디",
+    "model": "Q2",
+    "name": "Q2",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2807.png"
+  },
+  "1923": {
+    "brand": "지프",
+    "model": "컴패스",
+    "name": "컴패스",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2685.png"
+  },
+  "1927": {
+    "brand": "토요타",
+    "model": "C-HR",
+    "name": "C-HR",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2674.png"
+  },
+  "1929": {
+    "brand": "지프",
+    "model": "랭글러",
+    "name": "랭글러",
+    "period": "18년~현재",
+    "photo": "models/review-selected/danawa-3612.png"
+  },
+  "1937": {
+    "brand": "스즈키",
+    "model": "스페시아",
+    "name": "스페시아",
+    "period": "13년~현재",
+    "photo": "models/review-selected/daangn-3037.png"
+  },
+  "1938": {
+    "brand": "재규어",
+    "model": "I페이스",
+    "name": "I페이스",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2655.png"
+  },
+  "1940": {
+    "brand": "렉서스",
+    "model": "ES",
+    "name": "ES",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2693.png"
+  },
+  "1941": {
+    "brand": "미쯔오카",
+    "model": "레인보우",
+    "name": "레인보우",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-3442.png"
+  },
+  "1942": {
+    "brand": "르노코리아(삼성)",
+    "model": "마스터",
+    "name": "마스터",
+    "period": "18~20년",
+    "photo": "models/review-selected/danawa-3629.png"
+  },
+  "1946": {
+    "brand": "토요타",
+    "model": "아발론",
+    "name": "아발론",
+    "period": "18년~현재",
+    "photo": "models/review-selected/danawa-3606.png"
+  },
+  "1950": {
+    "brand": "쉐보레(국산)",
+    "model": "말리부",
+    "name": "더 뉴 말리부",
+    "period": "18년~현재",
+    "photo": "models/review-selected/danawa-3603.png"
+  },
+  "1951": {
+    "brand": "제네시스",
+    "model": "G90",
+    "name": "G90",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2707.png"
+  },
+  "1952": {
+    "brand": "테슬라",
+    "model": "모델 X",
+    "name": "모델 X",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-1092.png"
+  },
+  "1955": {
+    "brand": "폭스바겐",
+    "model": "아테온",
+    "name": "아테온",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2634.png"
+  },
+  "1957": {
+    "brand": "맥라렌",
+    "model": "600LT",
+    "name": "600LT",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2713.png"
+  },
+  "1958": {
+    "brand": "인피니티",
+    "model": "QX",
+    "name": "QX30",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2704.png"
+  },
+  "1959": {
+    "brand": "폭스바겐",
+    "model": "아틀라스",
+    "name": "아틀라스",
+    "period": "17~24년",
+    "photo": "models/review-selected/daangn-2802.png"
+  },
+  "1960": {
+    "brand": "닛산",
+    "model": "엑스트레일",
+    "name": "엑스트레일",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2710.png"
+  },
+  "1961": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "렉스턴 스포츠 칸",
+    "period": "19~21년",
+    "photo": "models/review-selected/daangn-2717.png"
+  },
+  "1970": {
+    "brand": "현대",
+    "model": "아이오닉",
+    "name": "더 뉴 아이오닉 하이브리드",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2721.png"
+  },
+  "1971": {
+    "brand": "현대",
+    "model": "아이오닉",
+    "name": "더 뉴 아이오닉 플러그인",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2722.png"
+  },
+  "1973": {
+    "brand": "푸조",
+    "model": "508",
+    "name": "508",
+    "period": "19년~현재",
+    "photo": "models/review-selected/danawa-3578.png"
+  },
+  "1979": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "코란도",
+    "name": "뷰티풀 코란도",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2737.png"
+  },
+  "1980": {
+    "brand": "기아",
+    "model": "쏘울",
+    "name": "쏘울 부스터 EV",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2724.png"
+  },
+  "1983": {
+    "brand": "닛산",
+    "model": "리프",
+    "name": "리프",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2702.png"
+  },
+  "1986": {
+    "brand": "렉서스",
+    "model": "UX",
+    "name": "UX",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2748.png"
+  },
+  "1989": {
+    "brand": "시트로엥",
+    "model": "C",
+    "name": "C5 에어크로스",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2758.png"
+  },
+  "1998": {
+    "brand": "토요타",
+    "model": "라브4",
+    "name": "라브4",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2766.png"
+  },
+  "2000": {
+    "brand": "링컨",
+    "model": "노틸러스",
+    "name": "노틸러스",
+    "period": "19~23년",
+    "photo": "models/review-selected/daangn-2738.png"
+  },
+  "2001": {
+    "brand": "캐딜락",
+    "model": "XTS",
+    "name": "XTS",
+    "period": "13년~현재",
+    "photo": "models/review-selected/daangn-2756.png"
+  },
+  "2013": {
+    "brand": "맥라렌",
+    "model": "540C",
+    "name": "540C",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2977.png"
+  },
+  "2015": {
+    "brand": "알파로메오",
+    "model": "줄리아",
+    "name": "줄리아",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-2803.png"
+  },
+  "2021": {
+    "brand": "아우디",
+    "model": "A5",
+    "name": "A5",
+    "period": "17년~현재",
+    "photo": "models/review-selected/danawa-3711.png"
+  },
+  "2024": {
+    "brand": "지프",
+    "model": "글래디에이터",
+    "name": "글래디에이터",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2983.png"
+  },
+  "2025": {
+    "brand": "쉐보레(국산)",
+    "model": "트래버스",
+    "name": "트래버스",
+    "period": "19년~현재",
+    "photo": "models/review-selected/danawa-3543.png"
+  },
+  "2026": {
+    "brand": "쉐보레(국산)",
+    "model": "콜로라도",
+    "name": "콜로라도",
+    "period": "19~20년",
+    "photo": "models/review-selected/danawa-3686.png"
+  },
+  "2027": {
+    "brand": "쉐보레(국산)",
+    "model": "카마로",
+    "name": "카마로",
+    "period": "11년~15년",
+    "photo": "models/review-selected/daangn-215.png"
+  },
+  "2028": {
+    "brand": "쉐보레(국산)",
+    "model": "카마로",
+    "name": "올 뉴 카마로 SS",
+    "period": "16년~18년",
+    "photo": "models/review-selected/daangn-2507.png"
+  },
+  "2029": {
+    "brand": "쉐보레(국산)",
+    "model": "카마로",
+    "name": "더 뉴 카마로 SS",
+    "period": "18~22년",
+    "photo": "models/review-selected/daangn-2718.png"
+  },
+  "2030": {
+    "brand": "쉐보레(국산)",
+    "model": "콜벳",
+    "name": "콜벳",
+    "period": "12~13년",
+    "photo": "models/review-selected/daangn-282.png"
+  },
+  "2061": {
+    "brand": "스마트",
+    "model": "로드스터",
+    "name": "로드스터",
+    "period": "03~06년",
+    "photo": "models/review-selected/daangn-347.png"
+  },
+  "2069": {
+    "brand": "스마트",
+    "model": "포투",
+    "name": "포투",
+    "period": "08~16년",
+    "photo": "models/review-selected/daangn-345.png"
+  },
+  "2070": {
+    "brand": "스마트",
+    "model": "포투",
+    "name": "포투",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-1579.png"
+  },
+  "2071": {
+    "brand": "스마트",
+    "model": "포포",
+    "name": "포포",
+    "period": "04~06년",
+    "photo": "models/review-selected/daangn-346.png"
+  },
+  "2072": {
+    "brand": "스마트",
+    "model": "포포",
+    "name": "포포",
+    "period": "14년~현재",
+    "photo": "models/review-selected/daangn-1651.png"
+  },
+  "2075": {
+    "brand": "랜드로버",
+    "model": "레인지로버 이보크",
+    "name": "올 뉴 레인지로버 이보크",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2763.png"
+  },
+  "2088": {
+    "brand": "현대",
+    "model": "코나",
+    "name": "코나 하이브리드",
+    "period": "19~20년",
+    "photo": "models/review-selected/daangn-2791.png"
+  },
+  "2089": {
+    "brand": "포드",
+    "model": "익스플로러",
+    "name": "익스플로러",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2801.png"
+  },
+  "2090": {
+    "brand": "테슬라",
+    "model": "모델 3",
+    "name": "모델 3",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2792.png"
+  },
+  "2091": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "티볼리",
+    "name": "베리 뉴 티볼리",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2771.png"
+  },
+  "2093": {
+    "brand": "기아",
+    "model": "봉고",
+    "name": "더 뉴 봉고3",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2804.png"
+  },
+  "2096": {
+    "brand": "아우디",
+    "model": "A6",
+    "name": "A6",
+    "period": "19년~현재",
+    "photo": "models/review-selected/danawa-3713.png"
+  },
+  "2097": {
+    "brand": "벤츠",
+    "model": "EQC",
+    "name": "EQC",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2822.png"
+  },
+  "2098": {
+    "brand": "페라리",
+    "model": "F8",
+    "name": "F8",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2786.png"
+  },
+  "2100": {
+    "brand": "맥라렌",
+    "model": "GT",
+    "name": "GT",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2805.png"
+  },
+  "2102": {
+    "brand": "푸조",
+    "model": "508",
+    "name": "508 SW",
+    "period": "19년~현재",
+    "photo": "models/review-selected/danawa-3744.png"
+  },
+  "2103": {
+    "brand": "시트로엥",
+    "model": "C",
+    "name": "C3 에어크로스",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2759.png"
+  },
+  "2104": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "로디우스",
+    "name": "로디우스 유로",
+    "period": "12~13년",
+    "photo": "models/review-selected/daangn-289.png"
+  },
+  "2105": {
+    "brand": "기아",
+    "model": "K5",
+    "name": "K5 3세대",
+    "period": "19~23년",
+    "photo": "models/review-selected/daangn-2828.png"
+  },
+  "2106": {
+    "brand": "기아",
+    "model": "K5",
+    "name": "K5 하이브리드 3세대",
+    "period": "19~23년",
+    "photo": "models/review-selected/daangn-2829.png"
+  },
+  "2109": {
+    "brand": "현대",
+    "model": "포터",
+    "name": "포터2 일렉트릭",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2827.png"
+  },
+  "2113": {
+    "brand": "혼다",
+    "model": "시빅",
+    "name": "올 뉴 시빅 스포츠",
+    "period": "19~20년",
+    "photo": "models/review-selected/danawa-3689.png"
+  },
+  "2115": {
+    "brand": "벤츠",
+    "model": "C클래스",
+    "name": "C클래스",
+    "period": "93~00년",
+    "photo": "models/review-selected/daangn-1105.png"
+  },
+  "2117": {
+    "brand": "벤츠",
+    "model": "E클래스",
+    "name": "E클래스",
+    "period": "95~02년",
+    "photo": "models/review-selected/daangn-1115.png"
+  },
+  "2122": {
+    "brand": "BMW",
+    "model": "3시리즈",
+    "name": "3시리즈",
+    "period": "75~94년",
+    "photo": "models/review-selected/daangn-1127.png"
+  },
+  "2123": {
+    "brand": "BMW",
+    "model": "3시리즈",
+    "name": "3시리즈",
+    "period": "90~00년",
+    "photo": "models/review-selected/daangn-1138.png"
+  },
+  "2125": {
+    "brand": "BMW",
+    "model": "5시리즈",
+    "name": "5시리즈",
+    "period": "72~96년",
+    "photo": "models/review-selected/daangn-1191.png"
+  },
+  "2129": {
+    "brand": "BMW",
+    "model": "7시리즈",
+    "name": "7시리즈",
+    "period": "77~94년",
+    "photo": "models/review-selected/daangn-1222.png"
+  },
+  "2130": {
+    "brand": "BMW",
+    "model": "그란투리스모 (GT)",
+    "name": "6시리즈 GT",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2614.png"
+  },
+  "2136": {
+    "brand": "BMW",
+    "model": "X3",
+    "name": "X3",
+    "period": "04~10년",
+    "photo": "models/review-selected/daangn-1322.png"
+  },
+  "2141": {
+    "brand": "BMW",
+    "model": "X5",
+    "name": "X5",
+    "period": "00~06년",
+    "photo": "models/review-selected/daangn-1348.png"
+  },
+  "2151": {
+    "brand": "BMW",
+    "model": "M3",
+    "name": "M3",
+    "period": "86~91년",
+    "photo": "models/review-selected/daangn-1274.png"
+  },
+  "2163": {
+    "brand": "BMW",
+    "model": "M6",
+    "name": "M6",
+    "period": "83~89년",
+    "photo": "models/review-selected/daangn-1289.png"
+  },
+  "2171": {
+    "brand": "BMW",
+    "model": "X3 M",
+    "name": "X3 M",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2799.png"
+  },
+  "2172": {
+    "brand": "BMW",
+    "model": "X4 M",
+    "name": "X4 M",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2800.png"
+  },
+  "2173": {
+    "brand": "BMW",
+    "model": "X5 M",
+    "name": "X5 M",
+    "period": "10~13년",
+    "photo": "models/review-selected/daangn-1553.png"
+  },
+  "2174": {
+    "brand": "BMW",
+    "model": "X5 M",
+    "name": "X5 M",
+    "period": "15~19년",
+    "photo": "models/review-selected/danawa-3758.png"
+  },
+  "2175": {
+    "brand": "BMW",
+    "model": "X6 M",
+    "name": "X6 M",
+    "period": "09~14년",
+    "photo": "models/review-selected/daangn-1561.png"
+  },
+  "2176": {
+    "brand": "BMW",
+    "model": "X6 M",
+    "name": "X6 M",
+    "period": "15~19년",
+    "photo": "models/review-selected/danawa-3759.png"
+  },
+  "2178": {
+    "brand": "벤츠",
+    "model": "M클래스",
+    "name": "M클래스",
+    "period": "97~05년",
+    "photo": "models/review-selected/daangn-331.png"
+  },
+  "2179": {
+    "brand": "BMW",
+    "model": "Z4",
+    "name": "Z4",
+    "period": "02~08년",
+    "photo": "models/review-selected/daangn-1361.png"
+  },
+  "2180": {
+    "brand": "BMW",
+    "model": "Z4",
+    "name": "Z4",
+    "period": "09~16년",
+    "photo": "models/review-selected/daangn-320.png"
+  },
+  "2181": {
+    "brand": "BMW",
+    "model": "Z4",
+    "name": "Z4",
+    "period": "19년~현재",
+    "photo": "models/review-selected/danawa-3682.png"
+  },
+  "2186": {
+    "brand": "벤츠",
+    "model": "SL클래스",
+    "name": "SL클래스",
+    "period": "54~02년",
+    "photo": "models/review-selected/daangn-1150.png"
+  },
+  "2187": {
+    "brand": "벤츠",
+    "model": "CL클래스",
+    "name": "CL클래스",
+    "period": "92~99년",
+    "photo": "models/review-selected/daangn-1109.png"
+  },
+  "2188": {
+    "brand": "아우디",
+    "model": "A3",
+    "name": "A3",
+    "period": "96~03년",
+    "photo": "models/review-selected/danawa-2849.png"
+  },
+  "2189": {
+    "brand": "아우디",
+    "model": "A4",
+    "name": "A4",
+    "period": "01~06년",
+    "photo": "models/review-selected/daangn-1185.png"
+  },
+  "2190": {
+    "brand": "아우디",
+    "model": "A4",
+    "name": "A4",
+    "period": "94~01년",
+    "photo": "models/review-selected/danawa-2852.png"
+  },
+  "2192": {
+    "brand": "폭스바겐",
+    "model": "골프",
+    "name": "골프",
+    "period": "08~14년",
+    "photo": "models/review-selected/daangn-1180.png"
+  },
+  "2193": {
+    "brand": "폭스바겐",
+    "model": "골프",
+    "name": "골프",
+    "period": "04~09년",
+    "photo": "models/review-selected/daangn-1178.png"
+  },
+  "2194": {
+    "brand": "폭스바겐",
+    "model": "골프",
+    "name": "골프",
+    "period": "97~04년",
+    "photo": "models/review-selected/daangn-1177.png"
+  },
+  "2195": {
+    "brand": "폭스바겐",
+    "model": "골프",
+    "name": "골프",
+    "period": "91~99년",
+    "photo": "models/review-selected/daangn-1170.png"
+  },
+  "2196": {
+    "brand": "폭스바겐",
+    "model": "골프",
+    "name": "골프",
+    "period": "74~92년",
+    "photo": "models/review-selected/daangn-1168.png"
+  },
+  "2197": {
+    "brand": "폭스바겐",
+    "model": "폴로",
+    "name": "폴로",
+    "period": "75~94년",
+    "photo": "models/review-selected/daangn-1137.png"
+  },
+  "2198": {
+    "brand": "폭스바겐",
+    "model": "폴로",
+    "name": "폴로",
+    "period": "94~02년",
+    "photo": "models/review-selected/daangn-1134.png"
+  },
+  "2199": {
+    "brand": "폭스바겐",
+    "model": "폴로",
+    "name": "폴로",
+    "period": "02~09년",
+    "photo": "models/review-selected/daangn-1135.png"
+  },
+  "2201": {
+    "brand": "아우디",
+    "model": "A6",
+    "name": "A6",
+    "period": "94~97년",
+    "photo": "models/review-selected/danawa-2856.png"
+  },
+  "2202": {
+    "brand": "폭스바겐",
+    "model": "시로코",
+    "name": "시로코",
+    "period": "74~92년",
+    "photo": "models/review-selected/daangn-1175.png"
+  },
+  "2203": {
+    "brand": "폭스바겐",
+    "model": "제타",
+    "name": "제타",
+    "period": "79~92년",
+    "photo": "models/review-selected/daangn-1160.png"
+  },
+  "2204": {
+    "brand": "폭스바겐",
+    "model": "제타",
+    "name": "제타",
+    "period": "92~99년",
+    "photo": "models/review-selected/daangn-1162.png"
+  },
+  "2205": {
+    "brand": "폭스바겐",
+    "model": "제타",
+    "name": "제타",
+    "period": "99~06년",
+    "photo": "models/review-selected/daangn-1163.png"
+  },
+  "2206": {
+    "brand": "폭스바겐",
+    "model": "제타",
+    "name": "제타",
+    "period": "05~11년",
+    "photo": "models/review-selected/daangn-1164.png"
+  },
+  "2207": {
+    "brand": "폭스바겐",
+    "model": "파사트",
+    "name": "파사트",
+    "period": "73~05년",
+    "photo": "models/review-selected/daangn-1139.png"
+  },
+  "2208": {
+    "brand": "폭스바겐",
+    "model": "파사트",
+    "name": "파사트",
+    "period": "05~11년",
+    "photo": "models/review-selected/daangn-1144.png"
+  },
+  "2210": {
+    "brand": "아우디",
+    "model": "A8",
+    "name": "A8",
+    "period": "94~02년",
+    "photo": "models/review-selected/daangn-1196.png"
+  },
+  "2211": {
+    "brand": "제네시스",
+    "model": "GV80",
+    "name": "GV80",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2835.png"
+  },
+  "2213": {
+    "brand": "기아",
+    "model": "봉고",
+    "name": "봉고3 EV",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2834.png"
+  },
+  "2214": {
+    "brand": "쉐보레(국산)",
+    "model": "트레일블레이저",
+    "name": "트레일블레이저",
+    "period": "20년~현재",
+    "photo": "models/review-selected/danawa-3754.png"
+  },
+  "2216": {
+    "brand": "링컨",
+    "model": "에비에이터",
+    "name": "에비에이터",
+    "period": "20년~현재",
+    "photo": "models/review-selected/danawa-3640.png"
+  },
+  "2217": {
+    "brand": "애스턴마틴",
+    "model": "DBX",
+    "name": "DBX",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2840.png"
+  },
+  "2219": {
+    "brand": "폭스바겐",
+    "model": "투아렉",
+    "name": "투아렉",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2841.png"
+  },
+  "2221": {
+    "brand": "아우디",
+    "model": "RS Q8",
+    "name": "RS Q8",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2974.png"
+  },
+  "2222": {
+    "brand": "폭스바겐",
+    "model": "T6 (트랜스포터)",
+    "name": "T6",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-3272.png"
+  },
+  "2223": {
+    "brand": "렉서스",
+    "model": "IS",
+    "name": "IS",
+    "period": "98~05년",
+    "photo": "models/review-selected/danawa-2906.png"
+  },
+  "2224": {
+    "brand": "렉서스",
+    "model": "ES",
+    "name": "ES",
+    "period": "01~06년",
+    "photo": "models/review-selected/danawa-2903.png"
+  },
+  "2226": {
+    "brand": "렉서스",
+    "model": "ES",
+    "name": "ES",
+    "period": "89~01년",
+    "photo": "models/review-selected/daangn-1227.png"
+  },
+  "2227": {
+    "brand": "렉서스",
+    "model": "GS",
+    "name": "GS",
+    "period": "91~05년",
+    "photo": "models/review-selected/daangn-1233.png"
+  },
+  "2228": {
+    "brand": "렉서스",
+    "model": "LS",
+    "name": "LS",
+    "period": "89~00년",
+    "photo": "models/review-selected/daangn-1236.png"
+  },
+  "2229": {
+    "brand": "렉서스",
+    "model": "SC",
+    "name": "SC",
+    "period": "91~00년",
+    "photo": "models/review-selected/daangn-1239.png"
+  },
+  "2230": {
+    "brand": "렉서스",
+    "model": "RX",
+    "name": "RX",
+    "period": "97~03년",
+    "photo": "models/review-selected/danawa-2909.png"
+  },
+  "2231": {
+    "brand": "렉서스",
+    "model": "RX",
+    "name": "RX",
+    "period": "03~09년",
+    "photo": "models/review-selected/danawa-2908.png"
+  },
+  "2232": {
+    "brand": "벤틀리",
+    "model": "플라잉스퍼",
+    "name": "플라잉스퍼",
+    "period": "19년~24년",
+    "photo": "models/review-selected/daangn-2993.png"
+  },
+  "2233": {
+    "brand": "렉서스",
+    "model": "GX",
+    "name": "GX",
+    "period": "02~09년",
+    "photo": "models/review-selected/daangn-1244.png"
+  },
+  "2235": {
+    "brand": "미니",
+    "model": "컨버터블",
+    "name": "쿠퍼 컨버터블",
+    "period": "05~08년",
+    "photo": "models/review-selected/daangn-1441.png"
+  },
+  "2236": {
+    "brand": "미니",
+    "model": "컨버터블",
+    "name": "쿠퍼 컨버터블",
+    "period": "09~16년",
+    "photo": "models/review-selected/daangn-384.png"
+  },
+  "2237": {
+    "brand": "미니",
+    "model": "컨버터블",
+    "name": "쿠퍼 컨버터블",
+    "period": "16~24년",
+    "photo": "models/review-selected/daangn-1649.png"
+  },
+  "2239": {
+    "brand": "미니",
+    "model": "클럽맨",
+    "name": "쿠퍼 클럽맨",
+    "period": "07~15년",
+    "photo": "models/review-selected/daangn-387.png"
+  },
+  "2240": {
+    "brand": "미니",
+    "model": "컨트리맨",
+    "name": "쿠퍼 컨트리맨",
+    "period": "10~16년",
+    "photo": "models/review-selected/daangn-388.png"
+  },
+  "2241": {
+    "brand": "미니",
+    "model": "쿠퍼",
+    "name": "쿠퍼",
+    "period": "01~06년",
+    "photo": "models/review-selected/daangn-1447.png"
+  },
+  "2242": {
+    "brand": "미니",
+    "model": "쿠퍼",
+    "name": "쿠퍼",
+    "period": "07~13년",
+    "photo": "models/review-selected/daangn-1448.png"
+  },
+  "2243": {
+    "brand": "GMC",
+    "model": "유콘",
+    "name": "유콘",
+    "period": "92~06년",
+    "photo": "models/review-selected/daangn-421.png"
+  },
+  "2248": {
+    "brand": "GMC",
+    "model": "시에라",
+    "name": "시에라",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-3417.png"
+  },
+  "2254": {
+    "brand": "GMC",
+    "model": "터레인",
+    "name": "터레인",
+    "period": "10~17년",
+    "photo": "models/review-selected/daangn-2749.png"
+  },
+  "2257": {
+    "brand": "BMW",
+    "model": "2시리즈",
+    "name": "2시리즈 액티브 투어러",
+    "period": "14~22년",
+    "photo": "models/review-selected/danawa-3251.png"
+  },
+  "2258": {
+    "brand": "BMW",
+    "model": "2시리즈",
+    "name": "2시리즈 그란쿠페",
+    "period": "20~24년",
+    "photo": "models/review-selected/danawa-3130.png"
+  },
+  "2260": {
+    "brand": "닛산",
+    "model": "맥시마",
+    "name": "맥시마",
+    "period": "15년~현재",
+    "photo": "models/review-selected/danawa-3278.png"
+  },
+  "2261": {
+    "brand": "닛산",
+    "model": "무라노",
+    "name": "무라노",
+    "period": "02~08년",
+    "photo": "models/review-selected/daangn-1339.png"
+  },
+  "2262": {
+    "brand": "닛산",
+    "model": "무라노",
+    "name": "무라노",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-2562.png"
+  },
+  "2264": {
+    "brand": "닛산",
+    "model": "알티마",
+    "name": "알티마",
+    "period": "07~12년",
+    "photo": "models/review-selected/daangn-1334.png"
+  },
+  "2265": {
+    "brand": "닛산",
+    "model": "알티마",
+    "name": "알티마",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2769.png"
+  },
+  "2268": {
+    "brand": "닛산",
+    "model": "패스파인더",
+    "name": "패스파인더",
+    "period": "12년~현재",
+    "photo": "models/review-selected/daangn-450.png"
+  },
+  "2269": {
+    "brand": "닛산",
+    "model": "패스파인더",
+    "name": "패스파인더",
+    "period": "85~04년",
+    "photo": "models/review-selected/daangn-1343.png"
+  },
+  "2273": {
+    "brand": "닛산",
+    "model": "180SX",
+    "name": "180SX",
+    "period": "89~98년",
+    "photo": "models/review-selected/daangn-661.png"
+  },
+  "2279": {
+    "brand": "닛산",
+    "model": "실비아",
+    "name": "실비아",
+    "period": "64~93년",
+    "photo": "models/review-selected/daangn-442.png"
+  },
+  "2282": {
+    "brand": "닛산",
+    "model": "시마",
+    "name": "시마",
+    "period": "88~91년",
+    "photo": "models/review-selected/daangn-441.png"
+  },
+  "2286": {
+    "brand": "닛산",
+    "model": "버사",
+    "name": "버사",
+    "period": "04~12년",
+    "photo": "models/review-selected/daangn-433.png"
+  },
+  "2290": {
+    "brand": "닛산",
+    "model": "마치",
+    "name": "마치",
+    "period": "82~92년",
+    "photo": "models/review-selected/daangn-430.png"
+  },
+  "2295": {
+    "brand": "현대",
+    "model": "아반떼",
+    "name": "올 뉴 아반떼 [CN7]",
+    "period": "20년~23년",
+    "photo": "models/review-selected/daangn-2854.png"
+  },
+  "2296": {
+    "brand": "기아",
+    "model": "쏘렌토",
+    "name": "쏘렌토 4세대",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2848.png"
+  },
+  "2297": {
+    "brand": "르노코리아(삼성)",
+    "model": "XM3",
+    "name": "XM3",
+    "period": "20년~현재",
+    "photo": "models/review-selected/danawa-3701.png"
+  },
+  "2298": {
+    "brand": "아우디",
+    "model": "A7",
+    "name": "A7",
+    "period": "20년~현재",
+    "photo": "models/review-selected/danawa-3537.png"
+  },
+  "2299": {
+    "brand": "캐딜락",
+    "model": "XT6",
+    "name": "XT6",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2849.png"
+  },
+  "2301": {
+    "brand": "제네시스",
+    "model": "G80",
+    "name": "더 올 뉴 G80",
+    "period": "20~23년",
+    "photo": "models/review-selected/daangn-2852.png"
+  },
+  "2302": {
+    "brand": "기아",
+    "model": "텔루라이드",
+    "name": "텔루라이드",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-3009.png"
+  },
+  "2305": {
+    "brand": "르노코리아(삼성)",
+    "model": "캡처",
+    "name": "캡처",
+    "period": "20년~현재",
+    "photo": "models/review-selected/danawa-3870.png"
+  },
+  "2306": {
+    "brand": "링컨",
+    "model": "코세어",
+    "name": "올 뉴 코세어",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2929.png"
+  },
+  "2307": {
+    "brand": "아우디",
+    "model": "Q5",
+    "name": "Q5",
+    "period": "20년~현재",
+    "photo": "models/review-selected/danawa-3717.png"
+  },
+  "2308": {
+    "brand": "아우디",
+    "model": "Q3",
+    "name": "Q3",
+    "period": "20년~현재",
+    "photo": "models/review-selected/danawa-3668.png"
+  },
+  "2309": {
+    "brand": "벤츠",
+    "model": "GLS클래스",
+    "name": "GLS클래스",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2949.png"
+  },
+  "2311": {
+    "brand": "BMW",
+    "model": "X5 M",
+    "name": "X5 M",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2953.png"
+  },
+  "2312": {
+    "brand": "BMW",
+    "model": "X6 M",
+    "name": "X6 M",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2952.png"
+  },
+  "2318": {
+    "brand": "부가티",
+    "model": "시론",
+    "name": "시론",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-3070.png"
+  },
+  "2319": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM6",
+    "name": "더 뉴 SM6",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2967.png"
+  },
+  "2320": {
+    "brand": "아우디",
+    "model": "e-트론",
+    "name": "e-트론",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2959.png"
+  },
+  "2321": {
+    "brand": "토요타",
+    "model": "수프라",
+    "name": "GR 수프라",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2837.png"
+  },
+  "2322": {
+    "brand": "랜드로버",
+    "model": "디펜더",
+    "name": "올 뉴 디펜더",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2951.png"
+  },
+  "2323": {
+    "brand": "캐딜락",
+    "model": "CT4",
+    "name": "CT4",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2962.png"
+  },
+  "2324": {
+    "brand": "캐딜락",
+    "model": "CT5",
+    "name": "CT5",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2961.png"
+  },
+  "2325": {
+    "brand": "스즈키",
+    "model": "트윈",
+    "name": "트윈",
+    "period": "03~05년",
+    "photo": "models/review-selected/daangn-671.png"
+  },
+  "2326": {
+    "brand": "현대",
+    "model": "아반떼",
+    "name": "올 뉴 아반떼 하이브리드 [CN7]",
+    "period": "20년~23년",
+    "photo": "models/review-selected/daangn-2976.png"
+  },
+  "2327": {
+    "brand": "기아",
+    "model": "카니발",
+    "name": "카니발 4세대",
+    "period": "20~23년",
+    "photo": "models/review-selected/daangn-2970.png"
+  },
+  "2330": {
+    "brand": "아우디",
+    "model": "SQ5",
+    "name": "SQ5",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2973.png"
+  },
+  "2332": {
+    "brand": "르노코리아(삼성)",
+    "model": "마스터",
+    "name": "뉴 마스터",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2853.png"
+  },
+  "2333": {
+    "brand": "현대",
+    "model": "포레스트",
+    "name": "포레스트",
+    "period": "20년~현재",
+    "photo": "models/review-selected/danawa-3980.png"
+  },
+  "2334": {
+    "brand": "푸조",
+    "model": "208",
+    "name": "e-208",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2960.png"
+  },
+  "2335": {
+    "brand": "푸조",
+    "model": "2008",
+    "name": "2008",
+    "period": "20년~현재",
+    "photo": "models/review-selected/danawa-3908.png"
+  },
+  "2336": {
+    "brand": "푸조",
+    "model": "2008",
+    "name": "e-2008",
+    "period": "20년~현재",
+    "photo": "models/review-selected/danawa-4407.png"
+  },
+  "2337": {
+    "brand": "르노코리아(삼성)",
+    "model": "조에",
+    "name": "조에",
+    "period": "20년~현재",
+    "photo": "models/review-selected/danawa-3835.png"
+  },
+  "2340": {
+    "brand": "쉐보레(국산)",
+    "model": "콜로라도",
+    "name": "리얼 뉴 콜로라도",
+    "period": "20~23년",
+    "photo": "models/review-selected/daangn-2990.png"
+  },
+  "2343": {
+    "brand": "현대",
+    "model": "투싼",
+    "name": "디 올 뉴 투싼",
+    "period": "20~23년",
+    "photo": "models/review-selected/danawa-3820.png"
+  },
+  "2344": {
+    "brand": "현대",
+    "model": "코나",
+    "name": "더 뉴 코나 하이브리드",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2998.png"
+  },
+  "2346": {
+    "brand": "제네시스",
+    "model": "G70",
+    "name": "더 뉴 G70",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-3003.png"
+  },
+  "2347": {
+    "brand": "폭스바겐",
+    "model": "제타",
+    "name": "제타",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-3001.png"
+  },
+  "2348": {
+    "brand": "현대",
+    "model": "포터",
+    "name": "뉴 포터",
+    "period": "96~04년",
+    "photo": "models/review-selected/danawa-1739.png"
+  },
+  "2349": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "올 뉴 렉스턴",
+    "period": "20~23년",
+    "photo": "models/review-selected/daangn-3010.png"
+  },
+  "2350": {
+    "brand": "아우디",
+    "model": "SQ8",
+    "name": "SQ8",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-3008.png"
+  },
+  "2353": {
+    "brand": "캐딜락",
+    "model": "에스컬레이드",
+    "name": "에스컬레이드",
+    "period": "21년~현재",
+    "photo": "models/review-selected/danawa-3850.png"
+  },
+  "2355": {
+    "brand": "캐딜락",
+    "model": "에스컬레이드",
+    "name": "에스컬레이드",
+    "period": "02~06년",
+    "photo": "models/review-selected/daangn-1400.png"
+  },
+  "2356": {
+    "brand": "르노코리아(삼성)",
+    "model": "QM6",
+    "name": "더 뉴 QM6",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2777.png"
+  },
+  "2359": {
+    "brand": "쉐보레",
+    "model": "서버밴",
+    "name": "서버밴",
+    "period": "00~06년",
+    "photo": "models/review-selected/daangn-1526.png"
+  },
+  "2360": {
+    "brand": "쉐보레",
+    "model": "서버밴",
+    "name": "서버밴",
+    "period": "07~14년",
+    "photo": "models/review-selected/daangn-1527.png"
+  },
+  "2361": {
+    "brand": "쉐보레",
+    "model": "서버밴",
+    "name": "서버밴",
+    "period": "15~20년",
+    "photo": "models/review-selected/daangn-1528.png"
+  },
+  "2362": {
+    "brand": "쉐보레",
+    "model": "서버밴",
+    "name": "서버밴",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3030.png"
+  },
+  "2363": {
+    "brand": "기아",
+    "model": "K3",
+    "name": "더 뉴 K3 쿱",
+    "period": "16~17년",
+    "photo": "models/review-selected/daangn-1605.png"
+  },
+  "2364": {
+    "brand": "제네시스",
+    "model": "GV70",
+    "name": "GV70",
+    "period": "21~24년",
+    "photo": "models/review-selected/daangn-3023.png"
+  },
+  "2365": {
+    "brand": "혼다",
+    "model": "어코드",
+    "name": "어코드",
+    "period": "76~02년",
+    "photo": "models/review-selected/daangn-1245.png"
+  },
+  "2366": {
+    "brand": "혼다",
+    "model": "어코드",
+    "name": "어코드",
+    "period": "03~08년",
+    "photo": "models/review-selected/daangn-1251.png"
+  },
+  "2367": {
+    "brand": "혼다",
+    "model": "어코드",
+    "name": "어코드",
+    "period": "08~12년",
+    "photo": "models/review-selected/daangn-1252.png"
+  },
+  "2368": {
+    "brand": "폭스바겐",
+    "model": "티록",
+    "name": "티록",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3043.png"
+  },
+  "2370": {
+    "brand": "캐딜락",
+    "model": "XT4",
+    "name": "XT4",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3051.png"
+  },
+  "2371": {
+    "brand": "테슬라",
+    "model": "모델 Y",
+    "name": "모델 Y",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3038.png"
+  },
+  "2373": {
+    "brand": "쉐보레",
+    "model": "트랙커",
+    "name": "트랙커",
+    "period": "",
+    "photo": "models/review-selected/daangn-2532.png"
+  },
+  "2374": {
+    "brand": "토요타",
+    "model": "하이에이스",
+    "name": "하이에이스",
+    "period": "66년~현재",
+    "photo": "models/review-selected/daangn-2765.png"
+  },
+  "2377": {
+    "brand": "포드",
+    "model": "익스페디션",
+    "name": "익스페디션",
+    "period": "97~02년",
+    "photo": "models/review-selected/daangn-862.png"
+  },
+  "2379": {
+    "brand": "포드",
+    "model": "익스페디션",
+    "name": "익스페디션",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-3052.png"
+  },
+  "2382": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "더 뉴 렉스턴 스포츠",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3071.png"
+  },
+  "2383": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "더 뉴 렉스턴 스포츠 칸",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3072.png"
+  },
+  "2391": {
+    "brand": "토요타",
+    "model": "베르소",
+    "name": "베르소",
+    "period": "",
+    "photo": "models/review-selected/daangn-3424.png"
+  },
+  "2393": {
+    "brand": "맥라렌",
+    "model": "765LT",
+    "name": "765LT",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-3176.png"
+  },
+  "2394": {
+    "brand": "벤츠",
+    "model": "마이바흐 S클래스",
+    "name": "마이바흐",
+    "period": "21년~현재",
+    "photo": "models/review-selected/danawa-4011.png"
+  },
+  "2395": {
+    "brand": "폰티악",
+    "model": "G8",
+    "name": "G8",
+    "period": "08~09년",
+    "photo": "models/review-selected/daangn-3047.png"
+  },
+  "2401": {
+    "brand": "기아",
+    "model": "쏘렌토",
+    "name": "쏘렌토 4세대 하이브리드",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-2938.png"
+  },
+  "2403": {
+    "brand": "현대",
+    "model": "투싼",
+    "name": "디 올 뉴 투싼 하이브리드",
+    "period": "20~23년",
+    "photo": "models/review-selected/daangn-2988.png"
+  },
+  "2411": {
+    "brand": "토요타",
+    "model": "하이랜더",
+    "name": "하이랜더",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-3477.png"
+  },
+  "2413": {
+    "brand": "현대",
+    "model": "엑시언트",
+    "name": "트라고 엑시언트",
+    "period": "13~15년",
+    "photo": "models/review-selected/daangn-991.png"
+  },
+  "2416": {
+    "brand": "렉서스",
+    "model": "LFA",
+    "name": "LFA",
+    "period": "",
+    "photo": "models/review-selected/daangn-3152.png"
+  },
+  "2418": {
+    "brand": "맥라렌",
+    "model": "아투라",
+    "name": "아투라",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3142.png"
+  },
+  "2419": {
+    "brand": "볼보",
+    "model": "XC40",
+    "name": "XC40",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2679.png"
+  },
+  "2420": {
+    "brand": "볼보",
+    "model": "XC60",
+    "name": "XC60",
+    "period": "09~17년",
+    "photo": "models/review-selected/daangn-413.png"
+  },
+  "2421": {
+    "brand": "볼보",
+    "model": "XC60",
+    "name": "XC60",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-2616.png"
+  },
+  "2423": {
+    "brand": "볼보",
+    "model": "XC70",
+    "name": "XC70",
+    "period": "00~07년",
+    "photo": "models/review-selected/danawa-3017.png"
+  },
+  "2424": {
+    "brand": "볼보",
+    "model": "XC70",
+    "name": "XC70",
+    "period": "08~16년",
+    "photo": "models/review-selected/danawa-2556.png"
+  },
+  "2425": {
+    "brand": "볼보",
+    "model": "C30",
+    "name": "C30",
+    "period": "07~13년",
+    "photo": "models/review-selected/danawa-2537.png"
+  },
+  "2426": {
+    "brand": "볼보",
+    "model": "S40",
+    "name": "S40",
+    "period": "04~12년",
+    "photo": "models/review-selected/daangn-404.png"
+  },
+  "2427": {
+    "brand": "볼보",
+    "model": "S40",
+    "name": "S40",
+    "period": "96~04년",
+    "photo": "models/review-selected/daangn-1374.png"
+  },
+  "2428": {
+    "brand": "볼보",
+    "model": "S60",
+    "name": "S60",
+    "period": "00~10년",
+    "photo": "models/review-selected/daangn-1375.png"
+  },
+  "2429": {
+    "brand": "볼보",
+    "model": "S60",
+    "name": "S60",
+    "period": "11~18년",
+    "photo": "models/review-selected/daangn-405.png"
+  },
+  "2430": {
+    "brand": "볼보",
+    "model": "S60",
+    "name": "S60 크로스컨트리",
+    "period": "15~18년",
+    "photo": "models/review-selected/daangn-1577.png"
+  },
+  "2431": {
+    "brand": "볼보",
+    "model": "S60",
+    "name": "S60",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2781.png"
+  },
+  "2432": {
+    "brand": "볼보",
+    "model": "S70",
+    "name": "S70",
+    "period": "98~00년",
+    "photo": "models/review-selected/daangn-406.png"
+  },
+  "2433": {
+    "brand": "볼보",
+    "model": "S80",
+    "name": "S80",
+    "period": "06~16년",
+    "photo": "models/review-selected/daangn-407.png"
+  },
+  "2434": {
+    "brand": "볼보",
+    "model": "S80",
+    "name": "S80",
+    "period": "99~06년",
+    "photo": "models/review-selected/daangn-1376.png"
+  },
+  "2435": {
+    "brand": "볼보",
+    "model": "V40",
+    "name": "V40",
+    "period": "96~04년",
+    "photo": "models/review-selected/daangn-1377.png"
+  },
+  "2436": {
+    "brand": "볼보",
+    "model": "V40",
+    "name": "V40",
+    "period": "13~19년",
+    "photo": "models/review-selected/daangn-409.png"
+  },
+  "2437": {
+    "brand": "볼보",
+    "model": "V40",
+    "name": "V40 크로스컨트리",
+    "period": "15년~현재",
+    "photo": "models/review-selected/daangn-1557.png"
+  },
+  "2438": {
+    "brand": "볼보",
+    "model": "V50",
+    "name": "V50",
+    "period": "04~12년",
+    "photo": "models/review-selected/daangn-410.png"
+  },
+  "2439": {
+    "brand": "볼보",
+    "model": "V60",
+    "name": "V60",
+    "period": "11~18년",
+    "photo": "models/review-selected/daangn-411.png"
+  },
+  "2440": {
+    "brand": "볼보",
+    "model": "V60",
+    "name": "V60 크로스컨트리",
+    "period": "15~18년",
+    "photo": "models/review-selected/daangn-1570.png"
+  },
+  "2441": {
+    "brand": "볼보",
+    "model": "V60",
+    "name": "V60 크로스컨트리",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2739.png"
+  },
+  "2442": {
+    "brand": "볼보",
+    "model": "V70",
+    "name": "V70",
+    "period": "97~00년",
+    "photo": "models/review-selected/daangn-1379.png"
+  },
+  "2443": {
+    "brand": "볼보",
+    "model": "V70",
+    "name": "V70",
+    "period": "00~08년",
+    "photo": "models/review-selected/daangn-1380.png"
+  },
+  "2444": {
+    "brand": "볼보",
+    "model": "V70",
+    "name": "V70",
+    "period": "08~16년",
+    "photo": "models/review-selected/daangn-412.png"
+  },
+  "2445": {
+    "brand": "기아",
+    "model": "K3",
+    "name": "더 뉴 K3 [2세대]",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3075.png"
+  },
+  "2446": {
+    "brand": "현대",
+    "model": "블루온",
+    "name": "블루온",
+    "period": "10~11년",
+    "photo": "models/review-selected/daangn-2986.png"
+  },
+  "2447": {
+    "brand": "로터스",
+    "model": "에미라",
+    "name": "에미라",
+    "period": "21년~현재",
+    "photo": "models/review-selected/danawa-4081.png"
+  },
+  "2451": {
+    "brand": "제네시스",
+    "model": "GV60",
+    "name": "GV60",
+    "period": "21~24년",
+    "photo": "models/review-selected/daangn-3141.png"
+  },
+  "2452": {
+    "brand": "포드",
+    "model": "브롱코",
+    "name": "브롱코",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3189.png"
+  },
+  "2453": {
+    "brand": "제네시스",
+    "model": "G80",
+    "name": "일렉트리파이드 G80",
+    "period": "21~24년",
+    "photo": "models/review-selected/daangn-3120.png"
+  },
+  "2455": {
+    "brand": "쉐보레(국산)",
+    "model": "볼트",
+    "name": "볼트 EV",
+    "period": "17년~현재",
+    "photo": "models/review-selected/danawa-3424.png"
+  },
+  "2456": {
+    "brand": "쉐보레(국산)",
+    "model": "볼트",
+    "name": "뉴 볼트 EV",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3132.png"
+  },
+  "2457": {
+    "brand": "쉐보레(국산)",
+    "model": "스파크",
+    "name": "스파크 EV",
+    "period": "13~16년",
+    "photo": "models/review-selected/daangn-943.png"
+  },
+  "2459": {
+    "brand": "마세라티",
+    "model": "MC20",
+    "name": "MC20",
+    "period": "21년~현재",
+    "photo": "models/review-selected/danawa-3996.png"
+  },
+  "2460": {
+    "brand": "폭스바겐",
+    "model": "그랜드 캘리포니아",
+    "name": "그랜드 캘리포니아",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3306.png"
+  },
+  "2461": {
+    "brand": "지프",
+    "model": "그랜드 체로키",
+    "name": "그랜드 체로키",
+    "period": "21년~현재",
+    "photo": "models/review-selected/danawa-4065.png"
+  },
+  "2462": {
+    "brand": "토요타",
+    "model": "툰드라",
+    "name": "툰드라",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3764.png"
+  },
+  "2463": {
+    "brand": "현대",
+    "model": "그레이스",
+    "name": "그레이스",
+    "period": "86~93년",
+    "photo": "models/review-selected/daangn-171.png"
+  },
+  "2464": {
+    "brand": "현대",
+    "model": "베르나",
+    "name": "베르나 (신형)",
+    "period": "05~09년",
+    "photo": "models/review-selected/daangn-2.png"
+  },
+  "2465": {
+    "brand": "쉐보레(국산)",
+    "model": "볼트",
+    "name": "볼트 EUV",
+    "period": "21년~현재",
+    "photo": "models/review-selected/danawa-3756.png"
+  },
+  "2466": {
+    "brand": "제네시스",
+    "model": "G90",
+    "name": "G90",
+    "period": "21년~현재",
+    "photo": "models/review-selected/danawa-4016.png"
+  },
+  "2469": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "코란도(EV)",
+    "name": "코란도 이모션",
+    "period": "22~23년",
+    "photo": "models/review-selected/daangn-3195.png"
+  },
+  "2470": {
+    "brand": "BMW",
+    "model": "iX3",
+    "name": "iX3",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3150.png"
+  },
+  "2471": {
+    "brand": "아우디",
+    "model": "e-트론 GT",
+    "name": "e-트론 GT",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3172.png"
+  },
+  "2472": {
+    "brand": "현대",
+    "model": "엑센트",
+    "name": "뉴 엑센트",
+    "period": "97~99년",
+    "photo": "models/review-selected/daangn-87.png"
+  },
+  "2473": {
+    "brand": "쉐보레(국산)",
+    "model": "프린스",
+    "name": "로얄 프린스",
+    "period": "83~91년",
+    "photo": "models/review-selected/daangn-2860.png"
+  },
+  "2479": {
+    "brand": "포르쉐",
+    "model": "911",
+    "name": "911",
+    "period": "64~98년",
+    "photo": "models/review-selected/daangn-870.png"
+  },
+  "2482": {
+    "brand": "현대",
+    "model": "파비스",
+    "name": "파비스",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2819.png"
+  },
+  "2484": {
+    "brand": "현대",
+    "model": "그린시티",
+    "name": "그린시티",
+    "period": "10년~현재",
+    "photo": "models/review-selected/daangn-982.png"
+  },
+  "2485": {
+    "brand": "현대",
+    "model": "그린시티",
+    "name": "글로벌900",
+    "period": "02~10년",
+    "photo": "models/review-selected/daangn-24.png"
+  },
+  "2487": {
+    "brand": "랜드로버",
+    "model": "레인지로버",
+    "name": "레인지로버",
+    "period": "22년~현재",
+    "photo": "models/review-selected/danawa-4119.png"
+  },
+  "2488": {
+    "brand": "랜드로버",
+    "model": "레인지로버",
+    "name": "레인지로버",
+    "period": "94~02년",
+    "photo": "models/review-selected/daangn-1363.png"
+  },
+  "2489": {
+    "brand": "랜드로버",
+    "model": "레인지로버",
+    "name": "레인지로버",
+    "period": "69~96년",
+    "photo": "models/review-selected/daangn-1362.png"
+  },
+  "2490": {
+    "brand": "포르쉐",
+    "model": "박스터",
+    "name": "박스터",
+    "period": "96~04년",
+    "photo": "models/review-selected/daangn-1417.png"
+  },
+  "2491": {
+    "brand": "지프",
+    "model": "랭글러",
+    "name": "랭글러",
+    "period": "96~06년",
+    "photo": "models/review-selected/daangn-1443.png"
+  },
+  "2493": {
+    "brand": "기아",
+    "model": "복사",
+    "name": "와이드복사",
+    "period": "92~98년",
+    "photo": "models/review-selected/daangn-1019.png"
+  },
+  "2494": {
+    "brand": "지프",
+    "model": "랭글러",
+    "name": "랭글러",
+    "period": "87~95년",
+    "photo": "models/review-selected/daangn-1444.png"
+  },
+  "2499": {
+    "brand": "지프",
+    "model": "그랜드 체로키",
+    "name": "그랜드 체로키",
+    "period": "99~04년",
+    "photo": "models/review-selected/danawa-2976.png"
+  },
+  "2500": {
+    "brand": "지프",
+    "model": "그랜드 체로키",
+    "name": "그랜드 체로키",
+    "period": "93~98년",
+    "photo": "models/review-selected/daangn-1537.png"
+  },
+  "2501": {
+    "brand": "포드",
+    "model": "익스플로러",
+    "name": "익스플로러",
+    "period": "01~05년",
+    "photo": "models/review-selected/daangn-1383.png"
+  },
+  "2502": {
+    "brand": "포드",
+    "model": "익스플로러",
+    "name": "익스플로러",
+    "period": "95~01년",
+    "photo": "models/review-selected/daangn-1382.png"
+  },
+  "2503": {
+    "brand": "포드",
+    "model": "익스플로러",
+    "name": "익스플로러",
+    "period": "90~95년",
+    "photo": "models/review-selected/daangn-1381.png"
+  },
+  "2504": {
+    "brand": "포드",
+    "model": "머스탱",
+    "name": "머스탱",
+    "period": "05~14년",
+    "photo": "models/review-selected/daangn-1427.png"
+  },
+  "2505": {
+    "brand": "포드",
+    "model": "머스탱",
+    "name": "머스탱",
+    "period": "94~04년",
+    "photo": "models/review-selected/daangn-1425.png"
+  },
+  "2506": {
+    "brand": "포드",
+    "model": "머스탱",
+    "name": "머스탱",
+    "period": "64~93년",
+    "photo": "models/review-selected/daangn-1422.png"
+  },
+  "2507": {
+    "brand": "포드",
+    "model": "토러스",
+    "name": "토러스",
+    "period": "00~07년",
+    "photo": "models/review-selected/daangn-1405.png"
+  },
+  "2509": {
+    "brand": "포드",
+    "model": "몬데오",
+    "name": "몬데오",
+    "period": "07~14년",
+    "photo": "models/review-selected/daangn-1413.png"
+  },
+  "2510": {
+    "brand": "포드",
+    "model": "몬데오",
+    "name": "몬데오",
+    "period": "93~00년",
+    "photo": "models/review-selected/daangn-1411.png"
+  },
+  "2512": {
+    "brand": "볼보",
+    "model": "C70",
+    "name": "C70",
+    "period": "96~05년",
+    "photo": "models/review-selected/daangn-1373.png"
+  },
+  "2517": {
+    "brand": "마세라티",
+    "model": "콰트로포르테",
+    "name": "콰트로포르테",
+    "period": "03~12년",
+    "photo": "models/review-selected/daangn-1303.png"
+  },
+  "2518": {
+    "brand": "마세라티",
+    "model": "콰트로포르테",
+    "name": "콰트로포르테",
+    "period": "63~01년",
+    "photo": "models/review-selected/daangn-1299.png"
+  },
+  "2520": {
+    "brand": "토요타",
+    "model": "시에나",
+    "name": "시에나",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-3059.png"
+  },
+  "2521": {
+    "brand": "토요타",
+    "model": "프리우스",
+    "name": "프리우스",
+    "period": "15~22년",
+    "photo": "models/review-selected/daangn-1607.png"
+  },
+  "2522": {
+    "brand": "토요타",
+    "model": "라브4",
+    "name": "라브4",
+    "period": "05~12년",
+    "photo": "models/review-selected/daangn-1319.png"
+  },
+  "2523": {
+    "brand": "혼다",
+    "model": "파일럿",
+    "name": "파일럿",
+    "period": "16년~23년",
+    "photo": "models/review-selected/daangn-1578.png"
+  },
+  "2524": {
+    "brand": "혼다",
+    "model": "레전드",
+    "name": "레전드",
+    "period": "14~21년",
+    "photo": "models/review-selected/daangn-1256.png"
+  },
+  "2525": {
+    "brand": "링컨",
+    "model": "MKZ",
+    "name": "MKZ",
+    "period": "05~12년",
+    "photo": "models/review-selected/daangn-569.png"
+  },
+  "2526": {
+    "brand": "아우디",
+    "model": "V8",
+    "name": "V8",
+    "period": "88~94년",
+    "photo": "models/review-selected/daangn-361.png"
+  },
+  "2527": {
+    "brand": "아우디",
+    "model": "A2",
+    "name": "A2",
+    "period": "99~05년",
+    "photo": "models/review-selected/daangn-3227.png"
+  },
+  "2528": {
+    "brand": "아우디",
+    "model": "100",
+    "name": "100",
+    "period": "68~94년",
+    "photo": "models/review-selected/daangn-3501.png"
+  },
+  "2532": {
+    "brand": "아우디",
+    "model": "RS4",
+    "name": "RS4",
+    "period": "06~08년",
+    "photo": "models/review-selected/daangn-1214.png"
+  },
+  "2533": {
+    "brand": "아우디",
+    "model": "RS4",
+    "name": "RS4",
+    "period": "99~01년",
+    "photo": "models/review-selected/daangn-1213.png"
+  },
+  "2536": {
+    "brand": "아우디",
+    "model": "RS6",
+    "name": "RS6",
+    "period": "02~11년",
+    "photo": "models/review-selected/daangn-1215.png"
+  },
+  "2538": {
+    "brand": "링컨",
+    "model": "MKX",
+    "name": "MKX",
+    "period": "07~15년",
+    "photo": "models/review-selected/danawa-2949.png"
+  },
+  "2540": {
+    "brand": "아우디",
+    "model": "RS5",
+    "name": "RS5",
+    "period": "10~17년",
+    "photo": "models/review-selected/daangn-368.png"
+  },
+  "2542": {
+    "brand": "아우디",
+    "model": "RS7",
+    "name": "RS7",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3128.png"
+  },
+  "2543": {
+    "brand": "아우디",
+    "model": "S3",
+    "name": "S3",
+    "period": "99~03년",
+    "photo": "models/review-selected/daangn-1199.png"
+  },
+  "2544": {
+    "brand": "아우디",
+    "model": "S3",
+    "name": "S3",
+    "period": "06~13년",
+    "photo": "models/review-selected/daangn-1200.png"
+  },
+  "2545": {
+    "brand": "아우디",
+    "model": "S3",
+    "name": "S3",
+    "period": "14~22년",
+    "photo": "models/review-selected/daangn-362.png"
+  },
+  "2549": {
+    "brand": "아우디",
+    "model": "S4",
+    "name": "S4",
+    "period": "91~08년",
+    "photo": "models/review-selected/daangn-1201.png"
+  },
+  "2550": {
+    "brand": "아우디",
+    "model": "S4",
+    "name": "S4",
+    "period": "08~16년",
+    "photo": "models/review-selected/daangn-363.png"
+  },
+  "2551": {
+    "brand": "아우디",
+    "model": "S4",
+    "name": "S4",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-3115.png"
+  },
+  "2552": {
+    "brand": "롤스로이스",
+    "model": "팬텀",
+    "name": "팬텀",
+    "period": "03~17년",
+    "photo": "models/review-selected/daangn-556.png"
+  },
+  "2553": {
+    "brand": "애스턴마틴",
+    "model": "밴티지",
+    "name": "밴티지",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-2726.png"
+  },
+  "2554": {
+    "brand": "아우디",
+    "model": "S7",
+    "name": "S7",
+    "period": "12~17년",
+    "photo": "models/review-selected/daangn-939.png"
+  },
+  "2555": {
+    "brand": "아우디",
+    "model": "S7",
+    "name": "S7",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2958.png"
+  },
+  "2556": {
+    "brand": "아우디",
+    "model": "S5",
+    "name": "S5",
+    "period": "07~17년",
+    "photo": "models/review-selected/daangn-364.png"
+  },
+  "2558": {
+    "brand": "아우디",
+    "model": "S6",
+    "name": "S6",
+    "period": "94~11년",
+    "photo": "models/review-selected/daangn-1208.png"
+  },
+  "2559": {
+    "brand": "아우디",
+    "model": "S6",
+    "name": "S6",
+    "period": "12~18년",
+    "photo": "models/review-selected/daangn-365.png"
+  },
+  "2560": {
+    "brand": "아우디",
+    "model": "S8",
+    "name": "S8",
+    "period": "96~10년",
+    "photo": "models/review-selected/daangn-1211.png"
+  },
+  "2561": {
+    "brand": "아우디",
+    "model": "S8",
+    "name": "S8",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2965.png"
+  },
+  "2562": {
+    "brand": "아우디",
+    "model": "S5",
+    "name": "S5",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-3112.png"
+  },
+  "2563": {
+    "brand": "폭스바겐",
+    "model": "샤란",
+    "name": "샤란",
+    "period": "95년~현재",
+    "photo": "models/review-selected/daangn-3060.png"
+  },
+  "2567": {
+    "brand": "GMC",
+    "model": "엔보이",
+    "name": "엔보이",
+    "period": "98~09년",
+    "photo": "models/review-selected/daangn-3468.png"
+  },
+  "2569": {
+    "brand": "닛산",
+    "model": "큐브",
+    "name": "큐브",
+    "period": "98~02년",
+    "photo": "models/review-selected/daangn-1335.png"
+  },
+  "2572": {
+    "brand": "닛산",
+    "model": "엑스테라",
+    "name": "엑스테라",
+    "period": "00~04년",
+    "photo": "models/review-selected/daangn-1485.png"
+  },
+  "2575": {
+    "brand": "닛산",
+    "model": "로렐",
+    "name": "로렐",
+    "period": "68~02년",
+    "photo": "models/review-selected/daangn-429.png"
+  },
+  "2576": {
+    "brand": "닛산",
+    "model": "블루버드 실피",
+    "name": "블루버드 실피",
+    "period": "00~12년",
+    "photo": "models/review-selected/daangn-434.png"
+  },
+  "2577": {
+    "brand": "닛산",
+    "model": "세드릭",
+    "name": "세드릭",
+    "period": "60~04년",
+    "photo": "models/review-selected/daangn-435.png"
+  },
+  "2578": {
+    "brand": "닛산",
+    "model": "세피로",
+    "name": "세피로",
+    "period": "88~03년",
+    "photo": "models/review-selected/daangn-436.png"
+  },
+  "2579": {
+    "brand": "닛산",
+    "model": "프레지던트",
+    "name": "프레지던트",
+    "period": "66~10년",
+    "photo": "models/review-selected/daangn-3422.png"
+  },
+  "2581": {
+    "brand": "다이하쓰",
+    "model": "코펜",
+    "name": "코펜",
+    "period": "02~13년",
+    "photo": "models/review-selected/daangn-512.png"
+  },
+  "2583": {
+    "brand": "다이하쓰",
+    "model": "미라지노",
+    "name": "미라지노",
+    "period": "99~04년",
+    "photo": "models/review-selected/daangn-509.png"
+  },
+  "2584": {
+    "brand": "다이하쓰",
+    "model": "무브",
+    "name": "무브",
+    "period": "95년~현재",
+    "photo": "models/review-selected/daangn-507.png"
+  },
+  "2585": {
+    "brand": "다이하쓰",
+    "model": "테리오스",
+    "name": "테리오스",
+    "period": "97년~현재",
+    "photo": "models/review-selected/daangn-3045.png"
+  },
+  "2586": {
+    "brand": "토요타",
+    "model": "프리우스",
+    "name": "프리우스",
+    "period": "04~09년",
+    "photo": "models/review-selected/daangn-1315.png"
+  },
+  "2587": {
+    "brand": "토요타",
+    "model": "프리우스",
+    "name": "프리우스",
+    "period": "97~03년",
+    "photo": "models/review-selected/daangn-1314.png"
+  },
+  "2588": {
+    "brand": "토요타",
+    "model": "캠리",
+    "name": "캠리",
+    "period": "01~06년",
+    "photo": "models/review-selected/daangn-1496.png"
+  },
+  "2589": {
+    "brand": "토요타",
+    "model": "캠리",
+    "name": "캠리",
+    "period": "07~11년",
+    "photo": "models/review-selected/daangn-1497.png"
+  },
+  "2590": {
+    "brand": "토요타",
+    "model": "라브4",
+    "name": "라브4",
+    "period": "01~05년",
+    "photo": "models/review-selected/daangn-1318.png"
+  },
+  "2591": {
+    "brand": "토요타",
+    "model": "라브4",
+    "name": "라브4",
+    "period": "94~00년",
+    "photo": "models/review-selected/daangn-1317.png"
+  },
+  "2592": {
+    "brand": "토요타",
+    "model": "시에나",
+    "name": "시에나",
+    "period": "03~10년",
+    "photo": "models/review-selected/daangn-2684.png"
+  },
+  "2593": {
+    "brand": "토요타",
+    "model": "시에나",
+    "name": "시에나",
+    "period": "97~02년",
+    "photo": "models/review-selected/daangn-2954.png"
+  },
+  "2594": {
+    "brand": "포르쉐",
+    "model": "928",
+    "name": "928",
+    "period": "77~95년",
+    "photo": "models/review-selected/daangn-1414.png"
+  },
+  "2596": {
+    "brand": "포르쉐",
+    "model": "968",
+    "name": "968",
+    "period": "91~95년",
+    "photo": "models/review-selected/daangn-1416.png"
+  },
+  "2597": {
+    "brand": "캐딜락",
+    "model": "스빌",
+    "name": "스빌",
+    "period": "",
+    "photo": "models/review-selected/daangn-802.png"
+  },
+  "2599": {
+    "brand": "토요타",
+    "model": "타코마",
+    "name": "타코마 픽업",
+    "period": "95~04년",
+    "photo": "models/review-selected/daangn-1320.png"
+  },
+  "2600": {
+    "brand": "토요타",
+    "model": "툰드라",
+    "name": "툰드라",
+    "period": "00~06년",
+    "photo": "models/review-selected/daangn-1329.png"
+  },
+  "2601": {
+    "brand": "토요타",
+    "model": "bB",
+    "name": "bB",
+    "period": "00~05년",
+    "photo": "models/review-selected/daangn-1316.png"
+  },
+  "2609": {
+    "brand": "토요타",
+    "model": "아발론",
+    "name": "아발론",
+    "period": "04~12년",
+    "photo": "models/review-selected/daangn-1313.png"
+  },
+  "2610": {
+    "brand": "토요타",
+    "model": "아발론",
+    "name": "아발론",
+    "period": "00~05년",
+    "photo": "models/review-selected/daangn-1312.png"
+  },
+  "2611": {
+    "brand": "토요타",
+    "model": "아발론",
+    "name": "아발론",
+    "period": "94~99년",
+    "photo": "models/review-selected/daangn-1311.png"
+  },
+  "2613": {
+    "brand": "토요타",
+    "model": "알파드",
+    "name": "알파드",
+    "period": "02~08년",
+    "photo": "models/review-selected/daangn-479.png"
+  },
+  "2614": {
+    "brand": "토요타",
+    "model": "입섬",
+    "name": "입섬",
+    "period": "95~01년",
+    "photo": "models/review-selected/daangn-3125.png"
+  },
+  "2616": {
+    "brand": "토요타",
+    "model": "락티스",
+    "name": "락티스",
+    "period": "05~17년",
+    "photo": "models/review-selected/daangn-461.png"
+  },
+  "2617": {
+    "brand": "토요타",
+    "model": "마크2",
+    "name": "마크2",
+    "period": "68~04년",
+    "photo": "models/review-selected/daangn-463.png"
+  },
+  "2618": {
+    "brand": "토요타",
+    "model": "비스타",
+    "name": "비스타",
+    "period": "82~03년",
+    "photo": "models/review-selected/daangn-468.png"
+  },
+  "2619": {
+    "brand": "토요타",
+    "model": "시엔타",
+    "name": "시엔타",
+    "period": "03년~현재",
+    "photo": "models/review-selected/daangn-2760.png"
+  },
+  "2620": {
+    "brand": "토요타",
+    "model": "에스티마",
+    "name": "에스티마",
+    "period": "90~19년",
+    "photo": "models/review-selected/daangn-481.png"
+  },
+  "2625": {
+    "brand": "토요타",
+    "model": "파쏘",
+    "name": "파쏘",
+    "period": "04년~현재",
+    "photo": "models/review-selected/daangn-489.png"
+  },
+  "2628": {
+    "brand": "토요타",
+    "model": "프리비아",
+    "name": "프리비아",
+    "period": "90~19년",
+    "photo": "models/review-selected/daangn-490.png"
+  },
+  "2629": {
+    "brand": "로버",
+    "model": "75",
+    "name": "75",
+    "period": "99~05년",
+    "photo": "models/review-selected/daangn-546.png"
+  },
+  "2630": {
+    "brand": "볼보",
+    "model": "960",
+    "name": "960",
+    "period": "90~97년",
+    "photo": "models/review-selected/daangn-420.png"
+  },
+  "2663": {
+    "brand": "혼다",
+    "model": "패스포트",
+    "name": "패스포트",
+    "period": "94~02년",
+    "photo": "models/review-selected/daangn-925.png"
+  },
+  "2666": {
+    "brand": "크라이슬러",
+    "model": "콩코드",
+    "name": "콩코드",
+    "period": "93~04년",
+    "photo": "models/review-selected/daangn-827.png"
+  },
+  "2673": {
+    "brand": "미쓰비시",
+    "model": "갤랑",
+    "name": "갤랑",
+    "period": "69~12년",
+    "photo": "models/review-selected/daangn-613.png"
+  },
+  "2676": {
+    "brand": "볼보",
+    "model": "C40",
+    "name": "C40 리차지",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3213.png"
+  },
+  "2677": {
+    "brand": "볼보",
+    "model": "XC40",
+    "name": "XC40 리차지",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3215.png"
+  },
+  "2678": {
+    "brand": "볼보",
+    "model": "740",
+    "name": "740",
+    "period": "84~92년",
+    "photo": "models/review-selected/daangn-416.png"
+  },
+  "2679": {
+    "brand": "애스턴마틴",
+    "model": "DB7",
+    "name": "DB7",
+    "period": "94~04년",
+    "photo": "models/review-selected/daangn-711.png"
+  },
+  "2680": {
+    "brand": "애스턴마틴",
+    "model": "DB9",
+    "name": "DB9",
+    "period": "04~16년",
+    "photo": "models/review-selected/daangn-713.png"
+  },
+  "2686": {
+    "brand": "지프",
+    "model": "체로키",
+    "name": "체로키",
+    "period": "02~07년",
+    "photo": "models/review-selected/danawa-2978.png"
+  },
+  "2687": {
+    "brand": "지프",
+    "model": "체로키",
+    "name": "체로키",
+    "period": "08~13년",
+    "photo": "models/review-selected/danawa-2977.png"
+  },
+  "2688": {
+    "brand": "지프",
+    "model": "체로키",
+    "name": "체로키",
+    "period": "14년~현재",
+    "photo": "models/review-selected/danawa-3171.png"
+  },
+  "2689": {
+    "brand": "폰티악",
+    "model": "보네빌",
+    "name": "보네빌",
+    "period": "57~05년",
+    "photo": "models/review-selected/daangn-883.png"
+  },
+  "2695": {
+    "brand": "마쯔다",
+    "model": "B-시리즈",
+    "name": "B-시리즈",
+    "period": "61~06년",
+    "photo": "models/review-selected/daangn-3219.png"
+  },
+  "2696": {
+    "brand": "마쯔다",
+    "model": "밀레니아",
+    "name": "밀레니아",
+    "period": "93~02년",
+    "photo": "models/review-selected/daangn-3715.png"
+  },
+  "2697": {
+    "brand": "포드",
+    "model": "피에스타",
+    "name": "피에스타",
+    "period": "76년~현재",
+    "photo": "models/review-selected/daangn-2732.png"
+  },
+  "2700": {
+    "brand": "포드",
+    "model": "엣지",
+    "name": "엣지",
+    "period": "07년~현재",
+    "photo": "models/review-selected/daangn-2772.png"
+  },
+  "2701": {
+    "brand": "포드",
+    "model": "프로브",
+    "name": "프로브",
+    "period": "89~97년",
+    "photo": "models/review-selected/daangn-866.png"
+  },
+  "2703": {
+    "brand": "폭스바겐",
+    "model": "골프",
+    "name": "골프",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3190.png"
+  },
+  "2705": {
+    "brand": "제네시스",
+    "model": "GV70",
+    "name": "일렉트리파이드 GV70",
+    "period": "22~24년",
+    "photo": "models/review-selected/daangn-3216.png"
+  },
+  "2708": {
+    "brand": "폴스타",
+    "model": "폴스타 2",
+    "name": "폴스타 2",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3198.png"
+  },
+  "2709": {
+    "brand": "미니",
+    "model": "쿠퍼",
+    "name": "쿠퍼 일렉트릭",
+    "period": "22~24년",
+    "photo": "models/review-selected/daangn-3193.png"
+  },
+  "2710": {
+    "brand": "알핀",
+    "model": "A110",
+    "name": "A110",
+    "period": "18년~현재",
+    "photo": "models/review-selected/daangn-3310.png"
+  },
+  "2712": {
+    "brand": "아우디",
+    "model": "S6",
+    "name": "S6",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2957.png"
+  },
+  "2719": {
+    "brand": "쉐보레(국산)",
+    "model": "이쿼녹스",
+    "name": "더 넥스트 이쿼녹스",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3273.png"
+  },
+  "2720": {
+    "brand": "기아",
+    "model": "니로",
+    "name": "니로 플러스",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3256.png"
+  },
+  "2723": {
+    "brand": "토요타",
+    "model": "86",
+    "name": "GR 86",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3261.png"
+  },
+  "2725": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "토레스",
+    "name": "토레스",
+    "period": "22~24년",
+    "photo": "models/review-selected/daangn-3283.png"
+  },
+  "2726": {
+    "brand": "페라리",
+    "model": "라페라리",
+    "name": "라페라리",
+    "period": "13년~현재",
+    "photo": "models/review-selected/daangn-2735.png"
+  },
+  "2727": {
+    "brand": "푸조",
+    "model": "308",
+    "name": "308",
+    "period": "14년`현재",
+    "photo": "models/review-selected/danawa-3198.png"
+  },
+  "2728": {
+    "brand": "푸조",
+    "model": "308",
+    "name": "308",
+    "period": "22년~현재",
+    "photo": "models/review-selected/danawa-4379.png"
+  },
+  "2731": {
+    "brand": "아우디",
+    "model": "A3",
+    "name": "A3",
+    "period": "22년~현재",
+    "photo": "models/review-selected/danawa-4141.png"
+  },
+  "2732": {
+    "brand": "DS",
+    "model": "DS3",
+    "name": "DS3 크로스백",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2826.png"
+  },
+  "2733": {
+    "brand": "DS",
+    "model": "DS4",
+    "name": "DS4",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3290.png"
+  },
+  "2734": {
+    "brand": "DS",
+    "model": "DS7",
+    "name": "DS7 크로스백",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2715.png"
+  },
+  "2744": {
+    "brand": "아우디",
+    "model": "Q4 e-트론",
+    "name": "Q4 e-트론",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3334.png"
+  },
+  "2745": {
+    "brand": "폭스바겐",
+    "model": "ID.4",
+    "name": "ID.4",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3336.png"
+  },
+  "2746": {
+    "brand": "재규어",
+    "model": "E타입",
+    "name": "E타입",
+    "period": "61~74년",
+    "photo": "models/review-selected/daangn-3315.png"
+  },
+  "2748": {
+    "brand": "아우디",
+    "model": "RS e-트론 GT",
+    "name": "RS e-트론 GT",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3173.png"
+  },
+  "2749": {
+    "brand": "쉐보레(국산)",
+    "model": "타호",
+    "name": "타호",
+    "period": "22년~현재",
+    "photo": "models/review-selected/danawa-3846.png"
+  },
+  "2754": {
+    "brand": "닛산",
+    "model": "Z시리즈",
+    "name": "280ZX",
+    "period": "79~83년",
+    "photo": "models/review-selected/daangn-3291.png"
+  },
+  "2755": {
+    "brand": "랜드로버",
+    "model": "레인지로버 스포츠",
+    "name": "레인지로버 스포츠",
+    "period": "22년~현재",
+    "photo": "models/review-selected/danawa-4363.png"
+  },
+  "2756": {
+    "brand": "마세라티",
+    "model": "그레칼레",
+    "name": "그레칼레",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3361.png"
+  },
+  "2762": {
+    "brand": "피아트",
+    "model": "두카토",
+    "name": "두카토",
+    "period": "07년~현재",
+    "photo": "models/review-selected/daangn-3558.png"
+  },
+  "2769": {
+    "brand": "롤스로이스",
+    "model": "실버 클라우드",
+    "name": "실버 클라우드Ⅱ",
+    "period": "59~62년",
+    "photo": "models/review-selected/daangn-2709.png"
+  },
+  "2773": {
+    "brand": "쉐보레(국산)",
+    "model": "트랙스",
+    "name": "트랙스 크로스오버",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3440.png"
+  },
+  "2777": {
+    "brand": "BMW",
+    "model": "XM",
+    "name": "XM",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3418.png"
+  },
+  "2778": {
+    "brand": "혼다",
+    "model": "CR-V",
+    "name": "CR-V",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3448.png"
+  },
+  "2779": {
+    "brand": "현대",
+    "model": "코나",
+    "name": "디 올 뉴 코나 일렉트릭",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3450.png"
+  },
+  "2783": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "렉스턴",
+    "name": "렉스턴 뉴 아레나",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3457.png"
+  },
+  "2784": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "티볼리",
+    "name": "더 뉴 티볼리",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3463.png"
+  },
+  "2785": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "티볼리",
+    "name": "더 뉴 티볼리 에어",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3464.png"
+  },
+  "2786": {
+    "brand": "렉서스",
+    "model": "RX",
+    "name": "RX",
+    "period": "23년~현재",
+    "photo": "models/review-selected/danawa-4390.png"
+  },
+  "2788": {
+    "brand": "렉서스",
+    "model": "RZ",
+    "name": "RZ",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3467.png"
+  },
+  "2792": {
+    "brand": "쉐보레(국산)",
+    "model": "트레일블레이저",
+    "name": "더 뉴 트레일블레이저",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3481.png"
+  },
+  "2796": {
+    "brand": "토요타",
+    "model": "크라운",
+    "name": "크라운",
+    "period": "23년~현재",
+    "photo": "models/review-selected/danawa-4447.png"
+  },
+  "2797": {
+    "brand": "푸조",
+    "model": "408",
+    "name": "408",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3460.png"
+  },
+  "2802": {
+    "brand": "토요타",
+    "model": "알파드",
+    "name": "알파드",
+    "period": "23년~현재",
+    "photo": "models/review-selected/danawa-4473.png"
+  },
+  "2803": {
+    "brand": "혼다",
+    "model": "파일럿",
+    "name": "파일럿",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3498.png"
+  },
+  "2805": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "토레스",
+    "name": "토레스 EVX",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3443.png"
+  },
+  "2806": {
+    "brand": "기아",
+    "model": "레이",
+    "name": "더 뉴 기아 레이 EV",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3497.png"
+  },
+  "2810": {
+    "brand": "제네시스",
+    "model": "GV80",
+    "name": "GV80 쿠페",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3507.png"
+  },
+  "2811": {
+    "brand": "혼다",
+    "model": "어코드",
+    "name": "어코드",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3506.png"
+  },
+  "2813": {
+    "brand": "람보르기니",
+    "model": "시안",
+    "name": "시안",
+    "period": "20년~현재",
+    "photo": "models/review-selected/daangn-3548.png"
+  },
+  "2817": {
+    "brand": "링컨",
+    "model": "노틸러스",
+    "name": "노틸러스",
+    "period": "23년~현재",
+    "photo": "models/review-selected/danawa-4512.png"
+  },
+  "2820": {
+    "brand": "토요타",
+    "model": "프리우스",
+    "name": "프리우스",
+    "period": "23년~현재",
+    "photo": "models/review-selected/danawa-4439.png"
+  },
+  "2821": {
+    "brand": "제네시스",
+    "model": "G80",
+    "name": "G80 [RG3]",
+    "period": "23년~현재",
+    "photo": "models/review-selected/danawa-3656.png"
+  },
+  "2826": {
+    "brand": "포드",
+    "model": "머스탱",
+    "name": "머스탱",
+    "period": "24년~현재",
+    "photo": "models/review-selected/danawa-4415.png"
+  },
+  "2828": {
+    "brand": "현대",
+    "model": "아이오닉5",
+    "name": "더 뉴 아이오닉 5",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3546.png"
+  },
+  "2830": {
+    "brand": "볼보",
+    "model": "EX30",
+    "name": "EX30",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3520.png"
+  },
+  "2832": {
+    "brand": "맥라렌",
+    "model": "세나",
+    "name": "세나",
+    "period": "19년~현재",
+    "photo": "models/review-selected/daangn-2720.png"
+  },
+  "2834": {
+    "brand": "GMC",
+    "model": "허머",
+    "name": "허머 EV",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3293.png"
+  },
+  "2836": {
+    "brand": "르노코리아(삼성)",
+    "model": "아르카나",
+    "name": "아르카나",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3550.png"
+  },
+  "2839": {
+    "brand": "현대",
+    "model": "ST1",
+    "name": "ST1",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3559.png"
+  },
+  "2840": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "토레스",
+    "name": "더 뉴 토레스",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3562.png"
+  },
+  "2841": {
+    "brand": "제네시스",
+    "model": "GV70",
+    "name": "뉴 GV70",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3561.png"
+  },
+  "2842": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "코란도(EV)",
+    "name": "코란도 EV",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3565.png"
+  },
+  "2843": {
+    "brand": "아우디",
+    "model": "Q8 e-트론",
+    "name": "Q8 e-트론",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3568.png"
+  },
+  "2844": {
+    "brand": "아우디",
+    "model": "SQ8 e-트론",
+    "name": "SQ8 e-트론",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3569.png"
+  },
+  "2845": {
+    "brand": "미니",
+    "model": "컨트리맨",
+    "name": "쿠퍼 컨트리맨",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3571.png"
+  },
+  "2846": {
+    "brand": "미니",
+    "model": "쿠퍼",
+    "name": "쿠퍼",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3574.png"
+  },
+  "2847": {
+    "brand": "맥라렌",
+    "model": "750S",
+    "name": "750S",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3516.png"
+  },
+  "2848": {
+    "brand": "마세라티",
+    "model": "그란투리스모",
+    "name": "그란투리스모",
+    "period": "24년~현재",
+    "photo": "models/review-selected/danawa-4426.png"
+  },
+  "2849": {
+    "brand": "마세라티",
+    "model": "그란카브리오",
+    "name": "그란카브리오",
+    "period": "24년~현재",
+    "photo": "models/review-selected/danawa-4625.png"
+  },
+  "2850": {
+    "brand": "쉐보레(국산)",
+    "model": "콜로라도",
+    "name": "올 뉴 콜로라도",
+    "period": "24년~현재",
+    "photo": "models/review-selected/danawa-4395.png"
+  },
+  "2851": {
+    "brand": "캐딜락",
+    "model": "리릭",
+    "name": "리릭",
+    "period": "24년~현재",
+    "photo": "models/review-selected/danawa-4061.png"
+  },
+  "2853": {
+    "brand": "렉서스",
+    "model": "LM",
+    "name": "LM",
+    "period": "24년~현재",
+    "photo": "models/review-selected/danawa-4635.png"
+  },
+  "2854": {
+    "brand": "벤츠",
+    "model": "마이바흐 EQS SUV",
+    "name": "마이바흐 EQS",
+    "period": "24년~현재",
+    "photo": "models/review-selected/danawa-4511.png"
+  },
+  "2857": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "액티언",
+    "name": "액티언 2세대",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3595.png"
+  },
+  "2858": {
+    "brand": "폴스타",
+    "model": "폴스타 4",
+    "name": "폴스타 4",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3598.png"
+  },
+  "2861": {
+    "brand": "지프",
+    "model": "어벤저",
+    "name": "어벤저",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3590.png"
+  },
+  "2862": {
+    "brand": "제네시스",
+    "model": "G80",
+    "name": "뉴 일렉트리파이드 G80",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3599.png"
+  },
+  "2863": {
+    "brand": "벤틀리",
+    "model": "플라잉스퍼",
+    "name": "플라잉스퍼",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3601.png"
+  },
+  "2866": {
+    "brand": "르노코리아(삼성)",
+    "model": "그랑 콜레오스",
+    "name": "그랑 콜레오스",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3587.png"
+  },
+  "2867": {
+    "brand": "아우디",
+    "model": "SQ7",
+    "name": "SQ7",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3532.png"
+  },
+  "2868": {
+    "brand": "토요타",
+    "model": "캠리",
+    "name": "캠리",
+    "period": "24년~현재",
+    "photo": "models/review-selected/danawa-4674.png"
+  },
+  "2869": {
+    "brand": "테슬라",
+    "model": "사이버트럭",
+    "name": "사이버트럭",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3620.png"
+  },
+  "2871": {
+    "brand": "BYD",
+    "model": "아토 3",
+    "name": "아토 3",
+    "period": "25년~현재",
+    "photo": "models/review-selected/danawa-4702.png"
+  },
+  "2873": {
+    "brand": "폭스바겐",
+    "model": "루탄",
+    "name": "루탄",
+    "period": "09~14년",
+    "photo": "models/review-selected/daangn-2815.png"
+  },
+  "2877": {
+    "brand": "로터스",
+    "model": "에메야",
+    "name": "에메야",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3610.png"
+  },
+  "2878": {
+    "brand": "로터스",
+    "model": "엘레트라",
+    "name": "엘레트라",
+    "period": "24년~현재",
+    "photo": "models/review-selected/danawa-4183.png"
+  },
+  "2883": {
+    "brand": "현대",
+    "model": "아이오닉9",
+    "name": "아이오닉9",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3635.png"
+  },
+  "2886": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "무쏘",
+    "name": "무쏘 칸",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3652.png"
+  },
+  "2887": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "무쏘",
+    "name": "무쏘 EV",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3648.png"
+  },
+  "2888": {
+    "brand": "제네시스",
+    "model": "GV60",
+    "name": "뉴 GV60",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3654.png"
+  },
+  "2889": {
+    "brand": "BMW",
+    "model": "iX2",
+    "name": "iX2",
+    "period": "25년~현재",
+    "photo": "models/review-selected/danawa-4582.png"
+  },
+  "2890": {
+    "brand": "기아",
+    "model": "EV4",
+    "name": "EV4",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3655.png"
+  },
+  "2891": {
+    "brand": "미니",
+    "model": "컨트리맨",
+    "name": "쿠퍼 컨트리맨 일렉트릭",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3658.png"
+  },
+  "2892": {
+    "brand": "미니",
+    "model": "쿠퍼",
+    "name": "쿠퍼 일렉트릭",
+    "period": "24년~현재",
+    "photo": "models/review-selected/danawa-4571.png"
+  },
+  "2893": {
+    "brand": "미니",
+    "model": "에이스맨",
+    "name": "에이스맨",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3625.png"
+  },
+  "2894": {
+    "brand": "렉서스",
+    "model": "LX",
+    "name": "LX",
+    "period": "25년~현재",
+    "photo": "models/review-selected/danawa-4700.png"
+  },
+  "2895": {
+    "brand": "아우디",
+    "model": "Q6 e-트론",
+    "name": "Q6 e-트론",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3615.png"
+  },
+  "2896": {
+    "brand": "아우디",
+    "model": "SQ6 e-트론",
+    "name": "SQ6 e-트론",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3616.png"
+  },
+  "2897": {
+    "brand": "아우디",
+    "model": "RS3",
+    "name": "RS3",
+    "period": "23년~현재",
+    "photo": "models/review-selected/daangn-3482.png"
+  },
+  "2898": {
+    "brand": "아우디",
+    "model": "S3",
+    "name": "S3",
+    "period": "22년~현재",
+    "photo": "models/review-selected/daangn-3399.png"
+  },
+  "2900": {
+    "brand": "이네오스",
+    "model": "그레나디어",
+    "name": "그레나디어",
+    "period": "21년~현재",
+    "photo": "models/review-selected/daangn-3557.png"
+  },
+  "2902": {
+    "brand": "애스턴마틴",
+    "model": "DB12",
+    "name": "DB12",
+    "period": "24년~현재",
+    "photo": "models/review-selected/daangn-3592.png"
+  },
+  "2903": {
+    "brand": "미니",
+    "model": "컨버터블",
+    "name": "쿠퍼 컨버터블",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3661.png"
+  },
+  "2904": {
+    "brand": "볼보",
+    "model": "EX40",
+    "name": "EX40",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3664.png"
+  },
+  "2905": {
+    "brand": "폭스바겐",
+    "model": "ID.5",
+    "name": "ID.5",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3624.png"
+  },
+  "2906": {
+    "brand": "폭스바겐",
+    "model": "아틀라스",
+    "name": "아틀라스",
+    "period": "25년~현재",
+    "photo": "models/review-selected/danawa-3773.png"
+  },
+  "2908": {
+    "brand": "아우디",
+    "model": "Q5",
+    "name": "Q5",
+    "period": "25년~현재",
+    "photo": "models/review-selected/danawa-4736.png"
+  },
+  "2909": {
+    "brand": "BYD",
+    "model": "씰",
+    "name": "씰",
+    "period": "25년~현재",
+    "photo": "models/review-selected/danawa-4703.png"
+  },
+  "2910": {
+    "brand": "아우디",
+    "model": "A5",
+    "name": "A5",
+    "period": "25년~현재",
+    "photo": "models/review-selected/danawa-4735.png"
+  },
+  "2911": {
+    "brand": "아우디",
+    "model": "S5",
+    "name": "S5",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3690.png"
+  },
+  "2913": {
+    "brand": "BMW",
+    "model": "2시리즈",
+    "name": "2시리즈 그란쿠페",
+    "period": "25년~현재",
+    "photo": "models/review-selected/danawa-4683.png"
+  },
+  "2915": {
+    "brand": "BMW",
+    "model": "1시리즈",
+    "name": "1시리즈",
+    "period": "25년~현재",
+    "photo": "models/review-selected/danawa-4652.png"
+  },
+  "2916": {
+    "brand": "푸조",
+    "model": "3008",
+    "name": "3008",
+    "period": "",
+    "photo": "models/review-selected/daangn-3705.png"
+  },
+  "2917": {
+    "brand": "현대",
+    "model": "아이오닉6",
+    "name": "더 뉴 아이오닉 6",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3712.png"
+  },
+  "2923": {
+    "brand": "아우디",
+    "model": "A6 e-트론",
+    "name": "A6 e-트론",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3717.png"
+  },
+  "2926": {
+    "brand": "아우디",
+    "model": "S6 e-트론",
+    "name": "S6 e-트론",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3718.png"
+  },
+  "2928": {
+    "brand": "기아",
+    "model": "EV5",
+    "name": "EV5",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3721.png"
+  },
+  "2931": {
+    "brand": "렉서스",
+    "model": "NX",
+    "name": "NX",
+    "period": "22년~현재",
+    "photo": "models/review-selected/danawa-4164.png"
+  },
+  "2933": {
+    "brand": "현대",
+    "model": "넥쏘",
+    "name": "넥쏘 (NH2)",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3698.png"
+  },
+  "2934": {
+    "brand": "BYD",
+    "model": "씨라이언 7",
+    "name": "씨라이언 7",
+    "period": "",
+    "photo": "models/review-selected/danawa-4706.png"
+  },
+  "2936": {
+    "brand": "캐딜락",
+    "model": "에스컬레이드 IQ",
+    "name": "에스컬레이드 IQ",
+    "period": "",
+    "photo": "models/review-selected/daangn-3734.png"
+  },
+  "2937": {
+    "brand": "현대",
+    "model": "아이오닉6",
+    "name": "아이오닉 6 N",
+    "period": "26년~현재",
+    "photo": "models/review-selected/daangn-3726.png"
+  },
+  "2938": {
+    "brand": "벤츠",
+    "model": "마이바흐 SL클래스",
+    "name": "마이바흐 SL클래스",
+    "period": "",
+    "photo": "models/review-selected/danawa-4670.png"
+  },
+  "2940": {
+    "brand": "토요타",
+    "model": "루미",
+    "name": "루미",
+    "period": "",
+    "photo": "models/review-selected/daangn-3556.png"
+  },
+  "2941": {
+    "brand": "포르쉐",
+    "model": "카이엔",
+    "name": "카이엔 일렉트릭",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3739.png"
+  },
+  "2943": {
+    "brand": "페라리",
+    "model": "아말피",
+    "name": "아말피",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3732.png"
+  },
+  "2945": {
+    "brand": "페라리",
+    "model": "849",
+    "name": "849",
+    "period": "26년~현재",
+    "photo": "models/review-selected/daangn-3762.png"
+  },
+  "2946": {
+    "brand": "볼보",
+    "model": "EX30",
+    "name": "EX30 CC",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3722.png"
+  },
+  "2950": {
+    "brand": "현대",
+    "model": "스타리아",
+    "name": "더 뉴 스타리아",
+    "period": "25년~현재",
+    "photo": "models/review-selected/daangn-3742.png"
+  },
+  "2951": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "무쏘",
+    "name": "무쏘",
+    "period": "26년~현재",
+    "photo": "models/review-selected/danawa-4766.png"
+  },
+  "2955": {
+    "brand": "제네시스",
+    "model": "GV60",
+    "name": "GV60 마그마",
+    "period": "26년~현재",
+    "photo": "models/review-selected/daangn-3748.png"
+  },
+  "2956": {
+    "brand": "르노코리아(삼성)",
+    "model": "필랑트",
+    "name": "필랑트",
+    "period": "26년~현재",
+    "photo": "models/review-selected/daangn-3750.png"
+  },
+  "2957": {
+    "brand": "푸조",
+    "model": "5008",
+    "name": "올 뉴 5008",
+    "period": "26년~현재",
+    "photo": "models/review-selected/daangn-3751.png"
+  },
+  "2958": {
+    "brand": "페라리",
+    "model": "12 칠린드리",
+    "name": "12 칠린드리",
+    "period": "26년~현재",
+    "photo": "models/review-selected/daangn-3737.png"
+  },
+  "2959": {
+    "brand": "람보르기니",
+    "model": "테메라리오",
+    "name": "테메라리오",
+    "period": "",
+    "photo": "models/review-selected/daangn-3688.png"
+  },
+  "2963": {
+    "brand": "GMC",
+    "model": "아카디아",
+    "name": "아카디아",
+    "period": "",
+    "photo": "models/review-selected/daangn-3757.png"
+  },
+  "2964": {
+    "brand": "GMC",
+    "model": "캐니언",
+    "name": "캐니언 픽업",
+    "period": "",
+    "photo": "models/review-selected/daangn-3758.png"
+  },
+  "2965": {
+    "brand": "BYD",
+    "model": "돌핀",
+    "name": "돌핀",
+    "period": "",
+    "photo": "models/review-selected/danawa-4704.png"
+  },
+  "2966": {
+    "brand": "기아",
+    "model": "니로",
+    "name": "더 뉴 니로",
+    "period": "",
+    "photo": "models/review-selected/daangn-3765.png"
+  },
+  "2967": {
+    "brand": "아우디",
+    "model": "A6",
+    "name": "A6",
+    "period": "",
+    "photo": "models/review-selected/daangn-3770.png"
+  },
+  "2969": {
+    "brand": "현대",
+    "model": "그랜저",
+    "name": "더 뉴 그랜저",
+    "period": "",
+    "photo": "models/review-selected/daangn-3776.png"
+  },
+  "2970": {
+    "brand": "현대",
+    "model": "그랜저",
+    "name": "더 뉴 그랜저 하이브리드",
+    "period": "",
+    "photo": "models/review-selected/daangn-3777.png"
+  },
+  "2972": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "토레스",
+    "name": "뉴 토레스",
+    "period": "",
+    "photo": "models/review-selected/daangn-3781.png"
+  },
+  "2974": {
+    "brand": "아우디",
+    "model": "Q3",
+    "name": "Q3",
+    "period": "",
+    "photo": "models/review-selected/daangn-3784.png"
+  },
+  "2975": {
+    "brand": "토요타",
+    "model": "라브4",
+    "name": "라브4",
+    "period": "",
+    "photo": "models/review-selected/daangn-3774.png"
+  },
+  "2976": {
+    "brand": "볼보",
+    "model": "EX90",
+    "name": "EX90",
+    "period": "",
+    "photo": "models/review-selected/daangn-3767.png"
+  },
+  "2979": {
+    "brand": "지커",
+    "model": "7X",
+    "name": "7X",
+    "period": "",
+    "photo": "models/review-selected/daangn-3783.png"
+  },
+  "2980": {
+    "brand": "포드",
+    "model": "익스페디션",
+    "name": "익스페디션",
+    "period": "",
+    "photo": "models/review-selected/daangn-3786.png"
+  },
+  "2981": {
+    "brand": "BMW",
+    "model": "iX3",
+    "name": "iX3",
+    "period": "",
+    "photo": "models/review-selected/daangn-3738.png"
+  },
+  "2983": {
+    "brand": "BYD",
+    "model": "씨라이언 6",
+    "name": "씨라이언 6",
+    "period": "",
+    "photo": "models/review-selected/daangn-3788.png"
+  },
+  "2990": {
+    "brand": "링컨",
+    "model": "네비게이터",
+    "name": "올 뉴 네비게이터",
+    "period": "",
+    "photo": "models/review-selected/daangn-3068.png"
+  },
+  "2991": {
+    "brand": "링컨",
+    "model": "네비게이터",
+    "name": "디 올 뉴 네비게이터",
+    "period": "",
+    "photo": "models/review-selected/daangn-3790.png"
+  },
+  "2995": {
+    "brand": "현대",
+    "model": "아반떼",
+    "name": "디 올 뉴 아반떼 하이브리드[CN8]",
+    "period": "",
+    "photo": "models/review-selected/daangn-3794.png"
+  },
+  "2996": {
+    "brand": "현대",
+    "model": "아반떼",
+    "name": "디 올 뉴 아반떼 [CN8]",
+    "period": "",
+    "photo": "models/review-selected/daangn-3793.png"
+  },
+  "3005": {
+    "brand": "벤츠",
+    "model": "CLA클래스",
+    "name": "CLA클래스",
+    "period": "",
+    "photo": "models/review-selected/daangn-3771.png"
+  },
+  "3006": {
+    "brand": "벤츠",
+    "model": "GLC클래스",
+    "name": "GLC 일렉트릭",
+    "period": "",
+    "photo": "models/review-selected/daangn-3791.png"
+  },
+  "3011": {
+    "brand": "벤츠",
+    "model": "CLA클래스",
+    "name": "CLA 일렉트릭",
+    "period": "",
+    "photo": "models/review-selected/daangn-3797.png"
+  }
+}

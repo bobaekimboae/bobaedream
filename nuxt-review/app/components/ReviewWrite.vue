@@ -5,12 +5,13 @@
 import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from "vue";
 import Ico from "./Ico.vue";
 import WriteHead from "./WriteHead.vue";
+import images from "../data/review-photos.json";
 import CarPicker from "./CarPicker.vue";
 import StarInput from "./StarInput.vue";
 import Sheet from "./Sheet.vue";
 import { IC } from "../lib/icons";
 import { asset } from "../lib/site";
-import { ratingCategories, ratingComment, ratingProfiles, SIDO, avg, segmentAverage, segmentOf, carModels, eunNeun, type CarModel, type RatingCategoryId, type Review } from "../lib/data";
+import { ratingCategories, ratingComment, ratingProfiles, SIDO, avg, segmentAverage, segmentOf, eunNeun, type CarModel, type RatingCategoryId, type Review } from "../lib/data";
 import { api } from "../lib/api/client";
 import type { ReviewInput } from "../lib/api/contract";
 import { ask, toast } from "../lib/ui";
@@ -26,8 +27,11 @@ const GOOD = 300;
 
 const car = ref<CarModel | null>(null);
 const picker = ref(false);
+const initialQuery = ref("");
 // 차를 고르기 전 보여 주는 추천 차종 3대(동처띠 「为您推荐以下车系」). 사진이 있는 모델을 앞에서부터.
-const recommended = (() => { const seen = new Set<string>(); return carModels().filter((c) => c.photo && !seen.has(c.brand + c.model) && seen.add(c.brand + c.model)).slice(0, 3); })();
+const recommended = Object.entries(images).reverse()
+  .filter(([,c],i,arr) => arr.findIndex(([,x]) => x.brand === c.brand && x.model === c.model) === i)
+  .slice(0,3).map(([id,c]) => ({id,...c}));
 const owner = ref(false);
 const buy = reactive({ month: "", city: "", price: "", paid: "", metric: "" });
 const scores = reactive<Record<string, number>>({});
@@ -78,9 +82,10 @@ const MONTHS = (() => {
 
 const onPick = async (c: CarModel) => {
   picker.value = false;
+  initialQuery.value = "";
   const previous = car.value;
   if (previous) {
-    if (previous.id === c.id && previous.trim === c.trim) return;
+    if (previous.id === c.id && previous.gradeId === c.gradeId && previous.trim === c.trim) return;
     // AskDialog resolves true on Escape and backdrop. Keep that path non-destructive.
     const keep = await ask("차량을 변경할까요?", "초기화", "취소", {
       sub: "구매 정보·별점·글·사진이 초기화돼요.",
@@ -133,7 +138,7 @@ const post = async () => {
     purchase: owner.value ? { month: buy.month, city: buy.city, price: Number(buy.price), paid: buy.paid ? Number(buy.paid) : null, metric: Number(buy.metric) } : null,
   };
   const r: Review = {
-    id: `u${Date.now()}`, modelId: c.id, brand: c.brand, model: c.model, trim: c.trim, year: Number((c.trim.match(/^(\d{4})/) || [0, new Date().getFullYear()])[1]),
+    id: `u${Date.now()}`, modelId: c.id, brand: c.brand, model: c.model, trim: c.trim, year: c.modelYear ?? Number(c.trim.match(/^(\d{4})/)?.[1] ?? 0),
     powertrain: c.powertrain, brandLogo: c.brandLogo, title: `${c.brand} ${c.model} 리뷰`, body: input.body, author: "나", avatar: "avatar-01.svg",
     publishedAt: new Date().toISOString(), images: photo.value ? [photo.value] : [], views: 0, comments: 0, likes: 0, rating: Number(average.value.toFixed(2)),
     ratings: ratingKeys.map((k) => ({ label: ratingCategories[k].label, score: scores[k]! })),
@@ -204,7 +209,7 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
     <section v-if="!car && recommended.length" class="wcard reco">
       <p class="reco__t">이런 차는 어떠세요</p>
       <div class="reco__row">
-        <button v-for="c in recommended" :key="c.id" type="button" @click="onPick(c)"><img :src="asset(c.photo)" alt="" loading="lazy" /><span>{{ c.model }}</span></button>
+        <button v-for="c in recommended" :key="c.id" type="button" @click="initialQuery = c.brand + ' ' + c.model; picker = true"><img :src="asset(c.photo)" alt="" loading="lazy" /><span>{{ c.model }}</span></button>
       </div>
     </section>
 
@@ -253,7 +258,7 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
       <label v-else class="cover__add"><input type="file" accept="image/*" @change="onPhoto" /><Ico :src="IC.add" /><span>대표 사진 추가</span></label>
     </section>
 
-    <CarPicker v-if="picker" title="3단계로 차를 고르고 리뷰 쓰기" @close="picker = false" @pick="onPick" />
+    <CarPicker v-if="picker" title="제조사 선택" :initial-query="initialQuery" @close="initialQuery = ''; picker = false" @pick="onPick" />
 
     <Sheet v-if="sheet === 'month'" title="출고 시기" @close="sheet = ''">
       <button v-for="m in MONTHS" :key="m" type="button" class="opt" :class="{ on: buy.month === m }" @click="buy.month = m; sheet = ''">{{ m.replace('.', '년 ') }}월<Ico v-if="buy.month === m" :src="IC.check" /></button>
