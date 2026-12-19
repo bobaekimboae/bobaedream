@@ -2,9 +2,9 @@
 394,현대,그랜저,뉴그랜져,92~98년,daangn,코드,71,뉴그랜저,1992,1998,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/71.png?q=95&s=1440x1440&t=inside&f=png,afc45f1eed4e9b53bd62cd7b5632442a902807fbdfe6637934d973116c02555f
 399,현대,쏘나타,쏘나타3,96~98년,daangn,코드,979,쏘나타 III,1996,1998,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/979.png?q=95&s=1440x1440&t=inside&f=png,a80e3a03c8fad393291176c6f37c8fa0a094aa6aadd6acaf76340eaeafd8c0a9
 400,현대,쏘나타,쏘나타2,93~96년,danawa,기간,1707,쏘나타2,1993,1998,https://autoimg.danawa.com/photo/1707/model_360.png,79ed4d140c6e897b4b6c670a29695d63672dc3d0c84d0996c5dbb61de87f22df
-406,현대,싼타모,싼타모,95~02년,보류,동일 세부모델 미확인,,,,,,
+406,현대,싼타모,싼타모,95~02년,danawa,"당근 해당 세부형 미확인, 다나와 모델 대조",1733,싼타모(M2),1996,2002,https://autoimg.danawa.com/photo/1733/model_360.png,d96cf419b9d7f985f7d2a44ec173854704512a2cce1024a6caba29e5c2defbd7
 409,현대,트라제XG,트라제XG,99~07년,daangn,코드,88,트라제XG,2001,2007,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/88.png?q=95&s=1440x1440&t=inside&f=png,e3a7d2d7374b8dfba50387377a98a52b089e54fb266fda271dc22661d9ab32ff
-418,현대,엘란트라,뉴 엘란트라,93~95년,보류,동일 세부모델 미확인,,,,,,
+418,현대,엘란트라,뉴 엘란트라,93~95년,danawa,"당근 해당 세부형 미확인, 다나와 모델 대조",1710,엘란트라(J) F/L,1990,1996,https://autoimg.danawa.com/photo/1710/model_360.png,b5192e280a87d2978340a831a938424847e8e81445ddcdaf7a5d5ec59a0a76cd
 422,현대,그레이스,뉴 그레이스,93~04년,daangn,세대,100,뉴그레이스,1996,2004,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/100.png?q=95&s=1440x1440&t=inside&f=png,20a083ed236208db6470d1206949609092c0058fd31a54db090d745c38718d8a
 567,현대,그라나다,그라나다,78~85년,보류,동일 세부모델 미확인,,,,,,
 578,현대,코티나,코티나,68~71년,보류,동일 세부모델 미확인,,,,,,
@@ -18,7 +18,7 @@
 1463,현대,제네시스,더 뉴 제네시스 쿠페,11~16년,danawa,코드,2186,더 뉴 제네시스 쿠페(BK),2008,2016,https://autoimg.danawa.com/photo/2186/model_360.png,5650afde927b128609d1a4ba9cf926292596c90b0b06b4fa8f83b1cdd605da29
 1488,현대,i40,i40 살룬,12~15년,보류,동일 세부모델 미확인,,,,,,
 1650,현대,i40,더 뉴 i40 살룬,15년~현재,보류,동일 세부모델 미확인,,,,,,
-1697,현대,포니,포니2,82~90,보류,동일 세부모델 미확인,,,,,,
+1697,현대,포니,포니2,82~90,daangn,원장 명칭·사진·연식 대조,1644,포니II,1982,1990,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1644.png?q=95&s=1440x1440&t=inside&f=png,3a8a8359c2a2c903752e753f8f274a8043df425b12e8fffcb18b7fb965554c7b
 1829,현대,i20,i20,08~14년,보류,동일 세부모델 미확인,,,,,,
 1871,현대,아이오닉,아이오닉 플러그인,16~19년,daangn,코드,2585,아이오닉 플러그인,2017,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2585.png?q=95&s=1440x1440&t=inside&f=png,330692a74d7447451fcfdf1c164648dab394ef6b183ec92cd10d7c72a98c10ae
 1931,현대,에어로,뉴 슈퍼에어로시티,08년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
@@ -28,16 +28,16 @@
 2295,현대,아반떼,올 뉴 아반떼 [CN7],20년~23년,daangn,코드,2854,아반떼(CN7),2020,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2854.png?q=95&s=1440x1440&t=inside&f=png,786c107043b30a6fd4549b698ee774e785a68b3e89d3e1a2a42db623c6ad3d40
 2316,현대,RB버스,RB버스,77~91년,보류,동일 세부모델 미확인,,,,,,
 2326,현대,아반떼,올 뉴 아반떼 하이브리드 [CN7],20년~23년,daangn,코드,2976,아반떼 하이브리드(CN7),2020,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2976.png?q=95&s=1440x1440&t=inside&f=png,6c8107ad7cc79a050b618f6f9ac22943785c02a23fe3bec773b796de8c1f862e
-2403,현대,투싼,디 올 뉴 투싼 하이브리드,20~23년,보류,동일 세부모델 미확인,,,,,,
+2403,현대,투싼,디 올 뉴 투싼 하이브리드,20~23년,daangn,원장 명칭·사진·연식 대조,2988,더 올뉴투싼 하이브리드,2020,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2988.png?q=95&s=1440x1440&t=inside&f=png,d3cd66e2ae91179d4cbc53f035a3098ca6de38e44f04fd280cc39c2236ffc36c
 2414,현대,엑시언트,엑시언트,15년~19년,보류,동일 세부모델 미확인,,,,,,
 2415,현대,엑시언트,엑시언트 프로,19년~현재,보류,동일 세부모델 미확인,,,,,,
-2937,현대,아이오닉6,아이오닉 6 N,26년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2937,현대,아이오닉6,아이오닉 6 N,26년~현재,daangn,원장 명칭·사진·연식 대조,3726,아이오닉 6 N,2025,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3726.png?q=95&s=1440x1440&t=inside&f=png,e3a3ffb5385cfc24cdfd29b5ba5ac9feb7ee46f1b6efd732f13a0dbbd89f71c1
 2968,현대,스타리아,스타리아 일렉트릭,,보류,동일 세부모델 미확인,,,,,,
-2969,현대,그랜저,더 뉴 그랜저,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2970,현대,그랜저,더 뉴 그랜저 하이브리드,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2995,현대,아반떼,디 올 뉴 아반떼 하이브리드[CN8],,보류,동일 세부모델 미확인,,,,,,
-2996,현대,아반떼,디 올 뉴 아반떼 [CN8],,보류,동일 세부모델 미확인,,,,,,
-2364,제네시스,GV70,GV70,21~24년,보류,복수 후보,,,,,,
+2969,현대,그랜저,더 뉴 그랜저,,daangn,원장 명칭·사진·연식 대조,3776,더 뉴그랜저,2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3776.png?q=95&s=1440x1440&t=inside&f=png,02e4c940b838159c49fc06d91bae3cb90ccb17dc2798c43b52f285287fbc301f
+2970,현대,그랜저,더 뉴 그랜저 하이브리드,,daangn,원장 명칭·사진·연식 대조,3777,더 뉴그랜저 하이브리드,2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3777.png?q=95&s=1440x1440&t=inside&f=png,5004d3ec4e434d3d8f42c888087cc99caf72736d501df25f00e7be07cdb7a0f8
+2995,현대,아반떼,디 올 뉴 아반떼 하이브리드[CN8],,daangn,원장 명칭·사진·연식 대조,3794,디 올뉴아반떼 하이브리드,2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3794.png?q=95&s=1440x1440&t=inside&f=png,18699aae3c9050570bbf5c6673632531e5c672c7811d4d1d71bf89400250218a
+2996,현대,아반떼,디 올 뉴 아반떼 [CN8],,daangn,원장 명칭·사진·연식 대조,3793,디 올뉴아반떼,2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3793.png?q=95&s=1440x1440&t=inside&f=png,fd47aa03ee994760a21f0f2cd07256ab60ffadd522b657583714cb5f146696d6
+2364,제네시스,GV70,GV70,21~24년,daangn,원장 명칭·사진·연식 대조,3023,GV70,2020,2024,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3023.png?q=95&s=1440x1440&t=inside&f=png,5be9ae29a0c5b2198302c4bf237516511c314faba455bc73a1a884f36c0fbac3
 2453,제네시스,G80,일렉트리파이드 G80,21~24년,daangn,별칭·코드·출시연도,3120,eG80,2021,2024,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3120.png?q=95&s=1440x1440&t=inside&f=png,2df2b220d8116c4348450cb50de5f6dedb3f9c49770ff95806c884e5ee96d55e
 2705,제네시스,GV70,일렉트리파이드 GV70,22~24년,daangn,별칭·코드·출시연도,3216,eGV70,2022,2025,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3216.png?q=95&s=1440x1440&t=inside&f=png,b4db99177833e61e1ccb5c7a4d5f28976945eaf1d01909319cfb0eca3bca6c15
 2821,제네시스,G80,G80 [RG3],23년~현재,danawa,코드,3656,G80(RG3),2020,,https://autoimg.danawa.com/photo/3656/model_360.png,f5c5f883a6d1afff27850d381ec4fbbdc499c27faa1e662a5c3015f0e33a85ae
@@ -54,24 +54,24 @@
 65,기아,라이노,라이노,88~04년,daangn,기간,129,라이노,1989,2003,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/129.png?q=95&s=1440x1440&t=inside&f=png,f3f0de14db03c3fc836d0196296eda3b5a356450271657516486d304a6a0db77
 569,기아,스펙트라,뉴 스펙트라,01~03년,보류,동일 세부모델 미확인,,,,,,
 571,기아,스펙트라,뉴 스펙트라윙,01~03년,보류,동일 세부모델 미확인,,,,,,
-576,기아,X-트렉,X-트렉,03~06년,보류,동일 세부모델 미확인,,,,,,
+576,기아,X-트렉,X-트렉,03~06년,danawa,"당근 해당 세부형 미확인, 다나와 모델 대조",1881,엑스트렉(RS),1999,2006,https://autoimg.danawa.com/photo/1881/model_360.png,3c66f201bc2918ceb53edb294faf25fa6211e232986da411e5a9c8c638244083
 577,기아,파맥스,파맥스,00~04년,보류,동일 세부모델 미확인,,,,,,
 613,기아,기타,기타,,보류,동일 세부모델 미확인,,,,,,
 960,기아,카렌스,뉴 페이스 카렌스,08~13년,보류,동일 세부모델 미확인,,,,,,
 1008,기아,기타,AM928 (버스),,보류,동일 세부모델 미확인,,,,,,
 1324,기아,트럭,KB트럭,,보류,동일 세부모델 미확인,,,,,,
 1398,기아,K7,더 프레스티지 K7,11~12년,daangn,별칭·코드·출시연도,971,K7 프레스티지,2011,2012,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/971.png?q=95&s=1440x1440&t=inside&f=png,1d5dd9b8483c1f5437a9afddb124c576c079f0894f26c192195f717fa338fff9
-1478,기아,콤비,파워콤비,93~02년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1478,기아,콤비,파워콤비,93~02년,daangn,원장 명칭·사진·연식 대조,994,파워콤비,1996,2002,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/994.png?q=95&s=1440x1440&t=inside&f=png,86fd86271e2a918155a5c4b1c14032c5b7778c6f742241c0972f7c91539cd1d9
 1484,기아,포르테,포르테 해치백,10~13년,보류,동일 세부모델 미확인,,,,,,
 1513,기아,기타,피아트 124,,보류,동일 세부모델 미확인,,,,,,
 1659,기아,프라이드,더 뉴 프라이드,15~17년,daangn,코드,1050,더 뉴프라이드,2014,2017,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1050.png?q=95&s=1440x1440&t=inside&f=png,4102c8e9d0d2332875d2366b8f93db826a333a103bb7eecc5208aa5f11835384
-1662,기아,K5,K5 2세대,15~18년,보류,동일 세부모델 미확인,,,,,,
+1662,기아,K5,K5 2세대,15~18년,daangn,원장 명칭·사진·연식 대조,1560,신형 K5,2015,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1560.png?q=95&s=1440x1440&t=inside&f=png,fd6bf45dd9c77a459a8d1ea7a786c87b87ee6ad14f6eef9188c0bf6e7da0a32f
 1675,기아,스포티지,스포티지 4세대,15~18년,daangn,코드,1574,신형 스포티지,2015,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1574.png?q=95&s=1440x1440&t=inside&f=png,e77be2fe101959cdf5b7f8ac6bb82043203a4fe69f97c9dc4963a1892c717887
 1729,기아,K5,K5 하이브리드 2세대,15~18년,daangn,코드,1592,신형 K5 하이브리드,2015,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1592.png?q=95&s=1440x1440&t=inside&f=png,7d1815c578d9933cbb4093b13ce9e319671cf3309ef0b295dfff078280669e5d
-1893,기아,K5,더 뉴 K5 2세대,18~20년,보류,동일 세부모델 미확인,,,,,,
-1912,기아,K5,더 뉴 K5 하이브리드 2세대,18~19년,보류,동일 세부모델 미확인,,,,,,
-2093,기아,봉고,더 뉴 봉고3,19년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2105,기아,K5,K5 3세대,19~23년,보류,동일 세부모델 미확인,,,,,,
+1893,기아,K5,더 뉴 K5 2세대,18~20년,daangn,원장 명칭·사진·연식 대조,2635,뉴 신형K5,2018,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2635.png?q=95&s=1440x1440&t=inside&f=png,490388a52077dcf72ee9883a329fc1e751a9dc96089b9446c920458d7948f4d4
+1912,기아,K5,더 뉴 K5 하이브리드 2세대,18~19년,daangn,원장 명칭·사진·연식 대조,2672,뉴 신형K5 하이브리드,2018,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2672.png?q=95&s=1440x1440&t=inside&f=png,87133471286e4cd688c4e7e21e9ba0dcf3fc23f62fe97d3a6c02c60498812140
+2093,기아,봉고,더 뉴 봉고3,19년~현재,daangn,원장 명칭·사진·연식 대조,2804,더 뉴봉고Ⅲ화물,2019,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2804.png?q=95&s=1440x1440&t=inside&f=png,dfbc465a9265d34c266a808b6e2e0fef0573c40ab889dafdba7921db243cbc0d
+2105,기아,K5,K5 3세대,19~23년,daangn,원장 명칭·사진·연식 대조,2828,신형 K5(DL3),2019,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2828.png?q=95&s=1440x1440&t=inside&f=png,a904ca30c59645d9a2ebcbb2a45800b3767deda0e1669845ead61bcb658e0257
 2106,기아,K5,K5 하이브리드 3세대,19~23년,daangn,코드,2829,신형 K5 하이브리드(DL3),2019,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2829.png?q=95&s=1440x1440&t=inside&f=png,641e4087e303b7bc48deaf03d1c5f20cdb148b77e0a25f700b7f71ade80db63c
 2213,기아,봉고,봉고3 EV,20년~현재,daangn,별칭·코드·출시연도,2834,봉고Ⅲ EV,2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2834.png?q=95&s=1440x1440&t=inside&f=png,a20c9afe1a91c6ee12742a21e5c7d14da8694fda6b7bfb3a76661b4ad549f89e
 2296,기아,쏘렌토,쏘렌토 4세대,20년~현재,daangn,코드,2848,신형쏘렌토(MQ4),2020,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2848.png?q=95&s=1440x1440&t=inside&f=png,cf4b828640e7105ce8e4b3fab1d4fc41bb19e778ae7b2363d562c80bfe24d808
@@ -79,18 +79,18 @@
 2401,기아,쏘렌토,쏘렌토 4세대 하이브리드,20년~현재,daangn,코드,2938,신형쏘렌토 하이브리드(MQ4),2020,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2938.png?q=95&s=1440x1440&t=inside&f=png,cf4b828640e7105ce8e4b3fab1d4fc41bb19e778ae7b2363d562c80bfe24d808
 2445,기아,K3,더 뉴 K3 [2세대],21년~현재,daangn,코드,3075,더 뉴 K3,2021,2024,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3075.png?q=95&s=1440x1440&t=inside&f=png,04e192fda18f1463f0289f3cb0185f42abb14e413464377273ef65540618a583
 2483,기아,캐피탈,뉴 캐피탈,94~96년,보류,동일 세부모델 미확인,,,,,,
-2493,기아,복사,와이드복사,92~98년,보류,동일 세부모델 미확인,,,,,,
+2493,기아,복사,와이드복사,92~98년,daangn,원장 명칭·사진·연식 대조,1019,복사와이드,1992,1997,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1019.png?q=95&s=1440x1440&t=inside&f=png,be664c248dfb1e8cf53daf35bbd0e242c8b3f7534fba7007aa87b0330cc3c741
 2495,기아,카니발,뉴 카니발 R,10~14년,보류,동일 세부모델 미확인,,,,,,
 2496,기아,카니발,그랜드 카니발 R,10~14년,보류,동일 세부모델 미확인,,,,,,
 2806,기아,레이,더 뉴 기아 레이 EV,23년~현재,daangn,별칭·코드·출시연도,3497,더 기아 레이 EV,2023,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3497.png?q=95&s=1440x1440&t=inside&f=png,d11f79dcb9da7e3fa4a5798b9460a989332e26d17d188c75ee0fd0ba562f6fe5
-2966,기아,니로,더 뉴 니로,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2966,기아,니로,더 뉴 니로,,daangn,원장 명칭·사진·연식 대조,3765,더 뉴니로(SG2),2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3765.png?q=95&s=1440x1440&t=inside&f=png,6d231954bca8411f6d26ab0ebdf0b8c1423024af363ff44b95c8fce9f166976f
 105,쉐보레(국산),브로엄,브로엄,91~00년,daangn,세대,275,브로엄,1991,1999,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/275.png?q=95&s=1440x1440&t=inside&f=png,502fe3fd74f6ba2bec051443bb0f4350178d4e3a828299dccb0e72c85491eb9d
 106,쉐보레(국산),로얄살롱,로얄살롱,80~91년,보류,동일 세부모델 미확인,,,,,,
 107,쉐보레(국산),수퍼살롱,슈퍼살롱,91~99년,보류,동일 세부모델 미확인,,,,,,
 109,쉐보레(국산),프린스,프린스,83~96년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 111,쉐보레(국산),누비라,누비라2,99~02년,daangn,코드,136,누비라2,1999,2002,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/136.png?q=95&s=1440x1440&t=inside&f=png,b978904e0ccea9d097307001f55aadfbe55c3ec6c4f956450617f54637568413
 112,쉐보레(국산),누비라,누비라,97~99년,daangn,코드,193,누비라,1997,1999,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/193.png?q=95&s=1440x1440&t=inside&f=png,362bf608a72e6b85a9d61e4132cf72126d47fd0947a7a177a892175802be9951
-113,쉐보레(국산),라노스,라노스2,00~02년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+113,쉐보레(국산),라노스,라노스2,00~02년,daangn,원장 명칭·사진·연식 대조,135,라노스2,2000,2002,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/135.png?q=95&s=1440x1440&t=inside&f=png,9cffaeccd5c6a96732138459069a1c8f598680315ee0898fe4f1f9eda2ea6821
 114,쉐보레(국산),라노스,라노스,96~00년,daangn,코드,134,라노스,1996,2000,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/134.png?q=95&s=1440x1440&t=inside&f=png,c4f92d3cdbb736d0dc2a73d3fa90f3d9bfdf5868f9638ce0d63f5dcc9a930e94
 117,쉐보레(국산),칼로스,칼로스,02~03년,daangn,코드,141,칼로스,2002,2003,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/141.png?q=95&s=1440x1440&t=inside&f=png,6470637eed3803445e84b2b44b5d4544add287ab00c446b1331bdc3c59358f19
 118,쉐보레(국산),르망,르망,86~97년,daangn,세대,195,르망,1986,1997,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/195.png?q=95&s=1440x1440&t=inside&f=png,c8128f95b10b07fc11758e6d0e3af88684cde349d6311c7850e8ff9feb231d5c
@@ -104,7 +104,7 @@
 564,쉐보레(국산),다마스,다마스2,03~07년,daangn,세대,1055,다마스2,2003,2008,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1055.png?q=95&s=1440x1440&t=inside&f=png,0476376975c7ba7a0dfa1d59b21aea35e3b39e0f1efe7fb2f5427f8628eda93f
 730,쉐보레(국산),마티즈,All New 마티즈,05~11년,daangn,별칭·코드·출시연도,42,올뉴마티즈,2005,2009,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/42.png?q=95&s=1440x1440&t=inside&f=png,724a0f6e38c1ff887e402afa448158f4799f3195bb4cecc4f7f2fbc132ad8507
 782,쉐보레(국산),젠트라,젠트라X,07~11년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-961,쉐보레(국산),토스카,토스카 프리미엄6,08~11년,보류,동일 세부모델 미확인,,,,,,
+961,쉐보레(국산),토스카,토스카 프리미엄6,08~11년,daangn,원장 명칭·사진·연식 대조,47,토스카 프리미엄,2008,2011,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/47.png?q=95&s=1440x1440&t=inside&f=png,10e4a2d1fa6ee73f84bf6b0efaf73136fdf1a742fcfeab7dc5e1054b546153cb
 969,쉐보레(국산),라세티,라세티,02~04년,daangn,코드,143,라세티,2002,2004,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/143.png?q=95&s=1440x1440&t=inside&f=png,9934af776766eefac3c2d84e310a1428994871ce61e949df7aced00dd0a81351
 994,쉐보레(국산),윈스톰,윈스톰 맥스,08~10년,danawa,코드,3052,윈스톰 맥스(C105),2006,2010,https://autoimg.danawa.com/photo/3052/model_360.png,4182987a146f291c86d9f33633cf23015f8a8ac92fb91af651cf22a70fb5e77b
 1044,쉐보레(국산),라세티,라세티 프리미어,08~11년,daangn,코드,45,라세티 프리미어,2008,2011,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/45.png?q=95&s=1440x1440&t=inside&f=png,af2c8a499432ab9af987f0acb6c4a5b19842bffb54986fab4ab25b80baa15a49
@@ -129,7 +129,7 @@
 1704,쉐보레(국산),말리부,올 뉴 말리부,11~16년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1748,쉐보레(국산),아베오,더 뉴 아베오,16년~현재,daangn,코드,2556,더 뉴아베오,2016,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2556.png?q=95&s=1440x1440&t=inside&f=png,0ace106b13705d269b81b9949e98370b760f26317eacd6b0561be219c847a6ba
 1772,쉐보레(국산),트랙스,더 뉴 트랙스,16년~현재,daangn,세대,2560,더 뉴트랙스,2016,2022,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2560.png?q=95&s=1440x1440&t=inside&f=png,0daca2278092b0ba75b0cbde028cad3edcf4008fd12197fa9ab3e8ebcf6dc11f
-1793,쉐보레(국산),볼트(VOLT) ,볼트 (VOLT),17년~현재,보류,동일 세부모델 미확인,,,,,,
+1793,쉐보레(국산),볼트(VOLT) ,볼트 (VOLT),17년~현재,daangn,원장 명칭·사진·연식 대조,2577,볼트,2017,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2577.png?q=95&s=1440x1440&t=inside&f=png,61733d1b34457ad5cf00a6f914985ad99ac309b05aaa67d0d9a2eaf78d0d9a9a
 1832,쉐보레(국산),레스타,레스타,12년~현재,보류,동일 세부모델 미확인,,,,,,
 1914,쉐보레(국산),스파크,더 뉴 스파크,18년~현재,daangn,코드,2673,더 뉴스파크,2018,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2673.png?q=95&s=1440x1440&t=inside&f=png,6a8cd0b1b8951543a8000b7f8ae017788e1ff34970af9ddb6d6244142ecc9adb
 1950,쉐보레(국산),말리부,더 뉴 말리부,18년~현재,danawa,코드,3603,더 뉴 말리부(V400),2016,,https://autoimg.danawa.com/photo/3603/model_360.png,e134602f6d8b1eb5caa5a28bdd30794cf7d94792fbbc3020fb730f75b8bbb81f
@@ -147,7 +147,7 @@
 718,르노코리아(삼성),SM7,SM7,04~08년,daangn,코드,208,SM7,2004,2008,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/208.png?q=95&s=1440x1440&t=inside&f=png,81738ce1683acdfbc59d5bf2e2999577748f1dd08388727724617bfd577ffdbf
 731,르노코리아(삼성),SM5,뉴 SM5,05~07년,daangn,코드,207,뉴SM5,2005,2007,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/207.png?q=95&s=1440x1440&t=inside&f=png,42c215b95b1d81874ea339cf222d937b0bf8f213d96a262c57ba280f09e1be6c
 787,르노코리아(삼성),SM3,뉴 SM3,09~14년,daangn,코드,98,뉴 SM3,2009,2014,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/98.png?q=95&s=1440x1440&t=inside&f=png,15341eb201ab495d4700fd7ec7f35f3f4f98eea4cc20d6fc4489f89fb6ed34df
-917,르노코리아(삼성),SM5,SM5 뉴 임프레션,07~10년,보류,동일 세부모델 미확인,,,,,,
+917,르노코리아(삼성),SM5,SM5 뉴 임프레션,07~10년,daangn,원장 명칭·사진·연식 대조,63,뉴 SM5 임프레션,2007,2010,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/63.png?q=95&s=1440x1440&t=inside&f=png,262d106a96575a0da2bfc36178656faef3c0ce15698f6fa6f1996b21b738dfba
 927,르노코리아(삼성),SM7,SM7 뉴 아트,08~11년,daangn,코드,64,SM7 뉴아트,2008,2011,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/64.png?q=95&s=1440x1440&t=inside&f=png,793d75113a31d58b997fddcdd0fe7a04bdb6e54dcd312ffd6994e302af7db981
 932,르노코리아(삼성),QM5,QM5,07~11년,daangn,세대,61,QM5,2007,2011,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/61.png?q=95&s=1440x1440&t=inside&f=png,843636af8630a6ad8e0509b9724012e25c3fcb58bd7b7d7155531e46b8201b17
 1156,르노코리아(삼성),SM3,SM3 뉴 제너레이션,05~11년,danawa,코드,1955,SM3 뉴 제너레이션(N17),2002,2009,https://autoimg.danawa.com/photo/1955/model_360.png,b7bcec804d5561b469f295814f3ddb1595c0c4baedef014395a603045832366f
@@ -172,13 +172,13 @@
 270,KG모빌리티(쌍용),코란도,코란도 지프,69~96년,보류,동일 세부모델 미확인,,,,,,
 271,KG모빌리티(쌍용),칼리스타,칼리스타,92~94년,보류,동일 세부모델 미확인,,,,,,
 867,KG모빌리티(쌍용),코란도,코란도 훼미리,88~96년,보류,동일 세부모델 미확인,,,,,,
-1190,KG모빌리티(쌍용),렉스턴,렉스턴2 유로,07~08년,보류,동일 세부모델 미확인,,,,,,
-1205,KG모빌리티(쌍용),무쏘,무쏘 밴,98~04년,보류,동일 세부모델 미확인,,,,,,
-1979,KG모빌리티(쌍용),코란도,뷰티풀 코란도,19년~현재,보류,동일 세부모델 미확인,,,,,,
+1190,KG모빌리티(쌍용),렉스턴,렉스턴2 유로,07~08년,daangn,원장 명칭·사진·연식 대조,202,렉스턴2,2006,2008,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/202.png?q=95&s=1440x1440&t=inside&f=png,09dbe2ad380824b435d83a4f4528442c12288a2e460aefc3a12a035fe97d18b3
+1205,KG모빌리티(쌍용),무쏘,무쏘 밴,98~04년,danawa,"당근 해당 세부형 미확인, 다나와 모델 대조",1607,뉴 무쏘 밴(FJ),1998,2005,https://autoimg.danawa.com/photo/1607/model_360.png,8de8759113ea7e47e36fbcc2622870f5e9b9562caea70665575de197f5481422
+1979,KG모빌리티(쌍용),코란도,뷰티풀 코란도,19년~현재,daangn,원장 명칭·사진·연식 대조,2737,올 뉴코란도,2019,2025,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2737.png?q=95&s=1440x1440&t=inside&f=png,96f29c5d67eb211b84e05c824032a0da2d07f1a23ad8937dd0beaaccfe02e2ff
 2857,KG모빌리티(쌍용),액티언,액티언 2세대,24년~현재,daangn,코드,3595,액티언(J120),2024,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3595.png?q=95&s=1440x1440&t=inside&f=png,2af23502ed0b2c1e7c57ef3aa060dac5faf42d991aeda1a5ba8b7293c926104b
 2885,KG모빌리티(쌍용),무쏘,무쏘 스포츠,25년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2972,KG모빌리티(쌍용),토레스,뉴 토레스,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1500,어울림모터스,스피라,스피라,08년~현재,보류,동일 세부모델 미확인,,,,,,
+2972,KG모빌리티(쌍용),토레스,뉴 토레스,,daangn,원장 명칭·사진·연식 대조,3781,뉴 토레스,2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3781.png?q=95&s=1440x1440&t=inside&f=png,139c521351a7ba42a417a8280098f75cca9076bc1b0215d2bce7fe06afc60e33
+1500,어울림모터스,스피라,스피라,08년~현재,daangn,원장 명칭·사진·연식 대조,3049,스피라,2010,2013,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3049.png?q=95&s=1440x1440&t=inside&f=png,6c554d0be3e4d79a72ffc1ee01e106f43105a18d3521479a823a48012e68f8a9
 1672,기타 국산차,캠핑카,캠핑카,,보류,동일 세부모델 미확인,,,,,,
 1673,기타 국산차,캠핑 트레일러,캠핑 트레일러,,보류,동일 세부모델 미확인,,,,,,
 2352,기타 국산차,전기차,전기차,,보류,동일 세부모델 미확인,,,,,,
@@ -191,7 +191,7 @@
 219,벤츠,L319,L319,55~67년,보류,동일 세부모델 미확인,,,,,,
 644,벤츠,마이바흐 S클래스,마이바흐,15년~20년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 655,벤츠,V클래스,V클래스,03~14년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-743,벤츠,SLR 맥라렌,SLR 맥라렌,03~10년,보류,동일 세부모델 미확인,,,,,,
+743,벤츠,SLR 맥라렌,SLR 맥라렌,03~10년,daangn,원장 명칭·사진·연식 대조,338,SLR,2003,2010,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/338.png?q=95&s=1440x1440&t=inside&f=png,1818950af133c2fec208aa2dc5ad51c8f6f90c5cc2eb0af24fd36678eec5a250
 832,벤츠,GL클래스,GL클래스,06~12년,daangn,코드,1100,GL클래스(1세대),2006,2012,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1100.png?q=95&s=1440x1440&t=inside&f=png,47c7ef75bb92001610b7524a7a59e05ba6b2b6d50af5bb7c519cd466175dd918
 882,벤츠,B클래스 (마이비),B클래스,05~11년,daangn,코드,1101,B클래스(1세대),2007,2012,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1101.png?q=95&s=1440x1440&t=inside&f=png,d9d4492ccc979724425a2d84069601cda2ef0c4005134d5e097c6a3755eca62d
 1440,벤츠,SEL/SEC,SEL,53~94년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
@@ -209,16 +209,16 @@
 2309,벤츠,GLS클래스,GLS클래스,20년~현재,daangn,코드,2949,GLS클래스(3세대),2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2949.png?q=95&s=1440x1440&t=inside&f=png,bcc3f74fbe4decbe6ede0250c551ec1f5b972242ccf82cc63dad9ca9f25b5e28
 2331,벤츠,600,600,63~81년,보류,동일 세부모델 미확인,,,,,,
 2372,벤츠,마이바흐 GLS클래스,마이바흐 GLS클래스,20년~현재,보류,동일 세부모델 미확인,,,,,,
-2394,벤츠,마이바흐 S클래스,마이바흐,21년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2394,벤츠,마이바흐 S클래스,마이바흐,21년~현재,danawa,"당근 해당 세부형 미확인, 다나와 모델 대조",4011,마이바흐 S-클래스(Z223),2021,,https://autoimg.danawa.com/photo/4011/model_360.png,8133238976e89b0fd165de81197b26fa0cc242a2fbfea93869f54b889dcfbbfd
 2513,벤츠,기타,기타,,보류,동일 세부모델 미확인,,,,,,
 2743,벤츠,220,220,59~71년,보류,동일 세부모델 미확인,,,,,,
-2854,벤츠,마이바흐 EQS SUV,마이바흐 EQS,24년~현재,보류,동일 세부모델 미확인,,,,,,
-2938,벤츠,마이바흐 SL클래스,마이바흐 SL클래스,,보류,동일 세부모델 미확인,,,,,,
-3005,벤츠,CLA클래스,CLA클래스,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-3006,벤츠,GLC클래스,GLC 일렉트릭,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2854,벤츠,마이바흐 EQS SUV,마이바흐 EQS,24년~현재,danawa,"당근 해당 세부형 미확인, 다나와 모델 대조",4511,마이바흐 EQS SUV(X296),2023,,https://autoimg.danawa.com/photo/4511/model_360.png,64ab440cac53e3c976d4fbb63de1069e25249c666ec70fd2a44ff0ed6aa5975d
+2938,벤츠,마이바흐 SL클래스,마이바흐 SL클래스,,danawa,"당근 해당 세부형 미확인, 다나와 모델 대조",4670,마이바흐 SL(R232),2023,,https://autoimg.danawa.com/photo/4670/model_360.png,724043a7bb7b80631e1b53cfad721978fb8d5ec8ac00a9ad4def2093fb40b4a5
+3005,벤츠,CLA클래스,CLA클래스,,daangn,원장 명칭·사진·연식 대조,3771,CLA클래스(3세대),2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3771.png?q=95&s=1440x1440&t=inside&f=png,4c6784cf03ea3148bab49bc428e466c0733281bb4b3dfa5a3ecc85a442accd8a
+3006,벤츠,GLC클래스,GLC 일렉트릭,,daangn,원장 명칭·사진·연식 대조,3791,GLC 일렉트릭,2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3791.png?q=95&s=1440x1440&t=inside&f=png,93aa5843461241830111ff6f5475a0341a238b5fb5ac4ef1af3dfba6fb42ddaa
 3010,벤츠,GLB클래스,GLB 일렉트릭,,보류,동일 세부모델 미확인,,,,,,
-3011,벤츠,CLA클래스,CLA 일렉트릭,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1249,BMW,그란투리스모 (GT),5시리즈 GT,10~17년,보류,동일 세부모델 미확인,,,,,,
+3011,벤츠,CLA클래스,CLA 일렉트릭,,daangn,원장 명칭·사진·연식 대조,3797,CLA 일렉트릭,2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3797.png?q=95&s=1440x1440&t=inside&f=png,78481d3670444acf08ff1601257288ea2cbab2ce643b52eb8759576364228f39
+1249,BMW,그란투리스모 (GT),5시리즈 GT,10~17년,daangn,원장 명칭·사진·연식 대조,321,그란투리스모(GT) 5시리즈,2009,2017,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/321.png?q=95&s=1440x1440&t=inside&f=png,20da6b970f1d1b65b927613a41e59e27bd4a31ee97555fccbbb4a8a4d1d8fed5
 1602,BMW,2시리즈,2시리즈,13~16년,daangn,코드,973,2시리즈(1세대),2014,2021,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/973.png?q=95&s=1440x1440&t=inside&f=png,20785dbdf7ed71a4d017c922ddd33312411217bb3d79a37dfc3aa42668b59864
 1872,BMW,그란투리스모 (GT),3시리즈 GT,13년~현재,daangn,별칭·코드·출시연도,2620,그란투리스모(GT) 3시리즈,2013,2020,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2620.png?q=95&s=1440x1440&t=inside&f=png,fbb4eaa738404e4ddd65a0a31246bd6615fdf63f872ec5d97e259adb306da0dd
 1943,BMW,02 시리즈,02 시리즈,66~76년,보류,동일 세부모델 미확인,,,,,,
@@ -240,7 +240,7 @@
 2179,BMW,Z4,Z4,02~08년,daangn,코드,1361,Z4(1세대),2003,2009,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1361.png?q=95&s=1440x1440&t=inside&f=png,fce63d73ee0a756566c883bfc1b0c1acd68156c1f3f5fac19e9a5d2eb91433d1
 2180,BMW,Z4,Z4,09~16년,daangn,코드,320,Z4(2세대),2009,2017,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/320.png?q=95&s=1440x1440&t=inside&f=png,5591a713e6aa6fab46d5ee1ad22fdb6d79a01558b04a1880f1d66a6d8e20e398
 2257,BMW,2시리즈,2시리즈 액티브 투어러,14~22년,danawa,코드,3251,2시리즈 액티브 투어러(F45),2015,,https://autoimg.danawa.com/photo/3251/model_360.png,178bacbf0e054530845aec57a6f8a496462dc21087aaa54d70ef94f7dfbe6715
-2258,BMW,2시리즈,2시리즈 그란쿠페,20~24년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2258,BMW,2시리즈,2시리즈 그란쿠페,20~24년,daangn,원장 명칭·사진·연식 대조,2843,2시리즈(2세대),2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2843.png?q=95&s=1440x1440&t=inside&f=png,cfc12399738207cf3711fdbbc7d0042a1f6d42a8ca9c7efd72e973fc5aead6eb
 2922,BMW,iX,더 뉴 iX,25년~현재,보류,동일 세부모델 미확인,,,,,,
 2981,BMW,iX3,iX3,,daangn,기간,3738,iX3(2세대),2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3738.png?q=95&s=1440x1440&t=inside&f=png,7814316daa2e9b6a77621e5db1c9adb9360a2b19e79b050bc3f24146e29df9d8
 273,아우디,A3,A3,03~13년,daangn,코드,1182,A3(2세대),2003,2014,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1182.png?q=95&s=1440x1440&t=inside&f=png,2bf06a0dfe57e8eaecd7fca919f33d1a09df6cda8a64419cc4cda82a2729a3a3
@@ -256,8 +256,8 @@
 1316,아우디,A8,A8,11~17년,daangn,코드,353,A8(3세대),2010,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/353.png?q=95&s=1440x1440&t=inside&f=png,188bbe57e66e9916bc5eded055e17800fca44e9299763b58610b9b80beecbe34
 1545,아우디,A5,A5,11~16년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1676,아우디,A1,A1,10년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1679,아우디,TT,뉴 TTS,15년~현재,보류,동일 세부모델 미확인,,,,,,
-1764,아우디,TT,뉴 TT [8S],15년~현재,보류,동일 세부모델 미확인,,,,,,
+1679,아우디,TT,뉴 TTS,15년~현재,daangn,원장 명칭·사진·연식 대조,3435,TTS(2세대),2015,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3435.png?q=95&s=1440x1440&t=inside&f=png,e679c0a5940889d70811f52ddfaaa9cc8556015857fb418a31f1d5ab05e4d11b
+1764,아우디,TT,뉴 TT [8S],15년~현재,daangn,원장 명칭·사진·연식 대조,1581,TT(3세대),2015,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1581.png?q=95&s=1440x1440&t=inside&f=png,26233e89a6ec419fca4ff8421e31ea623e0c72b05d2a2084c9a5b2ee763ada02
 1768,아우디,A6,A6,12~18년,daangn,코드,351,A6(4세대),2011,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/351.png?q=95&s=1440x1440&t=inside&f=png,0a04b0f819c6b70200b5792d9290d4ad803f824abeabb4b64a65b17bef1c33a0
 1851,아우디,S8,S8,13~18년,daangn,코드,366,S8(3세대),2012,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/366.png?q=95&s=1440x1440&t=inside&f=png,f6fe7bd30bdf21f305e6e0f47957eac5ea533773e596366a165035d94b73e533
 1880,아우디,R8,R8,16년~현재,daangn,코드,2625,R8(2세대),2017,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2625.png?q=95&s=1440x1440&t=inside&f=png,dae52e70724d8e91195be9cf072dd2164cbaf5f7918e1b6661656909570b8389
@@ -268,7 +268,7 @@
 2189,아우디,A4,A4,01~06년,daangn,코드,1185,A4(2세대),2001,2005,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1185.png?q=95&s=1440x1440&t=inside&f=png,6aa6f9effc998b63b5b2a7b7c2d01b753bcbbcbe4182fdbf7f36eccc888c3cb8
 2191,아우디,올로드콰트로,A4 올로드콰트로,08~15년,보류,동일 세부모델 미확인,,,,,,
 2210,아우디,A8,A8,94~02년,daangn,코드,1196,A8(1세대),1994,2003,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1196.png?q=95&s=1440x1440&t=inside&f=png,085a7bbd4e0d9d02f7400e2782618462967e529e5fd7063eb13cf5447017c264
-2221,아우디,RS Q8,RS Q8,19년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2221,아우디,RS Q8,RS Q8,19년~현재,daangn,원장 명칭·사진·연식 대조,2974,RS Q8,2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2974.png?q=95&s=1440x1440&t=inside&f=png,f97f3dcfe2c21a434332cf788ebf2c5a421f11ad04aa38816c1bff5550fff92f
 2330,아우디,SQ5,SQ5,20년~현재,daangn,코드,2973,SQ5(2세대),2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2973.png?q=95&s=1440x1440&t=inside&f=png,189fc2661c76bee18043287b7d46a8dcdb0b09791bef3f6af6bfaddfee51a0d2
 2527,아우디,A2,A2,99~05년,daangn,코드,3227,A2,2000,2005,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3227.png?q=95&s=1440x1440&t=inside&f=png,97e7eb2aead0b22c6eb81ba8e1e26a1b4ab46d6d6dc0662ec2953b6ab3d4a85b
 2530,아우디,RS3,RS3,03~20년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
@@ -277,42 +277,42 @@
 2536,아우디,RS6,RS6,02~11년,daangn,기간,1215,RS6(1세대),2002,2005,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1215.png?q=95&s=1440x1440&t=inside&f=png,66a94971627be40092b0cf13eb341d71d12e812de73b4af22988bb995213225f
 2537,아우디,RS6,RS6,13년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2541,아우디,RS5,RS5,18년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2542,아우디,RS7,RS7,21년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2542,아우디,RS7,RS7,21년~현재,daangn,원장 명칭·사진·연식 대조,3128,RS7(2세대),2021,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3128.png?q=95&s=1440x1440&t=inside&f=png,dad4b023ce26025cb3833f8be6d1d6a7f9cfd974511a609163c944be03f62055
 2543,아우디,S3,S3,99~03년,daangn,코드,1199,S3(1세대),1999,2003,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1199.png?q=95&s=1440x1440&t=inside&f=png,64c6c05da061c5a05b1372fc9249ccec1e55a345f528de7f0280ccb0af422ec0
 2544,아우디,S3,S3,06~13년,daangn,코드,1200,S3(2세대),2006,2012,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1200.png?q=95&s=1440x1440&t=inside&f=png,aecc68a3354074f6a9ad29a700f7837d6eb539b87b5f60d855b6c6a0bd32ebc6
 2545,아우디,S3,S3,14~22년,daangn,코드,362,S3(3세대),2013,2020,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/362.png?q=95&s=1440x1440&t=inside&f=png,ad56df4bd44585cd8f4ad6ea0794143a0419ca008b3b2cdecfbd508bd6d3db41
 2549,아우디,S4,S4,91~08년,daangn,기간,1201,S4(1세대),1991,1994,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1201.png?q=95&s=1440x1440&t=inside&f=png,3df95185d6f2daddd6d1c66c8047fead1662bae156717c0b2d00d604ac1b3e25
 2550,아우디,S4,S4,08~16년,daangn,코드,363,S4(5세대),2009,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/363.png?q=95&s=1440x1440&t=inside&f=png,8eb7d0a136042df7f525b91ac96bc7e866168e4ea1d9efd2bc4fb73dbf168884
 2551,아우디,S4,S4,17년~현재,daangn,코드,3115,S4(6세대),2017,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3115.png?q=95&s=1440x1440&t=inside&f=png,a5d994431acfc531b0f637f4b67cab6e753236f3de75728f60ce56a8193c639e
-2555,아우디,S7,S7,19년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2555,아우디,S7,S7,19년~현재,daangn,원장 명칭·사진·연식 대조,2958,S7(2세대),2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2958.png?q=95&s=1440x1440&t=inside&f=png,4ca2ffca2992fe9a9734f26376eaeb212f42b98e7836400c8ce78de02652f3f7
 2558,아우디,S6,S6,94~11년,daangn,기간,1208,S6(1세대),1994,1997,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1208.png?q=95&s=1440x1440&t=inside&f=png,f30e69847bb8f96a51bad30f19a266e9cc044218e4be681fffe8278d789aa999
 2559,아우디,S6,S6,12~18년,daangn,코드,365,S6(4세대),2012,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/365.png?q=95&s=1440x1440&t=inside&f=png,2ad706ea6dd732d9033137bd00a40432280af18cfe4360b77967faff93607166
 2560,아우디,S8,S8,96~10년,daangn,기간,1211,S8(1세대),1996,2002,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1211.png?q=95&s=1440x1440&t=inside&f=png,916b68edbcac1e4a41cdfb7bab627fca7a5dd5c5e3497d710fcec7ec9f3ddba1
 2561,아우디,S8,S8,19년~현재,daangn,코드,2965,S8(4세대),2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2965.png?q=95&s=1440x1440&t=inside&f=png,0dbfd5cce2957c62ff1352674222f247c7d848dc3d290bc912b409a8d6340583
-2562,아우디,S5,S5,18년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2562,아우디,S5,S5,18년~현재,daangn,원장 명칭·사진·연식 대조,3112,S5(2세대),2018,2025,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3112.png?q=95&s=1440x1440&t=inside&f=png,e2ca1f1446902e3edd8676c9484cafdc85728274bf4a1d75a40fcd030b9ca569
 2712,아우디,S6,S6,19년~현재,daangn,코드,2957,S6(5세대),2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2957.png?q=95&s=1440x1440&t=inside&f=png,2355ccc0afd41402488e33b7d62026ca6bd6b72a38562ac3e64467c80750eb45
-2748,아우디,RS e-트론 GT,RS e-트론 GT,22년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2748,아우디,RS e-트론 GT,RS e-트론 GT,22년~현재,daangn,원장 명칭·사진·연식 대조,3173,RS e-트론 GT,2021,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3173.png?q=95&s=1440x1440&t=inside&f=png,58d409e0448ae23368ec430fdcf6b8d00b50a2b9826dfd9939fd2f381df3a9a3
 2867,아우디,SQ7,SQ7,24년~현재,daangn,코드,3532,SQ7,2023,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3532.png?q=95&s=1440x1440&t=inside&f=png,79a8dee7c28564afd78be06306a4a07c6110441e297118caec582b5783b6551a
-2895,아우디,Q6 e-트론,Q6 e-트론,25년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2896,아우디,SQ6 e-트론,SQ6 e-트론,25년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2895,아우디,Q6 e-트론,Q6 e-트론,25년~현재,daangn,원장 명칭·사진·연식 대조,3615,Q6 e-트론,2024,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3615.png?q=95&s=1440x1440&t=inside&f=png,a445196ec90849aaea5b2a5b2ba53827eb8495032ed9eaa93f148e61dcb594fd
+2896,아우디,SQ6 e-트론,SQ6 e-트론,25년~현재,daangn,원장 명칭·사진·연식 대조,3616,SQ6 e-트론,2024,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3616.png?q=95&s=1440x1440&t=inside&f=png,ad9fdeeb340e6aa100c37848a660020c7338381805fe0473d62ab267e87084a4
 2897,아우디,RS3,RS3,23년~현재,daangn,코드,3482,RS3,2021,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3482.png?q=95&s=1440x1440&t=inside&f=png,e224e63349ec379f7e8402099210ec88e525cd569ba18f7df170bfedca41cfc6
 2898,아우디,S3,S3,22년~현재,daangn,코드,3399,S3(4세대),2021,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3399.png?q=95&s=1440x1440&t=inside&f=png,01132504dbd380decc0b573823ebef171bebee060cb9dd61fbcbed1b3b245288
 2911,아우디,S5,S5,25년~현재,daangn,코드,3690,S5(3세대),2025,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3690.png?q=95&s=1440x1440&t=inside&f=png,56277c5e643057f1914d7468faa7a8e7fd7f562698d385f9134373d748c31296
-2967,아우디,A6,A6,,보류,복수 후보,,,,,,
-2974,아우디,Q3,Q3,,보류,복수 후보,,,,,,
+2967,아우디,A6,A6,,daangn,원장 명칭·사진·연식 대조,3770,A6(6세대),2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3770.png?q=95&s=1440x1440&t=inside&f=png,509a632365a8dfaecd2c9e2d00014f07563227a99646b7860171fa8a4ed084a1
+2974,아우디,Q3,Q3,,daangn,원장 명칭·사진·연식 대조,3784,Q3(3세대),2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3784.png?q=95&s=1440x1440&t=inside&f=png,ff1630093d81b71c6e013fa0ca11009344830afdda0a03ff542202215832749e
 352,폭스바겐,제타,제타,11~17년,daangn,세대,1165,제타(6세대),2011,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1165.png?q=95&s=1440x1440&t=inside&f=png,4c04580ae13548a2bcbf1eb541b8b47a6fa38ce0784b9d63ef408df35f74ce9c
 354,폭스바겐,골프,골프,13~19년,daangn,세대,372,골프(7세대),2013,2020,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/372.png?q=95&s=1440x1440&t=inside&f=png,18f168e45105dc66f21edf10a23a0a9518c93f9969b9d22f928bf6dd87469c5d
-356,폭스바겐,파사트,파사트,12~19년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+356,폭스바겐,파사트,파사트,12~19년,daangn,원장 명칭·사진·연식 대조,1145,더 뉴파사트(7세대),2012,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1145.png?q=95&s=1440x1440&t=inside&f=png,108f9560bc5642fe1920e8592e1784629c2117f2c36e91dc93b2d3e0197f28d6
 360,폭스바겐,리알타,리알타,93~03년,보류,동일 세부모델 미확인,,,,,,
 541,폭스바겐,카르만기아,카르만기아,55년~74년,보류,동일 세부모델 미확인,,,,,,
 542,폭스바겐,투아렉,투아렉,02~10년,daangn,코드,1157,투아렉(1세대),2002,2010,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1157.png?q=95&s=1440x1440&t=inside&f=png,47404b009271d33ecc509d56adca5dbd2bbf9cbdccfc56513a0c464548b4ec43
 707,폭스바겐,코라도,코라도,88년~95년,daangn,기간,3475,코라도,1989,1995,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3475.png?q=95&s=1440x1440&t=inside&f=png,6d1781f427f73d2477dd2f36bacae68a581f12941db930b257311a418182d501
 873,폭스바겐,폴로,폴로,09년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1051,폭스바겐,CC,CC,08~12년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1424,폭스바겐,투아렉,투아렉,10년~18년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1424,폭스바겐,투아렉,투아렉,10년~18년,daangn,원장 명칭·사진·연식 대조,1158,뉴투아렉(2세대),2011,2014,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1158.png?q=95&s=1440x1440&t=inside&f=png,1c419df845d468616fe9fe1741ca65def3a3ff8d424c0b5b9a0dc5ee9d49402a
 1487,폭스바겐,시로코,시로코,08년~현재,daangn,세대,373,시로코(3세대),2008,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/373.png?q=95&s=1440x1440&t=inside&f=png,e166d8d78ab4ef8705240eff135e6b1fe35096a90a129fe13943ab3dbb3d59c5
-1572,폭스바겐,CC,뉴 CC,12~16년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1725,폭스바겐,업!,업!,11~현재,보류,동일 세부모델 미확인,,,,,,
+1572,폭스바겐,CC,뉴 CC,12~16년,danawa,"당근 해당 세부형 미확인, 다나와 모델 대조",2331,뉴CC,2009,2017,https://autoimg.danawa.com/photo/2331/model_360.png,c35069fdc3a1edf216382756d40e5fdc16eeb6fcdaf3f39786dcdcc74021433f
+1725,폭스바겐,업!,업!,11~현재,daangn,원장 명칭·사진·연식 대조,2818,업,2011,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2818.png?q=95&s=1440x1440&t=inside&f=png,176bbd36645470fd323addaaf5f2e5e0a75b7555e417719097c583d60d384f4b
 1906,폭스바겐,티구안,티구안,18년~현재,daangn,세대,2641,티구안(2세대),2017,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2641.png?q=95&s=1440x1440&t=inside&f=png,9974c591b74ac1dde720346f4115f68c13641d8e419fd7e53521f180a2b00d6d
 1930,폭스바겐,티구안,티구안 올스페이스,18년~현재,보류,동일 세부모델 미확인,,,,,,
 1959,폭스바겐,아틀라스,아틀라스,17~24년,daangn,코드,2802,아틀라스,2018,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2802.png?q=95&s=1440x1440&t=inside&f=png,be81c12ba036afcadba974af70fbc7b7bf86ca3da7df950c384bd207555a910f
@@ -330,12 +330,12 @@
 2205,폭스바겐,제타,제타,99~06년,daangn,세대,1163,제타(4세대),1999,2005,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1163.png?q=95&s=1440x1440&t=inside&f=png,a544d2aa6572c6c9a24d206c861c2016e9cd2cf88ee3c3ecf22b138177b5c8b9
 2206,폭스바겐,제타,제타,05~11년,daangn,세대,1164,제타(5세대),2006,2010,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1164.png?q=95&s=1440x1440&t=inside&f=png,5222aec6fab9cfc868eafd9086bf48672658ebb67225a2d79fcd077380d63fe0
 2207,폭스바겐,파사트,파사트,73~05년,daangn,기간,1139,파사트(1세대),1973,1981,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1139.png?q=95&s=1440x1440&t=inside&f=png,2a93fcaa6b153678ea8b08a3a20ad4511dfd9fba7fc8f150671c1eed6e247af6
-2208,폭스바겐,파사트,파사트,05~11년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2208,폭스바겐,파사트,파사트,05~11년,daangn,원장 명칭·사진·연식 대조,1144,뉴파사트(6세대),2005,2011,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1144.png?q=95&s=1440x1440&t=inside&f=png,503f3e669b0e5de365716b23c49471308a23749459a2711a2217117cfe81c8f9
 2219,폭스바겐,투아렉,투아렉,20년~현재,daangn,코드,2841,투아렉(3세대),2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2841.png?q=95&s=1440x1440&t=inside&f=png,542b488cb8d3fd53e76c32822c6a1c2acdffefa98a3340fb451374861ab601b2
-2222,폭스바겐,T6 (트랜스포터),T6,16년~현재,보류,동일 세부모델 미확인,,,,,,
+2222,폭스바겐,T6 (트랜스포터),T6,16년~현재,daangn,원장 명칭·사진·연식 대조,3272,멀티밴 T6,2016,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3272.png?q=95&s=1440x1440&t=inside&f=png,50de3362cb02c7dcb3890b53444079e99507dcb7295d0245e30e048bfbe35e1c
 2347,폭스바겐,제타,제타,20년~현재,daangn,세대,3001,제타(7세대),2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3001.png?q=95&s=1440x1440&t=inside&f=png,cbe423f0ebed4937b1bbc4921390e4a6a18b490af29d4a2604f52bbe2e817cca
 2449,폭스바겐,T5 (트랜스포터),T5,03~15년,보류,동일 세부모델 미확인,,,,,,
-2460,폭스바겐,그랜드 캘리포니아,그랜드 캘리포니아,21년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2460,폭스바겐,그랜드 캘리포니아,그랜드 캘리포니아,21년~현재,daangn,원장 명칭·사진·연식 대조,3306,그랜드 캘리포니아,2019,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3306.png?q=95&s=1440x1440&t=inside&f=png,b06fffa61a53e1e207b899db6bfedd40f8c05084e9f38f7bcd2ac075fab8fea7
 2564,폭스바겐,T4 (트랜스포터),T4,93~03년,보류,동일 세부모델 미확인,,,,,,
 2703,폭스바겐,골프,골프,22년~현재,daangn,세대,3190,골프(8세대),2021,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3190.png?q=95&s=1440x1440&t=inside&f=png,7361b83474c7406ff18d81bddfd934ea467c2059bd337c658f63072f0d320847
 2873,폭스바겐,루탄,루탄,09~14년,daangn,기간,2815,루탄,2008,2014,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2815.png?q=95&s=1440x1440&t=inside&f=png,022ba654b4c0b6295a0211f757c0d468c5ec0d4ff59fa520427d7dd84ed53e0c
@@ -344,7 +344,7 @@
 598,렉서스,LX,LX,96~21년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 775,렉서스,GX,GX,09년~현재,daangn,코드,501,GX(2세대),2009,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/501.png?q=95&s=1440x1440&t=inside&f=png,460b01cdf691bceecfe4b0fe4ac6fe8246bad101354dc37702790ac5d848a5ff
 1491,렉서스,GS,GS,12~20년,daangn,코드,500,GS(4세대),2012,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/500.png?q=95&s=1440x1440&t=inside&f=png,8c3d7933b325d2fa2c745ceb0e22f3d9cd95d481c4855c405cfae7b0aa9dff39
-1607,렉서스,CT,CT,10년~현재,보류,복수 후보,,,,,,
+1607,렉서스,CT,CT,10년~현재,daangn,원장 명칭·사진·연식 대조,498,CT,2011,2022,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/498.png?q=95&s=1440x1440&t=inside&f=png,06a1407f732cc8a2fffaa1eb06e9f37a7f67645661023ce3c98d187773d6b242
 1940,렉서스,ES,ES,18년~현재,daangn,코드,2693,ES(7세대),2018,2026,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2693.png?q=95&s=1440x1440&t=inside&f=png,a5cfad0484638b3c86cee798abff72903a81379f37ef17a96e51a466fdcec129
 2226,렉서스,ES,ES,89~01년,daangn,기간,1227,ES(1세대),1989,1991,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1227.png?q=95&s=1440x1440&t=inside&f=png,d501959729e9716040321904a01fe941cbbc3e19437c057ee9440ed405104b08
 2227,렉서스,GS,GS,91~05년,daangn,기간,1233,GS(1세대),1991,1997,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1233.png?q=95&s=1440x1440&t=inside&f=png,220d6209f2db179cb497f6706e52f9c635cd4164853667cb62bc4eff8583fb54
@@ -362,8 +362,8 @@
 2236,미니,컨버터블,쿠퍼 컨버터블,09~16년,daangn,코드,384,쿠퍼 컨버터블(2세대),2009,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/384.png?q=95&s=1440x1440&t=inside&f=png,1d0bc7d8d2c6019941deb7808c9531edcfecc6f05911d2d01139647543a07576
 2237,미니,컨버터블,쿠퍼 컨버터블,16~24년,daangn,코드,1649,쿠퍼 컨버터블(3세대),2016,2025,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1649.png?q=95&s=1440x1440&t=inside&f=png,ca5ba7e83926bce4dcfa9e6372730b4cb8d6ea878f8949e9d9bd1aea8ae1f56a
 2238,미니,로드스터,쿠퍼 로드스터,12~15년,보류,동일 세부모델 미확인,,,,,,
-2239,미니,클럽맨,쿠퍼 클럽맨,07~15년,보류,동일 세부모델 미확인,,,,,,
-2240,미니,컨트리맨,쿠퍼 컨트리맨,10~16년,보류,동일 세부모델 미확인,,,,,,
+2239,미니,클럽맨,쿠퍼 클럽맨,07~15년,daangn,원장 명칭·사진·연식 대조,387,클럽맨,2008,2015,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/387.png?q=95&s=1440x1440&t=inside&f=png,fd2487c30137504d0b7bd8ca1d25f980f8c195a34b1835e4d322dde8a486ba03
+2240,미니,컨트리맨,쿠퍼 컨트리맨,10~16년,daangn,원장 명칭·사진·연식 대조,388,컨트리맨,2011,2017,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/388.png?q=95&s=1440x1440&t=inside&f=png,aa45f0f32d0e8fd5ae2a470997016428daee5bc6a676131aadd58e3fa015138e
 2241,미니,쿠퍼,쿠퍼,01~06년,daangn,코드,1447,쿠퍼(1세대),2001,2006,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1447.png?q=95&s=1440x1440&t=inside&f=png,81705f4478176df7fb65b22d9eed25ff2bc9f1fef53e6695616cfc682817f38d
 2242,미니,쿠퍼,쿠퍼,07~13년,daangn,코드,1448,쿠퍼(2세대),2007,2014,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1448.png?q=95&s=1440x1440&t=inside&f=png,852c72555834efcacb724adf165e4025d49187433bc1f23a0bb752921846ea13
 2709,미니,쿠퍼,쿠퍼 일렉트릭,22~24년,daangn,별칭·코드·출시연도,3193,쿠퍼 SE,2022,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3193.png?q=95&s=1440x1440&t=inside&f=png,c0e8e6502db10bb3aba32dec6c5af55de4e35072a796bc953656491bb8ee53de
@@ -374,14 +374,14 @@
 2870,BYD,E6,E6,21년~현재,보류,동일 세부모델 미확인,,,,,,
 2934,BYD,씨라이언 7,씨라이언 7,,danawa,기간,4706,씨라이언7,2025,,https://autoimg.danawa.com/photo/4706/model_360.png,84ee8215c0358eefe832d7bba7281ad3f70acdee31d171c4695eb5959d4d82fc
 2965,BYD,돌핀,돌핀,,danawa,기간,4704,돌핀,2026,,https://autoimg.danawa.com/photo/4704/model_360.png,779c51031a310cedf6411c5944a03090d0f1e509a9ee1d5db9e19eea6f196f6e
-2983,BYD,씨라이언 6,씨라이언 6,,보류,동일 세부모델 미확인,,,,,,
+2983,BYD,씨라이언 6,씨라이언 6,,daangn,원장 명칭·사진·연식 대조,3788,씨라이언 6 DM-i,2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3788.png?q=95&s=1440x1440&t=inside&f=png,36b0b5c279bbde30264748a33f979fa62c4612e373b17ad9e1763dd7ac39f49e
 2736,DS,DS3,DS3,16~18년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2737,DS,DS4,DS4 크로스백,16년~현재,보류,동일 세부모델 미확인,,,,,,
 2738,DS,DS5,DS5,16년~현재,보류,동일 세부모델 미확인,,,,,,
-648,GMC,벤츄라,벤츄라밴,71~95년,보류,동일 세부모델 미확인,,,,,,
+648,GMC,벤츄라,벤츄라밴,71~95년,daangn,원장 명칭·사진·연식 대조,424,벤츄라,1971,1996,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/424.png?q=95&s=1440x1440&t=inside&f=png,73d3e0f061087455c51772971120f6cc80c2f7572365866e36551110d9545277
 650,GMC,유콘,유콘,15년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-651,GMC,사바나,사바나밴,96년~현재,보류,동일 세부모델 미확인,,,,,,
-654,GMC,사파리,사파리밴,95~05년,보류,동일 세부모델 미확인,,,,,,
+651,GMC,사바나,사바나밴,96년~현재,daangn,원장 명칭·사진·연식 대조,422,사바나,1996,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/422.png?q=95&s=1440x1440&t=inside&f=png,08ddb3bebf7f40fd9f8562a69ebae5b1db3413992538907720feb7aa595ad8b9
+654,GMC,사파리,사파리밴,95~05년,daangn,원장 명칭·사진·연식 대조,423,사파리,1995,2005,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/423.png?q=95&s=1440x1440&t=inside&f=png,e255198fa575c3afc7fff40eeb6470345984fed7dad9df30f0bac5e362a08a5e
 1130,GMC,캐니언,캐니언 픽업,04년~현재,보류,동일 세부모델 미확인,,,,,,
 2244,GMC,유콘,유콘,07~14년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2246,GMC,소노마,소노마 픽업,94~04년,보류,동일 세부모델 미확인,,,,,,
@@ -395,8 +395,8 @@
 2255,GMC,아카디아,아카디아,17년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2256,GMC,아카디아,아카디아,06~16년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2376,GMC,유콘,유콘,21년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2963,GMC,아카디아,아카디아,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2964,GMC,캐니언,캐니언 픽업,,보류,동일 세부모델 미확인,,,,,,
+2963,GMC,아카디아,아카디아,,daangn,원장 명칭·사진·연식 대조,3757,아카디아(3세대),2024,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3757.png?q=95&s=1440x1440&t=inside&f=png,475b9a8fbc9cf3fd47b14425d750700cc2e4b92a64e7175307fb6166edd3ee14
+2964,GMC,캐니언,캐니언 픽업,,daangn,원장 명칭·사진·연식 대조,3758,캐니언(3세대),2024,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3758.png?q=95&s=1440x1440&t=inside&f=png,100ba609dd31f5597a15efda3af15b8741a67ef9d61918a46a27d0f2452d3723
 72,닛산,마치,마치,10년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 75,닛산,시마,시마,01년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 77,닛산,실비아,실비아,99~02년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
@@ -408,7 +408,7 @@
 954,닛산,알마다,알마다,16년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1162,닛산,윙로드,윙로드,06년~현재,daangn,코드,446,윙로드,2006,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/446.png?q=95&s=1440x1440&t=inside&f=png,a1b4c8722085274d8cdd29694065aa85f9a8c8ec58f6cd13c4ebbc7394334238
 1236,닛산,엑스테라,엑스테라,05~15년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1295,닛산,Z시리즈,300ZX,89~01년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1295,닛산,Z시리즈,300ZX,89~01년,daangn,1989~ Z32 사진을 Z31에서 분리,664,300ZX,1983,2000,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/664.png?q=95&s=1440x1440&t=inside&f=png,a1a5a3187bf76c8c1f2477b999044e8f9d6197c17bd43395caed2f88c799e021
 1573,닛산,스테이지아,스테이지아,01~07년,보류,동일 세부모델 미확인,,,,,,
 1809,닛산,리프,리프,10~18년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1960,닛산,엑스트레일,엑스트레일,19년~현재,daangn,코드,2710,엑스트레일,2018,2020,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2710.png?q=95&s=1440x1440&t=inside&f=png,219cf65fa7ade09d14ead911a57f4ba7706306def897d3ac1aa54eaee792a607
@@ -454,7 +454,7 @@
 2585,다이하쓰,테리오스,테리오스,97년~현재,daangn,기간,3045,테리오스,1997,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3045.png?q=95&s=1440x1440&t=inside&f=png,7b4ce8e856cc5228ad7198e84cbcfc055803ef121aabeb940400b57c30d5ff91
 96,닷지,어벤저,어밴저,95년~현재,보류,동일 세부모델 미확인,,,,,,
 725,닷지,다코타 ,다코타,87~11년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-910,닷지,니트로,니트로,06~12년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+910,닷지,니트로,니트로,06~12년,daangn,원장 명칭·사진·연식 대조,513,니트로,2007,2009,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/513.png?q=95&s=1440x1440&t=inside&f=png,4b9c068e28c4ca6cccbf08df5fb821bab7d38db6f60177d1a9a5d458aeda439f
 944,닷지,듀란고,듀란고,98년~현재,보류,동일 세부모델 미확인,,,,,,
 2294,닷지,스프린터,스프린터,03~10년,보류,동일 세부모델 미확인,,,,,,
 2669,닷지,네온,네온,94년~현재,보류,동일 세부모델 미확인,,,,,,
@@ -469,8 +469,8 @@
 163,란치아,라이브라,라이브라,98~05년,보류,동일 세부모델 미확인,,,,,,
 611,란치아,테시스,테시스,01~09년,daangn,기간,898,테시스,2002,2009,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/898.png?q=95&s=1440x1440&t=inside&f=png,860a037b2c109e4758ad68e92c0564c625b26dbb426f46fa6a533a1b3d515594
 640,람보르기니,가야르도,가야르도,04~14년,daangn,기간,1371,가야르도(1세대),2004,2009,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1371.png?q=95&s=1440x1440&t=inside&f=png,73d71003a37424b856d722d8b8fc989e4efd1a46b163f91239889351c34e4e46
-2959,람보르기니,테메라리오,테메라리오,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-166,랜드로버,디스커버리,디스커버리1,89~99년,보류,동일 세부모델 미확인,,,,,,
+2959,람보르기니,테메라리오,테메라리오,,daangn,원장 명칭·사진·연식 대조,3688,테메라리오,2025,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3688.png?q=95&s=1440x1440&t=inside&f=png,eeee184b6f222bcfeb8c90934ffa98ec601b93c889136b9d0392c9ef0eac0c56
+166,랜드로버,디스커버리,디스커버리1,89~99년,daangn,원장 명칭·사진·연식 대조,532,디스커버리,1989,1998,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/532.png?q=95&s=1440x1440&t=inside&f=png,16460886961fcb5d385be149af3272db62b2d558479bdcd9bc8a9806c31a118b
 167,랜드로버,레인지로버,레인지로버,02~12년,daangn,코드,534,레인지로버(3세대),2002,2012,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/534.png?q=95&s=1440x1440&t=inside&f=png,cc119086eee5adbf403155e587928718e70e66afc01ac06d9a59baf2dbe6c9c6
 619,랜드로버,프리랜더,뉴프리랜더,04~06년,보류,동일 세부모델 미확인,,,,,,
 801,랜드로버,레인지로버 스포츠,레인지로버 스포츠,05~14년,daangn,코드,535,레인지로버 스포츠(1세대),2005,2013,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/535.png?q=95&s=1440x1440&t=inside&f=png,0386be316d6d257abe33e84fbc138c992fc4f6b245aa1e1b9e9e91fd48ef1bd2
@@ -480,11 +480,11 @@
 2489,랜드로버,레인지로버,레인지로버,69~96년,daangn,세대,1362,레인지로버(1세대),1970,1995,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1362.png?q=95&s=1440x1440&t=inside&f=png,d7e361ef19a821472b72d11a8bf12837646670f66038a7ce47122d51f2769376
 177,로버,미니,미니,,daangn,기간,544,미니,1959,2001,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/544.png?q=95&s=1440x1440&t=inside&f=png,1522e47128c37de81e82e60a590f6171a88fec06153c3e7c250eeb7a4e1a5aeb
 487,로터스,에스프리,에스프리,78~04년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1297,로터스,에보라,에보라,09년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1297,로터스,에보라,에보라,09년~현재,daangn,원장 명칭·사진·연식 대조,548,에보라,2010,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/548.png?q=95&s=1440x1440&t=inside&f=png,7d887942036b776f9f01431011ec81892589a3dc094a22b563b3e4b72df136a7
 468,롤스로이스,실버 스퍼(스피릿),실버 스퍼(스피릿),80~98년,보류,동일 세부모델 미확인,,,,,,
 2450,롤스로이스,실버 쉐도우,실버 쉐도우Ⅱ,77~80년,보류,동일 세부모델 미확인,,,,,,
 2714,롤스로이스,실버 쉐도우,실버 쉐도우Ⅰ,65~76년,보류,동일 세부모델 미확인,,,,,,
-2769,롤스로이스,실버 클라우드,실버 클라우드Ⅱ,59~62년,보류,동일 세부모델 미확인,,,,,,
+2769,롤스로이스,실버 클라우드,실버 클라우드Ⅱ,59~62년,daangn,원장 명칭·사진·연식 대조,2709,실버클라우드,1959,1962,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2709.png?q=95&s=1440x1440&t=inside&f=png,887316ea21302bfd57ba99dc99c1480430cec2555e0f5e2ffc8f09eadfeba2f4
 2770,롤스로이스,실버 클라우드,실버 클라우드Ⅰ,55~59년,보류,동일 세부모델 미확인,,,,,,
 2771,롤스로이스,실버 클라우드,실버 클라우드Ⅲ,63~66년,보류,동일 세부모델 미확인,,,,,,
 587,르노,클리오,클리오,90년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
@@ -496,7 +496,7 @@
 184,링컨,컨티넨탈,컨티넨탈,17년~현재,daangn,세대,2568,컨티넨탈,2016,2020,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2568.png?q=95&s=1440x1440&t=inside&f=png,99c74be11b4d9d8970e2c2522998a15429c4418a97d72c599c4de2dfce640ad9
 623,링컨,에비에이터,에비에이터,02~05년,daangn,코드,571,에비에이터,2004,2006,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/571.png?q=95&s=1440x1440&t=inside&f=png,c69f333e8365c6a33cfed1ef0a78fc5dbdedbc0782fcfabc2e16e29773476625
 859,링컨,MKZ,MKZ,12~21년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2306,링컨,코세어,올 뉴 코세어,20년~현재,보류,동일 세부모델 미확인,,,,,,
+2306,링컨,코세어,올 뉴 코세어,20년~현재,daangn,원장 명칭·사진·연식 대조,2929,코세어,2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2929.png?q=95&s=1440x1440&t=inside&f=png,45eacecfe152ec478285987155d50b40b8d169518075b30fe966f2008a459ffc
 2525,링컨,MKZ,MKZ,05~12년,daangn,세대,569,MKZ,2006,2009,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/569.png?q=95&s=1440x1440&t=inside&f=png,fe7be2342ff38fff72c539072b03ac0b88cffce9f46306d9bfd872ca976f19f4
 2539,링컨,컨티넨탈,컨티넨탈,39~02년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2985,링컨,네비게이터,네비게이터,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
@@ -504,13 +504,13 @@
 2987,링컨,네비게이터,뉴 네비게이터,,보류,동일 세부모델 미확인,,,,,,
 2988,링컨,네비게이터,뉴 네비게이터,,보류,동일 세부모델 미확인,,,,,,
 2989,링컨,네비게이터,올 뉴 네비게이터,,보류,동일 세부모델 미확인,,,,,,
-2990,링컨,네비게이터,올 뉴 네비게이터,,보류,동일 세부모델 미확인,,,,,,
-2991,링컨,네비게이터,디 올 뉴 네비게이터,,보류,동일 세부모델 미확인,,,,,,
+2990,링컨,네비게이터,올 뉴 네비게이터,,daangn,원장 명칭·사진·연식 대조,3068,네비게이터(4세대),2018,2024,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3068.png?q=95&s=1440x1440&t=inside&f=png,4eb4cb4749e14df822d15a52587e7b65442f0dcc17dfc1fc1cfe5266f4137191
+2991,링컨,네비게이터,디 올 뉴 네비게이터,,daangn,원장 명칭·사진·연식 대조,3790,네비게이터(5세대),2025,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3790.png?q=95&s=1440x1440&t=inside&f=png,2f5175509e84c038840e6c6c0eb5935ecaebf9ae780d783d6e26a3b25d6945e0
 2047,마이바흐,57,57,02~12년,보류,동일 세부모델 미확인,,,,,,
 2055,마이바흐,57s,57s,05~12년,보류,동일 세부모델 미확인,,,,,,
 2056,마이바흐,62,62,02~12년,보류,동일 세부모델 미확인,,,,,,
 2057,마이바흐,62s,62s,06~10년,보류,동일 세부모델 미확인,,,,,,
-473,마세라티,스파이더,스파이더,,보류,동일 세부모델 미확인,,,,,,
+473,마세라티,스파이더,스파이더,,danawa,"당근 해당 세부형 미확인, 다나와 모델 대조",3032,스파이더(M138),2002,2007,https://autoimg.danawa.com/photo/3032/model_360.png,d31c40f57d65b097202aefec46c422317bd44328fce7ca8bc58f89d4ce47fb70
 475,마세라티,쿠페,쿠페,98~01년,보류,동일 세부모델 미확인,,,,,,
 1246,마세라티,그란카브리오,그란카브리오,07~23년,daangn,코드,578,그란카브리오,2010,2020,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/578.png?q=95&s=1440x1440&t=inside&f=png,7034f09378c5b50c479d87cd959ea7bf3c88f3357ad4bb0e3355fadf9b1c9545
 2517,마세라티,콰트로포르테,콰트로포르테,03~12년,daangn,세대,1303,콰트로포르테(5세대),2003,2013,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1303.png?q=95&s=1440x1440&t=inside&f=png,1ffc5f055b7443b9d883e057280f7e1f22c899238135c87f39c5ef0848a728e6
@@ -525,10 +525,10 @@
 1355,마쯔다,5,5,99~18년,보류,동일 세부모델 미확인,,,,,,
 2695,마쯔다,B-시리즈,B-시리즈,61~06년,daangn,기간,3219,B시리즈,1961,2006,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3219.png?q=95&s=1440x1440&t=inside&f=png,ecaeda648a5e3368efeb77ed8dda1319a5d7335a9d3d934793a0d05ba52ad3e2
 2696,마쯔다,밀레니아,밀레니아,93~02년,daangn,기간,3715,밀레니아,1994,2003,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3715.png?q=95&s=1440x1440&t=inside&f=png,28099a281e5414b59e958e3e260fc58831bfd82fbff5c84c88d6d5d85dcc44b8
-1547,맥라렌,MP4-12C,MP4-12C,11~14년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1547,맥라렌,MP4-12C,MP4-12C,11~14년,daangn,원장 명칭·사진·연식 대조,2664,MP4-12C,2012,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2664.png?q=95&s=1440x1440&t=inside&f=png,32d29185af3749cf2456d7b8ed8ee32bd41aeee12e04060eefd064741ea29246
 1618,맥라렌,650S,650S,14~17년,danawa,기간,3266,650S,2015,2017,https://autoimg.danawa.com/photo/3266/model_360.png,6586c64035cdb6ed013bba127fcf8a7635de5eae9e328ed676e91ac5353dc2f2
-1740,맥라렌,675LT,675LT,15~17년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2847,맥라렌,750S,750S,24년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1740,맥라렌,675LT,675LT,15~17년,daangn,원장 명칭·사진·연식 대조,2667,675LT,2016,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2667.png?q=95&s=1440x1440&t=inside&f=png,cbf5973741f75311e8f5659615af868a1c96e769e380c22f7a9246ccea9f85f7
+2847,맥라렌,750S,750S,24년~현재,daangn,원장 명칭·사진·연식 대조,3516,750S,2023,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3516.png?q=95&s=1440x1440&t=inside&f=png,fbf3825e957c4ed539ee6706bdc3679d6d732f208ebc2e4e6e05f0e0b02cd7cf
 1348,머큐리,마운티니어,마운티니어,,daangn,기간,2994,마운티니어,1997,2010,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2994.png?q=95&s=1440x1440&t=inside&f=png,9e3a453cf446a1d4319d0bf1b39d20eb4091ac16315ed859994645290d50e418
 2823,모건,플러스 4,플러스 4,50년~현재,보류,동일 세부모델 미확인,,,,,,
 2824,모건,플러스 6,모델 6,19년~현재,보류,동일 세부모델 미확인,,,,,,
@@ -556,7 +556,7 @@
 791,벤틀리,플라잉스퍼,컨티넨탈 플라잉스퍼,52~13년,보류,동일 세부모델 미확인,,,,,,
 892,벤틀리,아주르,아주르,95~11년,보류,동일 세부모델 미확인,,,,,,
 1455,벤틀리,컨티넨탈 GT,컨티넨탈 GT,12~17년,보류,동일 세부모델 미확인,,,,,,
-1616,벤틀리,플라잉스퍼,플라잉스퍼,14~18년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1616,벤틀리,플라잉스퍼,플라잉스퍼,14~18년,daangn,원장 명칭·사진·연식 대조,1062,뉴플라잉스퍼,2013,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1062.png?q=95&s=1440x1440&t=inside&f=png,96d9eb31db51b87bd8d2b5156cc05c6d698ec7c485ab02e763feffd0d3fcccdc
 1928,벤틀리,컨티넨탈 GT,컨티넨탈 GT,18~24년,보류,동일 세부모델 미확인,,,,,,
 2232,벤틀리,플라잉스퍼,플라잉스퍼,19년~24년,daangn,세대,2993,플라잉스퍼(3세대),2019,2024,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2993.png?q=95&s=1440x1440&t=inside&f=png,bdd1934f0b7602f48e97aa8590ab41985786cdc395b8cb497f538cb9174f06d5
 2863,벤틀리,플라잉스퍼,플라잉스퍼,24년~현재,daangn,세대,3601,플라잉스퍼(4세대),2024,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3601.png?q=95&s=1440x1440&t=inside&f=png,6a8e69a3c260d277952a62f4bbab5bd3be9921779ee727cc0e7da5c3735b2dcb
@@ -578,7 +578,7 @@
 2428,볼보,S60,S60,00~10년,daangn,세대,1375,S60(1세대),2000,2010,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1375.png?q=95&s=1440x1440&t=inside&f=png,434d3e6c642f83258e99e61016e22c7c2f8d8cbf035c99201a4e1fbdf8541b2e
 2429,볼보,S60,S60,11~18년,daangn,세대,405,S60(2세대),2011,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/405.png?q=95&s=1440x1440&t=inside&f=png,33ed8eca655d544522e618d8d12ed4b2877471fc9a6a99b6642651bcf2972cb9
 2431,볼보,S60,S60,19년~현재,daangn,세대,2781,S60(3세대),2019,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2781.png?q=95&s=1440x1440&t=inside&f=png,63c8ce4790555b95ab8bb7b3b4ea19cae35a663648c9db3ed5d153426f35f865
-2432,볼보,S70,S70,98~00년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2432,볼보,S70,S70,98~00년,daangn,원장 명칭·사진·연식 대조,406,S70,1996,2000,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/406.png?q=95&s=1440x1440&t=inside&f=png,5a07f8c0b5d1ea23f79e4b35f976f82c7593cf889727e68705ea4c4f9124db14
 2433,볼보,S80,S80,06~16년,daangn,세대,407,S80(2세대),2006,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/407.png?q=95&s=1440x1440&t=inside&f=png,0ca2aa4d3cd082fc90688354ca394d695fbed5560313d498acc73a68709510c8
 2434,볼보,S80,S80,99~06년,daangn,세대,1376,S80(1세대),1998,2006,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1376.png?q=95&s=1440x1440&t=inside&f=png,463bb4f4b47a49e6c6bca4a1a59ab9b07dc5d39c9546139f5122b16994890cf9
 2435,볼보,V40,V40,96~04년,daangn,세대,1377,V40(1세대),1995,2004,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1377.png?q=95&s=1440x1440&t=inside&f=png,7475aa19edeee3fb643ac3c93baa0202475e5ace9911e063ddde420d9f16a24b
@@ -588,15 +588,15 @@
 2443,볼보,V70,V70,00~08년,daangn,세대,1380,V70(2세대),2000,2007,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1380.png?q=95&s=1440x1440&t=inside&f=png,e453472e76865deceb44a4800fc067a26f683d4c1e4573524985ada87fbcdfc5
 2444,볼보,V70,V70,08~16년,daangn,세대,412,V70(3세대),2008,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/412.png?q=95&s=1440x1440&t=inside&f=png,3d62ecf8ec38d791ccd88b7f7e43fd3123dab24405f189497c6261a56481df47
 2512,볼보,C70,C70,96~05년,daangn,세대,1373,C70(1세대),1997,2004,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1373.png?q=95&s=1440x1440&t=inside&f=png,cbae7b79eacfc8e62ca3d31216e23e6787dfe90c76e24582bb15bae012cdc897
-2830,볼보,EX30,EX30,24년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2946,볼보,EX30,EX30 CC,25년~현재,보류,동일 세부모델 미확인,,,,,,
+2830,볼보,EX30,EX30,24년~현재,daangn,원장 명칭·사진·연식 대조,3520,EX30,2023,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3520.png?q=95&s=1440x1440&t=inside&f=png,0bc8fa4c2de55813c3714cedf2487afb0342013c68ca467f4bf28e6301478071
+2946,볼보,EX30,EX30 CC,25년~현재,daangn,원장 명칭·사진·연식 대조,3722,EX30 크로스컨트리,2025,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3722.png?q=95&s=1440x1440&t=inside&f=png,99b37b4f8ff99fec689f7f7be1efb03317f485d44171e6daed0c8c032ebe703c
 2976,볼보,EX90,EX90,,daangn,기간,3767,EX90,2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3767.png?q=95&s=1440x1440&t=inside&f=png,b23a5e4d32db40fbd8f42dd1273d5161c50852c2eac197c4d3cc47403a9400b5
 2992,볼보,ES90,싱글 모터,,보류,동일 세부모델 미확인,,,,,,
 2994,볼보,ES90,트윈 모터,,보류,동일 세부모델 미확인,,,,,,
 3009,볼보,기타,기타,,보류,동일 세부모델 미확인,,,,,,
 1695,북기은상,CK,CK,15년~현재,보류,동일 세부모델 미확인,,,,,,
-941,부가티,베이론,베이론,05~15년,보류,동일 세부모델 미확인,,,,,,
-2318,부가티,시론,시론,16년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+941,부가티,베이론,베이론,05~15년,daangn,원장 명칭·사진·연식 대조,1519,베이론 16.4,2005,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1519.png?q=95&s=1440x1440&t=inside&f=png,88a7852a607b0f84b658ea7238f8fe411045a60bf430fae77ea2a708dbc0848c
+2318,부가티,시론,시론,16년~현재,daangn,원장 명칭·사진·연식 대조,3070,시론,2017,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3070.png?q=95&s=1440x1440&t=inside&f=png,8d0e78e687bd5ac6021b4e786dbda4dc875e96ed6fa365c08ed769ed407b2a77
 236,뷰익,리갈,리갈,73~04년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 492,뷰익,센츄리,센츄리,36~05년,보류,동일 세부모델 미확인,,,,,,
 1296,뷰익,스카이락,스카이락,53~98년,보류,동일 세부모델 미확인,,,,,,
@@ -607,7 +607,7 @@
 241,사브,9-3,9-3,98~08년,daangn,기간,1367,9-3(1세대),1998,2002,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1367.png?q=95&s=1440x1440&t=inside&f=png,5c4f7bb962f2112be466890aacc4efc16b70c2a4fd9f4ffade035cedb1c2ba40
 242,사브,9-5,9-5,97~09년,daangn,기간,1369,9-5(1세대),1997,2010,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1369.png?q=95&s=1440x1440&t=inside&f=png,ccf68676de93142c788f02dc6bf5dc1ca44d32bd1631c86abcc14691e9596042
 952,사브,9-3,뉴 9-3,08~14년,보류,동일 세부모델 미확인,,,,,,
-953,사브,9-5,뉴 9-5,09~12년,보류,동일 세부모델 미확인,,,,,,
+953,사브,9-5,뉴 9-5,09~12년,daangn,원장 명칭·사진·연식 대조,635,9-5(2세대),2010,2012,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/635.png?q=95&s=1440x1440&t=inside&f=png,2e7bb5948c63af73eacdbc81d900771927370c0765ce35828efbf8a30bc5cc96
 2901,선롱,두에고,두에고,12년~현재,보류,동일 세부모델 미확인,,,,,,
 1072,새턴,뷰,뷰,02~10년,daangn,기간,645,뷰,2001,2010,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/645.png?q=95&s=1440x1440&t=inside&f=png,4e5389a26475aab35f9c16133aec9935605b0cfa8ba38e69045c5c21b0580491
 2062,스마트,크로스블레이드,크로스블레이드,02년,보류,동일 세부모델 미확인,,,,,,
@@ -616,12 +616,12 @@
 2070,스마트,포투,포투,15년~현재,daangn,코드,1579,포투(3세대),2014,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1579.png?q=95&s=1440x1440&t=inside&f=png,4ee390cb35d244b2eddbd0b8882ba1330dd5c26f80c15b8a8c6b7a5cf4abf9c0
 2072,스마트,포포,포포,14년~현재,daangn,코드,1651,포포(2세대),2014,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1651.png?q=95&s=1440x1440&t=inside&f=png,a0884803a891160a6300f46ca4333accbf9f9ad9077c65893808a9255dba1da9
 252,쉐보레,카마로,카마로,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-254,쉐보레,기타,루미나밴,90~96년,보류,동일 세부모델 미확인,,,,,,
+254,쉐보레,기타,루미나밴,90~96년,daangn,원장 명칭·사진·연식 대조,3425,루미나,1990,2001,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3425.png?q=95&s=1440x1440&t=inside&f=png,aefe5649f4cc21725409e42e11f83d7c047a4cab7dbcd8dc028bc5b1f0b1b066
 256,쉐보레,서버밴,서버밴,35~99년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 258,쉐보레,기타,캐벌리어,,daangn,기간,3733,캐벌리어,1982,2005,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3733.png?q=95&s=1440x1440&t=inside&f=png,3d4fef29efb05c86bd93457e56625099529fe356bf9d2442b9f3ffb7de14dcbf
 261,쉐보레,실버라도 픽업,실버라도 픽업,98년~현재,보류,동일 세부모델 미확인,,,,,,
 496,쉐보레,C/K,C/K,,보류,동일 세부모델 미확인,,,,,,
-498,쉐보레,S10 픽업,S10 픽업,82~04년,보류,동일 세부모델 미확인,,,,,,
+498,쉐보레,S10 픽업,S10 픽업,82~04년,daangn,원장 명칭·사진·연식 대조,3034,S-10,1982,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3034.png?q=95&s=1440x1440&t=inside&f=png,b33ea1a801d55993c53b35c3c38ce9ff91658cf76acc1f286ea1fef417c0b347
 930,쉐보레,HHR,HHR,05~11년,daangn,기간,692,HHR,2006,2011,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/692.png?q=95&s=1440x1440&t=inside&f=png,75ec9c19fc4e7b1663da0c4d9882bebcee7d25c6e862e5dfc0cbbccbc3094af1
 971,쉐보레,기타,벤처,96~05년,보류,동일 세부모델 미확인,,,,,,
 1339,쉐보레,기타,에퀴녹스,05년~현재,보류,동일 세부모델 미확인,,,,,,
@@ -631,8 +631,8 @@
 2293,쉐보레,볼트,볼트,10~15년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2359,쉐보레,서버밴,서버밴,00~06년,daangn,코드,1526,서버밴(9세대),2000,2006,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1526.png?q=95&s=1440x1440&t=inside&f=png,da4ec084281bf8e8e4a16a3c29ebd18d0f0e7ec3283c66d788165d709203fe35
 2360,쉐보레,서버밴,서버밴,07~14년,daangn,코드,1527,서버밴(10세대),2007,2014,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1527.png?q=95&s=1440x1440&t=inside&f=png,fe646e7764bbc440e3a6e509b2e8209b700a0f96f31c42776c3ffaf9eb445a11
-2361,쉐보레,서버밴,서버밴,15~20년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2362,쉐보레,서버밴,서버밴,21년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2361,쉐보레,서버밴,서버밴,15~20년,daangn,원장 명칭·사진·연식 대조,1528,서버밴(11세대),2015,2020,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1528.png?q=95&s=1440x1440&t=inside&f=png,8737bca221698c2162e715e0ba99bc38e51041c028497f5ccb7cf177b345809d
+2362,쉐보레,서버밴,서버밴,21년~현재,daangn,원장 명칭·사진·연식 대조,3030,서버밴(12세대),2021,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3030.png?q=95&s=1440x1440&t=inside&f=png,7e28354feb536d811d2afe5bd5df0e0da53034b6e72f882137750d8936c15067
 2373,쉐보레,트랙커,트랙커,,daangn,기간,2532,트랙커(1세대),1989,1998,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2532.png?q=95&s=1440x1440&t=inside&f=png,bdb4fda94a8e4f85940db2cd989dd946c559912b204e14bcf0ee544b1b211712
 2388,쉐보레,스텝밴,스텝밴,,보류,동일 세부모델 미확인,,,,,,
 813,스바루,레가시,레가시,89년~현재,보류,동일 세부모델 미확인,,,,,,
@@ -652,12 +652,12 @@
 501,시트로엥,C,C5,01년~현재,daangn,기간,1307,C5(1세대),2001,2007,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1307.png?q=95&s=1440x1440&t=inside&f=png,cf01bb9ce10a7537ad15e8a6e2bd952c9d1c73e08b99a2c7133e9c181a2f2524
 904,시트로엥,C,C3,02년~현재,daangn,기간,1304,C3(1세대),2002,2010,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1304.png?q=95&s=1440x1440&t=inside&f=png,428e33bb50c796a4b46cd8a6e776545444c39827138ab0b7ac5ba52f3e8da5b4
 1744,시트로엥,C,C4 피카소,13년~현재,danawa,기간,3227,C4 피카소(2세대),2014,2018,https://autoimg.danawa.com/photo/3227/model_360.png,bb1f0168e6c6cee920220a06b78b4cea2086986456535853933c862df6f5af7a
-1745,시트로엥,C,그랜드 C4 피카소,13~18년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1745,시트로엥,C,그랜드 C4 피카소,13~18년,danawa,"당근 해당 세부형 미확인, 다나와 모델 대조",3136,그랜드 C4 피카소(2세대),2014,,https://autoimg.danawa.com/photo/3136/model_360.png,df04510a6db351c1b880b9e2e79c86c494d148d0d4cb2f85b26551ca9b09f4dc
 1975,시트로엥,C,그랜드 C4 스페이스투어러,19년~현재,보류,동일 세부모델 미확인,,,,,,
 856,알파로메오,159,159,06~12년,daangn,기간,703,159,2005,2011,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/703.png?q=95&s=1440x1440&t=inside&f=png,6267c3bbee072ae898b9dc61effcfddaa1f12819cb5b723cc1797a94e425be90
-2015,알파로메오,줄리아,줄리아,15년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2710,알핀,A110,A110,18년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-800,애스턴마틴,밴티지,V8 밴티지,05~17년,보류,동일 세부모델 미확인,,,,,,
+2015,알파로메오,줄리아,줄리아,15년~현재,daangn,원장 명칭·사진·연식 대조,2803,줄리아,2016,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2803.png?q=95&s=1440x1440&t=inside&f=png,93b367531dc5eaa0b2a3a924616dabbadfd837362fe045e526e5a6e269064d24
+2710,알핀,A110,A110,18년~현재,daangn,원장 명칭·사진·연식 대조,3310,A110,2017,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3310.png?q=95&s=1440x1440&t=inside&f=png,4dbb3f5ccc472ab91e9b19c1b9adf309c550f836b989645c6db692c9abad17fa
+800,애스턴마틴,밴티지,V8 밴티지,05~17년,daangn,원장 명칭·사진·연식 대조,715,밴티지,2005,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/715.png?q=95&s=1440x1440&t=inside&f=png,7057e777768ddfffd3edc5974445a9f2436dd9d6d3a394bfd83be62d0e437a4c
 1264,애스턴마틴,밴티지,V12 밴티지,09~18년,보류,동일 세부모델 미확인,,,,,,
 2553,애스턴마틴,밴티지,밴티지,18년~현재,daangn,세대,2726,밴티지(2세대),2018,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2726.png?q=95&s=1440x1440&t=inside&f=png,7d18966557ae0bdd328fdf27f33d2025960e83ae58738e827456f8cd36589d07
 2953,애스턴마틴,밴티지,V8 밴티지,25년~현재,보류,동일 세부모델 미확인,,,,,,
@@ -672,11 +672,11 @@
 1734,오스틴,기타,기타,,보류,동일 세부모델 미확인,,,,,,
 295,올즈모빌,델타 88,델타 88,65~88년,보류,동일 세부모델 미확인,,,,,,
 509,올즈모빌,88LSS,88LSS,92~99년,보류,동일 세부모델 미확인,,,,,,
-2900,이네오스,그레나디어,그레나디어,21년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2900,이네오스,그레나디어,그레나디어,21년~현재,daangn,원장 명칭·사진·연식 대조,3557,그레나디어,2024,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3557.png?q=95&s=1440x1440&t=inside&f=png,c1267de641db7ca5d002b55151ac2a6e44c1153ba0f44c0d92121a3692907936
 1949,이베코,데일리,데일리,78년~현재,보류,동일 세부모델 미확인,,,,,,
 1933,이스즈,엘프,엘프,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1023,인피니티,FX,올 뉴 FX,09~13년,보류,동일 세부모델 미확인,,,,,,
-1242,인피니티,M,올 뉴 M,10~13년,보류,동일 세부모델 미확인,,,,,,
+1023,인피니티,FX,올 뉴 FX,09~13년,daangn,원장 명칭·사진·연식 대조,766,FX(2세대),2008,2014,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/766.png?q=95&s=1440x1440&t=inside&f=png,80a0988c3d516585568b3d8ec7073db2df384f3033634769fea1b51813c4c1c7
+1242,인피니티,M,올 뉴 M,10~13년,daangn,원장 명칭·사진·연식 대조,759,M(4세대),2010,2013,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/759.png?q=95&s=1440x1440&t=inside&f=png,d06fbed7a03ae257febeef118d586d761431f8522f77cd6898df49276326a7ea
 1275,인피니티,G,G35,03~08년,보류,동일 세부모델 미확인,,,,,,
 1276,인피니티,G,G37,07~13년,보류,동일 세부모델 미확인,,,,,,
 1277,인피니티,M,M,03~10년,daangn,기간,1463,M(3세대),2003,2010,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1463.png?q=95&s=1440x1440&t=inside&f=png,d73b65d3daf11517f18696af9ee58f54138eec26b27cc4a9eeb8a095fde279da
@@ -699,7 +699,7 @@
 1048,재규어,XJR,XJR,89년~현재,보류,동일 세부모델 미확인,,,,,,
 1517,재규어,XK,뉴 XK,11년~15년,보류,동일 세부모델 미확인,,,,,,
 1568,재규어,F타입,F타입,13년~현재,daangn,코드,944,F-타입,2013,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/944.png?q=95&s=1440x1440&t=inside&f=png,ac4a92b14d1684a2d1ca6716c40e4f5e7ffcb01b39c24066f0afbc449eed3a45
-1721,재규어,XF,뉴 XF,16년~현재,보류,동일 세부모델 미확인,,,,,,
+1721,재규어,XF,뉴 XF,16년~현재,daangn,원장 명칭·사진·연식 대조,1597,XF(2세대),2016,2022,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1597.png?q=95&s=1440x1440&t=inside&f=png,7cba7d1b98c639898163bef3ac30bf4f970e6a8c27736bafb4937aaea5668edb
 1731,재규어,F페이스,F페이스,16년~현재,daangn,코드,1595,F-페이스,2016,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1595.png?q=95&s=1440x1440&t=inside&f=png,4c4265c1a24fc5f68ffd293a5d15c001f9fbe1b5a3274de45afd99fdd72bfd6b
 1905,재규어,E페이스,E페이스,18년~현재,daangn,기간,2609,E-페이스,2018,2021,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2609.png?q=95&s=1440x1440&t=inside&f=png,d395d012e839cd5c1726953131004a4bbc1f652c516d91fec5a0f47742dbeda6
 1938,재규어,I페이스,I페이스,18년~현재,daangn,기간,2655,I-페이스,2019,2021,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2655.png?q=95&s=1440x1440&t=inside&f=png,c280a417b95a3078ec6caafacedbf98fb3a9276dd65af044b9a1ad62346e1549
@@ -707,9 +707,9 @@
 2511,재규어,XJ,XJ,94~03년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2746,재규어,E타입,E타입,61~74년,daangn,기간,3315,E-타입,1961,1974,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3315.png?q=95&s=1440x1440&t=inside&f=png,59d7e5ba5de94c3e344c6fb6bce7ea0f609a8660444fb63c39b0d5b645f7e6ea
 1085,지프,랭글러,랭글러,07~17년,daangn,코드,791,랭글러(JK),2007,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/791.png?q=95&s=1440x1440&t=inside&f=png,d0b70a32c0206b09d96fc14a4ceff5aef917821a0593138fcc13cfa1e9c606a5
-1317,지프,그랜드 체로키,그랜드 체로키,10~21년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1923,지프,컴패스,컴패스,17년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2024,지프,글래디에이터,글래디에이터,19년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1317,지프,그랜드 체로키,그랜드 체로키,10~21년,daangn,원장 명칭·사진·연식 대조,1540,그랜드 체로키(WK2),2010,2021,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1540.png?q=95&s=1440x1440&t=inside&f=png,bcd05b3462af2ec469cd12bece43214a82cae7b91de3bac30bf99c8349c3e0fd
+1923,지프,컴패스,컴패스,17년~현재,daangn,원장 명칭·사진·연식 대조,2685,컴패스(MP),2018,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2685.png?q=95&s=1440x1440&t=inside&f=png,8c9ce16c018bb8cc6c4d4f6030e1d48f02c5fd198630ff2095ed077512739444
+2024,지프,글래디에이터,글래디에이터,19년~현재,daangn,원장 명칭·사진·연식 대조,2983,글래디에이터,2020,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2983.png?q=95&s=1440x1440&t=inside&f=png,00118a505590c46cc41c7f9037f293d8881418310f57ecc759e10cd55358d390
 2491,지프,랭글러,랭글러,96~06년,daangn,코드,1443,랭글러(TJ),1997,2006,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1443.png?q=95&s=1440x1440&t=inside&f=png,5b779a11fccf44d2826fc85427fade886fe726fbebd77f559c03df0d892d0c06
 2494,지프,랭글러,랭글러,87~95년,daangn,코드,1444,랭글러(YJ),1987,1995,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1444.png?q=95&s=1440x1440&t=inside&f=png,337754855cb7ef8f6d7678346b7a86e66e3126291fdf10e2f3ec523c0b8be9b4
 2500,지프,그랜드 체로키,그랜드 체로키,93~98년,daangn,코드,1537,그랜드 체로키(ZJ),1993,1998,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1537.png?q=95&s=1440x1440&t=inside&f=png,a36cae1040f9e5f172daf173f95b41198dbde1367a72a200db47da60683913e4
@@ -723,7 +723,7 @@
 771,캐딜락,STS,STS,05~07년,daangn,기간,1398,STS(1세대),2005,2007,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1398.png?q=95&s=1440x1440&t=inside&f=png,0740118b497cbe57c2c058fa713e1834a32a5c85f6453ae576554ec4ede84f83
 845,캐딜락,BLS,BLS,05~09년,daangn,기간,795,BLS,2006,2009,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/795.png?q=95&s=1440x1440&t=inside&f=png,0830c242ca1eaf2e20a130baad3291bfc2172dcd59d6f360135998b5fda98b64
 1016,캐딜락,CTS,CTS,08~14년,daangn,세대,1392,CTS(2세대),2008,2014,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1392.png?q=95&s=1440x1440&t=inside&f=png,e9bec866b8747be3e290cf306acf6280e60649711170944c39ba8d3ec2c1f7a6
-1245,캐딜락,SRX,올 뉴 SRX,09~16년,보류,동일 세부모델 미확인,,,,,,
+1245,캐딜락,SRX,올 뉴 SRX,09~16년,daangn,원장 명칭·사진·연식 대조,799,SRX(2세대),2009,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/799.png?q=95&s=1440x1440&t=inside&f=png,0c8e3d64ffb23023b749e1f8c96c3496f886d2fc7a89a57414b7b3864500bc55
 1612,캐딜락,에스컬레이드,에스컬레이드,15~20년,daangn,코드,805,에스컬레이드(4세대),2015,2020,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/805.png?q=95&s=1440x1440&t=inside&f=png,272d956c63919c25e8f1b7fa92bec9eadc4e81bf985747c74709a237a40ab213
 1621,캐딜락,CTS,CTS,14년~현재,daangn,세대,796,CTS(3세대),2014,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/796.png?q=95&s=1440x1440&t=inside&f=png,0d419beb7a7da96843b81f0bca726ac92530496d19a899ace29be41b601a0f3e
 1797,캐딜락,STS,뉴 STS,08~12년,보류,동일 세부모델 미확인,,,,,,
@@ -736,7 +736,7 @@
 323,크라이슬러,비전,비전,93~97년,보류,동일 세부모델 미확인,,,,,,
 324,크라이슬러,세브링,세브링,95~07년,daangn,기간,1432,세브링(1세대),1995,2000,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1432.png?q=95&s=1440x1440&t=inside&f=png,55c2c1243c8f04a925cf3f6bca4623f37c8de175c672c6bf6bbf93302f1790b0
 716,크라이슬러,300C,300C,05~10년,daangn,세대,1435,300C(1세대),2004,2011,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1435.png?q=95&s=1440x1440&t=inside&f=png,62518493bfea324b9c8752c3d47f5b6fb35e9faba65c24d1cbe43555f96ec4a1
-1022,크라이슬러,보이저,뉴 그랜드보이저,08년~현재,보류,동일 세부모델 미확인,,,,,,
+1022,크라이슬러,보이저,뉴 그랜드보이저,08년~현재,daangn,원장 명칭·사진·연식 대조,818,그랜드 보이저(5세대),2008,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/818.png?q=95&s=1440x1440&t=inside&f=png,4a974afcf3d24393eba466c0304a4a20bd34be189b889ba0b881df73cb7ea16a
 1431,크라이슬러,300C,올 뉴 300C,11~12년,danawa,기간,2957,올 뉴 300C(2세대),2011,2017,https://autoimg.danawa.com/photo/2957/model_360.png,45fbf57c31f8c01fabd6df1e204c51f259dc3a2470455293abc6dffd4f81cd19
 1534,크라이슬러,200,200,10~14년,daangn,기간,1434,200(1세대),2011,2014,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1434.png?q=95&s=1440x1440&t=inside&f=png,25fc7d3364cc6d6d15624af46c27f81470d4947544df4c84bc945f9b05d8bdb6
 1581,크라이슬러,프라울러,프라울러,01~02년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
@@ -745,14 +745,14 @@
 2314,크라이슬러,퍼시피카,퍼시피카,17년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2665,크라이슬러,뉴요커,뉴요커,39~97년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2667,크라이슬러,타운&컨트리,타운&컨트리,90~16년,보류,동일 세부모델 미확인,,,,,,
-1952,테슬라,모델 X,모델 X,17년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1952,테슬라,모델 X,모델 X,17년~현재,daangn,원장 명칭·사진·연식 대조,1092,모델 X,2013,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1092.png?q=95&s=1440x1440&t=inside&f=png,df1b9b7a4c29d9891666c12414715e696f0738e070fbe105c26a9eb7529b7564
 130,토요타,소아라,소아라,81~04년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 131,토요타,캠리,캠리,80~12년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 133,토요타,하이럭스,하이럭스서프,84~09년,보류,동일 세부모델 미확인,,,,,,
 134,토요타,툰드라,툰드라,07~21년,daangn,코드,488,툰드라(2세대),2007,2021,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/488.png?q=95&s=1440x1440&t=inside&f=png,7c8cf0956b29c167eecf9b7e851d151b7266284d1920049ab9c5769ffa9e37bf
 146,토요타,라브4,라브4,12~18년,daangn,코드,459,라브4(4세대),2013,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/459.png?q=95&s=1440x1440&t=inside&f=png,ff64c0e7f3534a068d1a55b80444b95c086607a3b0041f654e8e67e9616873d9
 147,토요타,코롤라,코롤라,66년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-152,토요타,MR,MR-S,99~07년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+152,토요타,MR,MR-S,99~07년,daangn,원장 명칭·사진·연식 대조,458,MR-S,1999,2007,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/458.png?q=95&s=1440x1440&t=inside&f=png,7878bed0def02d72db4f7799a3a3ce5faf2193ad51b8cd54cc4ea4cce0b89380
 153,토요타,타코마,타코마 픽업,16년~현재,보류,동일 세부모델 미확인,,,,,,
 767,토요타,솔라라,솔라라,04~08년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 769,토요타,bB,bB,06~16년,daangn,코드,454,bB(2세대),2005,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/454.png?q=95&s=1440x1440&t=inside&f=png,79728e574ab235bb85f086bcad9a5cdc264806d7d80e382eaa95a1ed132adeb0
@@ -764,13 +764,13 @@
 945,토요타,센츄리,센츄리,,보류,동일 세부모델 미확인,,,,,,
 984,토요타,알파드,알파드,15~22년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1345,토요타,입섬,입섬,01~10년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1469,토요타,아이고,아이고,15~21년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1469,토요타,아이고,아이고,15~21년,daangn,원장 명칭·사진·연식 대조,2669,아이고,2013,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2669.png?q=95&s=1440x1440&t=inside&f=png,508002c9686b40888a5fa38a9818b502983fe62f863a8e7a6596fe94cb0f1b42
 1539,토요타,벤자,벤자,09~15년,danawa,코드,2679,벤자 (AV10),2012,2015,https://autoimg.danawa.com/photo/2679/model_360.png,47098271038379a8f55dff2a75a016643b4b7c6f63e10a14dd7a32bb00e342df
 1654,토요타,프리우스,프리우스V,12년~현재,daangn,코드,1089,프리우스V,2015,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1089.png?q=95&s=1440x1440&t=inside&f=png,460924e2c00f2f5ff9cd7f0d84f874c5ba82ff482a65a4a2b6d320449dde4235
 1664,토요타,위시,위시,03년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1927,토요타,C-HR,C-HR,16년~현재,daangn,세대,2674,C-HR,2017,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2674.png?q=95&s=1440x1440&t=inside&f=png,84efdd15d70a610b043fd37729e39dfa34341aa1049b5ad82eaed6866844418b
 1998,토요타,라브4,라브4,19년~현재,daangn,코드,2766,라브4(5세대),2019,2026,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2766.png?q=95&s=1440x1440&t=inside&f=png,cc212d2361ccb3720dafbc50427bd76708b151ba1db288ed55c1231206a9ecb6
-2374,토요타,하이에이스,하이에이스,66년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2374,토요타,하이에이스,하이에이스,66년~현재,daangn,원장 명칭·사진·연식 대조,2765,하이에이스,1967,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2765.png?q=95&s=1440x1440&t=inside&f=png,f9b922b2294ceac7d7b105fcbb77ba84caac059104d489334318cda8788e1181
 2390,토요타,야리스(비츠),GR 야리스,20년~현재,보류,동일 세부모델 미확인,,,,,,
 2391,토요타,베르소,베르소,,daangn,세대,3424,베르소,2009,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3424.png?q=95&s=1440x1440&t=inside&f=png,d869cb3d3c434d6f6103ff9dbcb1ea22a23d51e3ba156c2dae51aecd44a4c6a7
 2409,토요타,하이랜더,하이랜더,01~07년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
@@ -781,7 +781,7 @@
 2521,토요타,프리우스,프리우스,15~22년,daangn,코드,1607,프리우스(4세대),2016,2022,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1607.png?q=95&s=1440x1440&t=inside&f=png,9933a904bfa7134fbadb8dfa9eac0d7310ef01653a04721f96bbfe067014b92e
 2522,토요타,라브4,라브4,05~12년,daangn,코드,1319,라브4(3세대),2005,2013,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1319.png?q=95&s=1440x1440&t=inside&f=png,9aa363102c5f16fb40674fb8e26d82ec6f716edb1655d1397576304fc6b98c18
 2586,토요타,프리우스,프리우스,04~09년,daangn,코드,1315,프리우스(2세대),2004,2009,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1315.png?q=95&s=1440x1440&t=inside&f=png,ca30f5b55cfeefa72a63437aff5b6acda7583828eb78591b0bf4a44cb163c397
-2587,토요타,프리우스,프리우스,97~03년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2587,토요타,프리우스,프리우스,97~03년,daangn,원장 명칭·사진·연식 대조,1314,프리우스(1세대),1997,2003,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1314.png?q=95&s=1440x1440&t=inside&f=png,b9e53bd2111afb0ad3c694bf90e64fc366a4c29a62cb8168716a462448d46b98
 2588,토요타,캠리,캠리,01~06년,daangn,코드,1496,캠리(7세대),2002,2006,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1496.png?q=95&s=1440x1440&t=inside&f=png,406269740082ced860299b4f46cfc17dba35518a62c267823118814c0fabd821
 2589,토요타,캠리,캠리,07~11년,daangn,코드,1497,캠리(8세대),2007,2011,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1497.png?q=95&s=1440x1440&t=inside&f=png,47d7bd8ce28b255624d047c77b245185fe0466ec9358767859608ee631d2f2e2
 2590,토요타,라브4,라브4,01~05년,daangn,코드,1318,라브4(2세대),2000,2005,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1318.png?q=95&s=1440x1440&t=inside&f=png,9e56b7d0fb52be88ddf5b6f3cdea1593695a49c85bc2af700a128f86479ba32d
@@ -811,16 +811,16 @@
 2716,토요타,마크X 지오,마크X 지오,07~13년,보류,동일 세부모델 미확인,,,,,,
 2717,토요타,마크X,마크X,09~19년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2940,토요타,루미,루미,,daangn,세대,3556,루미,2017,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3556.png?q=95&s=1440x1440&t=inside&f=png,106c0270b01adf0c21b5c735332b4bb52d8055066e2ae14ec2201f5dbc30da8f
-2975,토요타,라브4,라브4,,보류,복수 후보,,,,,,
-535,페라리,엔초,엔초,02~04년,보류,동일 세부모델 미확인,,,,,,
+2975,토요타,라브4,라브4,,daangn,원장 명칭·사진·연식 대조,3774,라브4(6세대),2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3774.png?q=95&s=1440x1440&t=inside&f=png,3643c704c3721a0c99d7c4911036de68580c06663c053ed352891017463c3e6d
+535,페라리,엔초,엔초,02~04년,daangn,원장 명칭·사진·연식 대조,847,F60 엔초,2002,2004,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/847.png?q=95&s=1440x1440&t=inside&f=png,e771ece3fe76f8f5e3fdac12e0d6c6f08a36e1788927c412107fc543e92e72ee
 780,페라리,348,348,90~95년,daangn,기간,831,348,1989,1995,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/831.png?q=95&s=1440x1440&t=inside&f=png,f15498d177f21a6ca4f7d36373fb24ceaf1176962280aa5ce5604d5433e44ff6
 1027,페라리,512TR,512TR,91~94년,보류,동일 세부모델 미확인,,,,,,
-1530,페라리,F12,F12,12~17년,보류,동일 세부모델 미확인,,,,,,
-1885,페라리,812,812,17년~현재,보류,동일 세부모델 미확인,,,,,,
-2098,페라리,F8,F8,19년~현재,보류,동일 세부모델 미확인,,,,,,
+1530,페라리,F12,F12,12~17년,daangn,원장 명칭·사진·연식 대조,846,F12 베를리네타,2012,2016,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/846.png?q=95&s=1440x1440&t=inside&f=png,11a488ad3f1867fe59e3ecaa7a44423f46f4e31f03114a3356087fd8a8cefc4d
+1885,페라리,812,812,17년~현재,daangn,원장 명칭·사진·연식 대조,2605,812 슈퍼패스트,2017,2024,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2605.png?q=95&s=1440x1440&t=inside&f=png,9030ebb3e672daf380f7cb708e3af241fdc727cb3851f4ff479defc8a464bbc5
+2098,페라리,F8,F8,19년~현재,daangn,원장 명칭·사진·연식 대조,2786,F8 트리뷰토,2019,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2786.png?q=95&s=1440x1440&t=inside&f=png,338ff238410006e3ff50f64eb6f5d59f2297f114e38cd394ab7ac173736efb4e
 2718,페라리,296,296,22년~현재,보류,동일 세부모델 미확인,,,,,,
-2945,페라리,849,849,26년~현재,보류,동일 세부모델 미확인,,,,,,
-2958,페라리,12 칠린드리,12 칠린드리,26년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2945,페라리,849,849,26년~현재,daangn,원장 명칭·사진·연식 대조,3762,849 테스타로사,2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3762.png?q=95&s=1440x1440&t=inside&f=png,ecbb9b65f5711a8d03ada95c5771f410fd57e1558ee16bb417c8caa46fa365ee
+2958,페라리,12 칠린드리,12 칠린드리,26년~현재,daangn,원장 명칭·사진·연식 대조,3737,12칠린드리,2025,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3737.png?q=95&s=1440x1440&t=inside&f=png,35514011c00487ace7790717b75f21b5ab3e3193e28e751fccb709519624fc2f
 3000,페라리,루체,루체,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 332,포드,브롱코,브롱코,66~96년,daangn,기간,3109,브롱코,1965,1996,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3109.png?q=95&s=1440x1440&t=inside&f=png,e9c92be6b13c468e31b720fac5cab69bc944e7dd993829e9907e20200da93ab1
 337,포드,익스플로러,익스플로러,06~11년,daangn,세대,1384,익스플로러(4세대),2006,2011,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1384.png?q=95&s=1440x1440&t=inside&f=png,c60f12fb796700381de1a909657c58e56be6de3744a7c808ddab35f1d4193957
@@ -830,14 +830,14 @@
 848,포드,익스페디션,익스페디션,07~17년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 884,포드,스포츠트랙,스포츠트랙,01~10년,보류,동일 세부모델 미확인,,,,,,
 1021,포드,이스케이프,이스케이프,08~12년,daangn,세대,1389,이스케이프(2세대),2007,2012,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1389.png?q=95&s=1440x1440&t=inside&f=png,60ee786f9ca4f2244dc90d82d972dc20346c69b9af4fd375332188a050c671ec
-1200,포드,토러스,뉴 토러스,09~18년,보류,동일 세부모델 미확인,,,,,,
+1200,포드,토러스,뉴 토러스,09~18년,daangn,원장 명칭·사진·연식 대조,863,토러스(6세대),2009,2020,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/863.png?q=95&s=1440x1440&t=inside&f=png,e6f1771da61da8644b06256c1ae7d054d34bf1e1a3db08b3a2f305c26f842024
 1334,포드,포커스,포커스,98~10년,daangn,기간,1395,포커스(1세대),1998,2005,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1395.png?q=95&s=1440x1440&t=inside&f=png,677d9ee9e5000e104e7f3878f75d09ecaf94fece65e6ce4d6de436860dabd7a1
 1354,포드,트랜짓,트랜짓,65년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1437,포드,포커스,포커스,10~18년,daangn,세대,865,포커스(3세대),2010,2017,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/865.png?q=95&s=1440x1440&t=inside&f=png,a2a3578ad1e05e853c78115e83bc17d26329ff725b345854a1e213481f0e8fce
 1454,포드,익스플로러,익스플로러,12~19년,daangn,세대,860,익스플로러(5세대),2011,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/860.png?q=95&s=1440x1440&t=inside&f=png,061bed1e89d35d427032f5991d9f6db9a4b591fcfcb8df70f87e317225229b6f
 1544,포드,퓨전,퓨전,12~20년,daangn,세대,868,퓨전(2세대),2012,2020,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/868.png?q=95&s=1440x1440&t=inside&f=png,2163ed32efb202df36916538604cc70e5dd9c65d7beaded97ab5ca2b809ef941
-1687,포드,쿠가,쿠가,12~19년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1798,포드,이스케이프,뉴 이스케이프,13~20년,보류,동일 세부모델 미확인,,,,,,
+1687,포드,쿠가,쿠가,12~19년,daangn,원장 명칭·사진·연식 대조,1591,쿠가,2015,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1591.png?q=95&s=1440x1440&t=inside&f=png,c4ccd79593f908425195bc22b0858d497c4421412d88e5536fdf3dbe85e76ba4
+1798,포드,이스케이프,뉴 이스케이프,13~20년,daangn,원장 명칭·사진·연식 대조,858,이스케이프(3세대),2012,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/858.png?q=95&s=1440x1440&t=inside&f=png,23716a0de638e72187a377bbe09287ac8706c0b018156fed5f015f7d881ef9d3
 1862,포드,F-시리즈,F150,97년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1863,포드,F-시리즈,F250,97년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1864,포드,F-시리즈,F350,80년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
@@ -860,14 +860,14 @@
 2509,포드,몬데오,몬데오,07~14년,daangn,세대,1413,몬데오(3세대),2007,2014,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1413.png?q=95&s=1440x1440&t=inside&f=png,1630a16589010a7500d5db64a023c26dd361c41f4c8773c125cc6ac7932aa9ac
 2510,포드,몬데오,몬데오,93~00년,daangn,세대,1411,몬데오(1세대),1992,2000,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1411.png?q=95&s=1440x1440&t=inside&f=png,ab267e12eec3396517bd66ab254092ef40fcf0a177dc76b5396139ac34db739c
 2698,포드,에어로스타,에어로스타,86~97년,보류,동일 세부모델 미확인,,,,,,
-2980,포드,익스페디션,익스페디션,,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2980,포드,익스페디션,익스페디션,,daangn,원장 명칭·사진·연식 대조,3786,익스페디션(5세대),2025,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3786.png?q=95&s=1440x1440&t=inside&f=png,90f0353529d94b2aa74a445e9aba6c0fd9025e7a9a8c23d01187c1fe6ece4124
 1062,포르쉐,356,356,48~65년,보류,동일 세부모델 미확인,,,,,,
 1293,포르쉐,959,959,86~93년,보류,동일 세부모델 미확인,,,,,,
 2215,포르쉐,718,718 스파이더,19년~현재,보류,동일 세부모델 미확인,,,,,,
 2479,포르쉐,911,911,64~98년,daangn,기간,870,911,1963,1998,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/870.png?q=95&s=1440x1440&t=inside&f=png,baefa624d4d8f01f5480511bc91b55a61547679dde60cfa1d29e71175938ff2d
 2490,포르쉐,박스터,박스터,96~04년,daangn,코드,1417,박스터(986),1996,2004,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1417.png?q=95&s=1440x1440&t=inside&f=png,10a1678cf488aa8306c679cc21e6ac107003d8c08b13afc276fb054c3bd1af58
 2596,포르쉐,968,968,91~95년,daangn,기간,1416,968,1992,1995,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1416.png?q=95&s=1440x1440&t=inside&f=png,c011a8b4a4fdc37065584773cd1328ba152767c4a18340f0ca0de45fe7ce754e
-1665,포톤,툰랜드,툰랜드,12년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1665,포톤,툰랜드,툰랜드,12년~현재,daangn,원장 명칭·사진·연식 대조,2578,툰랜드,2015,2019,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2578.png?q=95&s=1440x1440&t=inside&f=png,eed812211b65304abbda78f4b6899d1cbeae674db3accb947819525adb61c016
 1706,포톤,사우바나,사우바나,15년~현재,보류,동일 세부모델 미확인,,,,,,
 2694,포톤,아오마크,아오마크,05년~현재,보류,원장 사진 없음·다나와 미확인,,,,,,
 362,폰티악,그랜드엠,그랜드앰,73~05년,보류,동일 세부모델 미확인,,,,,,
@@ -886,46 +886,46 @@
 1722,푸조,508,508 RXH,16~18년,보류,동일 세부모델 미확인,,,,,,
 1723,푸조,508,508 SW,11~18년,보류,동일 세부모델 미확인,,,,,,
 2916,푸조,3008,3008,,daangn,코드,3705,3008(3세대),2025,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3705.png?q=95&s=1440x1440&t=inside&f=png,60beadf7d45ff88f068849b024cbd85a927206ebbc8617651872b4f64112a880
-2957,푸조,5008,올 뉴 5008,26년~현재,보류,동일 세부모델 미확인,,,,,,
+2957,푸조,5008,올 뉴 5008,26년~현재,daangn,원장 명칭·사진·연식 대조,3751,5008 (3세대),2026,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3751.png?q=95&s=1440x1440&t=inside&f=png,cf79c9f549b43b518780431263c74bd176473b71e0ff4506444b359765ce7656
 1052,피스커,라티고 CS,라티고 CS,05~07년,보류,동일 세부모델 미확인,,,,,,
 1053,피스커,트라몬토,트라몬토,05~07년,보류,동일 세부모델 미확인,,,,,,
 382,피아트,판다 4×4,판다 4×4,80년~현재,보류,동일 세부모델 미확인,,,,,,
 387,피아트,푼토,푼토,93~18년,daangn,기간,1309,푼토(1세대),1993,1999,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1309.png?q=95&s=1440x1440&t=inside&f=png,173beec4177ee3a8880194d250b9f077f0004879d1079d09bb4d21d22882b55d
-1220,피아트,500,500,07년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1220,피아트,500,500,07년~현재,daangn,원장 명칭·사진·연식 대조,890,500,2006,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/890.png?q=95&s=1440x1440&t=inside&f=png,4d079cb158c13e9202f865ef999520fc8f36367c168496bb4d76c450757f9dad
 1410,피아트,멀티피아,멀티피아,98~10년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1512,피아트,124,124,16년~현재,보류,동일 세부모델 미확인,,,,,,
 1560,피아트,600,600,55~76년,보류,동일 세부모델 미확인,,,,,,
-1569,피아트,프리몬트,프리몬트,11년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1569,피아트,프리몬트,프리몬트,11년~현재,daangn,원장 명칭·사진·연식 대조,900,프리몬트,2013,2014,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/900.png?q=95&s=1440x1440&t=inside&f=png,ffabcba27811627564ca0a3d1b45b8740d648577cf22aa6b5bb5569e04432f4c
 1919,피아트,500,500L,68년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2023,피아트,128,128A,69~83년,보류,동일 세부모델 미확인,,,,,,
 2668,피아트,124,124,66~85년,보류,동일 세부모델 미확인,,,,,,
 2670,피아트,500,500,57~77년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 2761,피아트,두카토,두카토,82~06년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-2762,피아트,두카토,두카토,07년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2762,피아트,두카토,두카토,07년~현재,daangn,원장 명칭·사진·연식 대조,3558,두카토,2006,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3558.png?q=95&s=1440x1440&t=inside&f=png,a5d19018410047ff5fda674a2928e6138d946bd98c6dd51b1153cd701dda6824
 2835,피아트,500,500e,13년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 582,허머,H2,H2,02~09년,daangn,기간,902,H2,2003,2009,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/902.png?q=95&s=1440x1440&t=inside&f=png,8f2a1ce6fdb527248f1b7ab0ef7e17405714111c1919da9548c939d3e45672cb
 855,허머,H2,H2 SUT,02~09년,daangn,기간,903,H2 SUT,2003,2009,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/903.png?q=95&s=1440x1440&t=inside&f=png,50a694026d382585162bfb8505f13cc229722ed5292864426e870d072172a155
-1018,허머,H3,H3T,05~10년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1018,허머,H3,H3T,05~10년,daangn,원장 명칭·사진·연식 대조,905,H3T,2008,2010,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/905.png?q=95&s=1440x1440&t=inside&f=png,57d03a3a1547b1c1dad00eb250e5b16469beb2945e539836cf580aeda8db6a26
 430,혼다,어코드,어코드,13~17년,daangn,세대,915,어코드(9세대),2012,2018,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/915.png?q=95&s=1440x1440&t=inside&f=png,ae0e0c2814d76716cf98951315d31833915a94a5ee2cb822fe948522f085a78f
 431,혼다,레전드,레전드,85~12년,daangn,기간,1253,레전드(1세대),1985,1990,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1253.png?q=95&s=1440x1440&t=inside&f=png,a46989f2dfb747703a0397a5c5ffca8602c67c4f5f17624de31eaa82c175f570
 432,혼다,시빅,시빅,73~11년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 436,혼다,NSX,NSX,90~05년,보류,동일 세부모델 미확인,,,,,,
-438,혼다,CRX 델솔,CRX 델솔,,보류,동일 세부모델 미확인,,,,,,
+438,혼다,CRX 델솔,CRX 델솔,,daangn,원장 명칭·사진·연식 대조,910,델솔,1992,1998,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/910.png?q=95&s=1440x1440&t=inside&f=png,9220fcbf4a78d82428a39a7140e07b0e9899a36f3db5f8455e1902aa7cfc12f5
 559,혼다,오딧세이,오딧세이,95~17년,daangn,기간,1281,오딧세이(1세대),1995,1998,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1281.png?q=95&s=1440x1440&t=inside&f=png,6402f4aecfafd3ff242b0982ef5cb3afddfbd9077c10f475f9b3d0ff02a276f4
 560,혼다,CR-V,CR-V,96~12년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 871,혼다,휘트,휘트,01년~현재,보류,동일 세부모델 미확인,,,,,,
 957,혼다,크로스로드,크로스로드,93~10년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
 1039,혼다,파일럿,파일럿,03~15년,daangn,기간,1291,파일럿(1세대),2003,2008,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1291.png?q=95&s=1440x1440&t=inside&f=png,4d568fe85ddfb0484274fab666f0f3433b618c7a12f28e1f80206ea05166e0f3
 1328,혼다,인사이트,인사이트,99~14년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
-1460,혼다,시빅,뉴 시빅,11~16년,보류,동일 세부모델 미확인,,,,,,
+1460,혼다,시빅,뉴 시빅,11~16년,daangn,원장 명칭·사진·연식 대조,914,시빅(9세대),2011,2015,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/914.png?q=95&s=1440x1440&t=inside&f=png,4a477ce7c787bda1290c78c28dac5450f7cb3b96465eff4603a7e448e1612107
 1471,혼다,CR-V,CR-V,12~17년,daangn,세대,906,CR-V(4세대),2011,2017,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/906.png?q=95&s=1440x1440&t=inside&f=png,a1d23d1c97367fc626f0fccc9a80965061e57a36e0162dc1ddddfa80a502a589
 1535,혼다,에딕스,에딕스,,daangn,기간,3308,에딕스,2004,2009,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/3308.png?q=95&s=1440x1440&t=inside&f=png,413b0c536309731710c1f4bad3b2e07a7545a39a63cfff6cb9321ba1cb89d05d
-1655,혼다,N-BOX,N-BOX,12년~현재,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+1655,혼다,N-BOX,N-BOX,12년~현재,daangn,원장 명칭·사진·연식 대조,2407,N BOX,2013,,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2407.png?q=95&s=1440x1440&t=inside&f=png,1a5fafb43fc3293f90f5c3a7808d059a2a263a2fdd6a2b30afa7cfe094ad54b6
 1831,혼다,CR-V,CR-V,17년~현재,daangn,세대,2592,CR-V(5세대),2017,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2592.png?q=95&s=1440x1440&t=inside&f=png,75f5b3d9714b92e077c5ddf52445134fcfce238af21b8816f649062055d42369
 1834,혼다,시빅,올 뉴 시빅,17~18년,danawa,기간,3481,올 뉴 시빅(10세대),2017,2020,https://autoimg.danawa.com/photo/3481/model_360.png,957f151d255d4208694777ca6b2276f0d187fec0df413f7c0b9b45f8fee5c345
 1882,혼다,오딧세이,올 뉴 오딧세이,17년~현재,danawa,기간,3518,올 뉴 오딧세이(5세대),2017,,https://autoimg.danawa.com/photo/3518/model_360.png,d4f7ad7bce0a300d852d6cbface5bdcf6a030f857f5e7addac3ff83d5f45ae42
 1909,혼다,어코드,어코드,18~22년,daangn,세대,2671,어코드(10세대),2018,2023,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/2671.png?q=95&s=1440x1440&t=inside&f=png,5db94cc46a08405560bf02741d80efa8d6ffa32a08f9edb209d19e079feccd97
-2113,혼다,시빅,올 뉴 시빅 스포츠,19~20년,보류,코드·세대·판매기간 일치 근거 부족,,,,,,
+2113,혼다,시빅,올 뉴 시빅 스포츠,19~20년,danawa,"당근 해당 세부형 미확인, 다나와 모델 대조",3689,올 뉴 시빅 스포츠(10세대),2017,2020,https://autoimg.danawa.com/photo/3689/model_360.png,59915a15b3b3c09c2115254426fedc2e2134b38c9fe990a3dcf0d4e1ee960c74
 2365,혼다,어코드,어코드,76~02년,daangn,기간,1245,어코드(1세대),1976,1981,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1245.png?q=95&s=1440x1440&t=inside&f=png,d32e81231350d8f4bcd70c308a420b8155a6517c604db91339c7efad97759809
 2366,혼다,어코드,어코드,03~08년,daangn,세대,1251,어코드(7세대),2003,2007,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1251.png?q=95&s=1440x1440&t=inside&f=png,11ad7ba2dd71c041aec7f84d927b3f396fa0002aa701fd9fe427e1faf4b7e3bf
 2367,혼다,어코드,어코드,08~12년,daangn,세대,1252,어코드(8세대),2007,2012,https://img.kr.gcp-karroter.net/car/auto-begins/subseries/1252.png?q=95&s=1440x1440&t=inside&f=png,11076aac25b3613b54dba2f50fb0fde6e8449803c19bf01e5a37fc82826a8899
