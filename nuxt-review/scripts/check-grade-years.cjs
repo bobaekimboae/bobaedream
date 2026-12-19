@@ -1,5 +1,5 @@
 const {chromium}=require('playwright'),ok=require('node:assert/strict');
-(async()=>{let b=await chromium.launch({channel:'chrome'});try{for(const board of ['review','fuel'])for(const width of [384,360,412,1280]){let p=await b.newPage({viewport:{width,height:793}});p.setDefaultTimeout(6500);let errors=[];p.on('console',m=>{if(m.type()==='error')errors.push(m.text())});p.on('pageerror',e=>errors.push(e.message));await p.goto('http://localhost:5195/bobaedream/nuxt-review/?board='+board+'&view=write');
+(async()=>{let b=await chromium.launch({channel:'chrome'});try{for(const board of ['review','fuel'])for(const width of [384,360,412,1280]){let p=await b.newPage({viewport:{width,height:793}});p.setDefaultTimeout(6500);let errors=[];p.on('console',m=>{if(m.type()==='error')errors.push(m.text())});p.on('pageerror',e=>errors.push(e.message));await p.goto('http://localhost:'+(process.env.REVIEW_PORT || '5195')+'/bobaedream/nuxt-review/?board='+board+'&view=write');
 const check=async()=>ok.equal(await p.evaluate(()=>Math.max(document.documentElement.scrollWidth-innerWidth,...Array.from(document.querySelectorAll('.picker,.picker__body')).map(n=>n.scrollWidth-n.clientWidth))),0);
 await p.locator(board==='review'?'.addcar':'.fbind__go').click();
 
@@ -11,7 +11,7 @@ for(const [name,y] of [['프리미엄',2023],['아너스',2026]]) {
  await apply.waitFor();await check();ok(await apply.isDisabled());
  ok.deepEqual(await p.locator('input[name=model-year]').evaluateAll(els=>els.map(e=>+e.value)),[y]);
  await p.getByRole('radio',{name:y+'년'}).check();ok(await apply.isEnabled());
- 
+
  if(y===2023)await p.locator('.picker__back').click();
 }
 await apply.click();const out=p.locator(board==='review'?'.carsel':'.fbind__chip');ok.match(await out.innerText(),/2026.*아너스/);await check();
