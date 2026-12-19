@@ -7,12 +7,12 @@ import { ratingCategories, ratingComment, ratingProfiles, reviewModels, type Pow
 export type { Powertrain, RatingCategoryId };
 export { ratingCategories, ratingComment, ratingProfiles };
 
-export type Comment = { id: string; author: string; avatar: string; body: string; likes: number; region: string; daysAgo: number; replies: number };
+export type Comment = { id: string; parentId?: string; author: string; avatar: string; body: string; likes: number; region: string; daysAgo: number; replies: number };
 export type Review = {
   id: string; modelId: string; brand: string; model: string; trim: string; year: number; powertrain: Powertrain; brandLogo: string;
   title: string; body: string; author: string; avatar: string; publishedAt: string; images: string[];
   views: number; comments: number; likes: number; rating: number; ratings: { label: string; score: number }[];
-  owner: boolean; ownership: string; location: string; benchmark: string;
+  owner: boolean; ownerVerified?: boolean; ownership: string; location: string; benchmark: string;
   purchase: { month: string; price: number; city: string; metric: string } | null; commentList: Comment[]; mine?: boolean; can?: { update: boolean; delete: boolean; report: boolean };
 };
 export type FuelPost = {

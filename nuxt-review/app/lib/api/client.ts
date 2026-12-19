@@ -23,7 +23,7 @@ export const mockApi: CommunityApi = {
     return view;
   },
   async deletePost(board, id) { removeMine(board, id); },
-  async createComment(_board, postId, body) { return addComment(postId, body); },
+  async createComment(_board, postId, body, parentId) { return addComment(postId, body, parentId); },
   async deleteComment(_board, postId, commentId) { removeComment(postId, commentId); },
   async react(_board, postId, kind: ReactionKind, on) {
     if (kind === "bookmark") { if (on) R.save[postId] = true; else delete R.save[postId]; return; }
@@ -62,7 +62,8 @@ export const httpApi = (base: string, token = ""): CommunityApi => {
     createReview: (input) => call("POST", "/review/posts", input),
     createFuel: (input) => call("POST", "/fuel/posts", input),
     deletePost: (board, id) => call("DELETE", `/${board}/posts/${id}`),
-    createComment: (board, postId, body) => call<Comment>("POST", `/${board}/posts/${postId}/comments`, { body }),
+    createComment: (board, postId, body, parentId) =>
+      call<Comment>("POST", `/${board}/posts/${postId}/comments`, parentId ? { body, parent_id: parentId } : { body }),
     deleteComment: (board, postId, commentId) => call("DELETE", `/${board}/posts/${postId}/comments/${commentId}`),
     react: (board, postId, kind, on) => call(on ? "PUT" : "DELETE", `/${board}/posts/${postId}/reactions/${kind}`),
     getDraft: <T>(board: Board) => call<Draft<T> | null>("GET", `/${board}/draft`),

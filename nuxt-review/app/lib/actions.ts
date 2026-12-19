@@ -19,8 +19,10 @@ export const doBookmark = (board: Board, id: string) => {
   if (!server) return;
   api.react(board, id, "bookmark", Boolean(R.save[id])).catch(() => { toggle("save", id); toast("즐겨찾기를 저장하지 못했어요"); });
 };
-export const doComment = async (board: Board, postId: string, body: string) => {
-  const c = await api.createComment(board, postId, body);
+export const doComment = async (board: Board, postId: string, body: string, parentId?: string) => {
+  const c = await api.createComment(board, postId, body, parentId);
+  // CommentResource는 생성 응답에서 parent_id를 생략한다.
+  if (parentId) c.parentId = parentId;
   if (server) R.mine[postId] = [c as Comment, ...(R.mine[postId] ?? [])];
   return c;
 };

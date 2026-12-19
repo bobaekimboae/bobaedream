@@ -53,7 +53,7 @@ export interface CommunityApi {
   createReview(input: ReviewInput, view: Review): Promise<Review>;
   createFuel(input: FuelInput, view: FuelPost): Promise<FuelPost>;
   deletePost(board: Board, id: string): Promise<void>;
-  createComment(board: Board, postId: string, body: string): Promise<Comment>;
+  createComment(board: Board, postId: string, body: string, parentId?: string): Promise<Comment>;
   deleteComment(board: Board, postId: string, commentId: string): Promise<void>;
   react(board: Board, postId: string, kind: ReactionKind, on: boolean): Promise<void>;
   getDraft<T>(board: Board): Promise<Draft<T> | null>;

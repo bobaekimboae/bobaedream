@@ -74,7 +74,7 @@ const del = async () => {
           <div><dd>{{ r.purchase.month }}</dd><dt>구매 시기</dt></div>
           <div><dd>{{ r.purchase.price.toLocaleString() }}만원</dd><dt>차량 가격</dt></div>
           <div><dd>{{ r.purchase.city }}</dd><dt>구매 지역</dt></div>
-          <div><dd>{{ r.purchase.metric }}</dd><dt>{{ r.powertrain === "ev" ? "실주행거리" : "실연비" }}</dt></div>
+          <div><dd>{{ r.purchase.metric }}</dd><dt>{{ ["ev", "phev", "erev"].includes(r.powertrain) ? "전기 주행거리" : "실연비" }}</dt></div>
         </dl>
       </div>
       <p class="rdet__text">{{ r.body }}</p>
@@ -90,7 +90,7 @@ const del = async () => {
       <p class="rdet__views">조회 {{ r.views.toLocaleString() }}</p>
     </section>
 
-    <Comments ref="cmts" board="review" :post-id="r.id" :list="r.commentList" :total="r.comments" />
+    <Comments threaded ref="cmts" board="review" :post-id="r.id" :list="r.commentList" :total="r.comments" />
     <DetailBar board="review" :id="r.id" :likes="r.likes" :comments="r.comments" dislike @comment="cmts?.compose()" />
   </main>
   <main v-else class="gone"><p>지워졌거나 없는 리뷰예요</p><button type="button" @click="replace({ board: 'review', view: 'list' })">목록으로</button></main>
