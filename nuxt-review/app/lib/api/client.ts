@@ -13,6 +13,7 @@ export const mockApi: CommunityApi = {
     return { id: 1, nickname: "나", avatar: "avatar-01.svg", can: { post: true, comment: true, react: true } };
   },
   async listReviews() { return reviews(); },
+  async getReview(id) { return reviews().find(r => r.id === id); },
   async listFuel() { return fuelPosts(); },
   async createReview(_input: ReviewInput, view: Review) {
     if (!saveReview(view)) throw new ApiError(507, "storage_full", "이 폰에 저장할 공간이 부족해요");
@@ -58,6 +59,7 @@ export const httpApi = (base: string, token = ""): CommunityApi => {
   return {
     me: () => call("GET", "/me"),
     listReviews: () => call("GET", "/review/posts"),
+    getReview: id => call<Review>("GET", "/review/posts/" + encodeURIComponent(id)),
     listFuel: () => call("GET", "/fuel/posts"),
     createReview: (input) => call("POST", "/review/posts", input),
     createFuel: (input) => call("POST", "/fuel/posts", input),

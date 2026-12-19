@@ -23,20 +23,35 @@ export const doComment = async (board: Board, postId: string, body: string, pare
   const c = await api.createComment(board, postId, body, parentId);
   // CommentResource는 생성 응답에서 parent_id를 생략한다.
   if (parentId) c.parentId = parentId;
-  if (server) R.mine[postId] = [c as Comment, ...(R.mine[postId] ?? [])];
+  if (server && board !== "review") R.mine[postId] = [c as Comment, ...(R.mine[postId] ?? [])];
   return c;
 };
 export const doUncomment = async (board: Board, postId: string, commentId: string) => {
   await api.deleteComment(board, postId, commentId);
-  if (server) R.mine[postId] = (R.mine[postId] ?? []).filter((c) => c.id !== commentId);
+  if (server && board !== "review") R.mine[postId] = (R.mine[postId] ?? []).filter((c) => c.id !== commentId);
 };
 
-/** 목록: mock은 바로, 서버 모드는 받아 온 뒤 바꾼다 */
-export const useReviews = (): Ref<Review[]> => {
-  const list = ref<Review[]>(reviews());
-  if (server) api.listReviews().then((x) => (list.value = x)).catch(() => toast("리뷰를 불러오지 못했어요"));
-  return list;
-};
+/** 서버의 집계에는 작성한 댓글도 포함된다. 로컬 시안만 미저장분을 합친다. */
+export function reviewCount(r: Review) {
+  return Math.max(r.comments, r.commentList.length) + (server ? 0 : R.mine[r.id]?.length ?? 0);
+}
+
+export function useReviewFeed() {
+  const list = ref<Review[]>(server ? [] : reviews());
+  const status = ref<"loading" | "ready" | "failed">(server ? "loading" : "ready");
+  async function reload() {
+    status.value = "loading";
+    try {
+      list.value = await api.listReviews();
+      status.value = "ready";
+    } catch {
+      status.value = "failed";
+    }
+  }
+  if (server) void reload();
+  return { list, status, reload };
+}
+export const useReviews = () => useReviewFeed().list;
 export const useFuel = (): Ref<FuelPost[]> => {
   const list = ref<FuelPost[]>(fuelPosts());
   if (server) api.listFuel().then((x) => (list.value = x)).catch(() => toast("기록을 불러오지 못했어요"));

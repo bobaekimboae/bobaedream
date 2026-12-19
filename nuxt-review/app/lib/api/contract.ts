@@ -49,6 +49,7 @@ export type ReactionKind = "like" | "dislike" | "bookmark";
 export interface CommunityApi {
   me(): Promise<Me>;
   listReviews(): Promise<Review[]>;
+  getReview(id: string): Promise<Review | undefined>;
   listFuel(): Promise<FuelPost[]>;
   createReview(input: ReviewInput, view: Review): Promise<Review>;
   createFuel(input: FuelInput, view: FuelPost): Promise<FuelPost>;
