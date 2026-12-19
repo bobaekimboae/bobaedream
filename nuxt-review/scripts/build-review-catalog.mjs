@@ -52,6 +52,7 @@ console.log({makers:labels.length,groups:families.length,models:variants.length,
 const sourceRoot = new URL("../../public/assets/models/kr/", import.meta.url);
 const source = JSON.parse(readFileSync(new URL("manifest.json",sourceRoot),"utf8")).makers;
 const photos = {};
+const verified = JSON.parse(readFileSync(new URL("./review-source-map.json", import.meta.url), "utf8"));
 for (const [makeId,brand] of labels) {
   for (const [modelId,[groupId,model,period]] of Object.entries(cars.get(makeId))) {
     const family = byGroup.get(Number(groupId)).name;
@@ -60,9 +61,12 @@ for (const [makeId,brand] of labels) {
       row.group === family && row.label === model && (row.relYear || "") === (period || "") &&
       String(row.generation || "") === String(generation || "") && row.file && existsSync(new URL(row.file,sourceRoot)));
     let photo = matches.length === 1 ? "models/kr/" + matches[0].file : "";
-    // https://auto.danawa.com/auto/model?Model=4677 — verified transparent 360x180, NH2 only.
-    if (!photo && brand === "현대" && model === "넥쏘 (NH2)" && period === "25년~현재")
-      photo = "models/review-danawa/nexo-nh2-4677.png";
+    const match = verified[modelId];
+    if (!photo && match && match.brand === brand && match.model === family &&
+        match.name === model && match.period === period &&
+        existsSync(new URL("../../public/assets/" + match.photo, import.meta.url))) {
+      photo = match.photo;
+    }
     if (photo) photos[modelId] = { brand, model:family, photo };
   }
 }

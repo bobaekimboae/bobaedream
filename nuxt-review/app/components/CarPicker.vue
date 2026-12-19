@@ -94,6 +94,7 @@ const generations = computed<Generation[]>(() => Object.entries(catalog.value ??
   groupId !== group.value?.id ? [] : [{id,groupId,name,period,grades:rows.map(([levelId,id,level,label,years]) =>
     ({levelId,id,name:[level,label].filter(Boolean).join(" "),years}))}]).reverse());
 const grades = computed(() => generation.value?.grades ?? []);
+const visibleYears = computed(() => grade.value?.years ?? []);
 const headTitle = computed(() => [p.title, "모델 선택", "세부모델 선택", "등급 선택", "연식 선택"][step.value - 1]);
 function move(n: number) {
   step.value = n;
@@ -187,13 +188,16 @@ onBeforeUnmount(() => { document.removeEventListener("keydown", onKey); document
         </button>
       </template>
       <template v-else-if="step === 4">
-        <button v-for="s in grades" :key="s.id" type="button" class="picker__trim" @click="grade = s; year = ''; move(5)"><b>{{ s.name }}</b></button>
+        <button v-for="s in grades" :key="s.id" type="button" class="picker__trim picker__grade" @click="grade = s; year = ''; move(5)">
+          <b>{{ s.name }}</b>
+          <small>{{ s.years.length === 1 ? s.years[0] + '년' : s.years.length + '개 연식' }}</small>
+        </button>
       </template>
       <form v-else class="year-form" @submit.prevent="confirmYear">
         <fieldset>
-          <legend>연식 선택</legend>
-          <label v-for="y in grade?.years" :key="y">
-            <input v-model="year" type="radio" name="model-year" :value="String(y)" />{{ y }}년
+          <legend class="visually-hidden">연식 선택</legend>
+          <label v-for="y in visibleYears" :key="y">
+            <input v-model="year" type="radio" name="model-year" :value="String(y)" /><span>{{ y }}년</span>
           </label>
         </fieldset>
         <button type="submit" :disabled="!valid">적용하기</button>
@@ -203,15 +207,40 @@ onBeforeUnmount(() => { document.removeEventListener("keydown", onKey); document
   </div>
 </template>
 <style scoped>
-.picker__series small { display:block; margin-top:4px; color:var(--sub) }
-.picker__series span { min-width:0; overflow-wrap:anywhere }
-.year-form { display:grid; gap:16px; padding:16px }
-.year-form fieldset { margin:0; padding:0; border:0; min-width:0 }
-.year-form legend { font-weight:600 }
-.year-form label { display:flex; gap:10px; min-height:48px; align-items:center; cursor:pointer; border-bottom:1px solid var(--line) }
-.year-form input { appearance:auto; width:20px; height:20px; accent-color:var(--text) }
-.year-form button { min-height:48px; padding:0 12px; border:1px solid var(--line); border-radius:8px; }
-.year-form button { background:var(--text); color:white }
-.year-form button:disabled { opacity:.4 }
-.picker__crumb { height:auto; overflow-wrap:anywhere; white-space:normal }
+/* 1080px 원본에서 상태 표시줄을 제외한 384px 기준. */
+.picker__head { height:44px; color:#20242d; }
+.picker__head h2 { font-size:18px; line-height:24px; font-weight:700; }
+.picker__back { width:44px; height:44px; margin-left:5px; }
+.picker__search { height:32px; margin:4px 16px; padding:0 8px; }
+.picker__search input { font-size:14px; }
+.picker__hot { padding:8px 30px 20px 10px; gap:8px 0; border:0; }
+.picker__hot button { min-width:0; min-height:86px; grid-template-rows:56px auto; align-content:start; gap:0; }
+.picker__hot img { width:84px; height:56px; max-width:100%; }
+.picker__hot span { max-width:100%; line-height:16px; overflow-wrap:anywhere; }
+.picker__group { scroll-margin-top:44px; }
+.picker__group h3 { height:24px; padding:4px 15px; line-height:16px; }
+.picker__brand { height:60px; padding-left:15px; gap:15px; font-size:15px; line-height:20px; }
+.picker__logo { width:40px; height:40px; flex:none; }
+.picker__logo img { max-width:40px; max-height:40px; }
+.picker__index { max-height:calc(100dvh - 116px); overflow-y:auto; }
+.picker__index button { flex:none; }
+.picker__series, .picker__trim { min-width:0; overflow-wrap:anywhere; min-height:60px; align-content:center; }
+.picker__series { min-height:82px; grid-template-columns:96px minmax(0,1fr); }
+.picker__series img, .picker__noimg { width:96px; height:60px; }
+.picker__series b, .picker__trim b { font-size:16px; font-weight:500; line-height:22px; }
+.picker__series small, .picker__grade small { display:block; font-size:12px; line-height:20px; color:var(--sub); }
+.picker__grade { min-height:82px; gap:8px; }
+.picker__grade small { background:var(--fill); justify-self:start; padding:0 6px; border-radius:3px; }
+.picker__crumb { margin:0; border:0; min-height:40px; padding:10px 16px; font-size:14px; line-height:20px; overflow-wrap:anywhere; white-space:normal; background:var(--fill); }
+.year-form { display:grid; gap:24px; padding:0 16px 24px; }
+.year-form fieldset { display:flex; flex-wrap:wrap; gap:4px; margin:0; padding:0; border:0; min-width:0; }
+.visually-hidden { position:absolute; width:1px; height:1px; clip-path:inset(50%); }
+.year-form input { position:absolute; inset:0; opacity:0; width:100%; height:100%; cursor:pointer; }
+.year-form label { position:relative; cursor:pointer; }
+.year-form span { display:block; min-width:64px; text-align:center; font-size:16px; line-height:40px; }
+.year-form input:focus-visible + span { outline:2px solid currentColor; }
+.year-form input:checked + span { font-weight:700; }
+.year-form input:checked + span::after { content:''; position:absolute; bottom:2px; left:calc(50% - 8px); width:16px; height:3px; background:currentColor; }
+.year-form button { min-height:48px; padding:0 12px; border-radius:8px; background:var(--text); color:white; }
+.year-form button:disabled { opacity:.4; }
 </style>
