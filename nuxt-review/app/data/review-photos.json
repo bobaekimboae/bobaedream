@@ -1,0 +1,1782 @@
+{
+  "1": {
+    "brand": "BMW",
+    "model": "3시리즈",
+    "photo": "models/kr/1/1.png"
+  },
+  "2": {
+    "brand": "BMW",
+    "model": "5시리즈",
+    "photo": "models/kr/1/2.png"
+  },
+  "3": {
+    "brand": "BMW",
+    "model": "7시리즈",
+    "photo": "models/kr/1/3.png"
+  },
+  "4": {
+    "brand": "BMW",
+    "model": "8시리즈",
+    "photo": "models/kr/1/4.png"
+  },
+  "24": {
+    "brand": "기아",
+    "model": "엘란",
+    "photo": "models/kr/3/19.png"
+  },
+  "25": {
+    "brand": "기아",
+    "model": "캐피탈",
+    "photo": "models/kr/3/20.png"
+  },
+  "51": {
+    "brand": "기아",
+    "model": "프라이드",
+    "photo": "models/kr/3/45.png"
+  },
+  "209": {
+    "brand": "벤츠",
+    "model": "G클래스 (G바겐)",
+    "photo": "models/kr/21/203.png"
+  },
+  "213": {
+    "brand": "벤츠",
+    "model": "SL클래스",
+    "photo": "models/kr/21/207.png"
+  },
+  "217": {
+    "brand": "벤츠",
+    "model": "CL클래스",
+    "photo": "models/kr/21/210.png"
+  },
+  "330": {
+    "brand": "페라리",
+    "model": "F355",
+    "photo": "models/kr/41/328.png"
+  },
+  "343": {
+    "brand": "포르쉐",
+    "model": "박스터",
+    "photo": "models/kr/43/339.png"
+  },
+  "344": {
+    "brand": "포르쉐",
+    "model": "911",
+    "photo": "models/kr/43/340.png"
+  },
+  "349": {
+    "brand": "포르쉐",
+    "model": "카이엔",
+    "photo": "models/kr/43/344.png"
+  },
+  "390": {
+    "brand": "현대",
+    "model": "에쿠스",
+    "photo": "models/kr/49/376.png"
+  },
+  "391": {
+    "brand": "현대",
+    "model": "다이너스티",
+    "photo": "models/kr/49/377.png"
+  },
+  "410": {
+    "brand": "현대",
+    "model": "테라칸",
+    "photo": "models/kr/49/396.png"
+  },
+  "412": {
+    "brand": "현대",
+    "model": "갤로퍼",
+    "photo": "models/kr/49/398.png"
+  },
+  "413": {
+    "brand": "현대",
+    "model": "투스카니",
+    "photo": "models/kr/49/399.png"
+  },
+  "414": {
+    "brand": "현대",
+    "model": "티뷰론",
+    "photo": "models/kr/49/400.png"
+  },
+  "419": {
+    "brand": "현대",
+    "model": "엑셀",
+    "photo": "models/kr/49/405.png"
+  },
+  "425": {
+    "brand": "현대",
+    "model": "리베로",
+    "photo": "models/kr/49/411.png"
+  },
+  "447": {
+    "brand": "BMW",
+    "model": "5시리즈",
+    "photo": "models/kr/1/441.png"
+  },
+  "462": {
+    "brand": "람보르기니",
+    "model": "무르시엘라고",
+    "photo": "models/kr/11/448.png"
+  },
+  "489": {
+    "brand": "벤틀리",
+    "model": "아르나지",
+    "photo": "models/kr/22/462.png"
+  },
+  "525": {
+    "brand": "페라리",
+    "model": "360",
+    "photo": "models/kr/41/483.png"
+  },
+  "534": {
+    "brand": "페라리",
+    "model": "575M",
+    "photo": "models/kr/41/489.png"
+  },
+  "570": {
+    "brand": "현대",
+    "model": "아반떼",
+    "photo": "models/kr/49/518.png"
+  },
+  "579": {
+    "brand": "현대",
+    "model": "프레스토",
+    "photo": "models/kr/49/524.png"
+  },
+  "630": {
+    "brand": "현대",
+    "model": "투싼",
+    "photo": "models/kr/49/546.png"
+  },
+  "698": {
+    "brand": "현대",
+    "model": "스타렉스",
+    "photo": "models/kr/49/567.png"
+  },
+  "699": {
+    "brand": "벤츠",
+    "model": "SLK클래스",
+    "photo": "models/kr/21/545.png"
+  },
+  "705": {
+    "brand": "BMW",
+    "model": "6시리즈",
+    "photo": "models/kr/1/572.png"
+  },
+  "715": {
+    "brand": "벤츠",
+    "model": "CLS클래스",
+    "photo": "models/kr/21/583.png"
+  },
+  "722": {
+    "brand": "페라리",
+    "model": "F430",
+    "photo": "models/kr/41/588.png"
+  },
+  "729": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/590.png"
+  },
+  "732": {
+    "brand": "BMW",
+    "model": "3시리즈",
+    "photo": "models/kr/1/593.png"
+  },
+  "744": {
+    "brand": "페라리",
+    "model": "612",
+    "photo": "models/kr/41/601.png"
+  },
+  "770": {
+    "brand": "벤츠",
+    "model": "S클래스",
+    "photo": "models/kr/21/621.png"
+  },
+  "773": {
+    "brand": "기아",
+    "model": "카니발",
+    "photo": "models/kr/3/624.png"
+  },
+  "786": {
+    "brand": "현대",
+    "model": "싼타페",
+    "photo": "models/kr/49/637.png"
+  },
+  "788": {
+    "brand": "포르쉐",
+    "model": "카이맨",
+    "photo": "models/kr/43/639.png"
+  },
+  "818": {
+    "brand": "기아",
+    "model": "오피러스",
+    "photo": "models/kr/3/666.png"
+  },
+  "839": {
+    "brand": "현대",
+    "model": "아반떼",
+    "photo": "models/kr/49/680.png"
+  },
+  "840": {
+    "brand": "현대",
+    "model": "베라크루즈",
+    "photo": "models/kr/49/681.png"
+  },
+  "850": {
+    "brand": "페라리",
+    "model": "599",
+    "photo": "models/kr/41/500.png"
+  },
+  "887": {
+    "brand": "현대",
+    "model": "스타렉스",
+    "photo": "models/kr/49/711.png"
+  },
+  "897": {
+    "brand": "벤츠",
+    "model": "R클래스",
+    "photo": "models/kr/21/719.png"
+  },
+  "900": {
+    "brand": "BMW",
+    "model": "1시리즈",
+    "photo": "models/kr/1/721.png"
+  },
+  "908": {
+    "brand": "현대",
+    "model": "유니버스",
+    "photo": "models/kr/49/734.png"
+  },
+  "913": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/739.png"
+  },
+  "926": {
+    "brand": "기아",
+    "model": "모하비",
+    "photo": "models/kr/3/751.png"
+  },
+  "931": {
+    "brand": "기아",
+    "model": "모닝",
+    "photo": "models/kr/3/754.png"
+  },
+  "933": {
+    "brand": "현대",
+    "model": "제네시스",
+    "photo": "models/kr/49/756.png"
+  },
+  "935": {
+    "brand": "현대",
+    "model": "카운티",
+    "photo": "models/kr/49/757.png"
+  },
+  "939": {
+    "brand": "벤츠",
+    "model": "C클래스",
+    "photo": "models/kr/21/761.png"
+  },
+  "972": {
+    "brand": "기아",
+    "model": "로체",
+    "photo": "models/kr/3/790.png"
+  },
+  "974": {
+    "brand": "벤츠",
+    "model": "SL클래스",
+    "photo": "models/kr/21/792.png"
+  },
+  "975": {
+    "brand": "벤츠",
+    "model": "CL클래스",
+    "photo": "models/kr/21/793.png"
+  },
+  "993": {
+    "brand": "벤츠",
+    "model": "GLK클래스",
+    "photo": "models/kr/21/810.png"
+  },
+  "996": {
+    "brand": "기아",
+    "model": "포르테",
+    "photo": "models/kr/3/813.png"
+  },
+  "1009": {
+    "brand": "기아",
+    "model": "쏘울",
+    "photo": "models/kr/3/825.png"
+  },
+  "1012": {
+    "brand": "현대",
+    "model": "제네시스",
+    "photo": "models/kr/49/828.png"
+  },
+  "1031": {
+    "brand": "현대",
+    "model": "i30",
+    "photo": "models/kr/49/850.png"
+  },
+  "1047": {
+    "brand": "BMW",
+    "model": "7시리즈",
+    "photo": "models/kr/1/866.png"
+  },
+  "1056": {
+    "brand": "현대",
+    "model": "에쿠스",
+    "photo": "models/kr/49/873.png"
+  },
+  "1058": {
+    "brand": "기아",
+    "model": "쏘렌토",
+    "photo": "models/kr/3/875.png"
+  },
+  "1063": {
+    "brand": "기아",
+    "model": "포르테",
+    "photo": "models/kr/3/879.png"
+  },
+  "1066": {
+    "brand": "기아",
+    "model": "오피러스",
+    "photo": "models/kr/3/883.png"
+  },
+  "1144": {
+    "brand": "페라리",
+    "model": "캘리포니아",
+    "photo": "models/kr/41/936.png"
+  },
+  "1146": {
+    "brand": "벤츠",
+    "model": "E클래스",
+    "photo": "models/kr/21/939.png"
+  },
+  "1153": {
+    "brand": "현대",
+    "model": "투싼",
+    "photo": "models/kr/49/948.png"
+  },
+  "1154": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/949.png"
+  },
+  "1160": {
+    "brand": "기아",
+    "model": "K7",
+    "photo": "models/kr/3/954.png"
+  },
+  "1170": {
+    "brand": "포르쉐",
+    "model": "파나메라",
+    "photo": "models/kr/43/960.png"
+  },
+  "1193": {
+    "brand": "현대",
+    "model": "그랜저",
+    "photo": "models/kr/49/596.png"
+  },
+  "1215": {
+    "brand": "롤스로이스",
+    "model": "고스트",
+    "photo": "models/kr/16/981.png"
+  },
+  "1235": {
+    "brand": "기아",
+    "model": "스포티지",
+    "photo": "models/kr/3/1071.png"
+  },
+  "1238": {
+    "brand": "기아",
+    "model": "K5",
+    "photo": "models/kr/3/1075.png"
+  },
+  "1241": {
+    "brand": "포르쉐",
+    "model": "카이엔",
+    "photo": "models/kr/43/1076.png"
+  },
+  "1247": {
+    "brand": "페라리",
+    "model": "458",
+    "photo": "models/kr/41/976.png"
+  },
+  "1248": {
+    "brand": "벤츠",
+    "model": "SLS AMG",
+    "photo": "models/kr/21/977.png"
+  },
+  "1252": {
+    "brand": "벤츠",
+    "model": "스프린터",
+    "photo": "models/kr/21/1082.png"
+  },
+  "1254": {
+    "brand": "현대",
+    "model": "아반떼",
+    "photo": "models/kr/49/1015.png"
+  },
+  "1302": {
+    "brand": "현대",
+    "model": "마이티",
+    "photo": "models/kr/49/1002.png"
+  },
+  "1314": {
+    "brand": "현대",
+    "model": "엑센트",
+    "photo": "models/kr/49/998.png"
+  },
+  "1332": {
+    "brand": "현대",
+    "model": "그랜저",
+    "photo": "models/kr/49/748.png"
+  },
+  "1364": {
+    "brand": "벤틀리",
+    "model": "뮬산",
+    "photo": "models/kr/22/1033.png"
+  },
+  "1372": {
+    "brand": "BMW",
+    "model": "Z8",
+    "photo": "models/kr/1/1025.png"
+  },
+  "1377": {
+    "brand": "페라리",
+    "model": "FF",
+    "photo": "models/kr/41/1024.png"
+  },
+  "1416": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/907.png"
+  },
+  "1417": {
+    "brand": "기아",
+    "model": "K5",
+    "photo": "models/kr/3/735.png"
+  },
+  "1419": {
+    "brand": "벤츠",
+    "model": "CLS클래스",
+    "photo": "models/kr/21/864.png"
+  },
+  "1420": {
+    "brand": "BMW",
+    "model": "6시리즈",
+    "photo": "models/kr/1/1013.png"
+  },
+  "1426": {
+    "brand": "람보르기니",
+    "model": "아벤타도르",
+    "photo": "models/kr/11/608.png"
+  },
+  "1436": {
+    "brand": "현대",
+    "model": "i40",
+    "photo": "models/kr/49/1067.png"
+  },
+  "1444": {
+    "brand": "현대",
+    "model": "그랜저",
+    "photo": "models/kr/49/806.png"
+  },
+  "1467": {
+    "brand": "기아",
+    "model": "레이",
+    "photo": "models/kr/3/586.png"
+  },
+  "1474": {
+    "brand": "기아",
+    "model": "그랜버드",
+    "photo": "models/kr/3/504.png"
+  },
+  "1481": {
+    "brand": "포르쉐",
+    "model": "911",
+    "photo": "models/kr/43/455.png"
+  },
+  "1490": {
+    "brand": "벤츠",
+    "model": "190",
+    "photo": "models/kr/21/1097.png"
+  },
+  "1503": {
+    "brand": "현대",
+    "model": "싼타페",
+    "photo": "models/kr/49/1102.png"
+  },
+  "1505": {
+    "brand": "기아",
+    "model": "K9",
+    "photo": "models/kr/3/1104.png"
+  },
+  "1511": {
+    "brand": "벤츠",
+    "model": "M클래스",
+    "photo": "models/kr/21/1109.png"
+  },
+  "1522": {
+    "brand": "기아",
+    "model": "쏘렌토",
+    "photo": "models/kr/3/1111.png"
+  },
+  "1527": {
+    "brand": "기아",
+    "model": "K3",
+    "photo": "models/kr/3/1115.png"
+  },
+  "1536": {
+    "brand": "포르쉐",
+    "model": "박스터",
+    "photo": "models/kr/43/1123.png"
+  },
+  "1540": {
+    "brand": "기아",
+    "model": "K7",
+    "photo": "models/kr/3/1128.png"
+  },
+  "1542": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/1130.png"
+  },
+  "1543": {
+    "brand": "BMW",
+    "model": "1시리즈",
+    "photo": "models/kr/1/1131.png"
+  },
+  "1554": {
+    "brand": "현대",
+    "model": "맥스크루즈",
+    "photo": "models/kr/49/1141.png"
+  },
+  "1558": {
+    "brand": "기아",
+    "model": "카렌스",
+    "photo": "models/kr/3/1142.png"
+  },
+  "1559": {
+    "brand": "포르쉐",
+    "model": "카이맨",
+    "photo": "models/kr/43/1144.png"
+  },
+  "1564": {
+    "brand": "현대",
+    "model": "투싼",
+    "photo": "models/kr/49/1148.png"
+  },
+  "1574": {
+    "brand": "기아",
+    "model": "K5",
+    "photo": "models/kr/3/1156.png"
+  },
+  "1576": {
+    "brand": "벤츠",
+    "model": "A클래스",
+    "photo": "models/kr/21/1158.png"
+  },
+  "1582": {
+    "brand": "기아",
+    "model": "K3",
+    "photo": "models/kr/3/1163.png"
+  },
+  "1586": {
+    "brand": "벤츠",
+    "model": "CLA클래스",
+    "photo": "models/kr/21/1165.png"
+  },
+  "1588": {
+    "brand": "롤스로이스",
+    "model": "레이스",
+    "photo": "models/kr/16/1166.png"
+  },
+  "1589": {
+    "brand": "현대",
+    "model": "제네시스",
+    "photo": "models/kr/49/1167.png"
+  },
+  "1590": {
+    "brand": "BMW",
+    "model": "4시리즈",
+    "photo": "models/kr/1/1168.png"
+  },
+  "1593": {
+    "brand": "현대",
+    "model": "그랜저",
+    "photo": "models/kr/49/944.png"
+  },
+  "1594": {
+    "brand": "기아",
+    "model": "쏘울",
+    "photo": "models/kr/3/945.png"
+  },
+  "1596": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/1171.png"
+  },
+  "1600": {
+    "brand": "기아",
+    "model": "K7",
+    "photo": "models/kr/3/1174.png"
+  },
+  "1606": {
+    "brand": "기아",
+    "model": "카니발",
+    "photo": "models/kr/3/1180.png"
+  },
+  "1608": {
+    "brand": "람보르기니",
+    "model": "우라칸",
+    "photo": "models/kr/11/1182.png"
+  },
+  "1609": {
+    "brand": "포르쉐",
+    "model": "마칸",
+    "photo": "models/kr/43/1183.png"
+  },
+  "1613": {
+    "brand": "기아",
+    "model": "스포티지",
+    "photo": "models/kr/3/1187.png"
+  },
+  "1614": {
+    "brand": "벤츠",
+    "model": "GLA클래스",
+    "photo": "models/kr/21/1188.png"
+  },
+  "1619": {
+    "brand": "기아",
+    "model": "쏘렌토",
+    "photo": "models/kr/3/1193.png"
+  },
+  "1624": {
+    "brand": "현대",
+    "model": "아슬란",
+    "photo": "models/kr/49/1198.png"
+  },
+  "1633": {
+    "brand": "BMW",
+    "model": "i8",
+    "photo": "models/kr/1/1201.png"
+  },
+  "1641": {
+    "brand": "기아",
+    "model": "K9",
+    "photo": "models/kr/3/1203.png"
+  },
+  "1646": {
+    "brand": "현대",
+    "model": "투싼",
+    "photo": "models/kr/49/1206.png"
+  },
+  "1653": {
+    "brand": "현대",
+    "model": "i30",
+    "photo": "models/kr/49/1213.png"
+  },
+  "1660": {
+    "brand": "벤츠",
+    "model": "AMG GT",
+    "photo": "models/kr/21/1220.png"
+  },
+  "1661": {
+    "brand": "현대",
+    "model": "싼타페",
+    "photo": "models/kr/49/1221.png"
+  },
+  "1668": {
+    "brand": "현대",
+    "model": "아반떼",
+    "photo": "models/kr/49/1228.png"
+  },
+  "1670": {
+    "brand": "페라리",
+    "model": "488",
+    "photo": "models/kr/41/1230.png"
+  },
+  "1674": {
+    "brand": "현대",
+    "model": "맥스크루즈",
+    "photo": "models/kr/49/1234.png"
+  },
+  "1684": {
+    "brand": "현대",
+    "model": "쏠라티",
+    "photo": "models/kr/49/1242.png"
+  },
+  "1686": {
+    "brand": "현대",
+    "model": "아이오닉",
+    "photo": "models/kr/49/1244.png"
+  },
+  "1688": {
+    "brand": "현대",
+    "model": "벨로스터",
+    "photo": "models/kr/49/1246.png"
+  },
+  "1690": {
+    "brand": "벤츠",
+    "model": "GLE클래스",
+    "photo": "models/kr/21/1248.png"
+  },
+  "1692": {
+    "brand": "기아",
+    "model": "K7",
+    "photo": "models/kr/3/1249.png"
+  },
+  "1696": {
+    "brand": "벤츠",
+    "model": "GLC클래스",
+    "photo": "models/kr/21/1255.png"
+  },
+  "1700": {
+    "brand": "기아",
+    "model": "니로",
+    "photo": "models/kr/3/1260.png"
+  },
+  "1707": {
+    "brand": "기아",
+    "model": "모하비",
+    "photo": "models/kr/3/1266.png"
+  },
+  "1708": {
+    "brand": "BMW",
+    "model": "7시리즈",
+    "photo": "models/kr/1/1268.png"
+  },
+  "1713": {
+    "brand": "벤츠",
+    "model": "S클래스",
+    "photo": "models/kr/21/1272.png"
+  },
+  "1714": {
+    "brand": "벤츠",
+    "model": "C클래스",
+    "photo": "models/kr/21/1267.png"
+  },
+  "1724": {
+    "brand": "현대",
+    "model": "카운티",
+    "photo": "models/kr/49/1281.png"
+  },
+  "1728": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/1011.png"
+  },
+  "1747": {
+    "brand": "현대",
+    "model": "i30",
+    "photo": "models/kr/49/1299.png"
+  },
+  "1749": {
+    "brand": "포르쉐",
+    "model": "파나메라",
+    "photo": "models/kr/43/1301.png"
+  },
+  "1750": {
+    "brand": "기아",
+    "model": "카렌스",
+    "photo": "models/kr/3/1302.png"
+  },
+  "1766": {
+    "brand": "벤츠",
+    "model": "E클래스",
+    "photo": "models/kr/21/1316.png"
+  },
+  "1767": {
+    "brand": "BMW",
+    "model": "5시리즈",
+    "photo": "models/kr/1/1317.png"
+  },
+  "1774": {
+    "brand": "BMW",
+    "model": "3시리즈",
+    "photo": "models/kr/1/1321.png"
+  },
+  "1775": {
+    "brand": "벤틀리",
+    "model": "벤테이가",
+    "photo": "models/kr/22/1322.png"
+  },
+  "1778": {
+    "brand": "벤츠",
+    "model": "GL클래스",
+    "photo": "models/kr/21/1324.png"
+  },
+  "1779": {
+    "brand": "현대",
+    "model": "그랜저",
+    "photo": "models/kr/49/1325.png"
+  },
+  "1783": {
+    "brand": "기아",
+    "model": "K7",
+    "photo": "models/kr/3/1328.png"
+  },
+  "1784": {
+    "brand": "기아",
+    "model": "모닝",
+    "photo": "models/kr/3/1258.png"
+  },
+  "1794": {
+    "brand": "페라리",
+    "model": "GTC4 루쏘",
+    "photo": "models/kr/41/1334.png"
+  },
+  "1796": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/1336.png"
+  },
+  "1818": {
+    "brand": "현대",
+    "model": "마이티",
+    "photo": "models/kr/49/1343.png"
+  },
+  "1819": {
+    "brand": "현대",
+    "model": "아이오닉",
+    "photo": "models/kr/49/1340.png"
+  },
+  "1820": {
+    "brand": "롤스로이스",
+    "model": "던",
+    "photo": "models/kr/16/1341.png"
+  },
+  "1823": {
+    "brand": "현대",
+    "model": "그랜저",
+    "photo": "models/kr/49/1345.png"
+  },
+  "1824": {
+    "brand": "BMW",
+    "model": "5시리즈",
+    "photo": "models/kr/1/1346.png"
+  },
+  "1827": {
+    "brand": "기아",
+    "model": "스팅어",
+    "photo": "models/kr/3/1349.png"
+  },
+  "1830": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/1352.png"
+  },
+  "1835": {
+    "brand": "현대",
+    "model": "코나",
+    "photo": "models/kr/49/1356.png"
+  },
+  "1841": {
+    "brand": "기아",
+    "model": "스토닉",
+    "photo": "models/kr/3/1361.png"
+  },
+  "1843": {
+    "brand": "기아",
+    "model": "쏘렌토",
+    "photo": "models/kr/3/1360.png"
+  },
+  "1887": {
+    "brand": "기아",
+    "model": "레이",
+    "photo": "models/kr/3/1398.png"
+  },
+  "1888": {
+    "brand": "현대",
+    "model": "스타렉스",
+    "photo": "models/kr/49/1399.png"
+  },
+  "1890": {
+    "brand": "페라리",
+    "model": "308",
+    "photo": "models/kr/41/1401.png"
+  },
+  "1896": {
+    "brand": "현대",
+    "model": "벨로스터",
+    "photo": "models/kr/49/1408.png"
+  },
+  "1897": {
+    "brand": "현대",
+    "model": "싼타페",
+    "photo": "models/kr/49/1409.png"
+  },
+  "1898": {
+    "brand": "기아",
+    "model": "K3",
+    "photo": "models/kr/3/1410.png"
+  },
+  "1902": {
+    "brand": "기아",
+    "model": "카니발",
+    "photo": "models/kr/3/1412.png"
+  },
+  "1903": {
+    "brand": "기아",
+    "model": "K9",
+    "photo": "models/kr/3/1413.png"
+  },
+  "1913": {
+    "brand": "포르쉐",
+    "model": "카이엔",
+    "photo": "models/kr/43/1422.png"
+  },
+  "1918": {
+    "brand": "현대",
+    "model": "넥쏘",
+    "photo": "models/kr/49/1425.png"
+  },
+  "1921": {
+    "brand": "롤스로이스",
+    "model": "컬리넌",
+    "photo": "models/kr/16/1021.png"
+  },
+  "1924": {
+    "brand": "현대",
+    "model": "코나",
+    "photo": "models/kr/49/1429.png"
+  },
+  "1925": {
+    "brand": "기아",
+    "model": "쏘울",
+    "photo": "models/kr/3/1430.png"
+  },
+  "1926": {
+    "brand": "기아",
+    "model": "스포티지",
+    "photo": "models/kr/3/1431.png"
+  },
+  "1934": {
+    "brand": "현대",
+    "model": "아반떼",
+    "photo": "models/kr/49/1438.png"
+  },
+  "1939": {
+    "brand": "페라리",
+    "model": "포르토피노",
+    "photo": "models/kr/41/1441.png"
+  },
+  "1945": {
+    "brand": "벤츠",
+    "model": "CLS클래스",
+    "photo": "models/kr/21/1447.png"
+  },
+  "1948": {
+    "brand": "람보르기니",
+    "model": "우루스",
+    "photo": "models/kr/11/1449.png"
+  },
+  "1953": {
+    "brand": "현대",
+    "model": "팰리세이드",
+    "photo": "models/kr/49/1454.png"
+  },
+  "1954": {
+    "brand": "벤츠",
+    "model": "G클래스 (G바겐)",
+    "photo": "models/kr/21/1455.png"
+  },
+  "1969": {
+    "brand": "기아",
+    "model": "니로",
+    "photo": "models/kr/3/1467.png"
+  },
+  "1972": {
+    "brand": "벤츠",
+    "model": "스프린터",
+    "photo": "models/kr/21/1470.png"
+  },
+  "1974": {
+    "brand": "기아",
+    "model": "쏘울",
+    "photo": "models/kr/3/1472.png"
+  },
+  "1982": {
+    "brand": "기아",
+    "model": "니로",
+    "photo": "models/kr/3/1477.png"
+  },
+  "1984": {
+    "brand": "페라리",
+    "model": "328",
+    "photo": "models/kr/41/1479.png"
+  },
+  "1985": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/1480.png"
+  },
+  "1987": {
+    "brand": "BMW",
+    "model": "3시리즈",
+    "photo": "models/kr/1/1482.png"
+  },
+  "1994": {
+    "brand": "BMW",
+    "model": "X7",
+    "photo": "models/kr/1/1485.png"
+  },
+  "1995": {
+    "brand": "현대",
+    "model": "아이오닉",
+    "photo": "models/kr/49/1486.png"
+  },
+  "1997": {
+    "brand": "포르쉐",
+    "model": "911",
+    "photo": "models/kr/43/1488.png"
+  },
+  "2007": {
+    "brand": "기아",
+    "model": "K7",
+    "photo": "models/kr/3/1714.png"
+  },
+  "2018": {
+    "brand": "기아",
+    "model": "모하비",
+    "photo": "models/kr/3/1492.png"
+  },
+  "2073": {
+    "brand": "기아",
+    "model": "셀토스",
+    "photo": "models/kr/3/1726.png"
+  },
+  "2074": {
+    "brand": "현대",
+    "model": "베뉴",
+    "photo": "models/kr/49/1577.png"
+  },
+  "2077": {
+    "brand": "기아",
+    "model": "K7",
+    "photo": "models/kr/3/209.png"
+  },
+  "2084": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/1494.png"
+  },
+  "2095": {
+    "brand": "BMW",
+    "model": "8시리즈",
+    "photo": "models/kr/1/1552.png"
+  },
+  "2099": {
+    "brand": "벤츠",
+    "model": "GLE클래스",
+    "photo": "models/kr/21/1689.png"
+  },
+  "2101": {
+    "brand": "벤츠",
+    "model": "A클래스",
+    "photo": "models/kr/21/1570.png"
+  },
+  "2107": {
+    "brand": "현대",
+    "model": "그랜저",
+    "photo": "models/kr/49/1493.png"
+  },
+  "2108": {
+    "brand": "현대",
+    "model": "그랜저",
+    "photo": "models/kr/49/1747.png"
+  },
+  "2114": {
+    "brand": "벤츠",
+    "model": "A클래스",
+    "photo": "models/kr/21/1619.png"
+  },
+  "2116": {
+    "brand": "벤츠",
+    "model": "E클래스",
+    "photo": "models/kr/21/1548.png"
+  },
+  "2126": {
+    "brand": "BMW",
+    "model": "6시리즈",
+    "photo": "models/kr/1/1550.png"
+  },
+  "2128": {
+    "brand": "BMW",
+    "model": "7시리즈",
+    "photo": "models/kr/1/1551.png"
+  },
+  "2131": {
+    "brand": "BMW",
+    "model": "X1",
+    "photo": "models/kr/1/1760.png"
+  },
+  "2132": {
+    "brand": "BMW",
+    "model": "X1",
+    "photo": "models/kr/1/1761.png"
+  },
+  "2133": {
+    "brand": "벤츠",
+    "model": "S클래스",
+    "photo": "models/kr/21/1553.png"
+  },
+  "2134": {
+    "brand": "벤츠",
+    "model": "S클래스",
+    "photo": "models/kr/21/1557.png"
+  },
+  "2135": {
+    "brand": "BMW",
+    "model": "X2",
+    "photo": "models/kr/1/1762.png"
+  },
+  "2137": {
+    "brand": "BMW",
+    "model": "X3",
+    "photo": "models/kr/1/1763.png"
+  },
+  "2138": {
+    "brand": "BMW",
+    "model": "X3",
+    "photo": "models/kr/1/1764.png"
+  },
+  "2139": {
+    "brand": "BMW",
+    "model": "X4",
+    "photo": "models/kr/1/1558.png"
+  },
+  "2140": {
+    "brand": "BMW",
+    "model": "X4",
+    "photo": "models/kr/1/1112.png"
+  },
+  "2142": {
+    "brand": "BMW",
+    "model": "X5",
+    "photo": "models/kr/1/1556.png"
+  },
+  "2143": {
+    "brand": "BMW",
+    "model": "X5",
+    "photo": "models/kr/1/1554.png"
+  },
+  "2144": {
+    "brand": "BMW",
+    "model": "X5",
+    "photo": "models/kr/1/1765.png"
+  },
+  "2145": {
+    "brand": "BMW",
+    "model": "X6",
+    "photo": "models/kr/1/1463.png"
+  },
+  "2147": {
+    "brand": "BMW",
+    "model": "X6",
+    "photo": "models/kr/1/820.png"
+  },
+  "2148": {
+    "brand": "BMW",
+    "model": "X6",
+    "photo": "models/kr/1/819.png"
+  },
+  "2149": {
+    "brand": "BMW",
+    "model": "1M",
+    "photo": "models/kr/1/1573.png"
+  },
+  "2150": {
+    "brand": "BMW",
+    "model": "M2",
+    "photo": "models/kr/1/1563.png"
+  },
+  "2152": {
+    "brand": "BMW",
+    "model": "M3",
+    "photo": "models/kr/1/202.png"
+  },
+  "2153": {
+    "brand": "BMW",
+    "model": "M3",
+    "photo": "models/kr/1/1751.png"
+  },
+  "2154": {
+    "brand": "BMW",
+    "model": "M3",
+    "photo": "models/kr/1/1555.png"
+  },
+  "2155": {
+    "brand": "BMW",
+    "model": "M3",
+    "photo": "models/kr/1/785.png"
+  },
+  "2156": {
+    "brand": "BMW",
+    "model": "M4",
+    "photo": "models/kr/1/281.png"
+  },
+  "2158": {
+    "brand": "BMW",
+    "model": "M5",
+    "photo": "models/kr/1/1058.png"
+  },
+  "2159": {
+    "brand": "BMW",
+    "model": "M5",
+    "photo": "models/kr/1/1766.png"
+  },
+  "2160": {
+    "brand": "BMW",
+    "model": "M5",
+    "photo": "models/kr/1/1767.png"
+  },
+  "2161": {
+    "brand": "BMW",
+    "model": "M5",
+    "photo": "models/kr/1/1768.png"
+  },
+  "2164": {
+    "brand": "BMW",
+    "model": "M6",
+    "photo": "models/kr/1/1369.png"
+  },
+  "2165": {
+    "brand": "BMW",
+    "model": "M6",
+    "photo": "models/kr/1/1008.png"
+  },
+  "2166": {
+    "brand": "BMW",
+    "model": "M8",
+    "photo": "models/kr/1/1566.png"
+  },
+  "2177": {
+    "brand": "BMW",
+    "model": "Z3",
+    "photo": "models/kr/1/1568.png"
+  },
+  "2182": {
+    "brand": "벤츠",
+    "model": "G클래스 (G바겐)",
+    "photo": "models/kr/21/1575.png"
+  },
+  "2184": {
+    "brand": "벤츠",
+    "model": "스프린터",
+    "photo": "models/kr/21/1576.png"
+  },
+  "2212": {
+    "brand": "BMW",
+    "model": "1시리즈",
+    "photo": "models/kr/1/1693.png"
+  },
+  "2220": {
+    "brand": "벤츠",
+    "model": "CLA클래스",
+    "photo": "models/kr/21/1785.png"
+  },
+  "2304": {
+    "brand": "기아",
+    "model": "모닝",
+    "photo": "models/kr/3/1498.png"
+  },
+  "2310": {
+    "brand": "포르쉐",
+    "model": "타이칸",
+    "photo": "models/kr/43/1264.png"
+  },
+  "2317": {
+    "brand": "현대",
+    "model": "싼타페",
+    "photo": "models/kr/49/1496.png"
+  },
+  "2329": {
+    "brand": "페라리",
+    "model": "로마",
+    "photo": "models/kr/41/1702.png"
+  },
+  "2338": {
+    "brand": "기아",
+    "model": "스팅어",
+    "photo": "models/kr/3/1843.png"
+  },
+  "2339": {
+    "brand": "롤스로이스",
+    "model": "고스트",
+    "photo": "models/kr/16/1844.png"
+  },
+  "2341": {
+    "brand": "벤츠",
+    "model": "GLA클래스",
+    "photo": "models/kr/21/1684.png"
+  },
+  "2342": {
+    "brand": "벤츠",
+    "model": "GLB클래스",
+    "photo": "models/kr/21/1846.png"
+  },
+  "2345": {
+    "brand": "현대",
+    "model": "코나",
+    "photo": "models/kr/49/1848.png"
+  },
+  "2357": {
+    "brand": "벤츠",
+    "model": "S클래스",
+    "photo": "models/kr/21/1859.png"
+  },
+  "2369": {
+    "brand": "BMW",
+    "model": "4시리즈",
+    "photo": "models/kr/1/1868.png"
+  },
+  "2375": {
+    "brand": "페라리",
+    "model": "SF90",
+    "photo": "models/kr/41/1799.png"
+  },
+  "2380": {
+    "brand": "현대",
+    "model": "스타리아",
+    "photo": "models/kr/49/1873.png"
+  },
+  "2381": {
+    "brand": "기아",
+    "model": "K8",
+    "photo": "models/kr/3/1874.png"
+  },
+  "2384": {
+    "brand": "BMW",
+    "model": "M3",
+    "photo": "models/kr/1/1877.png"
+  },
+  "2385": {
+    "brand": "BMW",
+    "model": "M4",
+    "photo": "models/kr/1/1878.png"
+  },
+  "2387": {
+    "brand": "현대",
+    "model": "아이오닉5",
+    "photo": "models/kr/49/1880.png"
+  },
+  "2389": {
+    "brand": "기아",
+    "model": "K8",
+    "photo": "models/kr/3/1882.png"
+  },
+  "2392": {
+    "brand": "기아",
+    "model": "K9",
+    "photo": "models/kr/3/1884.png"
+  },
+  "2397": {
+    "brand": "기아",
+    "model": "스포티지",
+    "photo": "models/kr/3/1888.png"
+  },
+  "2400": {
+    "brand": "현대",
+    "model": "싼타페",
+    "photo": "models/kr/49/1889.png"
+  },
+  "2402": {
+    "brand": "현대",
+    "model": "코나",
+    "photo": "models/kr/49/1891.png"
+  },
+  "2404": {
+    "brand": "기아",
+    "model": "EV6",
+    "photo": "models/kr/3/1893.png"
+  },
+  "2405": {
+    "brand": "벤츠",
+    "model": "EQA",
+    "photo": "models/kr/21/1894.png"
+  },
+  "2406": {
+    "brand": "기아",
+    "model": "스포티지",
+    "photo": "models/kr/3/1895.png"
+  },
+  "2407": {
+    "brand": "현대",
+    "model": "벨로스터",
+    "photo": "models/kr/49/1896.png"
+  },
+  "2408": {
+    "brand": "현대",
+    "model": "아반떼",
+    "photo": "models/kr/49/1897.png"
+  },
+  "2417": {
+    "brand": "현대",
+    "model": "캐스퍼",
+    "photo": "models/kr/49/1905.png"
+  },
+  "2458": {
+    "brand": "벤츠",
+    "model": "EQS",
+    "photo": "models/kr/21/1784.png"
+  },
+  "2467": {
+    "brand": "기아",
+    "model": "니로",
+    "photo": "models/kr/3/1915.png"
+  },
+  "2478": {
+    "brand": "포르쉐",
+    "model": "911",
+    "photo": "models/kr/43/1531.png"
+  },
+  "2595": {
+    "brand": "포르쉐",
+    "model": "944",
+    "photo": "models/kr/43/1534.png"
+  },
+  "2681": {
+    "brand": "BMW",
+    "model": "iX",
+    "photo": "models/kr/1/465.png"
+  },
+  "2711": {
+    "brand": "벤츠",
+    "model": "C클래스",
+    "photo": "models/kr/21/1197.png"
+  },
+  "2713": {
+    "brand": "BMW",
+    "model": "i4",
+    "photo": "models/kr/1/355.png"
+  },
+  "2721": {
+    "brand": "기아",
+    "model": "니로",
+    "photo": "models/kr/3/1692.png"
+  },
+  "2722": {
+    "brand": "현대",
+    "model": "팰리세이드",
+    "photo": "models/kr/49/1705.png"
+  },
+  "2724": {
+    "brand": "BMW",
+    "model": "2시리즈",
+    "photo": "models/kr/1/215.png"
+  },
+  "2730": {
+    "brand": "벤츠",
+    "model": "EQB",
+    "photo": "models/kr/21/1602.png"
+  },
+  "2739": {
+    "brand": "기아",
+    "model": "셀토스",
+    "photo": "models/kr/3/942.png"
+  },
+  "2740": {
+    "brand": "BMW",
+    "model": "2시리즈",
+    "photo": "models/kr/1/425.png"
+  },
+  "2747": {
+    "brand": "현대",
+    "model": "아이오닉6",
+    "photo": "models/kr/49/1638.png"
+  },
+  "2750": {
+    "brand": "벤츠",
+    "model": "EQE",
+    "photo": "models/kr/21/729.png"
+  },
+  "2751": {
+    "brand": "기아",
+    "model": "레이",
+    "photo": "models/kr/3/1637.png"
+  },
+  "2757": {
+    "brand": "현대",
+    "model": "그랜저",
+    "photo": "models/kr/49/87.png"
+  },
+  "2758": {
+    "brand": "현대",
+    "model": "그랜저",
+    "photo": "models/kr/49/1525.png"
+  },
+  "2759": {
+    "brand": "BMW",
+    "model": "7시리즈",
+    "photo": "models/kr/1/82.png"
+  },
+  "2760": {
+    "brand": "BMW",
+    "model": "i7",
+    "photo": "models/kr/1/83.png"
+  },
+  "2763": {
+    "brand": "현대",
+    "model": "코나",
+    "photo": "models/kr/49/74.png"
+  },
+  "2764": {
+    "brand": "현대",
+    "model": "코나",
+    "photo": "models/kr/49/75.png"
+  },
+  "2766": {
+    "brand": "벤츠",
+    "model": "EQS SUV",
+    "photo": "models/kr/21/70.png"
+  },
+  "2767": {
+    "brand": "현대",
+    "model": "아반떼",
+    "photo": "models/kr/49/264.png"
+  },
+  "2768": {
+    "brand": "현대",
+    "model": "아반떼",
+    "photo": "models/kr/49/265.png"
+  },
+  "2774": {
+    "brand": "벤츠",
+    "model": "SL클래스",
+    "photo": "models/kr/21/565.png"
+  },
+  "2775": {
+    "brand": "BMW",
+    "model": "X1",
+    "photo": "models/kr/1/926.png"
+  },
+  "2776": {
+    "brand": "BMW",
+    "model": "iX1",
+    "photo": "models/kr/1/540.png"
+  },
+  "2780": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/1599.png"
+  },
+  "2781": {
+    "brand": "현대",
+    "model": "쏘나타",
+    "photo": "models/kr/49/932.png"
+  },
+  "2787": {
+    "brand": "기아",
+    "model": "모닝",
+    "photo": "models/kr/3/1622.png"
+  },
+  "2790": {
+    "brand": "벤츠",
+    "model": "GLC클래스",
+    "photo": "models/kr/21/1427.png"
+  },
+  "2791": {
+    "brand": "현대",
+    "model": "아반떼",
+    "photo": "models/kr/49/1733.png"
+  },
+  "2793": {
+    "brand": "벤츠",
+    "model": "EQE SUV",
+    "photo": "models/kr/21/1970.png"
+  },
+  "2794": {
+    "brand": "BMW",
+    "model": "M2",
+    "photo": "models/kr/1/1971.png"
+  },
+  "2795": {
+    "brand": "기아",
+    "model": "EV9",
+    "photo": "models/kr/3/1972.png"
+  },
+  "2798": {
+    "brand": "현대",
+    "model": "싼타페",
+    "photo": "models/kr/49/1975.png"
+  },
+  "2799": {
+    "brand": "현대",
+    "model": "싼타페",
+    "photo": "models/kr/49/1976.png"
+  },
+  "2800": {
+    "brand": "기아",
+    "model": "쏘렌토",
+    "photo": "models/kr/3/1977.png"
+  },
+  "2801": {
+    "brand": "기아",
+    "model": "쏘렌토",
+    "photo": "models/kr/3/1978.png"
+  },
+  "2804": {
+    "brand": "현대",
+    "model": "아이오닉5",
+    "photo": "models/kr/49/1981.png"
+  },
+  "2808": {
+    "brand": "BMW",
+    "model": "5시리즈",
+    "photo": "models/kr/1/1985.png"
+  },
+  "2809": {
+    "brand": "BMW",
+    "model": "i5",
+    "photo": "models/kr/1/1986.png"
+  },
+  "2812": {
+    "brand": "기아",
+    "model": "카니발",
+    "photo": "models/kr/3/1989.png"
+  },
+  "2814": {
+    "brand": "롤스로이스",
+    "model": "스펙터",
+    "photo": "models/kr/16/1991.png"
+  },
+  "2815": {
+    "brand": "기아",
+    "model": "K5",
+    "photo": "models/kr/3/1992.png"
+  },
+  "2816": {
+    "brand": "기아",
+    "model": "K5",
+    "photo": "models/kr/3/1993.png"
+  },
+  "2818": {
+    "brand": "현대",
+    "model": "투싼",
+    "photo": "models/kr/49/1996.png"
+  },
+  "2819": {
+    "brand": "현대",
+    "model": "투싼",
+    "photo": "models/kr/49/1997.png"
+  },
+  "2822": {
+    "brand": "벤츠",
+    "model": "E클래스",
+    "photo": "models/kr/21/360.png"
+  },
+  "2827": {
+    "brand": "벤츠",
+    "model": "CLE클래스",
+    "photo": "models/kr/21/2004.png"
+  },
+  "2837": {
+    "brand": "포르쉐",
+    "model": "파나메라",
+    "photo": "models/kr/43/2008.png"
+  },
+  "2838": {
+    "brand": "BMW",
+    "model": "X2",
+    "photo": "models/kr/1/2009.png"
+  },
+  "2852": {
+    "brand": "기아",
+    "model": "EV3",
+    "photo": "models/kr/3/2023.png"
+  },
+  "2855": {
+    "brand": "기아",
+    "model": "K8",
+    "photo": "models/kr/3/2026.png"
+  },
+  "2856": {
+    "brand": "기아",
+    "model": "K8",
+    "photo": "models/kr/3/2027.png"
+  },
+  "2859": {
+    "brand": "현대",
+    "model": "캐스퍼",
+    "photo": "models/kr/49/2030.png"
+  },
+  "2860": {
+    "brand": "기아",
+    "model": "EV6",
+    "photo": "models/kr/3/2031.png"
+  },
+  "2864": {
+    "brand": "현대",
+    "model": "캐스퍼",
+    "photo": "models/kr/49/2034.png"
+  },
+  "2865": {
+    "brand": "페라리",
+    "model": "푸로산게",
+    "photo": "models/kr/41/1669.png"
+  },
+  "2872": {
+    "brand": "현대",
+    "model": "팰리세이드",
+    "photo": "models/kr/49/2041.png"
+  },
+  "2875": {
+    "brand": "기아",
+    "model": "스포티지",
+    "photo": "models/kr/3/2044.png"
+  },
+  "2876": {
+    "brand": "기아",
+    "model": "스포티지",
+    "photo": "models/kr/3/2045.png"
+  },
+  "2879": {
+    "brand": "BMW",
+    "model": "X3",
+    "photo": "models/kr/1/2048.png"
+  },
+  "2880": {
+    "brand": "BMW",
+    "model": "M5",
+    "photo": "models/kr/1/2049.png"
+  },
+  "2882": {
+    "brand": "기아",
+    "model": "타스만",
+    "photo": "models/kr/3/2051.png"
+  },
+  "2884": {
+    "brand": "포르쉐",
+    "model": "마칸",
+    "photo": "models/kr/43/2053.png"
+  },
+  "2907": {
+    "brand": "벤츠",
+    "model": "AMG GT",
+    "photo": "models/kr/21/2076.png"
+  },
+  "2930": {
+    "brand": "람보르기니",
+    "model": "레부엘토",
+    "photo": "models/kr/11/2092.png"
+  },
+  "2932": {
+    "brand": "기아",
+    "model": "PV5",
+    "photo": "models/kr/3/2093.png"
+  },
+  "2933": {
+    "brand": "현대",
+    "model": "넥쏘",
+    "photo": "models/review-danawa/nexo-nh2-4677.png"
+  },
+  "2962": {
+    "brand": "기아",
+    "model": "셀토스",
+    "photo": "models/kr/3/671.png"
+  }
+}

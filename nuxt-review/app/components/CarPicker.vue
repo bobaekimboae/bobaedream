@@ -2,6 +2,7 @@
 // 전체 화면, 머리 뒤로 = 한 단계 앞으로, 첫 단계에서 뒤로 = 닫기. Esc도 같다.
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from "vue";
 import { useRuntimeConfig } from "#app";
+import images from "../data/review-photos.json";
 import Ico from "./Ico.vue";
 import { IC } from "../lib/icons";
 import { asset } from "../lib/site";
@@ -72,8 +73,10 @@ const groups = computed(() => {
   return [...g.entries()].sort((a, b) => order(a[0]).localeCompare(order(b[0]), "ko"));
 });
 const makerById = computed(() => new Map(makers.value.map(m => [m.id, m])));
-const hot = computed(() => all.filter((c, i, arr) => c.photo && arr.findIndex(x => x.model === c.model) === i &&
-  models.value.some(g => g.name === c.model && makerById.value.get(g.makeId)?.name === c.brand)).slice(0, 6));
+const photos: Record<string, {brand:string; model:string; photo:string}> = images;
+const hot = computed(() => Object.entries(photos).reverse()
+  .filter(([,c],i,arr) => arr.findIndex(([,x]) => x.brand === c.brand && x.model === c.model) === i)
+  .slice(0,6).map(([id,c]) => ({id,...c})));
 const results = computed(() => {
   const k = q.value.replace(/\s/g, "").toLowerCase();
   if (!k) return [];
@@ -116,7 +119,7 @@ function confirmYear() {
     : /하이브리드|HEV/i.test(fuel) ? "hybrid" : /전기|\bEV\b/i.test(fuel) ? "ev" : "ice";
   const art = all.find(c => c.brand === brand.value && c.model === group.value?.name);
   emit("pick", {id:model.id, brand:brand.value, model:model.name, trim:year.value+" "+g.name, powertrain,
-    brandLogo:art?.brandLogo ?? "", photo:art?.photo ?? "", groupId:group.value?.id, levelId:g.levelId, gradeId:g.id, modelYear:Number(year.value), makerId:maker.value?.id});
+    brandLogo:art?.brandLogo ?? "", photo:photos[model.id]?.photo ?? "", groupId:group.value?.id, levelId:g.levelId, gradeId:g.id, modelYear:Number(year.value), makerId:maker.value?.id});
 }
 const jump = (k: string) => root.value?.querySelector(`[data-ini="${k}"]`)?.scrollIntoView({ block: "start" });
 
@@ -177,7 +180,11 @@ onBeforeUnmount(() => { document.removeEventListener("keydown", onKey); document
         <button v-for="s in seriesList" :key="s.id" type="button" class="picker__trim" @click="selectGroup(s)"><b>{{ s.name }}</b></button>
       </template>
       <template v-else-if="step === 3">
-        <button v-for="s in generations" :key="s.id" type="button" class="picker__trim" @click="generation = s; move(4)"><b>{{ s.name }}</b><span>{{ s.period }}</span></button>
+        <button v-for="s in generations" :key="s.id" type="button" class="picker__series" @click="generation = s; move(4)">
+          <img v-if="photos[s.id]" :src="asset(photos[s.id]!.photo)" alt="" loading="lazy" />
+          <span v-else class="picker__noimg" aria-hidden="true" />
+          <span><b>{{ s.name }}</b><small>{{ s.period }}</small></span>
+        </button>
       </template>
       <template v-else-if="step === 4">
         <button v-for="s in grades" :key="s.id" type="button" class="picker__trim" @click="grade = s; year = ''; move(5)"><b>{{ s.name }}</b></button>
@@ -196,6 +203,8 @@ onBeforeUnmount(() => { document.removeEventListener("keydown", onKey); document
   </div>
 </template>
 <style scoped>
+.picker__series small { display:block; margin-top:4px; color:var(--sub) }
+.picker__series span { min-width:0; overflow-wrap:anywhere }
 .year-form { display:grid; gap:16px; padding:16px }
 .year-form fieldset { margin:0; padding:0; border:0; min-width:0 }
 .year-form legend { font-weight:600 }

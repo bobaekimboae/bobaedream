@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 // Only public catalog IDs, labels and explicit active year links enter the prototype.
 const root = new URL("../public/review-catalog/", import.meta.url);
 const read = async (path) => {
@@ -47,3 +47,23 @@ for (const [id,data] of cars) {
 }
 write("index",{makers:labels,groups:families});
 console.log({makers:labels.length,groups:families.length,models:variants.length,grades:grades.length,links:grades.reduce((n,x)=>n+x[4].length,0)});
+
+// IDs differ between alpha and the older image manifest. Never join on a bare model ID.
+const sourceRoot = new URL("../../public/assets/models/kr/", import.meta.url);
+const source = JSON.parse(readFileSync(new URL("manifest.json",sourceRoot),"utf8")).makers;
+const photos = {};
+for (const [makeId,brand] of labels) {
+  for (const [modelId,[groupId,model,period]] of Object.entries(cars.get(makeId))) {
+    const family = byGroup.get(Number(groupId)).name;
+    const generation = byModel.get(Number(modelId)).generation;
+    const matches = (source[brand]?.models ?? []).filter(row => row.source === "daangn" &&
+      row.group === family && row.label === model && (row.relYear || "") === (period || "") &&
+      String(row.generation || "") === String(generation || "") && row.file && existsSync(new URL(row.file,sourceRoot)));
+    let photo = matches.length === 1 ? "models/kr/" + matches[0].file : "";
+    // https://auto.danawa.com/auto/model?Model=4677 — verified transparent 360x180, NH2 only.
+    if (!photo && brand === "현대" && model === "넥쏘 (NH2)" && period === "25년~현재")
+      photo = "models/review-danawa/nexo-nh2-4677.png";
+    if (photo) photos[modelId] = { brand, model:family, photo };
+  }
+}
+writeFileSync(new URL("../app/data/review-photos.json",import.meta.url),JSON.stringify(photos,null,2)+"\n");
