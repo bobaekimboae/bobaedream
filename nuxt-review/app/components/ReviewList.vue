@@ -45,7 +45,7 @@ const score = computed(() => (enough.value ? avg(scope.value.map((r) => r.rating
 const bars = computed(() => {
   const m = new Map<string, number[]>();
   for (const r of scope.value) for (const x of r.ratings) m.set(x.label, [...(m.get(x.label) ?? []), x.score]);
-  return [...m.entries()].sort((a, b) => b[1].length - a[1].length).slice(0, 7).map(([label, xs]) => ({ label: label.replace("편의·안전 사양", "사양").replace("동력·핸들링", "동력").replace("주행거리·전비", "주행거리"), v: avg(xs) }));
+  return [...m.entries()].sort((a, b) => b[1].length - a[1].length).slice(0, 7).map(([label, xs]) => ({ label, v: avg(xs) }));
 });
 const models = computed(() => {
   const m = new Map<string, { name: string; seg: string; n: number; s: number[] }>();

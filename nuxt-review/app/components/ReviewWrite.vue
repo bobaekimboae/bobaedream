@@ -43,8 +43,10 @@ const tried = ref(false);
 const bodyEl = ref<HTMLTextAreaElement | null>(null);
 
 const profile = computed(() => ratingProfiles[car.value?.powertrain ?? "ev"]);
-const required = computed<RatingCategoryId[]>(() => profile.value.required);
-const optional = computed<RatingCategoryId[]>(() => profile.value.optional);
+/* 차를 고르기 전에는 동력원과 상관없는 공통 4항목만 보인다(동력·주행거리 항목은 차를 고른 뒤). */
+const COMMON: RatingCategoryId[] = ["exterior", "interior", "space", "features"];
+const required = computed<RatingCategoryId[]>(() => (car.value ? profile.value.required : COMMON));
+const optional = computed<RatingCategoryId[]>(() => (car.value ? profile.value.optional : []));
 const shownOptional = computed(() => (more.value ? optional.value : []));
 // 종합 = 점수를 준 필수 항목의 평균(동처띠 「선택한 필수 항목의 평균」). 선택 항목·안 고른 항목은 넣지 않는다.
 const average = computed(() => {

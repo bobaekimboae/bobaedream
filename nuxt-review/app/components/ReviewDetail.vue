@@ -25,7 +25,6 @@ const onScroll = () => (solid.value = window.scrollY > 140);
 onMounted(() => window.addEventListener("scroll", onScroll, { passive: true }));
 onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
 /** 점수판 4열에 맞춘 짧은 이름(원본 外观 · 内饰 · 空间 · 配置 · 驾驶感受 · 续航能耗) */
-const short = (l: string) => ({ "편의·안전 사양": "사양", "동력·핸들링": "동력", "주행거리·전비": "주행거리", "인포테인먼트": "인포", "주행 보조": "주행보조" } as Record<string, string>)[l] ?? l;
 const img = (s: string) => (s.startsWith("data:") ? s : asset(s));
 const share = async () => {
   try { if (navigator.share) await navigator.share({ title: r.value?.title, url: window.location.href }); else { await navigator.clipboard.writeText(window.location.href); toast("링크를 복사했어요"); } } catch { /* 취소 */ }
@@ -57,7 +56,7 @@ const del = async () => {
       <div class="rdet__board">
         <div class="rdet__line"><b>{{ r.brand }} {{ r.model }} 평가</b><Stars :score="r.rating" :size="12" /><em>{{ fmtScore(r.rating) }}</em><span>“{{ scoreWord(r.rating) }}”</span></div>
         <button type="button" class="rdet__trim" @click="go({ board: 'review', view: 'list' })">차종: {{ r.trim }}<i class="tri tri--r" /></button>
-        <dl class="rdet__grid"><div v-for="x in r.ratings" :key="x.label"><dt>{{ short(x.label) }}</dt><dd>{{ x.score.toFixed(1) }}</dd></div></dl>
+        <dl class="rdet__grid"><div v-for="x in r.ratings" :key="x.label"><dt>{{ x.label }}</dt><dd>{{ x.score.toFixed(1) }}</dd></div></dl>
       </div>
     </section>
 

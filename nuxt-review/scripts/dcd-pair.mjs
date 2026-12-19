@@ -52,7 +52,7 @@ out=sys.argv[1]
 for n,src in [a.split('=',1) for a in sys.argv[2:]]:
     o=Image.open(src).convert('RGB'); u=Image.open(f'{out}/ours-{n}.png').convert('RGB')
     o=o.resize((1080,round(o.height*1080/o.width))).crop((0,110,1080,2290))
-    h=min(o.height,u.height); c=Image.new('RGB',(2180,h),'white'); c.paste(o.crop((0,0,1080,h)),(0,0)); c.paste(u.crop((0,0,1080,h)),(1100,0))
+    h=max(o.height,u.height); c=Image.new('RGB',(2180,h),'white'); c.paste(o,(0,0)); c.paste(u,(1100,0))  # 둘 다 자르지 않음(아래 반응 줄까지 보이게)
     c.resize((1090,h//2)).save(f'{out}/pair-{n}.png')
 `;
 execFileSync("python3", ["-c", py, OUT, ...pairs.map(([n, s]) => `${n}=${ART}/${s}`)], { stdio: "inherit" });
