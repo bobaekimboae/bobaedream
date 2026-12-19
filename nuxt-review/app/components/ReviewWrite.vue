@@ -285,3 +285,9 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
 .rate.is-ui-b .rate__word::before { display:none; }
 .rate.is-ui-b .rate__row:has(.rate__word) { grid-template-rows:30px auto; }
 </style>
+
+<style scoped>
+.rate.is-ui-b .rate__row:not(:has(.rate__word)) {
+  display:flex; padding:0; min-height:37.7px;
+}
+</style>
