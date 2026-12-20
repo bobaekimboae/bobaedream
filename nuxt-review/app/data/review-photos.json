@@ -454,6 +454,11 @@
     "model": "G클래스 (G바겐)",
     "photo": "models/kr/21/203.png"
   },
+  "210": {
+    "brand": "벤츠",
+    "model": "CLK클래스",
+    "photo": "models/review-selected/danawa-2841.png"
+  },
   "211": {
     "brand": "벤츠",
     "model": "SLK클래스",
@@ -1579,6 +1584,11 @@
     "model": "348",
     "photo": "models/review-selected/daangn-831.png"
   },
+  "782": {
+    "brand": "쉐보레(국산)",
+    "model": "젠트라",
+    "photo": "models/review-selected/daangn-43.png"
+  },
   "785": {
     "brand": "KG모빌리티(쌍용)",
     "model": "액티언",
@@ -1793,6 +1803,11 @@
     "brand": "알파로메오",
     "model": "브레라",
     "photo": "models/review-selected/daangn-709.png"
+  },
+  "859": {
+    "brand": "링컨",
+    "model": "MKZ",
+    "photo": "models/review-selected/danawa-3085.png"
   },
   "874": {
     "brand": "아우디",
@@ -2509,6 +2524,11 @@
     "model": "고스트",
     "photo": "models/kr/16/981.png"
   },
+  "1219": {
+    "brand": "르노",
+    "model": "모뒤스",
+    "photo": "models/review-selected/daangn-564.png"
+  },
   "1220": {
     "brand": "피아트",
     "model": "500",
@@ -2624,6 +2644,16 @@
     "model": "라피드",
     "photo": "models/review-selected/daangn-718.png"
   },
+  "1275": {
+    "brand": "인피니티",
+    "model": "G",
+    "photo": "models/review-selected/daangn-1455.png"
+  },
+  "1276": {
+    "brand": "인피니티",
+    "model": "G",
+    "photo": "models/review-selected/daangn-1456.png"
+  },
   "1277": {
     "brand": "인피니티",
     "model": "M",
@@ -2679,6 +2709,11 @@
     "model": "마이티",
     "photo": "models/kr/49/1002.png"
   },
+  "1304": {
+    "brand": "쉐보레(국산)",
+    "model": "프리마",
+    "photo": "models/review-selected/daangn-1012.png"
+  },
   "1306": {
     "brand": "현대",
     "model": "트라고",
@@ -2708,6 +2743,11 @@
     "brand": "지프",
     "model": "그랜드 체로키",
     "photo": "models/review-selected/daangn-1540.png"
+  },
+  "1328": {
+    "brand": "혼다",
+    "model": "인사이트",
+    "photo": "models/review-selected/danawa-2269.png"
   },
   "1329": {
     "brand": "토요타",
@@ -2774,6 +2814,11 @@
     "model": "퀘스트",
     "photo": "models/review-selected/daangn-448.png"
   },
+  "1359": {
+    "brand": "인피니티",
+    "model": "G",
+    "photo": "models/review-selected/daangn-1456.png"
+  },
   "1360": {
     "brand": "푸조",
     "model": "RCZ",
@@ -2819,6 +2864,11 @@
     "model": "벨로스터",
     "photo": "models/review-selected/daangn-221.png"
   },
+  "1392": {
+    "brand": "쉐보레(국산)",
+    "model": "기타",
+    "photo": "models/review-selected/daangn-996.png"
+  },
   "1397": {
     "brand": "쉐보레(국산)",
     "model": "다마스",
@@ -2828,6 +2878,11 @@
     "brand": "기아",
     "model": "K7",
     "photo": "models/review-selected/daangn-971.png"
+  },
+  "1402": {
+    "brand": "쉐보레(국산)",
+    "model": "기타",
+    "photo": "models/review-selected/daangn-995.png"
   },
   "1404": {
     "brand": "쉐보레(국산)",
@@ -2928,6 +2983,11 @@
     "brand": "크라이슬러",
     "model": "300C",
     "photo": "models/review-selected/danawa-2957.png"
+  },
+  "1433": {
+    "brand": "르노코리아(삼성)",
+    "model": "SM7",
+    "photo": "models/review-selected/daangn-228.png"
   },
   "1436": {
     "brand": "현대",
@@ -3093,6 +3153,16 @@
     "brand": "벤츠",
     "model": "M클래스",
     "photo": "models/kr/21/1109.png"
+  },
+  "1512": {
+    "brand": "피아트",
+    "model": "124",
+    "photo": "models/review-selected/daangn-2711.png"
+  },
+  "1517": {
+    "brand": "재규어",
+    "model": "XK",
+    "photo": "models/review-selected/danawa-2565.png"
   },
   "1522": {
     "brand": "기아",
@@ -3369,6 +3439,11 @@
     "model": "K7",
     "photo": "models/kr/3/1174.png"
   },
+  "1601": {
+    "brand": "쉐보레(국산)",
+    "model": "기타",
+    "photo": "models/review-selected/daangn-998.png"
+  },
   "1602": {
     "brand": "BMW",
     "model": "2시리즈",
@@ -3634,6 +3709,11 @@
     "model": "스포티지",
     "photo": "models/review-selected/daangn-1574.png"
   },
+  "1676": {
+    "brand": "아우디",
+    "model": "A1",
+    "photo": "models/review-selected/daangn-1556.png"
+  },
   "1677": {
     "brand": "재규어",
     "model": "XE",
@@ -3658,6 +3738,11 @@
     "brand": "현대",
     "model": "쏠라티",
     "photo": "models/kr/49/1242.png"
+  },
+  "1685": {
+    "brand": "쉐보레(국산)",
+    "model": "기타",
+    "photo": "models/review-selected/daangn-997.png"
   },
   "1686": {
     "brand": "현대",
@@ -4049,6 +4134,11 @@
     "model": "이스케이프",
     "photo": "models/review-selected/daangn-858.png"
   },
+  "1809": {
+    "brand": "닛산",
+    "model": "리프",
+    "photo": "models/review-selected/daangn-1563.png"
+  },
   "1818": {
     "brand": "현대",
     "model": "마이티",
@@ -4113,6 +4203,11 @@
     "brand": "혼다",
     "model": "CR-V",
     "photo": "models/review-selected/daangn-2592.png"
+  },
+  "1832": {
+    "brand": "쉐보레(국산)",
+    "model": "레스타",
+    "photo": "models/review-selected/daangn-1000.png"
   },
   "1834": {
     "brand": "혼다",
@@ -4399,6 +4494,11 @@
     "model": "랭글러",
     "photo": "models/review-selected/danawa-3612.png"
   },
+  "1931": {
+    "brand": "현대",
+    "model": "에어로",
+    "photo": "models/review-selected/daangn-25.png"
+  },
   "1934": {
     "brand": "현대",
     "model": "아반떼",
@@ -4448,6 +4548,11 @@
     "brand": "람보르기니",
     "model": "우루스",
     "photo": "models/kr/11/1449.png"
+  },
+  "1949": {
+    "brand": "이베코",
+    "model": "데일리",
+    "photo": "models/review-selected/daangn-3041.png"
   },
   "1950": {
     "brand": "쉐보레(국산)",
@@ -4534,6 +4639,16 @@
     "model": "쏘울",
     "photo": "models/kr/3/1472.png"
   },
+  "1975": {
+    "brand": "시트로엥",
+    "model": "C",
+    "photo": "models/review-selected/danawa-3653.png"
+  },
+  "1978": {
+    "brand": "인피니티",
+    "model": "QX",
+    "photo": "models/review-selected/daangn-2730.png"
+  },
   "1979": {
     "brand": "KG모빌리티(쌍용)",
     "model": "코란도",
@@ -4619,6 +4734,11 @@
     "model": "540C",
     "photo": "models/review-selected/daangn-2977.png"
   },
+  "2014": {
+    "brand": "아우디",
+    "model": "Q8",
+    "photo": "models/review-selected/daangn-2851.png"
+  },
   "2015": {
     "brand": "알파로메오",
     "model": "줄리아",
@@ -4673,6 +4793,26 @@
     "brand": "스마트",
     "model": "로드스터",
     "photo": "models/review-selected/daangn-347.png"
+  },
+  "2063": {
+    "brand": "동펑",
+    "model": "C31 ",
+    "photo": "models/review-selected/danawa-3487.png"
+  },
+  "2064": {
+    "brand": "동펑",
+    "model": "C32",
+    "photo": "models/review-selected/danawa-3488.png"
+  },
+  "2065": {
+    "brand": "동펑",
+    "model": "C35",
+    "photo": "models/review-selected/danawa-3489.png"
+  },
+  "2067": {
+    "brand": "동펑",
+    "model": "펜곤 ix5 ",
+    "photo": "models/review-selected/daangn-2808.png"
   },
   "2069": {
     "brand": "스마트",
@@ -4853,6 +4993,11 @@
     "brand": "BMW",
     "model": "3시리즈",
     "photo": "models/review-selected/daangn-1138.png"
+  },
+  "2124": {
+    "brand": "벤츠",
+    "model": "CLK클래스",
+    "photo": "models/review-selected/danawa-2840.png"
   },
   "2125": {
     "brand": "BMW",
@@ -5334,6 +5479,11 @@
     "model": "컨버터블",
     "photo": "models/review-selected/daangn-1649.png"
   },
+  "2238": {
+    "brand": "미니",
+    "model": "로드스터",
+    "photo": "models/review-selected/daangn-386.png"
+  },
   "2239": {
     "brand": "미니",
     "model": "클럽맨",
@@ -5403,6 +5553,11 @@
     "brand": "닛산",
     "model": "알티마",
     "photo": "models/review-selected/daangn-2769.png"
+  },
+  "2267": {
+    "brand": "닛산",
+    "model": "큐브",
+    "photo": "models/review-selected/danawa-2889.png"
   },
   "2268": {
     "brand": "닛산",
@@ -5764,6 +5919,11 @@
     "model": "모델 Y",
     "photo": "models/review-selected/daangn-3038.png"
   },
+  "2372": {
+    "brand": "벤츠",
+    "model": "마이바흐 GLS클래스",
+    "photo": "models/review-selected/danawa-3823.png"
+  },
   "2373": {
     "brand": "쉐보레",
     "model": "트랙커",
@@ -5913,6 +6073,16 @@
     "brand": "현대",
     "model": "엑시언트",
     "photo": "models/review-selected/daangn-991.png"
+  },
+  "2414": {
+    "brand": "현대",
+    "model": "엑시언트",
+    "photo": "models/review-selected/daangn-991.png"
+  },
+  "2415": {
+    "brand": "현대",
+    "model": "엑시언트",
+    "photo": "models/review-selected/daangn-3027.png"
   },
   "2416": {
     "brand": "렉서스",
@@ -6068,6 +6238,11 @@
     "brand": "로터스",
     "model": "에미라",
     "photo": "models/review-selected/danawa-4081.png"
+  },
+  "2449": {
+    "brand": "폭스바겐",
+    "model": "T5 (트랜스포터)",
+    "photo": "models/review-selected/daangn-2937.png"
   },
   "2451": {
     "brand": "제네시스",
@@ -6373,6 +6548,11 @@
     "brand": "아우디",
     "model": "RS5",
     "photo": "models/review-selected/daangn-368.png"
+  },
+  "2541": {
+    "brand": "아우디",
+    "model": "RS5",
+    "photo": "models/review-selected/daangn-3121.png"
   },
   "2542": {
     "brand": "아우디",
@@ -6874,6 +7054,21 @@
     "model": "DS7",
     "photo": "models/review-selected/daangn-2715.png"
   },
+  "2736": {
+    "brand": "DS",
+    "model": "DS3",
+    "photo": "models/review-selected/daangn-695.png"
+  },
+  "2737": {
+    "brand": "DS",
+    "model": "DS4",
+    "photo": "models/review-selected/daangn-2511.png"
+  },
+  "2738": {
+    "brand": "DS",
+    "model": "DS5",
+    "photo": "models/review-selected/daangn-953.png"
+  },
   "2739": {
     "brand": "기아",
     "model": "셀토스",
@@ -7153,6 +7348,11 @@
     "brand": "기아",
     "model": "레이",
     "photo": "models/review-selected/daangn-3497.png"
+  },
+  "2807": {
+    "brand": "동펑",
+    "model": "리치",
+    "photo": "models/review-selected/danawa-4583.png"
   },
   "2808": {
     "brand": "BMW",
@@ -7474,6 +7674,11 @@
     "model": "M5",
     "photo": "models/kr/1/2049.png"
   },
+  "2881": {
+    "brand": "제네시스",
+    "model": "GV70",
+    "photo": "models/review-selected/daangn-3627.png"
+  },
   "2882": {
     "brand": "기아",
     "model": "타스만",
@@ -7488,6 +7693,11 @@
     "brand": "포르쉐",
     "model": "마칸",
     "photo": "models/kr/43/2053.png"
+  },
+  "2885": {
+    "brand": "KG모빌리티(쌍용)",
+    "model": "무쏘",
+    "photo": "models/review-selected/daangn-3651.png"
   },
   "2886": {
     "brand": "KG모빌리티(쌍용)",
@@ -7629,15 +7839,30 @@
     "model": "아이오닉6",
     "photo": "models/review-selected/daangn-3712.png"
   },
+  "2922": {
+    "brand": "BMW",
+    "model": "iX",
+    "photo": "models/review-selected/danawa-4708.png"
+  },
   "2923": {
     "brand": "아우디",
     "model": "A6 e-트론",
     "photo": "models/review-selected/daangn-3717.png"
   },
+  "2925": {
+    "brand": "르노",
+    "model": "세닉",
+    "photo": "models/review-selected/daangn-3701.png"
+  },
   "2926": {
     "brand": "아우디",
     "model": "S6 e-트론",
     "photo": "models/review-selected/daangn-3718.png"
+  },
+  "2927": {
+    "brand": "르노코리아(삼성)",
+    "model": "세닉",
+    "photo": "models/review-selected/daangn-3701.png"
   },
   "2928": {
     "brand": "기아",
@@ -7719,6 +7944,11 @@
     "model": "무쏘",
     "photo": "models/review-selected/danawa-4766.png"
   },
+  "2953": {
+    "brand": "애스턴마틴",
+    "model": "밴티지",
+    "photo": "models/review-selected/danawa-4179.png"
+  },
   "2955": {
     "brand": "제네시스",
     "model": "GV60",
@@ -7773,6 +8003,11 @@
     "brand": "아우디",
     "model": "A6",
     "photo": "models/review-selected/daangn-3770.png"
+  },
+  "2968": {
+    "brand": "현대",
+    "model": "스타리아",
+    "photo": "models/review-selected/daangn-3772.png"
   },
   "2969": {
     "brand": "현대",
@@ -7834,6 +8069,16 @@
     "model": "네비게이터",
     "photo": "models/review-selected/daangn-3790.png"
   },
+  "2992": {
+    "brand": "볼보",
+    "model": "ES90",
+    "photo": "models/review-selected/daangn-3792.png"
+  },
+  "2994": {
+    "brand": "볼보",
+    "model": "ES90",
+    "photo": "models/review-selected/daangn-3792.png"
+  },
   "2995": {
     "brand": "현대",
     "model": "아반떼",
@@ -7844,6 +8089,16 @@
     "model": "아반떼",
     "photo": "models/review-selected/daangn-3793.png"
   },
+  "3001": {
+    "brand": "렉서스",
+    "model": "ES",
+    "photo": "models/review-selected/daangn-3801.png"
+  },
+  "3002": {
+    "brand": "렉서스",
+    "model": "ES",
+    "photo": "models/review-selected/daangn-3802.png"
+  },
   "3005": {
     "brand": "벤츠",
     "model": "CLA클래스",
@@ -7853,6 +8108,11 @@
     "brand": "벤츠",
     "model": "GLC클래스",
     "photo": "models/review-selected/daangn-3791.png"
+  },
+  "3010": {
+    "brand": "벤츠",
+    "model": "GLB클래스",
+    "photo": "models/review-selected/danawa-4764.png"
   },
   "3011": {
     "brand": "벤츠",

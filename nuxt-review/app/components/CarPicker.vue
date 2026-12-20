@@ -2,6 +2,7 @@
 // 전체 화면, 머리 뒤로 = 한 단계 앞으로, 첫 단계에서 뒤로 = 닫기. Esc도 같다.
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from "vue";
 import { useRuntimeConfig } from "#app";
+import gradeFuels from "../data/review-powertrains.json";
 import images from "../data/review-photos.json";
 import Ico from "./Ico.vue";
 import { IC } from "../lib/icons";
@@ -115,9 +116,16 @@ const valid = computed(() => !!year.value && grade.value?.years.includes(Number(
 function confirmYear() {
   const g = grade.value, model = generation.value;
   if (!g || !model || !valid.value) return;
-  const fuel = model.name + " " + g.name;
-  const powertrain = /EREV|연장형/i.test(fuel) ? "erev" : /PHEV|플러그인/i.test(fuel) ? "phev"
-    : /하이브리드|HEV/i.test(fuel) ? "hybrid" : /전기|\bEV\b/i.test(fuel) ? "ev" : "ice";
+  const key = [model.id, g.levelId, g.id].join(":");
+  const fuel = (gradeFuels as Record<string, string>)[key];
+  const label = model.name + " " + g.name;
+  // The catalog groups plug-in variants under hybrid. Preserve explicit subtypes.
+  const powertrain = fuel === "ev" ? "ev"
+    : /EREV|연장형/i.test(label) ? "erev"
+    : /PHEV|플러그인/i.test(label) ? "phev"
+    : fuel === "hybrid" || fuel === "ice" ? fuel
+    : /하이브리드|HEV/i.test(label) ? "hybrid"
+    : /전기|일렉트릭|(?:^|[^a-z])EV(?:[0-9]|[^a-z]|$)/i.test(label) ? "ev" : "ice";
   const art = all.find(c => c.brand === brand.value && c.model === group.value?.name);
   emit("pick", {id:model.id, brand:brand.value, model:model.name, trim:year.value+" "+g.name, powertrain,
     brandLogo:art?.brandLogo ?? "", photo:photos[model.id]?.photo ?? "", groupId:group.value?.id, levelId:g.levelId, gradeId:g.id, modelYear:Number(year.value), makerId:maker.value?.id});
