@@ -7,7 +7,7 @@ description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bo
 
 네덜란드판과 함께 판을 고르는 입구는 `bobae-as24-nl-be-edit`이고, 이 스킬은 벨기에판 세부(원본 특징·확정 값 위치·낡은 값)를 맡는다. 분위기·속도감으로 보여 주는 판이다. 사양·가격을 또박또박 보여 줄 때는 네덜란드판(`bobae-as24-nl-caption-edit`), 컷마다 기능 설명은 나세르판(`bobae-feature-cut-shorts`)을 쓴다. 숏폼 전체 흐름은 `bobae-shortform-pipeline`.
 
-이 스킬은 숫자를 새로 정하지 않는다. 숫자는 `scripts/shortform/be_locked_rules.json`에만 있고, 이 문서와 다르면 그 파일이 맞다. 확인 기준: 2026-12-21, main 1eefffb05, 규칙 파일 v1.1(2026-11-22), 판 잠금 v1.3(2026-11-24).
+이 스킬은 숫자를 새로 정하지 않는다. 숫자는 `scripts/shortform/be_locked_rules.json`에만 있고, 이 문서와 다르면 그 파일이 맞다. 확인 기준: 2026-12-21, main 1eefffb05, 규칙 파일 v1.1(2026-11-22), 판 잠금 v1.4(2026-12-21).
 
 ## 1. 벨기에 원본은 이렇게 생겼다 (분석만, 원본은 쓰지 않음)
 근거: `docs/shortform/as24-nl-be-edit-manual-v4.md` 1~5장(벨기에 100편).
@@ -39,7 +39,7 @@ description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bo
 | 칩 반시계 2.7°, 붓 테이프 5.7° | 매뉴얼 v4 6장 | 기울기 0(첫 컷 브랜드 판만 예외) |
 | 노랑 `#EEEF05`·`#F7EC38`, 자막 높이 64%·67% | 매뉴얼 v4·교본 v3·자막 규칙 v2 | 규칙 파일 값 |
 | 효과음 「음악 있으면 1번·한 종류·팝 20% 최대 3번·간격 1.0초」 | 매뉴얼 v4 6장, `bobae-be-rules-lock`, `as24-style-sfx` | 2026-11-22 폐지, 규칙 파일 sfx |
-| (낡은 값 아님 — 문서끼리 엇갈림) 기준 영상 | 판 잠금 `edition_lock.json`(11-24)·`release_checklist.py` = G350 v13, `SKILLS-INDEX.md`·`bobae-shortform-pipeline` = G350 버전 1(v13 + 번호판·안전영역 3곳 수정) | 사용자 정리 전까지 둘 다와 비교 |
+| 기준 영상 G350 v13 | 옛 판 잠금·옛 `release_checklist.py`, 매뉴얼 v4 12장 이전 판 | G350 버전 1 `public/shortform-samples/g350-v1/g350-v1.mp4`(v13 + 번호판·안전영역 3곳 수정). 판 잠금 v1.4(2026-12-21)에 반영, v13은 기록 |
 
 ## 4. 소재에 따라 갈래를 고른다
 | 소재 | 판 | 렌더러 | 세부 스킬 |
@@ -63,7 +63,7 @@ description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bo
 ## 6. 출고 전 검사 — 통과 전에는 전달하지 않는다
 1. `python3 scripts/shortform/edit_gate.py post 영상.mp4 --plates` (번호판을 칩이 덮지 않는지)
 2. `python3 scripts/shortform/check_be.py 영상.mp4`
-3. 영상판: `python3 scripts/shortform/release_checklist.py 영상.mp4`(기본 v13) — 종료 코드 0, 체크리스트와 나란히 그림을 보고에 붙인다. 버전 1과도 보려면 `--golden public/shortform-samples/g350-v1/g350-v1.mp4`로 한 번 더.
+3. 영상판: `python3 scripts/shortform/release_checklist.py 영상.mp4`(기본 기준 = 버전 1) — 종료 코드 0, `영상.mp4.checklist.md`와 나란히 그림 `영상.mp4.golden.png`를 보고에 붙인다.
 4. 사진판: 같은 시각 화면을 뽑아 기준 사진판(콰트로포르테 v6 등)과 나란히 눈으로 본다.
 
 1·2만 통과하면 「규칙 통과」, 3·4까지 통과해야 「품질 통과」라고 보고한다.
@@ -71,7 +71,6 @@ description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bo
 ## 7. 알려진 공백 (이것을 「통과」로 보고하지 않는다)
 - 사진판 칩 칠이 옛 방식이고, 사진판에는 `.plan.json` 사실 검사가 없다.
 - 벨기에식 나눔 화면·빈 띠 먼저 깔리는 등장은 아직 구현하지 않았다.
-- 기준 영상이 v13(판 잠금)과 버전 1(스킬 목록) 두 곳에 갈려 있다.
 - `sag_reel_v1.py`의 주석은 아직 「영상 매물 판은 listing_video_render.py 하나」라고 적혀 있다(11-23 판 잠금에서 g350_v8_render로 되돌림, 주석만 낡음).
 
 ## 8. 금지

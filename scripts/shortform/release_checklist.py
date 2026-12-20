@@ -7,7 +7,7 @@
 사용:
   python3 scripts/shortform/release_checklist.py 영상.mp4 [--golden 기준.mp4] [--accept '문구=이유' ...]
 출력:
-  영상.mp4.checklist.md  (항목표)  ·  영상.mp4.v13.png (기준 영상과 같은 비율 시각 나란히)
+  영상.mp4.checklist.md  (항목표)  ·  영상.mp4.golden.png (기준 영상 G350 버전 1과 같은 비율 시각 나란히)
   자동 실패가 하나라도 있으면 종료 코드 1 → 전달·배포 금지.
 --accept: 사람이 화면을 직접 보고 오탐으로 판단한 실패만. 이유가 체크리스트에 그대로 남는다.
 """
@@ -15,7 +15,7 @@ import argparse, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..', '..'))
-GOLD = os.path.join(REPO, 'public', 'shortform-samples', 'g350-v13', 'g350-v13.mp4')
+GOLD = os.path.join(REPO, 'public', 'shortform-samples', 'g350-v1', 'g350-v1.mp4')   # 기준 = G350 버전 1(2026-12-21, v13은 기록)
 
 # 매뉴얼 항목 → 어느 검사 줄이 그 항목을 보는지(문구 일부). 사람 확인은 검사 줄이 없는 항목.
 ITEMS = [
@@ -36,9 +36,9 @@ ITEMS = [
     ('칩·자막 안전영역 · 아래 20% 비움', 'edit_gate', '안전영역'),
     ('음성↔자막 시간축 ±40ms', 'edit_gate', '시간축'),
     ('칩이 번호판을 덮지 않음', 'edit_gate', '번호판'),
-    ('첫 화면이 차 전체(정면·3/4)', None, 'v13 비교 시트 첫 칸'),
-    ('말하는 부위 = 화면 부위', None, 'v13 비교 시트 + 칩 화면'),
-    ('길이 v13 ±10%', 'self', 'length'),
+    ('첫 화면이 차 전체(정면·3/4)', None, '기준 비교 시트 첫 칸'),
+    ('말하는 부위 = 화면 부위', None, '기준 비교 시트 + 칩 화면'),
+    ('길이 기준 ±10%', 'self', 'length'),
     ('사실: 매물 정보·화면에 있는 것만(「무사고」·지어낸 수치 없음)', None, '대본·칩 글자'),
 ]
 
@@ -57,7 +57,7 @@ def dur(p):
 def sheet(video, gold, out, n=9):
     from PIL import Image, ImageDraw
     dv, dg = dur(video), dur(gold); tiles = []
-    for name, p, d in (('우리', video, dv), ('v13', gold, dg)):
+    for name, p, d in (('우리', video, dv), ('기준', gold, dg)):
         row = []
         for i in range(n):
             t = d * (i + 0.5) / n; f = out + f'.{name}{i}.png'
@@ -85,14 +85,14 @@ def main():
         with open(tmp, 'wb') as f: subprocess.run(['git', '-C', REPO, 'show', 'HEAD:' + os.path.relpath(a.golden, REPO)], stdout=f)
         if os.path.getsize(tmp) > 0: a.golden = tmp
     dv, dg = dur(v), dur(a.golden) if os.path.exists(a.golden) else None
-    if dg: sheet(v, a.golden, v + '.v13.png')
+    if dg: sheet(v, a.golden, v + '.golden.png')
     rows, fails = [], 0
     for name, src, key in ITEMS:
         if src is None:
             rows.append((name, '사람 확인', key)); continue
         if src == 'self':
             okl = dg and abs(dv - dg) <= 0.10 * dg
-            st = '✓' if okl else '✗'; note = f'{dv:.1f}초 (v13 {dg:.1f}초)' if dg else '기준 영상 없음'
+            st = '✓' if okl else '✗'; note = f'{dv:.1f}초 (기준 {dg:.1f}초)' if dg else '기준 영상 없음'
             fails += st == '✗'; rows.append((name, st, note)); continue
         pats = key.split('|'); hit = [l for l in lines[src] if any(p in l for p in pats)]
         if not hit: rows.append((name, '검사 줄 없음', f'{src}가 이 항목을 출력하지 않음 → 사람 확인')); continue
@@ -108,7 +108,7 @@ def main():
     for l in extra: fails += 1; rows.append(('(항목표 밖)', '✗', l[2:][:300]))
     md = [f'# 출고 체크리스트 — {os.path.basename(v)}', '', f'자동 실패 {fails}건 · 기준 영상 {os.path.basename(a.golden)}', '',
           '| 항목 | 결과 | 근거 |', '|---|---|---|'] + [f'| {n} | {s} | {t} |' for n, s, t in rows]
-    if dg: md += ['', f'v13 나란히: `{os.path.basename(v)}.v13.png` (위 우리 · 아래 v13, 같은 비율 시각 9장) — 「사람 확인」 항목은 이 시트로 본다']
+    if dg: md += ['', f'기준 나란히: `{os.path.basename(v)}.golden.png` (위 우리 · 아래 기준 버전 1, 같은 비율 시각 9장) — 「사람 확인」 항목은 이 시트로 본다']
     open(v + '.checklist.md', 'w').write('\n'.join(md) + '\n')
     print('\n'.join(md))
     sys.exit(1 if fails else 0)
