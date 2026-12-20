@@ -5,7 +5,7 @@ description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bo
 
 # 오토스카우트24 벨기에판 편집 (bobae_be)
 
-네덜란드판과 함께 판을 고르는 입구는 `bobae-as24-nl-be-edit`이고, 이 스킬은 벨기에판 세부(원본 특징·확정 값 위치·낡은 값)를 맡는다. 분위기·속도감으로 보여 주는 판이다. 사양·가격을 또박또박 보여 줄 때는 네덜란드판(`bobae-as24-nl-caption-edit`), 컷마다 기능 설명은 나세르판(`bobae-feature-cut-shorts`)을 쓴다. 숏폼 전체 흐름은 `bobae-shortform-pipeline`.
+네덜란드판과 함께 판을 고르는 입구는 `bobae-as24-nl-be-edit`이고, 이 스킬은 벨기에판 세부(원본 특징·확정 값 위치·낡은 값)를 맡는다. 분위기·속도감으로 보여 주는 판이다. 사양·가격을 또박또박 보여 줄 때는 네덜란드판(`bobae-as24-nl-be-edit` — 옛 `bobae-as24-nl-caption-edit`는 비교용 렌더러를 출고처럼 안내해 낡음), 컷마다 기능 설명은 나세르판(`bobae-feature-cut-shorts`)을 쓴다. 숏폼 전체 흐름은 `bobae-shortform-pipeline`.
 
 이 스킬은 숫자를 새로 정하지 않는다. 숫자는 `scripts/shortform/be_locked_rules.json`에만 있고, 이 문서와 다르면 그 파일이 맞다. 확인 기준: 2026-12-21, main 02c156910, 규칙 파일 v1.1(2026-11-22), 판 잠금 v1.4(2026-12-21). 저장소 사본: `shortform-kit/skills/bobae-as24-be-edit/SKILL.md`(바꾸면 둘 다 고침).
 
@@ -55,7 +55,7 @@ description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bo
 1. 사실: 매물 원장 값만(제조사·모델·연식·연료·주행·가격·옵션). 코드네임은 BMW·벤츠·포르쉐만. 「무사고」 단정·할부 금액·지어낸 수치 금지. 번호판은 가리지 않고 개인 연락처만 가린다. 영상판은 `video_listing/job_fact_check.py`, 사진판은 초안 `photo_listing/sag_auto.py` · 사실 검사 `photo_listing/fact_check.py`.
 2. 대본: 한 문장 = 한 부위 = 그 부위 장면 = 칩 하나. 30초 안팎(영상판은 기준 영상 길이 ±10%).
 3. 음성: ElevenLabs 1회 생성(판 잠금의 목소리·모델). 받아쓰기는 시각만, 글자는 대본 글자.
-4. 시작 관문: `python3 scripts/shortform/edit_gate.py pre <판> <렌더러>`.
+4. 시작 관문: `python3 scripts/shortform/check_be.py --code`(렌더 코드 값 = 규칙 파일) → `python3 scripts/shortform/edit_gate.py pre <판> <렌더러>`.
 5. 장면: 영상판은 말하는 부위가 보이는 구간을 골라 잘라 붙인다(원본 순서·길이 그대로 금지). 첫 화면은 차 전체.
 6. 렌더 → 영상 옆 `영상.mp4.plan.json`.
 7. 검사(6장).
@@ -63,10 +63,10 @@ description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bo
 ## 6. 출고 전 검사 — 통과 전에는 전달하지 않는다
 1. `python3 scripts/shortform/edit_gate.py post 영상.mp4 --plates` (번호판을 칩이 덮지 않는지)
 2. `python3 scripts/shortform/check_be.py 영상.mp4`
-3. 영상판: `python3 scripts/shortform/release_checklist.py 영상.mp4`(기본 기준 = 버전 1) — 종료 코드 0, `영상.mp4.checklist.md`와 나란히 그림 `영상.mp4.golden.png`를 보고에 붙인다.
+3. 영상판: `python3 scripts/shortform/release_checklist.py 영상.mp4`(기본 기준 = 버전 1). 이 한 번이 1·2를 함께 돌린다. 종료 코드 0은 자동 항목만 통과했다는 뜻이고, 표의 「사람 확인」 항목(첫 화면이 차 전체 · 말하는 부위 = 화면 부위 · 사실만)은 `영상.mp4.golden.png`를 사람이 보고 판정한다. 체크리스트와 그림을 보고에 붙인다.
 4. 사진판: 판 잠금 `checks` 순서대로 `photo_listing/check_cfg.py` → `fact_check.py` → `check_render.py`, 그리고 기준 영상 서울오토갤러리 E250 자동판(02aed754a)과 같은 시각 화면을 나란히 본다. `release_checklist.py`는 영상판 기준이라 쓰지 않는다.
 
-1·2만 통과하면 「규칙 통과」, 3·4까지 통과해야 「품질 통과」라고 보고한다.
+1·2만 통과하면 「규칙 통과」, 영상판은 3(사람 확인 포함), 사진판은 4까지 통과해야 「품질 통과」라고 보고한다.
 
 ## 7. 알려진 공백 (이것을 「통과」로 보고하지 않는다)
 - 사진판 칩 칠이 옛 방식이다(`shortform-kit/README.md` 10장).

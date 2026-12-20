@@ -25,7 +25,7 @@ description: "보배드림 사진만 있는 딜러 매물(조이모터스 등)�
 6. **설정(cfg.py)**: mkcfg.py에 차량별 dict 작성 — `OUT`, `HOOK=(제조사, 모델, '등록월 · 주행')`, `FIT`(차 전체를 맞춤 표시할 가로 사진 번호), `WHOOSH_AT`(휙 효과음 컷 2개), `MARKS`(칩별 이모지), `EXTRA_CHIPS`, `CUTS` 튜플 = (사진번호, 부위, 첫 어절번호, 자막어절[(글자,번호)…, '|'로 줄 나눔], 칩(글자,어절번호) 또는 None, 넘김, 켄번스(가로시작, 가로끝, 확대시작, 확대끝, 세로중심)).
 7. **확인**: `python3 common.py <차폴더> --plan` → plan.json(컷 시작·끝·칩). `python3 still.py <차폴더> 시각들…` → 정지컷 시트로 칩·자막 겹침·차 잘림 확인.
 8. **렌더**: `python3 common.py <차폴더>` (1080×1920·30fps). 영상 옆에 `영상.mp4.plan.json`(판 ED-PHOTO·쓴 기법)이 남는다.
-9. **검사**: `python3 scripts/shortform/check_be.py <영상>` — `통과` 전에는 전달하지 않는다. 부위 이름표는 공용 `scripts/shortform/auto/photo_tagger.py`(SigLIP 2, 2026-11-22 CLIP에서 교체), 계기판 숫자는 `odometer.py`(RapidOCR 3.x · PP-OCRv6).
+9. **검사**: 판 잠금 ED-PHOTO `checks` 순서 `photo_listing/check_cfg.py` → `fact_check.py` → `check_render.py`, 그리고 `python3 scripts/shortform/edit_gate.py post <영상> --plates` · `python3 scripts/shortform/check_be.py <영상>` — 모두 `통과` 전에는 전달하지 않는다. 기준 영상은 서울오토갤러리 E250 자동판(02aed754a). 부위 이름표는 공용 `scripts/shortform/auto/photo_tagger.py`(SigLIP 2, 2026-11-22 CLIP에서 교체), 계기판 숫자는 `odometer.py`(RapidOCR 3.x · PP-OCRv6).
 
 ## 렌더 규칙 (common.py)
 - 컷 시작 = 첫 어절의 실제 소리 시작(받아쓰기 시작에서 -32dB 넘는 첫 지점으로 당김) − 0.12초. 끝에 0.5초 여유 + 끝 화면 2초.
