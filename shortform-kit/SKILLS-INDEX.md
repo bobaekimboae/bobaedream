@@ -36,6 +36,7 @@ G350 이전 판(v09 · v10 · v11)은 `public/shortform-samples/g350-v09~v11/`�
 | S13 | **sheet-shorts-to-drive** | 시트의 쇼츠 URL → 드라이브 저장 → 시트에 링크 | 11-08 | AS24 NL · BE 200편 수집 |
 | S15 | **bobae-as24-be-edit** | 벨기에판 세부: 원본 특징 · 확정 값 위치 · 낡은 값 정리 · 영상/사진 갈래 · 출고 검사 (판 고르기 입구는 bobae-as24-nl-be-edit) | 12-21 | — |
 | S16 | **bobae-as24-nl-be-edit** | 네덜란드·벨기에 판 고르기 입구: 출고 렌더러 vs 비교용(sag_reel_v1) · 값 위치 · 판별 출고 검사 | 12-21 | — |
+| S17 | **bobae-shortform-cards** | 독립 카드 컷(차량 정보·성능점검·보험이력·제원·가격 인하): report_cut · 말하기 루틴 · cfg · 카드 효과음 · 사실 검사 | 12-21 | — |
 
 ## 2. 규칙 파일(값의 단일 기준)
 
