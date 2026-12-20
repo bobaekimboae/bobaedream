@@ -282,8 +282,8 @@ const open = (r: Review) => {
         <svg viewBox="0 0 144 130" width="144" height="130" aria-hidden="true">
           <ellipse cx="72" cy="115" rx="60" ry="9" fill="#eeeef2"/>
           <path d="M18 65 73 45 127 65 72 86Z" fill="#887655"/>
-          <path d="M32 67V44L45 26H95L110 44V67Z" fill="#ffca34"/>
-          <path d="M40 44 50 31H90L101 44Z" fill="#474b58"/>
+          <path d="M32 67V44L45 26H95L110 44V67Z" fill="#222"/>
+          <path d="M40 44 50 31H90L101 44Z" fill="#94baf7"/>
           <circle cx="46" cy="56" r="6" fill="white"/><circle cx="95" cy="56" r="6" fill="white"/>
           <path d="M18 65 72 84V122L22 102Z" fill="#ead7af"/><path d="M72 84 127 65 123 102 72 122Z" fill="#c8ae7e"/>
           <path d="M18 65 72 84 56 98 3 78ZM72 84 127 65 141 78 88 98Z" fill="#fae8c6"/>
@@ -323,23 +323,23 @@ const open = (r: Review) => {
 <style scoped>
 .review-empty { text-align:center; min-height:55dvh; padding-top:clamp(80px,22dvh,200px); color:#343741; font-size:14px; background:white; }
 .review-empty p { margin:22px 0 0; }
-.review-empty button { min-height:44px; color:#1552a4; }
-.rcard__body mark { color:inherit; font-weight:700; background:#ffedba; }
+.review-empty button { min-height:44px; color:#306BD9; }
+.rcard__body mark { color:inherit; font-weight:700; background:#e4eeff; }
 .tags button.on { color:#253753; background:#eaf2ff; border-color:#eaf2ff; }
 .score-note { margin:0 12px 10px; color:#646b77; font-size:12px; }
 .filters__model { max-width:calc(100% - 136px); min-width:0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; text-align:left; }
-.filters__model.selected { color:#a95100; }
+.filters__model.selected { color:#306BD9; }
 .switch { flex:none; min-height:40px; }
-.switch input:checked + i { background:#ffca28; }
-.switch input:focus-visible + i { outline:2px solid #1552a4; }
+.switch input:checked + i { background:#222; }
+.switch input:focus-visible + i { outline:2px solid #306BD9; }
 .year-tabs { display:flex; overflow-x:auto; padding:0 12px; border-top:1px solid #eee; }
 .year-tabs button { flex:none; min-width:60px; height:44px; color:#515665; }
 .year-tabs button[aria-pressed="true"] { font-weight:700; color:#17181b; border-bottom:3px solid; }
 .trim-opt { display:grid; gap:6px; padding-block:14px; overflow-wrap:anywhere; }
 .trim-opt small { color:#666e7a; }
 .other-model { padding:16px; font-size:14px; background:#f6f7fa; }
-.owner-badge { margin-left: 4px; padding: 1px 4px; border-radius: 4px; color: #1552a4; background: #edf5ff; font-size: 12px; }
-.score:has(.score__bars) { grid-template-columns: minmax(96px, 28%) minmax(0, 1fr); padding: 12px; background: #f8f9fc; }
+.owner-badge { margin-left: 4px; padding: 1px 4px; border-radius: 4px; color: #306BD9; background: #edf5ff; font-size: 12px; }
+.score:has(.score__bars) { grid-template-columns: minmax(96px, 28%) minmax(0, 1fr); margin-inline:12px; padding:12px 6px; background:#fcfcfe; border-radius:6px; }
 .score__main { column-gap: 4px; }
 .score__bars { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, 18px); column-gap: 8px; }
 .score__bars li:nth-child(n) { grid-column: auto; grid-template-columns: auto auto minmax(8px,1fr); margin: 0; gap: 3px; }
@@ -350,7 +350,6 @@ const open = (r: Review) => {
 .sorts { padding-block: 12px; }
 .sorts button { height: 28px; padding-inline: 12px; }
 .list { background:#fff; }
-.score:has(.score__bars) { margin-inline:12px; padding:12px 6px; background:#fcfcfe; border-radius:6px; }
 .score__rank { gap:6px; flex-wrap:wrap; padding:6px 12px 4px; }
 .score__rank button { min-height:28px; font-size:12px; }
 .tags__more { min-height:40px; height:40px; }
@@ -361,7 +360,7 @@ const open = (r: Review) => {
 .rcard__who span { flex-wrap:wrap; }
 .rcard__score { margin:6px 15px 0; font-size:12px; }
 .rcard__date { margin:12px 16px 0; line-height:16px; font-size:12px; }
-.rcard__who .follow { color:#a95400; background:transparent; min-height:40px; }
+.rcard__who .follow { color:#306BD9; background:transparent; min-height:40px; }
 .rcard__who .follow.on { color:#646b77; }
 .rcard__body { font-size:16px; line-height:25.33px; overflow-wrap:anywhere; }
 /* 384px reference: 324px strip, a separate 171×113 frame for one image. */
@@ -372,9 +371,9 @@ const open = (r: Review) => {
 .rcard__imgs.single img { aspect-ratio:171/113; }
 .extra { position:absolute; inset:0 0 0 auto; width:calc((100% - 4px)/3); display:grid; place-items:center; background:#0006; color:#fff; font-size:16px; font-weight:600; }
 .rcard__act { min-height:40px; height:auto; margin-inline:12px; gap:16px; flex-wrap:wrap; font-size:13px; }
-.rcard__act .vote { height:26px; background:#fff6d9; }
+.rcard__act .vote { height:26px; background:#f0f4fc; }
 .rcard__act .vote button { min-width:40px; min-height:40px !important; }
-.fab { background:#fc3; color:#17181b; height:48px; min-width:145px; justify-content:center; border-radius:24px; box-shadow:0 4px 12px #3925001a; }
+.fab { background:#222; color:white; height:48px; min-width:145px; justify-content:center; border-radius:24px; box-shadow:0 4px 12px #2222221a; }
 .basis,.empty button { padding:12px 16px; font-size:14px; }
 .empty button { color:#2658a4; }
 </style>

@@ -65,15 +65,7 @@ class PostController
         $request->setUserResolver(fn () => $viewer);
         $post->increment('views');
         $res = self::resource($board);
-        $data = (new $res($post->load(self::relations($board))))->resolve($request);
-        if ($board === Board::Review) {
-            // Only the review detail needs full threads. Keep feed previews bounded.
-            $parents = $post->commentList->load('replies.author');
-            $thread = $parents->flatMap(fn ($parent) => [$parent, ...$parent->replies]);
-            $data['commentList'] = \App\Http\Resources\CommentResource::collection($thread)->resolve($request);
-        }
-
-        return response()->json(['data' => $data]);
+        return response()->json(['data' => (new $res($post->load(self::relations($board))))->resolve($request)]);
     }
 
     /** POST /api/community/review/posts — 등록하면 같은 게시판 임시저장을 지운다 */

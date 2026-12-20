@@ -133,7 +133,7 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
       </div>
     </section>
 
-    <CarPicker v-if="picker" title="브랜드 선택" @close="picker = false" @pick="car = $event; picker = false" />
+    <CarPicker v-if="picker" title="제조사 선택" @close="picker = false" @pick="car = $event; picker = false" />
     <Sheet v-if="sheet === 'city'" title="지역" @close="sheet = ''">
       <div class="opt-grid"><button v-for="c in SIDO" :key="c" type="button" :class="{ on: v.city === c }" @click="v.city = c; sheet = ''">{{ c }}</button></div>
     </Sheet>

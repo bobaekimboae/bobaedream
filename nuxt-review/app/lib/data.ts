@@ -21,7 +21,7 @@ export type FuelPost = {
   city: string; odometer: number; fuel: number | null; energy: number | null; range: number | null; temperature: number | null; ownerYears: number;
   commentList: Comment[]; mine?: boolean; can?: { update: boolean; delete: boolean; report: boolean };
 };
-export type CarModel = { id: string; brand: string; model: string; trim: string; powertrain: Powertrain; brandLogo: string; photo: string };
+export type CarModel = { makerId?: string; groupId?: string; levelId?: string; gradeId?: string; modelYear?: number; id: string; brand: string; model: string; trim: string; powertrain: Powertrain; brandLogo: string; photo: string };
 
 const KEY_REVIEW = "bbm-nuxt-review-posts-v1";
 const KEY_FUEL = "bbm-nuxt-fuel-posts-v1";
