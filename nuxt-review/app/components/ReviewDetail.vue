@@ -100,7 +100,7 @@ const del = async () => {
   <main v-else-if="r" class="rdet">
     <header class="rdet__head" :class="{ solid }">
       <button type="button" class="hicon" aria-label="뒤로" @click="back"><Ico :src="IC.back" /></button>
-      <span v-if="solid" class="rdet__mini"><img :src="avatarUrl(r.avatar)" alt="" /><b>{{ r.author }}</b></span>
+      <span v-if="solid" class="rdet__mini"><img :src="avatarUrl(r.avatar)" alt="" /><span><b>{{ r.author }}</b><small>{{ r.model }} {{ r.owner ? "오너" : "시승" }}</small></span></span>
       <button v-if="solid && !(r.can?.delete ?? r.mine)" class="follow" :aria-pressed="!!R.follow[r.author]" @click="toggle('follow', r.author)">{{ R.follow[r.author] ? "팔로잉" : "+ 팔로우" }}</button>
       <span class="sp" />
       <button type="button" class="hicon" aria-label="게시판 검색" @click="browse(true)"><Ico :src="IC.search" /></button>
@@ -192,7 +192,7 @@ const del = async () => {
 .rdet__date { line-height:16px; }
 .rdet__head:not(.solid) { background:linear-gradient(125deg,#555862,#42444d); }
 .rdet :deep(.dbar) { height:calc(48px + env(safe-area-inset-bottom)); }
-.rdet :deep(.dbar__input) { height:36px; }
+.rdet :deep(.dbar__input) { height:44px; border-block:4px solid transparent; background-clip:padding-box; }
 .rdet :deep(.dbar__btn) { min-width:44px; height:44px; padding-top:2px; }
 .rdet__grid { display:flex; flex-wrap:wrap; gap:6px 12px; }
 .rdet__grid dt { white-space:nowrap; }
@@ -208,7 +208,14 @@ const del = async () => {
 .rdet__dark { background:linear-gradient(125deg,#555862,#383943 70%,#2d2e35); }
 .rdet__mini { min-width:0; max-width:40%; }
 .rdet__mini b,.related strong,.related small { display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.rdet__head .follow { flex:none; color:#c45b00; }
+.rdet__head { gap:4px; }
+.rdet__head.solid .sp { display:none; }
+.rdet__head.solid .rdet__mini { flex:1; max-width:none; }
+.rdet__mini > span { min-width:0; }
+.rdet__mini b { font-size:14px; line-height:18px; }
+.rdet__mini small { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:#697282; font-size:11px; }
+.rdet__head .follow { flex:none; color:#242527; min-height:40px; padding:0 9px; font-size:13px; background:linear-gradient(#fc3,#fc3) center/100% 26px no-repeat; }
+.rdet__head .follow[aria-pressed="true"] { background:transparent; color:#646b77; }
 .rdet__board { min-height:129px; padding:16px 12px; background:repeating-linear-gradient(45deg,#ffffff05 0 2px,transparent 2px 5px),#20212788; }
 .rdet__board.compact { min-height:104px; }
 .compact .rdet__grid { gap:6px; }
@@ -232,9 +239,9 @@ const del = async () => {
 .related { padding:16px; border-bottom:8px solid #f5f6fa; }
 .related h2 { margin:0 0 6px; font-size:17px; }
 .related button { padding:10px 0; font-size:14px; }
-.related img { width:96px; height:72px; object-fit:cover; border-radius:5px; }
+.related img { flex:none; width:96px; height:96px; object-fit:cover; border-radius:5px; }
 .related span { min-width:0; }
-.related strong { font-size:16px; font-weight:500; margin-bottom:6px; }
+.related strong { display:-webkit-box; white-space:normal; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow-wrap:anywhere; font-size:16px; line-height:22px; font-weight:500; margin-bottom:6px; }
 .related b { color:#9b5900; }
 .related small { margin-top:6px; color:#656a76; }
 </style>

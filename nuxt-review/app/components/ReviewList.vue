@@ -19,7 +19,7 @@ const all = computed(() => allRef.value);
 // 상세에서 뒤로 올 때만 해당 목록의 조건을 복원한다. 스크롤은 route.ts가 담당한다.
 type ListState = {
   model: string; trim?: string; trimYear?: number; ownerOnly: boolean; sort: "all" | "new" | "bad" | "like";
-  tag: string; tagsOpen: boolean; q: string; search?: boolean;
+  scrollY?: number; tag: string; tagsOpen: boolean; q: string; search?: boolean;
 };
 const saved: ListState | undefined = window.history.state?.reviewList;
 const model = ref(saved?.model ?? "");
@@ -171,7 +171,16 @@ onMounted(() => {
   if (tagBox.value) observer.observe(tagBox.value);
   void document.fonts.ready.then(measureTags);
 });
-onBeforeUnmount(() => observer?.disconnect());
+// The router restores before an asynchronous feed has any height.
+let restoreFrame = 0;
+let pendingY = saved?.scrollY;
+watch(status, state => {
+  if (state !== "ready" || pendingY === undefined) return;
+  const y = pendingY;
+  pendingY = undefined;
+  restoreFrame = requestAnimationFrame(() => window.scrollTo(0,y));
+}, { flush:"post" });
+onBeforeUnmount(() => { observer?.disconnect(); cancelAnimationFrame(restoreFrame); });
 watch(tagBox, (el,prev) => {
   if (prev) observer?.unobserve(prev);
   if (el) observer?.observe(el);
@@ -192,7 +201,7 @@ const previews = computed(() => new Map(list.value.map(r => [r.id,excerpt(r)] as
 const open = (r: Review) => {
   const reviewList: ListState = {
     model: model.value, trim: trim.value, trimYear: trimYear.value, ownerOnly: ownerOnly.value, sort: sort.value,
-    tag: tag.value, tagsOpen: tagsOpen.value, q: q.value,
+    tag: tag.value, tagsOpen: tagsOpen.value, q: q.value, scrollY: window.scrollY,
   };
   window.history.replaceState({ ...window.history.state, reviewList }, "");
   go({ board: "review", view: "detail", id: r.id });
@@ -316,11 +325,13 @@ const open = (r: Review) => {
 .review-empty p { margin:22px 0 0; }
 .review-empty button { min-height:44px; color:#1552a4; }
 .rcard__body mark { color:inherit; font-weight:700; background:#ffedba; }
-.tags button.on { background:#eaf2ff; border-color:#eaf2ff; }
+.tags button.on { color:#253753; background:#eaf2ff; border-color:#eaf2ff; }
 .score-note { margin:0 12px 10px; color:#646b77; font-size:12px; }
-.filters__model { min-width:0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; text-align:left; }
+.filters__model { max-width:calc(100% - 136px); min-width:0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; text-align:left; }
 .filters__model.selected { color:#a95100; }
-.switch { flex:none; }
+.switch { flex:none; min-height:40px; }
+.switch input:checked + i { background:#ffca28; }
+.switch input:focus-visible + i { outline:2px solid #1552a4; }
 .year-tabs { display:flex; overflow-x:auto; padding:0 12px; border-top:1px solid #eee; }
 .year-tabs button { flex:none; min-width:60px; height:44px; color:#515665; }
 .year-tabs button[aria-pressed="true"] { font-weight:700; color:#17181b; border-bottom:3px solid; }
@@ -350,7 +361,8 @@ const open = (r: Review) => {
 .rcard__who span { flex-wrap:wrap; }
 .rcard__score { margin:6px 15px 0; font-size:12px; }
 .rcard__date { margin:12px 16px 0; line-height:16px; font-size:12px; }
-.rcard__who .follow { color:#b75700; background:transparent; }
+.rcard__who .follow { color:#a95400; background:transparent; min-height:40px; }
+.rcard__who .follow.on { color:#646b77; }
 .rcard__body { font-size:16px; line-height:25.33px; overflow-wrap:anywhere; }
 /* 384px reference: 324px strip, a separate 171×113 frame for one image. */
 .rcard__imgs { position:relative; margin:12px 15px 0; width:min(324px, calc(100% - 30px)); gap:2px; border-radius:4px; }
@@ -361,7 +373,7 @@ const open = (r: Review) => {
 .extra { position:absolute; inset:0 0 0 auto; width:calc((100% - 4px)/3); display:grid; place-items:center; background:#0006; color:#fff; font-size:16px; font-weight:600; }
 .rcard__act { min-height:40px; height:auto; margin-inline:12px; gap:16px; flex-wrap:wrap; font-size:13px; }
 .rcard__act .vote { height:26px; background:#fff6d9; }
-.rcard__act .vote button { min-width:40px; }
+.rcard__act .vote button { min-width:40px; min-height:40px !important; }
 .fab { background:#fc3; color:#17181b; height:48px; min-width:145px; justify-content:center; border-radius:24px; box-shadow:0 4px 12px #3925001a; }
 .basis,.empty button { padding:12px 16px; font-size:14px; }
 .empty button { color:#2658a4; }
