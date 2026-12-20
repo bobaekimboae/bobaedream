@@ -2,8 +2,11 @@
 """오토스카우트 3개국 최신 쇼츠 N편씩: 노랑 칩(붓칠) · 손글씨/낙서(얇은 색 획) 후보 자동 검출 (내부 분석용)."""
 import cv2, numpy as np, json, os, sys, subprocess
 from multiprocessing import Pool
+from shutil import which
 W = r'C:\Users\Thinkbook\bbx_chip_survey'
-FF = r'C:\Users\Thinkbook\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.0.2-full_build\bin\ffmpeg.exe'
+FF = which('ffmpeg')
+if not FF:
+    raise FileNotFoundError('ffmpeg was not found on PATH')
 G = [d for d in os.listdir('G:\\') if os.path.isdir(os.path.join('G:\\', d)) and 'SNS레퍼런스_원본영상' in os.listdir(os.path.join('G:\\', d))][0]
 BASE = os.path.join('G:\\', G, 'SNS레퍼런스_원본영상')
 DIRS = {'de': '오토_독일', 'nl': '오토_네덜란드', 'be': '오토_벨기에'}
