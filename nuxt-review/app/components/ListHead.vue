@@ -1,15 +1,16 @@
 <script setup lang="ts">
 // 목록 머리(동처띠 차량 모임 머리 실측): 뒤로 · 제목 · 검색 → 탭(动态 · 问答 · ★懂车分 · 车主价 → 보배드림 「★리뷰 · 연비·전비」, 고른 탭은 흰 판이 위로 솟음)
-import { nextTick, ref } from "vue";
+import { nextTick, ref, onMounted } from "vue";
 import Ico from "./Ico.vue";
 import { IC } from "../lib/icons";
 import { back, go, type Board } from "../lib/route";
 
-const p = defineProps<{ board: Board; title: string; q: string }>();
+const p = defineProps<{ board: Board; title: string; q: string; focusSearch?: boolean }>();
 const emit = defineEmits<{ "update:q": [string] }>();
 const searching = ref(Boolean(p.q));
 const input = ref<HTMLInputElement | null>(null);
 const openSearch = async () => { searching.value = true; await nextTick(); input.value?.focus(); };
+onMounted(() => { if (p.focusSearch) void openSearch(); });
 const closeSearch = () => { searching.value = false; emit("update:q", ""); };
 </script>
 
