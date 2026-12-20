@@ -2,7 +2,7 @@
 // 리뷰 상세(동처띠 실측): 어두운 머리 · 작성자 · 팔로우 → 어두운 점수판(평가 차종 · 별 · 점수 · 평가 말, 차종 줄, 항목 점수 4열)
 // → 작성일 → 보유 기간 상자(구매 시기 · 차량 가격 · 구매 지역 · 실연비) → 본문 → 사진 → 댓글 → 아래 고정 막대.
 // 스크롤하면 머리가 흰색으로 바뀌고 작성자 이름이 머리에 붙는다(원본 상세 머리 동작).
-import { computed, onBeforeUnmount, onMounted, ref } from "vue";
+import { nextTick, computed, onBeforeUnmount, onMounted, ref } from "vue";
 import Sheet from "./Sheet.vue";
 import Ico from "./Ico.vue";
 import Stars from "./Stars.vue";
@@ -22,12 +22,27 @@ const p = defineProps<{ id: string }>();
 const list = useReviews();
 const r = ref<Review>();
 const vehicleOpen = ref(false);
+const highlighted = ref<HTMLElement>();
+const body = computed(() => {
+  const text = r.value?.body ?? "";
+  const span = window.history.state?.complaint;
+  if (span?.id !== p.id || !Number.isInteger(span.offset) || !Number.isInteger(span.length)
+    || span.offset < 0 || span.length <= 0 || span.offset + span.length > text.length) {
+    return { before:text, hit:"", after:"" };
+  }
+  const end = span.offset + span.length;
+  return { before:text.slice(0,span.offset), hit:text.slice(span.offset,end), after:text.slice(end) };
+});
 const phase = ref<"loading" | "ready" | "failed">("loading");
 async function loadDetail() {
   phase.value = "loading";
   try {
     r.value = apiMode === "mock" ? list.value.find(x => x.id === p.id) : await api.getReview(p.id);
     phase.value = "ready";
+    await nextTick();
+    if (highlighted.value && highlighted.value.getBoundingClientRect().bottom > window.innerHeight - 60) {
+      highlighted.value.scrollIntoView({ block:"start" });
+    }
   } catch (e) {
     phase.value = e instanceof ApiError && e.status === 404 ? "ready" : "failed";
   }
@@ -117,7 +132,7 @@ const del = async () => {
           <div><dd>{{ r.purchase.metric }}</dd><dt>{{ ["ev", "phev", "erev"].includes(r.powertrain) ? "전기 주행거리" : "실연비" }}</dt></div>
         </dl>
       </div>
-      <p class="rdet__text">{{ r.body }}</p>
+      <p class="rdet__text">{{ body.before }}<mark v-if="body.hit" ref="highlighted">{{ body.hit }}</mark>{{ body.after }}</p>
       <div v-if="r.images.length" class="photos">
         <button v-for="(s, i) in r.images" :key="i" type="button" class="photo-open" :aria-label="(i+1)+'번 사진 확대'" @click="openPhoto(i)">
           <img :src="img(s)" alt="" loading="lazy" />
@@ -182,7 +197,7 @@ const del = async () => {
 .rdet__grid { display:flex; flex-wrap:wrap; gap:6px 12px; }
 .rdet__grid dt { white-space:nowrap; }
 .rdet__grid div { flex:0 0 auto; min-width:calc(25% - 9px); gap:4px; }
-.photos { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; margin-top: 10px; }
+.photos { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; margin-top: 12px; }
 .photo-open img { display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:4px; }
 .photo-open:only-of-type { grid-column:auto; }
 .photo-open:only-of-type img { aspect-ratio:auto; }
@@ -198,7 +213,12 @@ const del = async () => {
 .rdet__board.compact { min-height:104px; }
 .compact .rdet__grid { gap:6px; }
 .compact .rdet__grid div { flex:1 0 auto; min-width:0; font-size:12px; }
-.rdet__grid { margin-top:14px; }
+.rdet__text { font-size:18px; line-height:32px; margin-top:12px; }
+.rdet__text mark { scroll-margin-top:56px; color:inherit; background:#ffedba; font-weight:700; }
+.rdet__grid { margin-top:14px; column-gap:6px; }
+.rdet__grid div { min-width:calc(25% - 4.5px); font-size:12px; gap:6px; }
+.rdet__grid dt { letter-spacing:-.02em; }
+.rdet__grid dd { font-size:13px; }
 .own { padding:12px; min-height:99px; }
 .own__grid dd { font-size:14px; }
 .own__grid { gap:6px; }
