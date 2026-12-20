@@ -37,3 +37,14 @@ test('재생성 자료가 모델 그룹, 기간, 세부모델과 일치하고 �
 test('F44 그란쿠페에 G42 2도어 사진이 연결되지 않음',()=>{
   assert.match(photos[2258].photo,/danawa-3130\.png$/);
 });
+
+test('동일 원장 사진을 연식과 차체가 다른 구세대에 재사용하지 않음',()=>{
+  for (const [previous,current,source] of [
+    [2254,2253,2749],[2290,72,430],[2279,77,442],[2572,1236,1485],
+    [1041,2259,428],[970,2573,2744],[766,2314,824],[2614,1345,3125],[985,2606,466]
+  ]) {
+    assert.ok(photos[current].photo.endsWith('daangn-'+source+'.png'));
+    assert.notEqual(photos[previous]?.photo,photos[current].photo);
+  }
+  assert.ok(!photos[721]?.photo.endsWith('daangn-451.png'));
+});
