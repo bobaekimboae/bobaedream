@@ -48,7 +48,7 @@ description: "보배드림 매물 숏폼을 오토스카우트24 네덜란드판
 2. **대본**: 합니다체, 한 문장 = 한 부위 = 그 부위 장면 = 칩 1개.
    - 영상(ED-SIMPLE): 초안 `video_listing/make_job.py`, 사실 검사 `video_listing/job_fact_check.py`.
    - 사진(ED-PHOTO): 초안 `photo_listing/sag_auto.py`, 사실 검사 `photo_listing/fact_check.py`.
-3. **음성**: `edition_lock.json`의 판별 `voice` 값을 따른다(ED-SIMPLE = ElevenLabs eleven_v3 · Taehyung · 1회 · 합니다체). 재시도로 반복 호출 금지. 받아쓰기(faster-whisper)는 시각만, 글자는 대본 글자.
+3. **음성**: `edition_lock.json`의 판별 `voice` 기본값을 쓰되 바꿀 수 있고 영상마다 기록한다(회의록 1724, ED-SIMPLE 기본 = ElevenLabs eleven_v3 · Taehyung · 1회 · 합니다체). 재시도로 반복 호출 금지. 받아쓰기(faster-whisper)는 시각만, 글자는 대본 글자.
 4. **렌더 전 관문**: `python3 scripts/shortform/edit_gate.py pre <판> <렌더러>`.
 5. **렌더**: 판 잠금의 렌더러로. 네덜란드판 비교본만 `SAG_COMPARE=1 SAG_EDIT=bobae_nl python3 scripts/shortform/sag_reel_v1.py …`.
 6. **출고 검사 — 판마다 다르다** (`edition_lock.json`의 `checks`가 기준):
