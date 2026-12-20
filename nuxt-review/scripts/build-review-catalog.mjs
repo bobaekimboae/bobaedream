@@ -49,7 +49,8 @@ write("index",{makers:labels,groups:families});
 console.log({makers:labels.length,groups:families.length,models:variants.length,grades:grades.length,links:grades.reduce((n,x)=>n+x[4].length,0)});
 
 // IDs differ between alpha and the older image manifest. Never join on a bare model ID.
-const sourceRoot = new URL("../../public/assets/models/kr/", import.meta.url);
+const assetRoot = new URL("assets/", new URL("../../public/", import.meta.url));
+const sourceRoot = new URL("models/kr/", assetRoot);
 const source = JSON.parse(readFileSync(new URL("manifest.json",sourceRoot),"utf8")).makers;
 const photos = {};
 const verified = JSON.parse(readFileSync(new URL("./review-source-map.json", import.meta.url), "utf8"));
@@ -64,7 +65,7 @@ for (const [makeId,brand] of labels) {
     const match = verified[modelId];
     if (!photo && match && match.brand === brand && match.model === family &&
         match.name === model && match.period === period &&
-        existsSync(new URL("../../public/assets/" + match.photo, import.meta.url))) {
+        existsSync(new URL(match.photo, assetRoot))) {
       photo = match.photo;
     }
     if (photo) photos[modelId] = { brand, model:family, photo };

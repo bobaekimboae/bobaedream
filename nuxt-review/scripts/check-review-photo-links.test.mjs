@@ -4,6 +4,7 @@ import fs from 'node:fs';
 
 const read = path => fs.readFileSync(new URL(path,import.meta.url));
 const json = path => JSON.parse(read(path).toString());
+const assetRoot = new URL("assets/", new URL("../../public/", import.meta.url));
 const photos=json('../app/data/review-photos.json');
 const mapping=json('./review-source-map.json');
 test('국산 트랙스와 크로스오버는 서로 다른 당근 사진',()=>{
@@ -28,7 +29,7 @@ test('재생성 자료가 모델 그룹, 기간, 세부모델과 일치하고 �
   for(const [id,x] of Object.entries(photos)){
     assert.equal(x.brand,models[id].brand,id);
     assert.equal(x.model,models[id].model,id);
-    const buf=read('../../public/assets/'+x.photo);
+    const buf=fs.readFileSync(new URL(x.photo,assetRoot));
     if(x.photo.startsWith('models/review-selected/')){
       assert.equal(buf.toString('ascii',8,16),'WEBPVP8L',id);
       assert.equal(buf[20],0x2f,id);
