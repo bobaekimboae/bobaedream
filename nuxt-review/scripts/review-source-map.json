@@ -132,6 +132,13 @@
     "period": "03~06년",
     "photo": "models/review-selected/daangn-103.webp"
   },
+  "72": {
+    "brand": "닛산",
+    "model": "마치",
+    "name": "마치",
+    "period": "10년~현재",
+    "photo": "models/review-selected/daangn-430.webp"
+  },
   "73": {
     "brand": "닛산",
     "model": "휘가로",
@@ -145,6 +152,13 @@
     "name": "파오",
     "period": "89~91년",
     "photo": "models/review-selected/daangn-3039.webp"
+  },
+  "77": {
+    "brand": "닛산",
+    "model": "실비아",
+    "name": "실비아",
+    "period": "99~02년",
+    "photo": "models/review-selected/daangn-442.webp"
   },
   "86": {
     "brand": "닛산",
@@ -1791,13 +1805,6 @@
     "period": "04~08년",
     "photo": "models/review-selected/daangn-208.webp"
   },
-  "721": {
-    "brand": "닛산",
-    "model": "프론티어",
-    "name": "프론티어",
-    "period": "97~04년",
-    "photo": "models/review-selected/daangn-451.webp"
-  },
   "730": {
     "brand": "쉐보레(국산)",
     "model": "마티즈",
@@ -1874,13 +1881,6 @@
     "name": "디스커버리3",
     "period": "04~09년",
     "photo": "models/review-selected/danawa-2993.webp"
-  },
-  "766": {
-    "brand": "크라이슬러",
-    "model": "퍼시피카",
-    "name": "퍼시피카",
-    "period": "04~08년",
-    "photo": "models/review-selected/daangn-824.webp"
   },
   "769": {
     "brand": "토요타",
@@ -2512,13 +2512,6 @@
     "period": "02~04년",
     "photo": "models/review-selected/daangn-143.webp"
   },
-  "970": {
-    "brand": "닛산",
-    "model": "타이탄",
-    "name": "타이탄",
-    "period": "04~16년",
-    "photo": "models/review-selected/daangn-2744.webp"
-  },
   "977": {
     "brand": "폭스바겐",
     "model": "티구안",
@@ -2539,13 +2532,6 @@
     "name": "분",
     "period": "04년~현재",
     "photo": "models/review-selected/daangn-511.webp"
-  },
-  "985": {
-    "brand": "토요타",
-    "model": "매트릭스",
-    "name": "매트릭스",
-    "period": "03~08년",
-    "photo": "models/review-selected/daangn-466.webp"
   },
   "994": {
     "brand": "쉐보레(국산)",
@@ -2686,13 +2672,6 @@
     "name": "GT-R",
     "period": "07년~현재",
     "photo": "models/review-selected/daangn-453.webp"
-  },
-  "1041": {
-    "brand": "닛산",
-    "model": "로그",
-    "name": "로그",
-    "period": "07년~16년",
-    "photo": "models/review-selected/daangn-428.webp"
   },
   "1042": {
     "brand": "아우디",
@@ -3051,6 +3030,13 @@
     "period": "84년~현재",
     "photo": "models/review-selected/daangn-524.webp"
   },
+  "1236": {
+    "brand": "닛산",
+    "model": "엑스테라",
+    "name": "엑스테라",
+    "period": "05~15년",
+    "photo": "models/review-selected/daangn-1485.webp"
+  },
   "1242": {
     "brand": "인피니티",
     "model": "M",
@@ -3295,6 +3281,13 @@
     "name": "플렉스",
     "period": "09~19년",
     "photo": "models/review-selected/daangn-2816.webp"
+  },
+  "1345": {
+    "brand": "토요타",
+    "model": "입섬",
+    "name": "입섬",
+    "period": "01~10년",
+    "photo": "models/review-selected/daangn-3125.webp"
   },
   "1346": {
     "brand": "링컨",
@@ -5928,11 +5921,11 @@
     "period": "19년~현재",
     "photo": "models/review-selected/daangn-3417.webp"
   },
-  "2254": {
+  "2253": {
     "brand": "GMC",
     "model": "터레인",
     "name": "터레인",
-    "period": "10~17년",
+    "period": "17년~현재",
     "photo": "models/review-selected/daangn-2749.webp"
   },
   "2257": {
@@ -5948,6 +5941,13 @@
     "name": "2시리즈 그란쿠페",
     "period": "20~24년",
     "photo": "models/review-selected/danawa-3130.webp"
+  },
+  "2259": {
+    "brand": "닛산",
+    "model": "로그",
+    "name": "로그",
+    "period": "13년~현재",
+    "photo": "models/review-selected/daangn-428.webp"
   },
   "2260": {
     "brand": "닛산",
@@ -6012,13 +6012,6 @@
     "period": "89~98년",
     "photo": "models/review-selected/daangn-661.webp"
   },
-  "2279": {
-    "brand": "닛산",
-    "model": "실비아",
-    "name": "실비아",
-    "period": "64~93년",
-    "photo": "models/review-selected/daangn-442.webp"
-  },
   "2282": {
     "brand": "닛산",
     "model": "시마",
@@ -6032,13 +6025,6 @@
     "name": "버사",
     "period": "04~12년",
     "photo": "models/review-selected/daangn-433.webp"
-  },
-  "2290": {
-    "brand": "닛산",
-    "model": "마치",
-    "name": "마치",
-    "period": "82~92년",
-    "photo": "models/review-selected/daangn-430.webp"
   },
   "2295": {
     "brand": "현대",
@@ -6137,6 +6123,13 @@
     "name": "X6 M",
     "period": "20년~현재",
     "photo": "models/review-selected/daangn-2952.webp"
+  },
+  "2314": {
+    "brand": "크라이슬러",
+    "model": "퍼시피카",
+    "name": "퍼시피카",
+    "period": "17년~현재",
+    "photo": "models/review-selected/daangn-824.webp"
   },
   "2318": {
     "brand": "부가티",
@@ -7307,12 +7300,12 @@
     "period": "98~02년",
     "photo": "models/review-selected/daangn-1335.webp"
   },
-  "2572": {
+  "2573": {
     "brand": "닛산",
-    "model": "엑스테라",
-    "name": "엑스테라",
-    "period": "00~04년",
-    "photo": "models/review-selected/daangn-1485.webp"
+    "model": "타이탄",
+    "name": "타이탄",
+    "period": "16년~현재",
+    "photo": "models/review-selected/daangn-2744.webp"
   },
   "2575": {
     "brand": "닛산",
@@ -7475,6 +7468,13 @@
     "period": "00~05년",
     "photo": "models/review-selected/daangn-1316.webp"
   },
+  "2606": {
+    "brand": "토요타",
+    "model": "매트릭스",
+    "name": "매트릭스",
+    "period": "09~14년",
+    "photo": "models/review-selected/daangn-466.webp"
+  },
   "2609": {
     "brand": "토요타",
     "model": "아발론",
@@ -7502,13 +7502,6 @@
     "name": "알파드",
     "period": "02~08년",
     "photo": "models/review-selected/daangn-479.webp"
-  },
-  "2614": {
-    "brand": "토요타",
-    "model": "입섬",
-    "name": "입섬",
-    "period": "95~01년",
-    "photo": "models/review-selected/daangn-3125.webp"
   },
   "2616": {
     "brand": "토요타",

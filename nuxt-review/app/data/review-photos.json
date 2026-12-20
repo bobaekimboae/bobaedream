@@ -129,6 +129,11 @@
     "model": "오피러스",
     "photo": "models/review-selected/daangn-103.webp"
   },
+  "72": {
+    "brand": "닛산",
+    "model": "마치",
+    "photo": "models/review-selected/daangn-430.webp"
+  },
   "73": {
     "brand": "닛산",
     "model": "휘가로",
@@ -138,6 +143,11 @@
     "brand": "닛산",
     "model": "파오",
     "photo": "models/review-selected/daangn-3039.webp"
+  },
+  "77": {
+    "brand": "닛산",
+    "model": "실비아",
+    "photo": "models/review-selected/daangn-442.webp"
   },
   "86": {
     "brand": "닛산",
@@ -1449,11 +1459,6 @@
     "model": "SM7",
     "photo": "models/review-selected/daangn-208.webp"
   },
-  "721": {
-    "brand": "닛산",
-    "model": "프론티어",
-    "photo": "models/review-selected/daangn-451.webp"
-  },
   "722": {
     "brand": "페라리",
     "model": "F430",
@@ -1528,11 +1533,6 @@
     "brand": "랜드로버",
     "model": "디스커버리",
     "photo": "models/review-selected/danawa-2993.webp"
-  },
-  "766": {
-    "brand": "크라이슬러",
-    "model": "퍼시피카",
-    "photo": "models/review-selected/daangn-824.webp"
   },
   "769": {
     "brand": "토요타",
@@ -2074,11 +2074,6 @@
     "model": "라세티",
     "photo": "models/review-selected/daangn-143.webp"
   },
-  "970": {
-    "brand": "닛산",
-    "model": "타이탄",
-    "photo": "models/review-selected/daangn-2744.webp"
-  },
   "972": {
     "brand": "기아",
     "model": "로체",
@@ -2108,11 +2103,6 @@
     "brand": "다이하쓰",
     "model": "분",
     "photo": "models/review-selected/daangn-511.webp"
-  },
-  "985": {
-    "brand": "토요타",
-    "model": "매트릭스",
-    "photo": "models/review-selected/daangn-466.webp"
   },
   "993": {
     "brand": "벤츠",
@@ -2238,11 +2228,6 @@
     "brand": "닛산",
     "model": "GT-R",
     "photo": "models/review-selected/daangn-453.webp"
-  },
-  "1041": {
-    "brand": "닛산",
-    "model": "로그",
-    "photo": "models/review-selected/daangn-428.webp"
   },
   "1042": {
     "brand": "아우디",
@@ -2569,6 +2554,11 @@
     "model": "스포티지",
     "photo": "models/kr/3/1071.png"
   },
+  "1236": {
+    "brand": "닛산",
+    "model": "엑스테라",
+    "photo": "models/review-selected/daangn-1485.webp"
+  },
   "1238": {
     "brand": "기아",
     "model": "K5",
@@ -2788,6 +2778,11 @@
     "brand": "포드",
     "model": "플렉스",
     "photo": "models/review-selected/daangn-2816.webp"
+  },
+  "1345": {
+    "brand": "토요타",
+    "model": "입섬",
+    "photo": "models/review-selected/daangn-3125.webp"
   },
   "1346": {
     "brand": "링컨",
@@ -5514,7 +5509,7 @@
     "model": "시에라",
     "photo": "models/review-selected/daangn-3417.webp"
   },
-  "2254": {
+  "2253": {
     "brand": "GMC",
     "model": "터레인",
     "photo": "models/review-selected/daangn-2749.webp"
@@ -5528,6 +5523,11 @@
     "brand": "BMW",
     "model": "2시리즈",
     "photo": "models/review-selected/danawa-3130.webp"
+  },
+  "2259": {
+    "brand": "닛산",
+    "model": "로그",
+    "photo": "models/review-selected/daangn-428.webp"
   },
   "2260": {
     "brand": "닛산",
@@ -5574,11 +5574,6 @@
     "model": "180SX",
     "photo": "models/review-selected/daangn-661.webp"
   },
-  "2279": {
-    "brand": "닛산",
-    "model": "실비아",
-    "photo": "models/review-selected/daangn-442.webp"
-  },
   "2282": {
     "brand": "닛산",
     "model": "시마",
@@ -5588,11 +5583,6 @@
     "brand": "닛산",
     "model": "버사",
     "photo": "models/review-selected/daangn-433.webp"
-  },
-  "2290": {
-    "brand": "닛산",
-    "model": "마치",
-    "photo": "models/review-selected/daangn-430.webp"
   },
   "2295": {
     "brand": "현대",
@@ -5673,6 +5663,11 @@
     "brand": "BMW",
     "model": "X6 M",
     "photo": "models/review-selected/daangn-2952.webp"
+  },
+  "2314": {
+    "brand": "크라이슬러",
+    "model": "퍼시피카",
+    "photo": "models/review-selected/daangn-824.webp"
   },
   "2317": {
     "brand": "현대",
@@ -6654,10 +6649,10 @@
     "model": "큐브",
     "photo": "models/review-selected/daangn-1335.webp"
   },
-  "2572": {
+  "2573": {
     "brand": "닛산",
-    "model": "엑스테라",
-    "photo": "models/review-selected/daangn-1485.webp"
+    "model": "타이탄",
+    "photo": "models/review-selected/daangn-2744.webp"
   },
   "2575": {
     "brand": "닛산",
@@ -6779,6 +6774,11 @@
     "model": "bB",
     "photo": "models/review-selected/daangn-1316.webp"
   },
+  "2606": {
+    "brand": "토요타",
+    "model": "매트릭스",
+    "photo": "models/review-selected/daangn-466.webp"
+  },
   "2609": {
     "brand": "토요타",
     "model": "아발론",
@@ -6798,11 +6798,6 @@
     "brand": "토요타",
     "model": "알파드",
     "photo": "models/review-selected/daangn-479.webp"
-  },
-  "2614": {
-    "brand": "토요타",
-    "model": "입섬",
-    "photo": "models/review-selected/daangn-3125.webp"
   },
   "2616": {
     "brand": "토요타",
