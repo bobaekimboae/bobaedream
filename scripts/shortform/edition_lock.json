@@ -13,11 +13,12 @@
     "scripts/shortform/video_listing/place_voice.py"
    ],
    "order": "picked",
-   "_order": "말하는 부위 장면을 골라 잘라 붙이고 순서를 다시 놓는다(기준 G350 v13, 70초). 2026-11-23 사용자: 「기존 잘 작업했던 벤츠 g350 영상 편집 매뉴얼 따른 작업」 → 11-22 「원본 순서·원본 길이 고정」을 되돌림. listing_video_render.py(원본 순서판)는 장면 고르기를 넣기 전까지 비교용",
+   "_order": "말하는 부위 장면을 골라 잘라 붙이고 순서를 다시 놓는다(기준 G350 버전 1 = v13 + 3곳 수정, 70초). 2026-11-23 사용자: 「기존 잘 작업했던 벤츠 g350 영상 편집 매뉴얼 따른 작업」 → 11-22 「원본 순서·원본 길이 고정」을 되돌림. listing_video_render.py(원본 순서판)는 장면 고르기를 넣기 전까지 비교용",
    "golden": {
     "name": "G350 버전 1",
     "path": "public/shortform-samples/g350-v1/g350-v1.mp4",
     "commit": "2e69c00c2",
+    "_commit_note": "main에 들어온 커밋(뉴스 봇 커밋에 함께 실림). 영상 내용 근거는 docs/shortform/g350-v1-agent-handoff.md",
     "_record": "v13(771f02708)은 기록. 버전 1 = v13 + 규칙 위반 3곳 수정(번호판 위 큰 숫자·번호판 덮는 칩·안전영역). 2026-11-23 사용자 「우리 최종판을 에이전트들과 같이 개선할 버전 1 영상으로 하자」, 판 잠금 반영은 2026-12-21 부의장",
     "renderer": "scripts/shortform/video_listing/g350_v8_render.py"
    },
@@ -58,7 +59,7 @@
     "edit_gate.py post [--plates]",
     "release_checklist.py 영상.mp4 (위 검사 + v13 나란히를 한 번에 돌려 매뉴얼 항목표를 남김, 종료 코드 0이어야 전달·배포 — 매뉴얼 v4.2 §12)",
     "check_be.py",
-    "기준 영상 비교: public/shortform-samples/g350-v13 같은 시각 화면 나란히(shortform-kit/SKILLS-INDEX.md 6장)"
+    "기준 영상 비교: public/shortform-samples/g350-v1 같은 시각 화면 나란히(release_checklist.py가 .golden.png로 만듦)"
    ],
    "_prep": "make_job.py: facts.json + scenes.json(원본 장면·구역·부위·보이는 것) → job.json 초안(장면 길이 안에 읽히는 문장만, 끝 자동 사실 검사). 사람이 다듬어도 사실 검사·관문을 다시 통과해야 함",
    "renderer_auto_wip": "scripts/shortform/video_listing/listing_video_render.py"
@@ -115,6 +116,6 @@
   "scripts/shortform/egypt_3d_callout_sample.py": "기법 샘플",
   "scripts/shortform/dealer_narration_sample.py": "기법 샘플",
   "scripts/shortform/vlog_auto/render.py": "브이로그(별도 판, 아직 판 코드 없음)",
-  "scripts/shortform/video_listing/listing_video_render.py": "2026-11-23: 원본 순서·길이 고정판 — 장면 고르기가 빠져 G350 1회차가 v13보다 나빠짐(LESSONS L37). 장면 고르기를 넣고 v13 비교를 통과하기 전까지 비교용"
+  "scripts/shortform/video_listing/listing_video_render.py": "2026-11-23: 원본 순서·길이 고정판 — 장면 고르기가 빠져 G350 1회차가 v13보다 나빠짐(LESSONS L37). 장면 고르기를 넣고 기준(버전 1) 비교를 통과하기 전까지 비교용"
  }
 }

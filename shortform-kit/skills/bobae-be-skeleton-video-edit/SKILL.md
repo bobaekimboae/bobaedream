@@ -1,6 +1,6 @@
 ---
 name: "bobae-be-skeleton-video-edit"
-description: "보배드림 실촬영 매물 영상(ED-SIMPLE)을 벨기에 오토스카우트 편집 뼈대대로 만들 때 — 기준 영상 G350 v13과 같은 장면 고르기·붓칠 칩·옵션 편집·자막·효과음, v13 비교 통과 전 전달 금지."
+description: "보배드림 실촬영 매물 영상(ED-SIMPLE)을 벨기에 오토스카우트 편집 뼈대대로 만들 때 — 기준 영상 G350 버전 1과 같은 장면 고르기·붓칠 칩·옵션 편집·자막·효과음, 기준 비교 통과 전 전달 금지."
 ---
 
 # 벨기에 오토스카우트 편집 뼈대 — 실촬영 매물 영상
@@ -8,7 +8,7 @@ description: "보배드림 실촬영 매물 영상(ED-SIMPLE)을 벨기에 오�
 저장소: bobaekimboae/bobaedream (브랜치 shortform/title-tilt). 새로 만들기 전에 아래 「기준」과 「규칙 위치」를 먼저 열어 본다. 기억으로 만들지 않는다.
 
 ## 기준(이것과 같아야 한다)
-- **기준 영상 G350 v13**: `public/shortform-samples/g350-v13/g350-v13.mp4`(70초, 커밋 771f02708)
+- **기준 영상 G350 버전 1**: `public/shortform-samples/g350-v1/g350-v1.mp4`(70초, v13 + 번호판·안전영역 3곳 수정, 판 잠금 v1.4 · 2026-12-21). v13(커밋 771f02708)은 기록
 - 렌더 코드: `scripts/shortform/video_listing/g350_v8_render.py` + `g350_v5_lib.py`
 - 입력: `scripts/shortform/video_listing/samples/g350_input.json` · `samples/g350_edit.json`(뜻 단위 자막 덩어리 · 컷별 부위 구역)
 - 새 차를 만들 때도 이 코드·입력 형식을 그대로 쓴다. 편집 방식을 새로 짜지 않는다.
@@ -46,7 +46,7 @@ description: "보배드림 실촬영 매물 영상(ED-SIMPLE)을 벨기에 오�
 ## 검사 — 셋 다 통과해야 전달
 1. `python3 scripts/shortform/check_be.py 영상.mp4`
 2. `python3 scripts/shortform/edit_gate.py post --plates …`
-3. **v13 비교**: 같은 시각 화면을 v13과 나란히 뽑아 눈으로 본다. 하나라도 있으면 실패 — 길이 v13 ±10% 밖 · 첫 화면이 차 전체가 아님 · 말하는 부위 ≠ 화면 부위 · v13에 있던 붓칠 제목·3D 숫자·화살표 칩·옵션 기법 빠짐 · 제목 아래 사실 빠짐 · 칩이 말 끝난 뒤 오래 남음.
+3. **기준 비교**: `release_checklist.py`가 만든 `영상.mp4.golden.png`(버전 1과 같은 시각 나란히)를 눈으로 본다. 하나라도 있으면 실패 — 길이 기준 ±10% 밖 · 첫 화면이 차 전체가 아님 · 말하는 부위 ≠ 화면 부위 · 기준 영상에 있던 붓칠 제목·3D 숫자·화살표 칩·옵션 기법 빠짐 · 제목 아래 사실 빠짐 · 칩이 말 끝난 뒤 오래 남음.
 
 1·2만 통과하면 「규칙 통과」다. 3까지 통과해야 「품질 통과」라고 보고한다. 비교 이미지를 같이 전달한다.
 

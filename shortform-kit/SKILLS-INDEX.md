@@ -21,7 +21,7 @@ G350 이전 판(v09 · v10 · v11)은 `public/shortform-samples/g350-v09~v11/`�
 
 | # | 스킬 | 하는 일 | 마지막 결정 | 쓴 영상 |
 |---|---|---|---|---|
-| S1 | **bobae-be-skeleton-video-edit** | 실촬영 매물 영상을 벨기에 뼈대대로: 장면 고르기 · 브랜드 붓칠 제목 · 칩 · 3D 숫자 · T01~T08 · 자막 · 소리 · v13 비교 검사 | 11-23 | G350 v13(기준) |
+| S1 | **bobae-be-skeleton-video-edit** | 실촬영 매물 영상을 벨기에 뼈대대로: 장면 고르기 · 브랜드 붓칠 제목 · 칩 · 3D 숫자 · T01~T08 · 자막 · 소리 · 기준(버전 1) 비교 검사 | 12-21 | G350 버전 1(기준) · v13(기록) |
 | S2 | **bobae-be-rules-lock** | 벨기에판 값은 `be_locked_rules.json` 하나만, `check_be.py` 통과 전 전달 금지 | 11-19 | 전 벨기에판 |
 | S3 | **as24-style-chip-edit** | AS24식 칩 · 큰 숫자 · ✓ 목록 · 효과음 · 끝 로고 배치 계획(`as24_edit_planner.py`) | 11-19 | 자동 편집 NL v1 · v2 |
 | S4 | **as24-style-sfx** | AS24 효과음 규칙(빈도 · 시각 · 간격) | 11-09 → v0.4.0에서 NL 빈도 + 나세르 종류로 갱신 | sag-reel v2~v4 |
