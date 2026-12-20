@@ -37,6 +37,13 @@ t '연비 비공감 없음 404' '404' "$(req PUT /fuel/posts/$RID/reactions/disl
 C=$(req POST /review/posts/$RID/comments "$B" '{"body":"연비는 어느 정도 나오나요?"}')
 t '댓글 201' '201' "$C"; CID=$(echo "$C" | sed -E 's/^[0-9]+ //' | php -r 'echo json_decode(stream_get_contents(STDIN),true)["data"]["id"];')
 t '댓글 수 1' '"comments":1' "$(req GET /review/posts)"
+REPLY=$(req POST /review/posts/$RID/comments "$A" "{\"body\":\"답글 확인\",\"parent_id\":\"$CID\"}")
+t '답글 등록 부모 ID' "\"parentId\":\"$CID\"" "$REPLY"
+REPLY_ID=$(echo "$REPLY" | sed -E 's/^[0-9]+ //' | php -r 'echo json_decode(stream_get_contents(STDIN),true)["data"]["id"];')
+DETAIL=$(req GET /review/posts/$RID "$B" | sed -E 's/^[0-9]+ //')
+PAIR=$(echo "$DETAIL" | php -r 'foreach(json_decode(stream_get_contents(STDIN),true)["data"]["commentList"] as $c) if(isset($c["parentId"])) echo $c["id"].":".$c["parentId"];')
+t '상세 재조회 답글과 부모 ID' "$REPLY_ID:$CID" "$PAIR"
+t '답글 삭제' '204' "$(req DELETE /review/posts/$RID/comments/$REPLY_ID "$A")"
 t '남의 댓글 삭제 403' '403' "$(req DELETE /review/posts/$RID/comments/$CID "$A")"
 t '내 댓글 삭제 204' '204' "$(req DELETE /review/posts/$RID/comments/$CID "$B")"
 t '임시저장 없음' '{"data":null}' "$(req GET /fuel/draft "$A")"
