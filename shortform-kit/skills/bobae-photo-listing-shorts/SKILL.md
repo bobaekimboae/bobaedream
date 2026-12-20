@@ -3,11 +3,11 @@ name: "bobae-photo-listing-shorts"
 description: "비교용 옛 절차(v1.2) — 출고에 쓰지 않는다. 보배드림 사진 매물 숏폼은 bobae-photo-shorts-be를 쓴다. 옛 절차를 비교·참고할 때만 사용."
 ---
 
-# 사진 매물 → 숏폼 변환 (규격 v1.2)
+# 사진 매물 → 숏폼 변환 (규격 v1.2, 비교용)
 
 > 2026-12-21: **옛 절차(비교용)다.** 사진 매물은 `bobae-photo-shorts-be`(판 ED-PHOTO, `photo_listing/common.py`)로 만든다. 이 문서의 `sag_reel_v1.py` 흐름과 칩 칠 #306BD9 · 강조어 #FFD56A는 낡은 값이고, `sag_reel_v1.py`는 출고 금지 비교용이다.
 
-딜러 영상이 없고 매물 사진만 있을 때 쓴다. 영상 매물은 `scripts/shortform/sag_reel_v1.py` 기본 흐름을 그대로 쓴다.
+딜러 영상이 없고 매물 사진만 있을 때의 옛 절차다. 영상 매물 출고는 `bobae-be-skeleton-video-edit`(판 ED-SIMPLE)를 따른다. `sag_reel_v1.py`는 비교용(`SAG_COMPARE=1`)이라 출고물을 만들지 않는다.
 
 ## 0. 지켜야 할 원칙 (어기면 출고 금지)
 - **차 픽셀은 실사진 그대로.** AI 이미지→영상(Kling·Veo·Runway 등)으로 차를 움직이게 하지 않는다. 휠·로고·흠집·실내가 바뀔 수 있다(aicarvideo도 경고, Bring a Trailer AI 사진 사고). 움직임은 확대·이동·자르기만.
