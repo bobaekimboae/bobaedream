@@ -1,7 +1,7 @@
 """출고 체크리스트 장치 — 매뉴얼대로 만들었는지 한 번에 확인한다. 2026-11-24.
 
 사용자: 「매뉴얼 대로 제작하는지 체크리스트 장치 필요하지 않나」.
-검사가 여러 파일(check_be · edit_gate · v13 비교)로 흩어져 있어 하나를 빼먹고 전달하는 일이 생겼다.
+검사가 여러 파일(check_be · edit_gate · 기준 영상 비교)로 흩어져 있어 하나를 빼먹고 전달하는 일이 생겼다.
 이 장치는 셋을 차례로 돌리고, 매뉴얼 항목마다 「자동 통과 / 자동 실패 / 사람 확인」을 표로 남긴다.
 
 사용:
@@ -43,9 +43,21 @@ ITEMS = [
 ]
 
 
-def run(cmd):
-    r = subprocess.run(cmd, capture_output=True, text=True)
-    return [l.strip() for l in (r.stdout + r.stderr).splitlines() if l.strip().startswith(('✓', '✗'))]
+RC = {}   # 하위 검사 종료값 (2026-12-21 회의록 1727: 안 돌거나 오류면 출고 차단)
+
+
+def run(cmd, name):
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True)
+    except OSError as e:
+        RC[name] = f'실행 실패: {e}'; return []
+    out = [l.strip() for l in (r.stdout + r.stderr).splitlines() if l.strip().startswith(('✓', '✗'))]
+    if r.returncode != 0 and not any(l.startswith('✗') for l in out):
+        tail = (r.stderr or r.stdout).strip().splitlines()[-1:] or ['']
+        RC[name] = f'종료값 {r.returncode}, 실패 줄 없음: {tail[0][:200]}'
+    elif not out:
+        RC[name] = '검사 줄(✓/✗)을 하나도 내지 않음'
+    return out
 
 
 def dur(p):
@@ -78,8 +90,8 @@ def main():
     ap.add_argument('--accept', action='append', default=[], help="'실패 문구 일부=사람이 확인한 이유'")
     a = ap.parse_args(); v = os.path.abspath(a.video)
     acc = dict(x.split('=', 1) for x in a.accept)
-    lines = {'check_be': run([sys.executable, os.path.join(HERE, 'check_be.py'), v]),
-             'edit_gate': run([sys.executable, os.path.join(HERE, 'edit_gate.py'), 'post', v, '--plates'])}
+    lines = {'check_be': run([sys.executable, os.path.join(HERE, 'check_be.py'), v], 'check_be'),
+             'edit_gate': run([sys.executable, os.path.join(HERE, 'edit_gate.py'), 'post', v, '--plates'], 'edit_gate')}
     if not os.path.exists(a.golden):   # 일부만 받아 둔 작업 폴더면 저장소 기록에서 꺼냄
         tmp = v + '.golden.mp4'
         with open(tmp, 'wb') as f: subprocess.run(['git', '-C', REPO, 'show', 'HEAD:' + os.path.relpath(a.golden, REPO)], stdout=f)
@@ -95,7 +107,11 @@ def main():
             st = '✓' if okl else '✗'; note = f'{dv:.1f}초 (기준 {dg:.1f}초)' if dg else '기준 영상 없음'
             fails += st == '✗'; rows.append((name, st, note)); continue
         pats = key.split('|'); hit = [l for l in lines[src] if any(p in l for p in pats)]
-        if not hit: rows.append((name, '검사 줄 없음', f'{src}가 이 항목을 출력하지 않음 → 사람 확인')); continue
+        if not hit:   # 자동 항목인데 검사 줄이 없으면 실패로 센다(통과로 새지 않게). 사람이 본 경우 --accept '검사 줄 없음:항목=이유'
+            k = f'검사 줄 없음:{name}'
+            if any(x in k for x in acc): rows.append((name, '✓(사람 판단)', f'{src} 줄 없음 → {next(acc[x] for x in acc if x in k)}'))
+            else: fails += 1; rows.append((name, '✗', f'{src}가 이 항목을 출력하지 않음'))
+            continue
         bads = [l for l in hit if l.startswith('✗')]
         acc_b = [l for l in bads if any(k in l for k in acc)]
         real = [l for l in bads if l not in acc_b]
@@ -106,6 +122,7 @@ def main():
     mapped = {l for src in lines for l in lines[src] if any(p in l for _, s, k in ITEMS if s == src for p in k.split('|'))}
     extra = [l for src in lines for l in lines[src] if l.startswith('✗') and l not in mapped and not any(k in l for k in acc)]
     for l in extra: fails += 1; rows.append(('(항목표 밖)', '✗', l[2:][:300]))
+    for src, why in RC.items(): fails += 1; rows.append((f'({src} 실행)', '✗', why))
     md = [f'# 출고 체크리스트 — {os.path.basename(v)}', '', f'자동 실패 {fails}건 · 기준 영상 {os.path.basename(a.golden)}', '',
           '| 항목 | 결과 | 근거 |', '|---|---|---|'] + [f'| {n} | {s} | {t} |' for n, s, t in rows]
     if dg: md += ['', f'기준 나란히: `{os.path.basename(v)}.golden.png` (위 우리 · 아래 기준 버전 1, 같은 비율 시각 9장) — 「사람 확인」 항목은 이 시트로 본다']

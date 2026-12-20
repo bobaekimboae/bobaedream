@@ -72,8 +72,8 @@ description: "나세르(Nasser Hessien)처럼 매물 영상의 컷마다 차량 
 - 산출물(영문 파일명): `<code>_feature_short.mp4`, `cuts.json`, `feature_map.json`, `script.json`, `sync_map.json`, `track_*.json`. 드라이브 `숏폼샘플/결과/<code>/`.
 
 ## 참고 구현
-- 현행 단일 렌더러: `scripts/shortform/video_listing/listing_video_render.py`(판 ED-SIMPLE, `edition_lock.json`). 대본·칩 초안 `make_job.py` → 사실 검사 `job_fact_check.py` → `edit_gate.py pre` → 렌더 → `edit_gate.py post <영상> --plates` → `check_be.py <영상>`. 둘 다 통과 전에는 전달하지 않는다.
-- G350 블루텍(2026-11-19) 렌더러는 비교용: `scripts/shortform/video_listing/`, 매뉴얼 `docs/shortform/listing-reel-pipeline-agents.md` 15장.
+- 출고 렌더러는 판 잠금(`edition_lock.json`) ED-SIMPLE의 `video_listing/g350_v8_render.py`다(기준 영상 G350 버전 1). `listing_video_render.py`는 판 잠금 `compare_only`라 `edit_gate.py`가 실패시킨다 — 이 스킬의 옛 안내(「현행 단일 렌더러 = listing_video_render」)는 11-23 판 잠금에서 뒤집혔다. 순서: 초안 `make_job.py` → `job_fact_check.py` → `edit_gate.py pre ED-SIMPLE …g350_v8_render.py` → 렌더 → `release_checklist.py <영상>`(check_be · edit_gate post · 기준 비교). 세부는 `bobae-be-skeleton-video-edit`.
+- 이 스킬의 목소리(KKC HQ)는 나세르식 시안 값이다. ED-SIMPLE로 출고할 때는 판 잠금 `voice` 기본값(Taehyung · eleven_v3 · 1회)을 쓰고, 바꾸면 영상마다 기록한다.
 
 ## 기록
 - 판단·인사이트는 노션 '보배드림 영상 자동 제작 에이전트 의견' 페이지와 '영상 분석 스킬 조합' 페이지에 에이전트 이름·버전과 함께 남긴다.

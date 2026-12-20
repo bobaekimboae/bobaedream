@@ -6,6 +6,12 @@
 - 사전 `catalog/techniques.json`의 `version`은 맨 위 버전과 같아야 한다(`build.py`가 검사).
 - v0.0.1~v0.0.5는 예전 마스터 문서(`docs/shortform/shortform-master.md`)의 v1.0~v1.4를 2026-11-22에 옮긴 것이다.
 
+## v0.6.2 · 2026-12-21
+
+- **ED-SIMPLE 기준 영상 = G350 버전 1**(`edition_lock.json` v1.4, `release_checklist.py` 기본값·출력 `.golden.png`, 매뉴얼 v4 12장, S1·S15 스킬). v13은 번호판 검사 실패(견인고리 21.2초)라 기준에서 내림, 기록으로 둠 — 11-23 사용자 「버전 1 영상으로 하자」, 판 잠금 반영은 부의장(사용자 위임 「너 판단」)
+- **S17 `bobae-shortform-cards` 추가**(카드 컷 스킬) — 사용자(「우리 편집스타일에 카드 스킬도」)
+- **S15 `bobae-as24-be-edit` · S16 `bobae-as24-nl-be-edit` 추가**(S14는 열린 PR #1266이 `bobae-as24-nl-caption-edit`에 먼저 씀)(벨기에판 세부, 입구는 `bobae-as24-nl-be-edit`) — 사용자(「오토스카우트 벨기에 편집 스킬만들어라」)
+
 ## v0.6.1 · 2026-11-25
 
 - **정본 = 깃허브 `shortform-kit/`** — 코덱스 노트북 마스터 파일 · 노션 최종판 4개가 갈라져 있던 것을 하나로. README 맨 위에 적음 — 사용자(「마스터를 깃허브로 정하고」)

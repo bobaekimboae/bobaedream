@@ -20,12 +20,12 @@ description: "보배드림 사진만 있는 딜러 매물(조이모터스 등)�
 1. **사진 받기**: 딜러 매물 페이지(조이모터스 상세)의 사진 주소 목록 → 차량별 폴더 `src/`에 받고, `src2/p01.png…`로 번호 매김(1번 = 정면/대표).
 2. **부위 이름표**: 사진마다 정면·옆·뒤·휠·계기판·대시보드·센터콘솔·시트·적재공간 등 부위를 적는다. 흔들림·중복은 뺀다.
 3. **대본**: 30초 안팎, 11~13컷. 훅(제조사·모델) → 제작/등록·주행 → 정식출고·무사고 → 외관색 → 엔진·마력·제로백 → 옵션 2~4개 → 적재공간 → 특이사항(리스·보증 등) → CTA 「보배드림 앱에서 자세한 정보를 보시거나 구글·애플 스토어에서 다운받으세요!」.
-4. **음성**: 일레븐랩스 `creative_generate_speech`, Hwan(`GFsKFsadyjMQ7MPv89Tw`), 모델 eleven_v4, 대본 앞 `[excited]`·마지막 안내 `[warmly]`, 합니다체 → 무음만 줄여 `voice_a.mp3`. 숫자·영문은 대본에 소리 나는 대로(일인 신조 · 영껀 · 씩스바이투), 화면 자막은 원래 표기. 속도는 `BBM_SPEED=1.0` 기본(목표 55~60초에서 벗어날 때만 1.1~1.2), 속도를 바꾸면 `voice.wav`를 지운다.
+4. **음성**: 일레븐랩스 `creative_generate_speech`. 목소리는 고정하지 않는다(사용자 결정, `docs/shortform/pipeline-stack-plan-v1.md`) — voice_id·모델·속도를 설정값으로 받고 영상마다 기록한다. 지금 후보는 Hwan(`GFsKFsadyjMQ7MPv89Tw`, eleven_v4)·Taehyung(eleven_v3, 영상판 판 잠금 값). 아래는 Hwan으로 만들 때 예: 모델 eleven_v4, 대본 앞 `[excited]`·마지막 안내 `[warmly]`, 합니다체 → 무음만 줄여 `voice_a.mp3`. 숫자·영문은 대본에 소리 나는 대로(일인 신조 · 영껀 · 씩스바이투), 화면 자막은 원래 표기. 속도는 `BBM_SPEED=1.0` 기본(목표 55~60초에서 벗어날 때만 1.1~1.2), 속도를 바꾸면 `voice.wav`를 지운다.
 5. **어절 시각**: `python3 tr.py <차폴더>` (faster-whisper large-v3-turbo, word_timestamps) → `voice_a_words.json`, 어절 번호 목록 출력.
 6. **설정(cfg.py)**: mkcfg.py에 차량별 dict 작성 — `OUT`, `HOOK=(제조사, 모델, '등록월 · 주행')`, `FIT`(차 전체를 맞춤 표시할 가로 사진 번호), `WHOOSH_AT`(휙 효과음 컷 2개), `MARKS`(칩별 이모지), `EXTRA_CHIPS`, `CUTS` 튜플 = (사진번호, 부위, 첫 어절번호, 자막어절[(글자,번호)…, '|'로 줄 나눔], 칩(글자,어절번호) 또는 None, 넘김, 켄번스(가로시작, 가로끝, 확대시작, 확대끝, 세로중심)).
 7. **확인**: `python3 common.py <차폴더> --plan` → plan.json(컷 시작·끝·칩). `python3 still.py <차폴더> 시각들…` → 정지컷 시트로 칩·자막 겹침·차 잘림 확인.
 8. **렌더**: `python3 common.py <차폴더>` (1080×1920·30fps). 영상 옆에 `영상.mp4.plan.json`(판 ED-PHOTO·쓴 기법)이 남는다.
-9. **검사**: `python3 scripts/shortform/check_be.py <영상>` — `통과` 전에는 전달하지 않는다. 부위 이름표는 공용 `scripts/shortform/auto/photo_tagger.py`(SigLIP 2, 2026-11-22 CLIP에서 교체), 계기판 숫자는 `odometer.py`(RapidOCR 3.x · PP-OCRv6).
+9. **검사**: 판 잠금 ED-PHOTO `checks` 순서 `photo_listing/check_cfg.py` → `fact_check.py` → `check_render.py`, 그리고 `python3 scripts/shortform/edit_gate.py post <영상> --plates` · `python3 scripts/shortform/check_be.py <영상>` — 모두 `통과` 전에는 전달하지 않는다. 기준 영상은 서울오토갤러리 E250 자동판(02aed754a). 부위 이름표는 공용 `scripts/shortform/auto/photo_tagger.py`(SigLIP 2, 2026-11-22 CLIP에서 교체), 계기판 숫자는 `odometer.py`(RapidOCR 3.x · PP-OCRv6).
 
 ## 렌더 규칙 (common.py)
 - 컷 시작 = 첫 어절의 실제 소리 시작(받아쓰기 시작에서 -32dB 넘는 첫 지점으로 당김) − 0.12초. 끝에 0.5초 여유 + 끝 화면 2초.
@@ -48,8 +48,8 @@ description: "보배드림 사진만 있는 딜러 매물(조이모터스 등)�
 - 딜러가 성능·상태 점검기록부를 주면 카탈로그형 독립 컷으로 "핵심만 읽어 주기" 구간을 넣는다. 차 폴더에 `cards.json`(bg 사진 번호, report: doc·diagram_box·car·stamp·rows·foot, price: old_label·old·new_label·new·note·photo)을 쓰고 `python3 report_cut.py <차폴더>` → `src2/p20~p25`(머리만 → 체크 5줄), `p30~p31`(신차가 → X줄 + 할인 판매가).
 - 성능지 원본에서는 차체 그림 칸만 잘라 쓴다. 차량번호·차대번호·제시번호·검사자 칸은 쓰지 않는다. 체크 줄은 성능지에 있는 칸만(사고·단순수리 / 침수·화재 / 렌트·리스·영업용 / 튜닝·리콜 / 엔진·변속기 누유·주요 장치). "있음"은 숨기지 않는다.
 - 성능지 주행거리(점검 당시)와 딜러 글(현재)이 다르면 딜러 글 숫자를 말한다.
-- 대본: "자, 성능점검 기록부. 핵심만 읽어 드립니다" → 한 문장 = 한 줄 = 한 컷.
-- cfg: 카드 컷 켄번스 정지 `(.5,.5,1.0,1.0,.5)`, 첫 카드 `dip_white`(가격 `dip_black`), 다음 단계는 넘김 `'reveal'`(0.18초, 단계마다 팝), `CAP_CY_PHOTOS={20:1660,…,30:1600,31:1600}`로 자막을 카드 아래에. 카드 컷엔 노랑 칩을 띄우지 않는다. 사진 컷 복귀는 `fade_long`.
+- 대본·넘김·카드 효과음은 `bobae-shortform-cards`가 기준이다(단일 규칙 `card_routine_rules.json`). 첫 카드 컷은 「성능점검기록부 요약합니다.」 → 문제없는 줄 「…없습니다!」 → warn은 맨 뒤 「다만 …표시가 있습니다.」. 옛 문장 「자, 성능점검 기록부. 핵심만 읽어 드립니다」는 `check_cfg.py`가 오류로 잡는다.
+- cfg: 카드 컷 켄번스 정지 `(.5,.5,1.0,1.0,.5)`, 첫 카드 `flash`(규칙 `card_routine_rules.json` steps, 가격 카드만 `dip_black`), 다음 단계는 넘김 `'reveal'`(0.18초, 단계마다 팝), `CAP_CY_PHOTOS={20:1660,…,30:1600,31:1600}`로 자막을 카드 아래에. 카드 컷엔 노랑 칩을 띄우지 않는다. 사진 컷 복귀는 `fade_long`.
 - 앱 안내 문구를 빼라는 지시가 있으면 마지막 문장은 딜러 문의로 끝내고, 끝 화면은 보배드림 로고만.
 
 ## 검수
