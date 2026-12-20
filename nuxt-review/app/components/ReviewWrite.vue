@@ -5,12 +5,13 @@
 import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from "vue";
 import Ico from "./Ico.vue";
 import WriteHead from "./WriteHead.vue";
+import images from "../data/review-photos.json";
 import CarPicker from "./CarPicker.vue";
 import StarInput from "./StarInput.vue";
 import Sheet from "./Sheet.vue";
 import { IC } from "../lib/icons";
 import { asset } from "../lib/site";
-import { ratingCategories, ratingComment, ratingProfiles, SIDO, avg, segmentAverage, segmentOf, carModels, eunNeun, type CarModel, type RatingCategoryId, type Review } from "../lib/data";
+import { ratingCategories, ratingComment, ratingProfiles, SIDO, avg, segmentAverage, segmentOf, eunNeun, type CarModel, type RatingCategoryId, type Review } from "../lib/data";
 import { api } from "../lib/api/client";
 import type { ReviewInput } from "../lib/api/contract";
 import { ask, toast } from "../lib/ui";
@@ -26,8 +27,11 @@ const GOOD = 300;
 
 const car = ref<CarModel | null>(null);
 const picker = ref(false);
+const initialQuery = ref("");
 // 차를 고르기 전 보여 주는 추천 차종 3대(동처띠 「为您推荐以下车系」). 사진이 있는 모델을 앞에서부터.
-const recommended = (() => { const seen = new Set<string>(); return carModels().filter((c) => c.photo && !seen.has(c.brand + c.model) && seen.add(c.brand + c.model)).slice(0, 3); })();
+const recommended = Object.entries(images).reverse()
+  .filter(([,c],i,arr) => arr.findIndex(([,x]) => x.brand === c.brand && x.model === c.model) === i)
+  .slice(0,3).map(([id,c]) => ({id,...c}));
 const owner = ref(false);
 const buy = reactive({ month: "", city: "", price: "", paid: "", metric: "" });
 const scores = reactive<Record<string, number>>({});
@@ -76,10 +80,24 @@ const MONTHS = (() => {
   return out;
 })();
 
-const onPick = (c: CarModel) => {
-  car.value = c;
+const onPick = async (c: CarModel) => {
   picker.value = false;
-  for (const k of Object.keys(scores)) if (![...ratingProfiles[c.powertrain].required, ...ratingProfiles[c.powertrain].optional].includes(k as RatingCategoryId)) delete scores[k];
+  initialQuery.value = "";
+  const previous = car.value;
+  if (previous) {
+    if (previous.id === c.id && previous.gradeId === c.gradeId && previous.trim === c.trim) return;
+    // AskDialog resolves true on Escape and backdrop. Keep that path non-destructive.
+    const keep = await ask("차량을 변경할까요?", "초기화", "취소", {
+      sub: "구매 정보·별점·글·사진이 초기화돼요.",
+    });
+    if (keep) return;
+    clearTimeout(saveT);
+    owner.value = more.value = tried.value = longOpen.value = false;
+    Object.assign(buy, { month: "", city: "", price: "", paid: "", metric: "" });
+    for (const k of Object.keys(scores)) delete scores[k];
+    body.value = pros.value = cons.value = line.value = photo.value = "";
+  }
+  car.value = c;
 };
 const onPhoto = (e: Event) => {
   const f = (e.target as HTMLInputElement).files?.[0];
@@ -120,7 +138,7 @@ const post = async () => {
     purchase: owner.value ? { month: buy.month, city: buy.city, price: Number(buy.price), paid: buy.paid ? Number(buy.paid) : null, metric: Number(buy.metric) } : null,
   };
   const r: Review = {
-    id: `u${Date.now()}`, modelId: c.id, brand: c.brand, model: c.model, trim: c.trim, year: Number((c.trim.match(/^(\d{4})/) || [0, new Date().getFullYear()])[1]),
+    id: `u${Date.now()}`, modelId: c.id, brand: c.brand, model: c.model, trim: c.trim, year: c.modelYear ?? Number(c.trim.match(/^(\d{4})/)?.[1] ?? 0),
     powertrain: c.powertrain, brandLogo: c.brandLogo, title: `${c.brand} ${c.model} 리뷰`, body: input.body, author: "나", avatar: "avatar-01.svg",
     publishedAt: new Date().toISOString(), images: photo.value ? [photo.value] : [], views: 0, comments: 0, likes: 0, rating: Number(average.value.toFixed(2)),
     ratings: ratingKeys.map((k) => ({ label: ratingCategories[k].label, score: scores[k]! })),
@@ -191,7 +209,7 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
     <section v-if="!car && recommended.length" class="wcard reco">
       <p class="reco__t">이런 차는 어떠세요</p>
       <div class="reco__row">
-        <button v-for="c in recommended" :key="c.id" type="button" @click="onPick(c)"><img :src="asset(c.photo)" alt="" loading="lazy" /><span>{{ c.model }}</span></button>
+        <button v-for="c in recommended" :key="c.id" type="button" @click="initialQuery = c.brand + ' ' + c.model; picker = true"><img :src="asset(c.photo)" alt="" loading="lazy" /><span>{{ c.model }}</span></button>
       </div>
     </section>
 
@@ -203,7 +221,7 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
       <p v-if="benchmark" class="rate__bench">{{ car!.model }}{{ eunNeun(car!.model) }} {{ benchmark.segment }}에서 리뷰 {{ benchmark.n }}건 평균 <b>{{ benchmark.score.toFixed(2) }}</b>점이에요. 참고해 주세요.</p>
       <div v-for="k in [...required, ...shownOptional]" :key="k" class="rate__row" :class="{ 'is-miss': tried && required.includes(k) && !scores[k], 'is-off': !car }">
         <span class="rate__label">{{ ratingCategories[k].label }}<i v-if="required.includes(k)">*</i></span>
-        <span v-if="scores[k]" class="rate__word">{{ ratingComment(k, scores[k]!).korean }}</span>
+        <span v-if="scores[k]" class="rate__word" aria-live="polite">{{ ratingComment(k, scores[k]!).korean }}</span>
         <StarInput :model-value="scores[k] ?? 0" :label="ratingCategories[k].label" :disabled="!car" @update:model-value="scores[k] = $event" @blocked="toast('차량을 먼저 골라 주세요'); picker = true" />
       </div>
       <button v-if="optional.length" type="button" class="rate__more" :aria-expanded="more" @click="more = !more">{{ more ? "평가 항목 접기" : "평가 항목 더 보기" }}<i :class="{ up: more }" /></button>
@@ -240,7 +258,7 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
       <label v-else class="cover__add"><input type="file" accept="image/*" @change="onPhoto" /><Ico :src="IC.add" /><span>대표 사진 추가</span></label>
     </section>
 
-    <CarPicker v-if="picker" title="3단계로 차를 고르고 리뷰 쓰기" @close="picker = false" @pick="onPick" />
+    <CarPicker v-if="picker" title="제조사 선택" :initial-query="initialQuery" @close="initialQuery = ''; picker = false" @pick="onPick" />
 
     <Sheet v-if="sheet === 'month'" title="출고 시기" @close="sheet = ''">
       <button v-for="m in MONTHS" :key="m" type="button" class="opt" :class="{ on: buy.month === m }" @click="buy.month = m; sheet = ''">{{ m.replace('.', '년 ') }}월<Ico v-if="buy.month === m" :src="IC.check" /></button>
@@ -266,3 +284,24 @@ onBeforeUnmount(() => { setLeaveGuard(null); clearTimeout(saveT); });
     </Sheet>
   </main>
 </template>
+
+<style scoped>
+.write .addcar { height:80px; }
+.write .reco__t { font-size:14px; }
+.rate.is-ui-b .rate__row {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
+}
+.rate.is-ui-b .star-in { grid-column:2; grid-row:1; }
+.rate.is-ui-b .rate__word {
+  grid-column:1 / -1; grid-row:2; justify-self:end; margin:0; padding:0;
+  white-space:normal; overflow-wrap:anywhere; font-size:14px; color:#606370;
+}
+.rate.is-ui-b .rate__word::before { display:none; }
+.rate.is-ui-b .rate__row:has(.rate__word) { grid-template-rows:44px auto; }
+</style>
+
+<style scoped>
+.rate.is-ui-b .rate__row:not(:has(.rate__word)) {
+  display:flex; padding:0; min-height:44px;
+}
+</style>
