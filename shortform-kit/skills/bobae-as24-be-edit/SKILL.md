@@ -52,7 +52,7 @@ description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bo
 시트·휠·숫자 표시는 `bobae-seat-number-visuals`, 부위 스티커·당기기는 `bobae-part-stickers` · `bobae-part-zoom-keyframes`.
 
 ## 5. 순서
-1. 사실: 매물 원장 값만(제조사·모델·연식·연료·주행·가격·옵션). 코드네임은 BMW·벤츠·포르쉐만. 「무사고」 단정·할부 금액·지어낸 수치 금지. 번호판은 가리지 않고 개인 연락처만 가린다. 영상판은 `video_listing/job_fact_check.py`.
+1. 사실: 매물 원장 값만(제조사·모델·연식·연료·주행·가격·옵션). 코드네임은 BMW·벤츠·포르쉐만. 「무사고」 단정·할부 금액·지어낸 수치 금지. 번호판은 가리지 않고 개인 연락처만 가린다. 영상판은 `video_listing/job_fact_check.py`, 사진판은 초안 `photo_listing/sag_auto.py` · 사실 검사 `photo_listing/fact_check.py`.
 2. 대본: 한 문장 = 한 부위 = 그 부위 장면 = 칩 하나. 30초 안팎(영상판은 기준 영상 길이 ±10%).
 3. 음성: ElevenLabs 1회 생성(판 잠금의 목소리·모델). 받아쓰기는 시각만, 글자는 대본 글자.
 4. 시작 관문: `python3 scripts/shortform/edit_gate.py pre <판> <렌더러>`.
@@ -64,12 +64,12 @@ description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bo
 1. `python3 scripts/shortform/edit_gate.py post 영상.mp4 --plates` (번호판을 칩이 덮지 않는지)
 2. `python3 scripts/shortform/check_be.py 영상.mp4`
 3. 영상판: `python3 scripts/shortform/release_checklist.py 영상.mp4`(기본 기준 = 버전 1) — 종료 코드 0, `영상.mp4.checklist.md`와 나란히 그림 `영상.mp4.golden.png`를 보고에 붙인다.
-4. 사진판: 같은 시각 화면을 뽑아 기준 사진판(콰트로포르테 v6 등)과 나란히 눈으로 본다.
+4. 사진판: 판 잠금 `checks` 순서대로 `photo_listing/check_cfg.py` → `fact_check.py` → `check_render.py`, 그리고 기준 영상 서울오토갤러리 E250 자동판(02aed754a)과 같은 시각 화면을 나란히 본다. `release_checklist.py`는 영상판 기준이라 쓰지 않는다.
 
 1·2만 통과하면 「규칙 통과」, 3·4까지 통과해야 「품질 통과」라고 보고한다.
 
 ## 7. 알려진 공백 (이것을 「통과」로 보고하지 않는다)
-- 사진판 칩 칠이 옛 방식이고, 사진판에는 `.plan.json` 사실 검사가 없다.
+- 사진판 칩 칠이 옛 방식이다(`shortform-kit/README.md` 10장).
 - 벨기에식 나눔 화면·빈 띠 먼저 깔리는 등장은 아직 구현하지 않았다.
 - `sag_reel_v1.py`의 주석은 아직 「영상 매물 판은 listing_video_render.py 하나」라고 적혀 있다(11-23 판 잠금에서 g350_v8_render로 되돌림, 주석만 낡음).
 
