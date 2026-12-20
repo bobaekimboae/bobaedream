@@ -35,7 +35,7 @@ description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bo
 ## 3. 낡은 값 — 보이면 쓰지 않는다
 | 낡은 값 | 적혀 있는 곳 | 지금 |
 |---|---|---|
-| 칩 파랑 `#306BD9` + 흰 글자 | 매뉴얼 v4 6장, `as24-style-chip-edit`, `as24-two-editions-v1.md` | 노랑 붓칠 + 검정 글자 |
+| 칩 파랑 `#306BD9` + 흰 글자 | 매뉴얼 v4 6장, `as24-two-editions-v1.md`, 코드 `as24_edit_rules.json` styles.bobae · `brushfill.py` 기본색 · `sag_reel_v1.py`(비교용) | 노랑 붓칠 + 검정 글자 (`as24-style-chip-edit` 스킬은 이미 노랑) |
 | 칩 반시계 2.7°, 붓 테이프 5.7° | 매뉴얼 v4 6장 | 기울기 0(첫 컷 브랜드 판만 예외) |
 | 노랑 `#EEEF05`·`#F7EC38`, 자막 높이 64%·67% | 매뉴얼 v4·교본 v3·자막 규칙 v2 | 규칙 파일 값 |
 | 효과음 「음악 있으면 1번·한 종류·팝 20% 최대 3번·간격 1.0초」 | 매뉴얼 v4 6장, `bobae-be-rules-lock`, `as24-style-sfx` | 2026-11-22 폐지, 규칙 파일 sfx |
@@ -71,6 +71,7 @@ description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bo
 ## 7. 알려진 공백 (이것을 「통과」로 보고하지 않는다)
 - 사진판 칩 칠이 옛 방식이다(`shortform-kit/README.md` 10장).
 - 벨기에식 나눔 화면·빈 띠 먼저 깔리는 등장은 아직 구현하지 않았다.
+- `as24_edit_planner.py --style bobae`가 읽는 `as24_edit_rules.json` styles.bobae는 아직 파랑 칩(2026-11-08 값)이다. 이 계획기 결과를 벨기에판에 쓸 때는 색을 규칙 파일 값으로 덮어야 한다(코드 정리 전).
 - `sag_reel_v1.py`의 주석은 아직 「영상 매물 판은 listing_video_render.py 하나」라고 적혀 있다(11-23 판 잠금에서 g350_v8_render로 되돌림, 주석만 낡음).
 
 ## 8. 금지
