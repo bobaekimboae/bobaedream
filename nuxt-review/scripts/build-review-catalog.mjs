@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 // Only public catalog IDs, labels and explicit active year links enter the prototype.
-const root = new URL("../public/review-catalog/", import.meta.url);
+const root = new URL("../../public/nuxt-review/review-catalog/", import.meta.url);
 const read = async (path) => {
   const res = await fetch("https://alpha-api.bobaedream.co.kr/v2/car-categories/cars/catalog/" + path, {redirect:"error", signal:AbortSignal.timeout(30000)});
   if (!res.ok) throw new Error(path + " " + res.status);
