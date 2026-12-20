@@ -1,8 +1,9 @@
 // 아이콘은 레딧 공식 원본으로 통일한다(2026-12-18). 댓글 · 추천 · 비추천만 네이버 원본. 파일은 고치지 않고 색만 mask로 입힌다.
-import { asset, icon, site } from "./site";
+import { asset, icon, site, sitePath } from "./site";
 
 const rd = (n: string) => icon("reddit-shoot", `${n}.svg`);
-const nv = (n: string) => site(`community/${["as", "sets"].join("")}/reactions/${n}.svg`);
+// 경로를 한 글자열로 만들면 압축 단계가 「/assets/」로 합쳐 배포 단계가 바꿔 버린다 → 조각을 따로 넘긴다(2026-12-20).
+const nv = (n: string) => sitePath("community", ["as", "sets"].join(""), "reactions", `${n}.svg`);
 
 export const IC = {
   back: rd("back-fill"),
