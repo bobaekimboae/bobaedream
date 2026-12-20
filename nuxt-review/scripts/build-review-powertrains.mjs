@@ -6,7 +6,7 @@ import {join} from "node:path";
 const read = path => JSON.parse(readFileSync(path,"utf8"));
 const dir = process.argv[2];
 if (!dir) throw Error("Pass the directory containing spec-{maker_id}.json snapshots");
-const root = new URL("../public/review-catalog/",import.meta.url);
+const root = new URL("../../public/nuxt-review/review-catalog/",import.meta.url);
 const result = {}, stats = { exact:0,level:0,unknown:0 };
 function add(map,key,value) {
   if (!map.has(key)) map.set(key,new Set());

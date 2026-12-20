@@ -27,6 +27,7 @@ export default defineNuxtConfig({
     "@proto": fileURLToPath(new URL("../src/prototype", import.meta.url)),
   },
   css: ["~/assets/css/app.css", "~/assets/css/pub.css"],
+  nitro: { publicAssets: [{ dir: fileURLToPath(new URL("../public/nuxt-review/review-catalog", import.meta.url)), baseURL: "/review-catalog" }] },
   components: false,
   imports: { autoImport: false },
   typescript: { strict: true, tsConfig: { compilerOptions: { noUncheckedIndexedAccess: false } } },
