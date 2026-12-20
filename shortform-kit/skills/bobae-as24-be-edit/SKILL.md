@@ -1,13 +1,13 @@
 ---
 name: "bobae-as24-be-edit"
-description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bobae_be)으로 편집할 때의 세부 규칙 — 벨기에 원본 특징, 우리 확정 값 위치, 낡은 값 정리, 영상·사진 갈래, 출고 검사. 판 고르기 입구는 bobae-as24-nl-be-edit."
+description: "보배드림 매물 숏폼을 오토스카우트24 벨기에판(bobae_be)으로 편집할 때의 세부 규칙 — 벨기에 원본 특징, 우리 확정 값 위치, 낡은 값 정리, 영상·사진 갈래, 출고 검사. 판 고르기는 bobae-as24-nl-be-edit, 시작은 bobae-shortform-pipeline."
 ---
 
 # 오토스카우트24 벨기에판 편집 (bobae_be)
 
-네덜란드판과 함께 판을 고르는 입구는 `bobae-as24-nl-be-edit`이고, 이 스킬은 벨기에판 세부(원본 특징·확정 값 위치·낡은 값)를 맡는다. 분위기·속도감으로 보여 주는 판이다. 사양·가격을 또박또박 보여 줄 때는 네덜란드판(`bobae-as24-nl-be-edit` — 옛 `bobae-as24-nl-caption-edit`는 비교용 렌더러를 출고처럼 안내해 낡음), 컷마다 기능 설명은 나세르판(`bobae-feature-cut-shorts`)을 쓴다. 숏폼 전체 흐름은 `bobae-shortform-pipeline`.
+숏폼 작업의 시작점은 `bobae-shortform-pipeline`(길잡이)이고, 판 고르기는 `bobae-as24-nl-be-edit`, 이 스킬은 벨기에판 세부(원본 특징·확정 값 위치·낡은 값)를 맡는다. 분위기·속도감으로 보여 주는 판이다. 사양·가격을 또박또박 보여 줄 때는 네덜란드판(`bobae-as24-nl-be-edit` — 옛 `bobae-as24-nl-caption-edit`는 비교용 렌더러를 출고처럼 안내해 낡음), 컷마다 기능 설명은 나세르판(`bobae-feature-cut-shorts`)을 쓴다. 숏폼 전체 흐름은 `bobae-shortform-pipeline`.
 
-이 스킬은 숫자를 새로 정하지 않는다. 숫자는 `scripts/shortform/be_locked_rules.json`에만 있고, 이 문서와 다르면 그 파일이 맞다. 확인 기준: 2026-12-21, main 02c156910, 규칙 파일 v1.1(2026-11-22), 판 잠금 v1.4(2026-12-21). 저장소 사본: `shortform-kit/skills/bobae-as24-be-edit/SKILL.md`(바꾸면 둘 다 고침).
+이 스킬은 숫자를 새로 정하지 않는다. 숫자는 `scripts/shortform/be_locked_rules.json`에만 있고, 이 문서와 다르면 그 파일이 맞다. 확인 기준: 2026-12-21, main 02c156910, 규칙 파일 v1.1(2026-11-22), 판 잠금 v1.4(2026-12-21). 정본: 저장소 사본 `shortform-kit/skills/bobae-as24-be-edit/SKILL.md`. 고칠 때는 사본 먼저, 계정 스킬은 사본에서 복사(회의록 1723).
 
 ## 1. 벨기에 원본은 이렇게 생겼다 (분석만, 원본은 쓰지 않음)
 근거: `docs/shortform/as24-nl-be-edit-manual-v4.md` 1~5장(벨기에 100편).

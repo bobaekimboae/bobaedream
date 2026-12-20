@@ -60,7 +60,7 @@ description: "보배드림 매물 숏폼 자동 제작을 시작할 때 맨 먼�
 | ED-SIMPLE | G350 버전 1 `public/shortform-samples/g350-v1/` (70초), 기록 v13 커밋 `771f02708` | `video_listing/g350_v8_render.py` + `g350_v5_lib.py`, `samples/g350_input.json` · `g350_edit.json` |
 | ED-PHOTO | 서울오토갤러리 콰트로포르테 v6 · E250 · NX 350h | `photo_listing/common.py` · `sag_auto.py`, 차 폴더 `cfg.py` · `listing.json` |
 
-환경 확인: `scripts/shortform/video_listing/g350_reproduce.sh` — 기준과 화소 차이 0이어야 한다.
+환경 확인: `scripts/shortform/video_listing/g350_reproduce.sh` — v13 재현(환경 확인)이다. 화소 차이 0이면 이 컴퓨터의 렌더 환경이 맞다는 뜻이고, 버전 1 비교는 출고 전 `release_checklist.py`의 나란히 그림으로 한다.
 
 ## 5. 만드는 흐름 P01~P15
 | 단계 | 하는 일 | 도구 |
@@ -69,7 +69,7 @@ description: "보배드림 매물 숏폼 자동 제작을 시작할 때 맨 먼�
 | P02 | 소재 정리 | 사진 부위 이름표 `mkcfg.py` / 영상 컷 시간표 · 부위 추적 `g350_track.py`(OWLv2 `part_anchor.py`, VitTrack, SigLIP 2 `auto/shot_tagger.py`) |
 | P03 | 대본 | 합니다·요 섞은 구어, 한 문장 = 한 부위, 사진판 `narration_rules` |
 | P04 | 음성 | ElevenLabs 한국어 남성 1회 생성(`generations_count: 1`) |
-| P05 | 낱말 시각 | 대본 있음: `align_script.py`(Qwen3-ForcedAligner) / 대본 없음: faster-whisper large-v3-turbo `tr.py` · `transcribe_words.py` |
+| P05 | 낱말 시각 | 대본 있음: `scripts/shortform/photo_listing/align_script.py`(Qwen3-ForcedAligner) / 대본 없음: faster-whisper large-v3-turbo `tr.py` · `transcribe_words.py` |
 | P06 | 기법 고르기 | 영상 `feature_edit_planner.py`, 사진 `auto_visuals.py` · `part_zoom.py`, AS24 `as24_edit_planner.py` — 차종이 아니라 조건으로 고름 |
 | P07~P12 | 그리기·소리 섞기 | 유형별 렌더러 → 영상 + `영상.mp4.plan.json` |
 | P13 | 합치기·음량 | FFmpeg, H.264 1080×1920 30fps, 음량은 `be_locked_rules.json` audio |
