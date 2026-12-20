@@ -73,7 +73,7 @@ description: "나세르(Nasser Hessien)처럼 매물 영상의 컷마다 차량 
 
 ## 참고 구현
 - 출고 렌더러는 판 잠금(`edition_lock.json`) ED-SIMPLE의 `video_listing/g350_v8_render.py`다(기준 영상 G350 버전 1). `listing_video_render.py`는 판 잠금 `compare_only`라 `edit_gate.py`가 실패시킨다 — 이 스킬의 옛 안내(「현행 단일 렌더러 = listing_video_render」)는 11-23 판 잠금에서 뒤집혔다. 순서: 초안 `make_job.py` → `job_fact_check.py` → `edit_gate.py pre ED-SIMPLE …g350_v8_render.py` → 렌더 → `release_checklist.py <영상>`(check_be · edit_gate post · 기준 비교). 세부는 `bobae-be-skeleton-video-edit`.
-- 이 스킬의 목소리(KKC HQ)는 나세르식 시안 값이다. ED-SIMPLE로 출고할 때는 판 잠금 `voice` 기본값(Taehyung · eleven_v3 · 1회)를 따른다.
+- 이 스킬의 목소리(KKC HQ)는 나세르식 시안 값이다. ED-SIMPLE로 출고할 때는 판 잠금 `voice` 기본값(Taehyung · eleven_v3 · 1회)을 쓰고, 바꾸면 영상마다 기록한다.
 
 ## 기록
 - 판단·인사이트는 노션 '보배드림 영상 자동 제작 에이전트 의견' 페이지와 '영상 분석 스킬 조합' 페이지에 에이전트 이름·버전과 함께 남긴다.
