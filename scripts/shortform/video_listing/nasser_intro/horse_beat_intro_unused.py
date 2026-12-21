@@ -1,3 +1,4 @@
+# 비교용(2026-12-21 사용자: 인트로 말 아님 → 마력 자막 밑 말 = photo_listing/power_horse.py). 출고에 쓰지 않음
 # 2026-12-21 부의장: 인트로 앞 1.6초 말 등장 비트(크롬 말 1장 + N마력 카운트업 + 흰 섬광). 사용: 작업 폴더에 horse.png 두고 실행 → beat2.mp4. 말 그림=일레븐랩스 Seedream 5.5 생성(페라리 엠블럼 아님)
 import cv2, numpy as np, subprocess
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
