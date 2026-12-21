@@ -21,6 +21,9 @@ CARS = {
     'q8': ('아우디', 'Q8 55 TFSI', '2024년 9월 등록 · 가솔린 · 30,800km', 'p01', ['p09', 'p28', 'p03'], 'hero_q8', (60, 110, 255)),
     'e53': ('벤츠', 'E53 AMG 쿠페', '2023년 1월식 · 가솔린 · 33,000km', 'p02', ['p09', 'p28', 'p03'], 'hero_e53', (230, 30, 30)),
 }
+_cj = os.environ.get('NAS_CARS', os.path.join(J, 'cars.json'))   # 2026-12-21 부의장: 새 차는 코드를 고치지 않고 cars.json에 넣는다(위 표와 같은 순서·형식, 후광 색은 [R,G,B])
+if os.path.exists(_cj):
+    CARS.update({k: (*v[:6], tuple(v[6])) for k, v in json.load(open(_cj, encoding='utf-8')).items()})
 key = sys.argv[1]; BRAND, MODEL, FACT, HERO, MONT, HDIR, GLOW = CARS[key]
 SRC = J + key + '/src/'; OUT = J + f'nas_intro/nasser_intro_{key}.mp4'
 FPS = 30; MT = 0.3; INTRO = MT * len(MONT); HERO_T = float(os.environ.get('NAS_HERO_T', 3.7)); TOTAL = INTRO + HERO_T   # 사진 숏폼 첫 컷에 쓸 때는 첫 문장 길이에 맞춤

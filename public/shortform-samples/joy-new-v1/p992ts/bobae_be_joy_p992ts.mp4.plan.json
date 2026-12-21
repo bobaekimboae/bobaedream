@@ -1,0 +1,178 @@
+{
+ "edition": "photo_listing",
+ "edition_code": "ED-PHOTO",
+ "renderer": "common.py",
+ "order": "script",
+ "total": 47.609,
+ "techniques": [
+  "bgm",
+  "card_basic",
+  "end_dealer",
+  "kenburns",
+  "loudness_rule",
+  "nasser_intro",
+  "point_chip",
+  "sfx_rules",
+  "title_brand_chip"
+ ],
+ "chips": [
+  {
+   "label": "1,974대 한정",
+   "t0": 8.6,
+   "t1": 10.4,
+   "t_box": 8.9,
+   "kind": "point",
+   "box": [
+    260,
+    394,
+    820,
+    546
+   ]
+  },
+  {
+   "label": "5,300km",
+   "t0": 11.48,
+   "t1": 13.28,
+   "t_box": 11.78,
+   "kind": "point",
+   "box": [
+    255,
+    383,
+    825,
+    556
+   ]
+  },
+  {
+   "label": "650마력",
+   "t0": 18.83,
+   "t1": 20.63,
+   "t_box": 19.13,
+   "kind": "point",
+   "box": [
+    286,
+    383,
+    794,
+    556
+   ]
+  },
+  {
+   "label": "50주년 배지",
+   "t0": 24.15,
+   "t1": 25.88,
+   "t_box": 24.45,
+   "kind": "point",
+   "box": [
+    274,
+    394,
+    806,
+    546
+   ]
+  },
+  {
+   "label": "타탄체크 시트",
+   "t0": 28.06,
+   "t1": 29.44,
+   "t_box": 28.36,
+   "kind": "point",
+   "box": [
+    260,
+    394,
+    819,
+    546
+   ]
+  },
+  {
+   "label": "전체 PPF",
+   "t0": 29.96,
+   "t1": 31.76,
+   "t_box": 30.26,
+   "kind": "point",
+   "box": [
+    318,
+    394,
+    761,
+    546
+   ]
+  },
+  {
+   "label": "보스 오디오",
+   "t0": 34.5,
+   "t1": 36.06,
+   "t_box": 34.8,
+   "kind": "point",
+   "box": [
+    291,
+    394,
+    788,
+    546
+   ]
+  },
+  {
+   "label": "신차가 3억4,840만원",
+   "t0": 37.73,
+   "t1": 39.53,
+   "t_box": 38.03,
+   "kind": "point",
+   "box": [
+    129,
+    394,
+    951,
+    546
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "whoosh",
+   "t": 0.0
+  },
+  {
+   "sound": "impact",
+   "t": 0.9
+  },
+  {
+   "sound": "pop",
+   "t": 8.58
+  },
+  {
+   "sound": "pop",
+   "t": 11.46
+  },
+  {
+   "sound": "horse_neigh_el",
+   "t": 18.73
+  },
+  {
+   "sound": "pop",
+   "t": 24.13
+  },
+  {
+   "sound": "pop",
+   "t": 28.04
+  },
+  {
+   "sound": "pop",
+   "t": 29.94
+  },
+  {
+   "sound": "pop",
+   "t": 34.48
+  },
+  {
+   "sound": "pop",
+   "t": 37.71
+  }
+ ],
+ "cuts": [
+  0.0,
+  6.64,
+  11.22,
+  15.78,
+  22.78,
+  25.96,
+  29.52,
+  34.1,
+  36.14,
+  41.22
+ ]
+}
