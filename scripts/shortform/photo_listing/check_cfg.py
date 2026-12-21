@@ -84,10 +84,20 @@ def main(car, speed=1.1):
     import fact_check   # ⑧ 대본 사실 검사(마스터 12장 K1)
     _fe, _fw = fact_check.check(C, W, car)
     err += _fe; warn += _fw
-    if getattr(C, 'AUTO_VISUALS', False) and any(('휠' in c[1] or '타이어' in c[1]) for c in C.CUTS):
-        wv = (getattr(C, 'LISTING_OPTIONS', {}) or {}).get('wheel') or {}
-        if not (wv.get('inch') and wv.get('tire')):   # 2026-11-22 사용자 「휠은 인치와 타이어크기 고정」
-            err.append("휠 컷이 있는데 LISTING_OPTIONS['wheel']에 inch · tire 값이 없음 → 매물 정보나 사진 속 타이어 옆면 글자로 확인해 넣기(지어내지 않음)")
+    # 2026-12-22 3자 검수(사용자 「휠 인치 타이어 수치도 원장에는 기재로 되어 있을거다」): AUTO_VISUALS(자동 cfg)에서만 보던 것을
+    # 손으로 쓴 cfg(mkcfg.py 손 cfg 포함)도 보게 넓힘 — 자막·칩 글자(digits)로 직접 검사해 cfg 만드는 방식과 무관하게 걸림.
+    wheel_cuts = [c for c in C.CUTS if c[1] == '휠' or '타이어' in c[1]]   # '스티어링 휠' 등 다른 뜻의 '휠'은 빼고 정확히 이 컷만
+    for pid in {c[0] for c in wheel_cuts}:   # 2026-12-22: 같은 사진(컷 길이 기준으로 둘로 쪼갠 경우 포함)을 묶어서 한 번만 본다
+        group = [c for c in wheel_cuts if c[0] == pid]
+        wheel_txt = ' '.join(t for t, _, cc in items if cc in group) + ' ' + ' '.join(c[4][0] for c in group if c[4])
+        if getattr(C, 'AUTO_VISUALS', False):
+            wv = (getattr(C, 'LISTING_OPTIONS', {}) or {}).get('wheel') or {}
+            if wv.get('inch') and wv.get('tire'):
+                continue
+        has_inch = re.search(r'\d+\s*인치', wheel_txt)
+        has_tire = '타이어' in wheel_txt and re.search(r'\d{3}', wheel_txt.split('타이어', 1)[1])  # 타이어 언급 뒤 3자리 숫자(폭mm) 하나 이상
+        if not (has_inch and has_tire):
+            err.append(f"휠 컷(p{pid})에 인치·타이어 규격 숫자가 없음 → 매물 정보 또는 제조사 공식 제원(docs: 2026-11-23 결정)으로 채우기, 지어내지 않음")
     if not getattr(C, 'CAPS_ALWAYS', False):
         err.append('CAPS_ALWAYS=True 아님(README 6장 사진판 예외: 자막은 항상 보인다)')
 
@@ -96,6 +106,24 @@ def main(car, speed=1.1):
     for c in C.CUTS:
         if c[5] == 'reveal' and c[0] not in getattr(C, 'CAP_CY_PHOTOS', {}):
             err.append(f'독립 컷 p{c[0]} 자막 위치(CAP_CY_PHOTOS) 없음 → 카드에 자막이 겹침')
+
+    # ⑦-1 컷 길이(be_locked_rules.json cut, 2026-12-22 3자 검수 「컷당 시간 기준이 있어야」): 한 컷이 너무 길면
+    # 끊김 없이 밋밋하게 늘어진다(296 GTB 휠 컷 9초 사례). 어절 시각으로 대략 재서 경고.
+    _rr = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'be_locked_rules.json')))
+    _lo, _hi = _rr['cut']['typical_s']; _end_ok = _rr['cut']['end_exception_s']
+    _cut_first_word = {}
+    for t, i, c in items:
+        k = id(c)
+        if k not in _cut_first_word or i < _cut_first_word[k]:
+            _cut_first_word[k] = i
+    _ordered = sorted(({id(c): c for _, _, c in items}).values(), key=lambda c: _cut_first_word[id(c)])
+    for ci, c in enumerate(_ordered):
+        t0 = W[_cut_first_word[id(c)]][0]
+        t1 = W[_cut_first_word[id(_ordered[ci + 1])]][0] if ci + 1 < len(_ordered) else W[-1][1] + 0.5
+        dur = (t1 - t0) / speed
+        cap = _end_ok if ci == len(_ordered) - 1 else _hi
+        if dur > cap:
+            warn.append(f"컷 p{c[0]}({c[1]}) 길이 약 {dur:.1f}초 → 기준(be_locked_rules.json cut) {_lo}~{_hi}초 넘음, 사진이 더 있으면 컷을 나누거나 문장을 둘로 쪼개기")
 
     # ⑦ 카드 컷 루틴(card_routine_rules.json): 「성능점검기록부 요약합니다」로 시작 · 줄은 reveal · warn은 「다만」
     try:

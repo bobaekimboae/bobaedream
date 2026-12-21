@@ -269,7 +269,7 @@ for k in range(len(CHIPS) - 1):
 
 # ── 넘김 구간(페이드 개선 2026-11-17): 페이드는 다음 말 소리 0.05초 전에 끝나고, 숨 쉬는 틈이 짧으면 짧게 ──
 _DYN = os.environ.get('BBM_FADESTYLE') == 'dynamic'
-FADES = {'zoomfade': .45, 'carfade': .60, 'glowfade': .60, 'fade': .30, 'fade_long': .80, 'dip_black': .80, 'dip_white': .60, 'reveal': .18}  # reveal = 독립 컷 단계 공개(같은 카드에 한 줄씩 켜짐, 확대 없이 짧게 겹침)  # 같은 묶음 안은 짧게, 장이 바뀔 때만 길게
+FADES = _BR['fade']['durations_s']  # 2026-12-22 단일 기준: be_locked_rules.json fade(옛 코드 직접 값은 3자 검수로 이리 옮김). reveal = 독립 컷 단계 공개(같은 카드에 한 줄씩 켜짐, 확대 없이 짧게 겹침). 같은 묶음 안은 짧게, 장이 바뀔 때만 길게
 _FADEMODE = os.environ.get('BBM_FADE') == '1'
 FW = {}
 for _j in range(1, len(CUTS)):
