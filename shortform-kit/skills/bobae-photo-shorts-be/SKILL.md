@@ -1,65 +1,58 @@
 ---
 name: "bobae-photo-shorts-be"
-description: "보배드림 사진만 있는 딜러 매물(조이모터스 등)을 벨기에판(bobae_be) 30초 세로 쇼츠로 만들 때 — 내레이션·켄번스·동적 컷 넘김·노랑 붓띠 칩·3D 아이콘/페이드 변형·끝 로고 절차."
+description: "보배드림 사진 매물(서울오토갤러리·조이모터스 등)을 사진판 ED-PHOTO 세로 숏폼으로 만들 때 — 매물 준비·대본·음성·cfg·렌더·입력 보관·검수 넘김까지 정본 순서."
 ---
 
-# 사진 매물 → 벨기에판 쇼츠 (파이프라인 v1.3, 2026-11-17)
+# 사진 매물 → 사진판(ED-PHOTO) 숏폼 제작 (v2, 2026-12-21)
 
-작업 전 순서대로 연다(기억으로 만들지 않는다): ① 판 잠금 `scripts/shortform/edition_lock.json` → `editions.ED-PHOTO`(렌더러·필수 기법·금지·검사·기준 영상) ② 값 `scripts/shortform/be_locked_rules.json` ③ 순서·문체 `docs/shortform/photo-listing-playbook-v1.md` ④ 파이프라인 공용 문서 `docs/shortform/listing-reel-pipeline-agents.md`. 값은 이 스킬에 다시 적지 않는다 — 아래 숫자와 규칙 파일이 다르면 규칙 파일이 맞다. 렌더러 `common.py`의 `PIPELINE_VERSION`과 매뉴얼 버전을 함께 올린다.
+정본 원칙(bobae-single-source-guide): 숫자·색·기법 값은 이 문서에 적지 않는다. 아래 파일이 유일한 기준이고, 이 스킬은 순서와 금지만 말한다. 값이 다르면 파일이 맞다.
 
-코드: `scripts/shortform/photo_listing/` (common.py 렌더 · mkcfg.py 차량별 설정 생성 · tr.py 받아쓰기 · still.py 확인용 정지컷 · icons3d/ 3D 아이콘 · cfg_example_g63.py 예시). 공용 그리기 함수는 `scripts/shortform/sag_reel_v1.py`(`SAG_EDIT=bobae_be`).
+| 무엇 | 정본 |
+|---|---|
+| 판·렌더러·필수 기법·검사 목록·기준 영상(E250 자동판 02aed754a) | `scripts/shortform/edition_lock.json` → `editions.ED-PHOTO` |
+| 색·칩·자막·딜러 칩·효과음·음량 | `scripts/shortform/be_locked_rules.json` |
+| 옵션 그림(시트 묶음·휠 인치·화면 숫자) | `scripts/shortform/photo_listing/option_visual_rules.json` |
+| 부위 당기기 | `scripts/shortform/photo_listing/part_zoom_rules.json` |
+| 성능지·가격 카드 컷 | `scripts/shortform/photo_listing/card_routine_rules.json` (+ `bobae-shortform-cards`) |
+| 목소리 기본값 | `edition_lock.json` voice (기본값일 뿐, 바꾸면 영상마다 기록) |
 
-## 지킬 원칙
-- 차 사진은 실사진 그대로. AI 이미지→영상 금지, 배경 제거·보정 없음. 움직임은 확대·이동·자르기만.
-- 대본·칩의 사실은 매물 정보와 사진에 보이는 것만. 없는 숫자 금지. 할부·월납 금액 금지.
-- 번호판은 가리지 않고, 개인 연락처만 가린다. 코드네임은 BMW·벤츠·포르쉐만.
-- 음악·효과음은 자체 자산만(`public/assets/shortform/bgm/bobae_showroom_v1.mp3`, `sfx/ding.wav`·`whoosh.wav`).
-- 크레딧 드는 생성(음성)은 한 번 만들고 확인. 커밋·배포는 사용자가 말할 때만. 파일명은 영문.
+옛 판: `bobae-photo-listing-shorts`(v1.2)는 비교용. 이 스킬 v1.3의 숫자 메모(옛 딜러 칩 색·기울기, 옛 길이)는 폐기 — 규칙 파일 값으로 대체.
 
-## 순서
-1. **사진 받기**: 딜러 매물 페이지(조이모터스 상세)의 사진 주소 목록 → 차량별 폴더 `src/`에 받고, `src2/p01.png…`로 번호 매김(1번 = 정면/대표).
-2. **부위 이름표**: 사진마다 정면·옆·뒤·휠·계기판·대시보드·센터콘솔·시트·적재공간 등 부위를 적는다. 흔들림·중복은 뺀다.
-3. **대본**: 30초 안팎, 11~13컷. 훅(제조사·모델) → 제작/등록·주행 → 정식출고(매물 정보에 있을 때만) → 외관색 → 엔진·마력·제로백 → 옵션 2~4개 → 적재공간 → 특이사항(리스·보증 등) → CTA 「보배드림 앱에서 자세한 정보를 보시거나 구글·애플 스토어에서 다운받으세요!」.
-4. **음성**: 일레븐랩스 `creative_generate_speech`. 목소리는 고정하지 않는다(사용자 결정, `docs/shortform/pipeline-stack-plan-v1.md`) — voice_id·모델·속도를 설정값으로 받고 영상마다 기록한다. 지금 후보는 Hwan(`GFsKFsadyjMQ7MPv89Tw`, eleven_v4)·Taehyung(eleven_v3, 영상판 판 잠금 값). 아래는 Hwan으로 만들 때 예: 모델 eleven_v4, 대본 앞 `[excited]`·마지막 안내 `[warmly]`, 합니다체 → 무음만 줄여 `voice_a.mp3`. 숫자·영문은 대본에 소리 나는 대로(일인 신조 · 영껀 · 씩스바이투), 화면 자막은 원래 표기. 속도는 `BBM_SPEED=1.0` 기본(목표 55~60초에서 벗어날 때만 1.1~1.2), 속도를 바꾸면 `voice.wav`를 지운다.
-5. **어절 시각**: `python3 tr.py <차폴더>` (faster-whisper large-v3-turbo, word_timestamps) → `voice_a_words.json`, 어절 번호 목록 출력.
-6. **설정(cfg.py)**: mkcfg.py에 차량별 dict 작성 — `OUT`, `HOOK=(제조사, 모델, '등록월 · 주행')`, `FIT`(차 전체를 맞춤 표시할 가로 사진 번호), `WHOOSH_AT`(휙 효과음 컷 2개), `MARKS`(칩별 이모지), `EXTRA_CHIPS`, `CUTS` 튜플 = (사진번호, 부위, 첫 어절번호, 자막어절[(글자,번호)…, '|'로 줄 나눔], 칩(글자,어절번호) 또는 None, 넘김, 켄번스(가로시작, 가로끝, 확대시작, 확대끝, 세로중심)).
-7. **확인**: `python3 common.py <차폴더> --plan` → plan.json(컷 시작·끝·칩). `python3 still.py <차폴더> 시각들…` → 정지컷 시트로 칩·자막 겹침·차 잘림 확인.
-8. **렌더**: `python3 common.py <차폴더>` (1080×1920·30fps). 영상 옆에 `영상.mp4.plan.json`(판 ED-PHOTO·쓴 기법)이 남는다.
-9. **검사**: 판 잠금 ED-PHOTO `checks` 순서 `photo_listing/check_cfg.py` → `fact_check.py` → `check_render.py`, 그리고 `python3 scripts/shortform/edit_gate.py post <영상> --plates` · `python3 scripts/shortform/check_be.py <영상>` — 모두 `통과` 전에는 전달하지 않는다. 기준 영상은 서울오토갤러리 E250 자동판(02aed754a). 부위 이름표는 공용 `scripts/shortform/auto/photo_tagger.py`(SigLIP 2, 2026-11-22 CLIP에서 교체), 계기판 숫자는 `odometer.py`(RapidOCR 3.x · PP-OCRv6).
+## 편집 구조 — 벨기에식 뼈대 + 나세르식 추가 (2026-12-21 팀장 1 확정)
+| 갈래 | 무엇 | 정본 |
+|---|---|---|
+| BE 뼈대 | 첫 화면 브랜드 판 + 흰 모델명 + 사실 한 줄 · 노랑 붓칠 칩(위쪽 고정 자리) · 말 자막(말하는 낱말만 노랑) · 켄번스 · 동적 넘김 · 배경음·딩 · 음량 · 끝 로고 | `be_locked_rules.json`, 매뉴얼 `docs/shortform/as24-nl-be-edit-manual-v4.md` §1~§5 |
+| 나세르식 추가 | 부위를 가리키는 화살표 칩 · 부위 옆 3D 숫자 · 색·재질 흰 알약 · 시트 묶음 · 부위 당기기 · 부위 스티커 · 성능지·가격 카드 | `option_visual_rules.json` · `part_zoom_rules.json` · `card_routine_rules.json` · 매뉴얼 §10~§11 |
+| 우리 결정 | 칩 기울기 0°(첫 컷 브랜드 판만 예외) · 노랑 한 색 · 무사고 금지 · 길이 = ED-PHOTO 기준 영상 길이 ±10%(2026-12-21 부의장, 팀장 1 위임) | `be_locked_rules.json` · `edition_lock.json` |
+- 보고·검수에서 이 셋을 섞어 「벨기에식」이라고 부르지 않는다. 옵션 자막·칩 위치 검수는 `bobae-be-option-caption-review`.
 
-## 렌더 규칙 (common.py)
-- 컷 시작 = 첫 어절의 실제 소리 시작(받아쓰기 시작에서 -32dB 넘는 첫 지점으로 당김) − 0.12초. 끝에 0.5초 여유 + 끝 화면 2초.
-- 사진: 세로 꽉 채움 기본, `FIT` 사진은 차 전체 + 같은 사진 흐리게 채움. 켄번스는 부드러운 가속(ease).
-- 넘김: whip_l·whip_r(가로 밀기+모션블러), push_up(위로), zoom(확대+흐림+섬광), flash(흰 섬광), blur(흐림 교차) — 컷 경계 앞뒤 절반씩.
-- 첫 화면: 제조사 노랑 붓띠 칩 + 같은 줄 흰 큰 모델명 + 아래 등록월·주행 한 줄.
-- 칩: 노랑 붓띠(오토스카우트 BE), 숫자 칩은 화면 28% 높이에 크게 띄우고 그동안 말 자막 숨김, 글자 칩은 자막 위. 칩은 기울이지 않는다(0°, 2026-11-22 사용자 확정 · 첫 컷 브랜드 칩만 판 자체 기울기). 색·크기·자리 값은 `be_locked_rules.json`에서만 읽는다.
-- 말 자막: 2~5어절 덩어리, 말하는 낱말 따라 색 바뀜(`phrase_img_be3`).
-- 딜러 칩(딜러 이름·상사가 있을 때): 왼쪽 위(36,96) 독일식 두 줄 둥근 상자 — cfg `DEALER_CHIP_STYLE='de'`, `DEALER_CHIP_LINES=['○○○ 딜러','○○센터']`, `DEALER_CHIP_SIZE=38`. 위 노랑 `#E4E25C` −2°, 아래 흰 `#F8F8F6`가 0.14배 덮음, 상자 높이 = 글자 1.85배, 여백 0.24배, 모서리 0.17배. 대안 붓칠(노션 원본 430_239)은 칠 높이 2.8배·여백 0.2배, 글자가 칠 밖으로 나가지 않을 때까지 폭 자동 확장. 딜러 개인 연락처는 넣지 않는다.
-- 딜러 로고 이미지만 있을 때: 왼쪽 위(40,96) 흰 알약 안. 끝 화면: 마지막 장면 어둡게 + 보배드림 엔드카드 커짐 + 딜러 로고.
-- 소리: 목소리(highpass 70·약한 압축) + 배경음(목소리 나오면 줄임) + 효과음(첫 딩 0.05초, 휙은 WHOOSH_AT 컷 0.16초 전) → 2단 loudnorm. 목표값은 `be_locked_rules.json`의 audio(−14 LUFS ±1, TP −1.5)에서 읽고 코드에 숫자를 쓰지 않는다.
+## 순서 (코드 `scripts/shortform/photo_listing/`)
+1. **차 폴더**: `work/<딜러>_<차코드>/`(영문). 원본은 저장소 밖, 결과만 커밋.
+2. **매물 준비**
+   - 서울오토갤러리: `sag_prep.py <매물상세.html> <성능기록부.html|-> <사진폴더 K01..K20> <차폴더>` → `listing.json`(켜진 옵션만) · `cards.json`(체크된 값만) · `src2/pNN.jpg` · `photos.json`.
+   - 그 밖의 딜러(조이모터스 등): 사진을 `src/`에 받고 `src2/p01..`로 번호(1번 = 정면/대표). 부위 이름표는 `scripts/shortform/auto/photo_tagger.py`(SigLIP 2)로 초안 → 사람이 확인. listing.json은 같은 형식으로 손으로 쓴다.
+   - 차량번호·제시번호·차대번호·성능번호·딜러 개인 연락처는 넣지 않는다.
+3. **대본·카드**: `sag_auto.py prep <차폴더> <성능기록부.html>` → `script.json` · `script.txt` · 카드 그림.
+   - 문장 근거는 listing.json · cards.json과 `FACT_SOURCES`(사진 번호·조회 결과 파일·제조사 공식 제원)뿐. 보험이력·사고·소유자 수는 조회 결과 파일이 차 폴더에 있을 때만. 「무사고」·할부·월납 금액 금지.
+   - 흐름: 훅(제조사·모델) → 차량 정보 카드 → 엔진·마력 → 옵션 → 실내·트렁크 → 성능지/가격 카드(있을 때) → 딜러 → 마지막 안내. 앱 안내를 빼라는 지시가 있으면 딜러 문의로 끝내고 끝 화면은 로고만.
+   - 표기 통일: 연식 `24년09월`(연형 다르면 `23년08월(22년형)`), 카드 라벨은 같은 판 안에서 한 가지, 주행거리 숫자 형식 하나, 코드네임은 BMW·벤츠·포르쉐만.
+   - 숫자·영문은 대본(TTS)엔 소리 나는 대로, 화면 자막은 원래 표기.
+4. **음성(크레딧, 1회)**: `script.txt`를 판 잠금 voice 기본값으로 한 번 생성 → `voice_a.mp3`. 쓴 voice_id·모델·속도·태그를 `voice.json`에 적는다. 속도를 바꾸면 `voice.wav`를 지운다. 한 문장만 고칠 때는 `revoice_splice.py`.
+5. **낱말 시각**: `tr.py <차폴더>` → `voice_a_words.json`.
+6. **cfg**: `sag_auto.py cfg <차폴더>` → `cfg.py`(자동). 자동이 막히면 `mkcfg.py` 손 cfg — `HOOK`·`FIT`·`WHOOSH_AT`·`MARKS`·`EXTRA_CHIPS`·`CUTS`(사진번호, 부위, 첫 어절, 자막어절, 칩, 넘김, 켄번스). 옵션 그림은 `AUTO_VISUALS`·`LISTING_OPTIONS`(매물 정보 값만). 칩 아이콘(`MARKS`)은 뜻이 맞는 것만.
+7. **미리보기**: `common.py <차폴더> --plan` → plan.json, `still.py <차폴더> 시각…` 정지컷으로 칩·자막 겹침·차 잘림 확인.
+8. **렌더 전 검사**: `check_cfg.py <차폴더>`(fact_check 포함) · `check_be.py --code`.
+9. **렌더**: `common.py <차폴더>` → 1080×1920·30fps 영상 + `영상.mp4.plan.json`. 판 잠금 forbidden(칩 기울이기·떠다니는 스티커·자막 칠·노랑 외 강조) 지킴.
+   - 변형: 기본(동적 넘김) · `BBM_FADE=1`(페이드) · `BBM_ICON3D=1`(칩 옆 3D 아이콘) · 둘 다. 넷을 비교용으로 함께 만든다.
+   - 성능지·가격 카드 컷: `report_cut.py <차폴더>`, 대본·넘김·효과음은 `bobae-shortform-cards`.
+10. **렌더 후 검사**: `check_render.py <차폴더> <영상>` · `check_be.py <영상>` · `edit_gate.py post <영상> --plates`.
+11. **입력 보관(필수)**: 결과 폴더에 `cfg.py · script.json · listing.json · cards.json · voice_a_words.json · voice.json · plan.json`을 함께 커밋. `voice.wav`·사진 원본은 드라이브 `숏폼샘플/결과/<차코드>/`에 두고 경로를 README에. 없으면 검수에서 「재검증 불가」로 실패한다.
+12. **검수 넘김**: `bobae-shortform-video-selfcheck`(옛 이름 `bobae-shortform-selfcheck`는 폐기). 기준 비교는 ED-PHOTO golden만(영상판 G350과 비교하지 않음). 🔴가 있으면 전달하지 않는다.
 
-## 변형 (환경변수, 파일명 꼬리)
-- 기본: 동적 넘김 → `_.mp4`
-- `BBM_FADE=1`: 모든 넘김을 0.5초 페이드, 휙 효과음 없음, 사진은 상자 맞춤 → `_fade`
-- `BBM_ICON3D=1`: 칩 오른쪽 끝에 큰 3D 아이콘(icons3d, Fluent 3D 이모지 등, 칩 글자 키워드로 자동 선택) → `_3d`
-- 둘 다 → `_fade_3d`. 네 가지를 함께 만들어 비교하게 한다.
+## 지킬 것
+- 사진은 고치지 않는다(자르기·이동·확대·흐린 채움만). AI 이미지→영상·배경 제거 금지. 번호판은 가리지 않고 개인 연락처만 가린다.
+- 음악·효과음은 자체 자산 또는 출처 기록된 자유 이용 음원(저장소 bobae-music MCP·earshot). CC BY는 영상 설명에 저작자 표시.
+- 크레딧 생성은 반복 호출하지 않는다. 파일 이름은 영문(`bobae_be_<딜러>_<차>.mp4`).
+- 커밋은 브랜치 → PR, 병합·배포는 사용자 「배포해」 뒤. 의견·변경은 노션 의견 DB·회의록.
 
-## 독립 컷 — 성능지 요약 · 가격 인하 카드 (v1.4)
-- 딜러가 성능·상태 점검기록부를 주면 카탈로그형 독립 컷으로 "핵심만 읽어 주기" 구간을 넣는다. 차 폴더에 `cards.json`(bg 사진 번호, report: doc·diagram_box·car·stamp·rows·foot, price: old_label·old·new_label·new·note·photo)을 쓰고 `python3 report_cut.py <차폴더>` → `src2/p20~p25`(머리만 → 체크 5줄), `p30~p31`(신차가 → X줄 + 할인 판매가).
-- 성능지 원본에서는 차체 그림 칸만 잘라 쓴다. 차량번호·차대번호·제시번호·검사자 칸은 쓰지 않는다. 체크 줄은 성능지에 있는 칸만(사고·단순수리 / 침수·화재 / 렌트·리스·영업용 / 튜닝·리콜 / 엔진·변속기 누유·주요 장치). "있음"은 숨기지 않는다.
-- 성능지 주행거리(점검 당시)와 딜러 글(현재)이 다르면 딜러 글 숫자를 말한다.
-- 대본·넘김·카드 효과음은 `bobae-shortform-cards`가 기준이다(단일 규칙 `card_routine_rules.json`). 첫 카드 컷은 「성능점검기록부 요약합니다.」 → 문제없는 줄 「…없습니다!」 → warn은 맨 뒤 「다만 …표시가 있습니다.」. 옛 문장 「자, 성능점검 기록부. 핵심만 읽어 드립니다」는 `check_cfg.py`가 오류로 잡는다.
-- cfg: 카드 컷 켄번스 정지 `(.5,.5,1.0,1.0,.5)`, 첫 카드 `flash`(규칙 `card_routine_rules.json` steps, 가격 카드만 `dip_black`), 다음 단계는 넘김 `'reveal'`(0.18초, 단계마다 팝), `CAP_CY_PHOTOS={20:1660,…,30:1600,31:1600}`로 자막을 카드 아래에. 카드 컷엔 노랑 칩을 띄우지 않는다. 사진 컷 복귀는 `fade_long`.
-- 앱 안내 문구를 빼라는 지시가 있으면 마지막 문장은 딜러 문의로 끝내고, 끝 화면은 보배드림 로고만.
-
-## 검수
-- 길이는 아래 「아직 안 정해진 것」 참고. 첫 말 0.2초 안, 음량은 `be_locked_rules.json` audio.
-- 렌더 뒤 `bobae-shortform-selfcheck` 순서로 자가 검수(칩 노랑·기울기 실측, 2초 장면 모음 전부 보기, 사실 대조, 판정표). 영상을 드라이브에 올릴 때는 `.mp4.plan.json`도 같은 폴더에 함께 올린다(없으면 나중에 다시 검사 못 함).
-- 정지컷 시트로 칩-자막 겹침·차 잘림·사실 오류 0 확인, 사진이 원본 그대로인지 확인.
-- 결과는 영문 파일명 mp4로 전달(`bobae_be_joy_<차>.mp4`). 의견·변경은 노션에도 기록.
-
-## 아직 안 정해진 것 (팀장 1 결정 전 — 임의로 고르지 않는다)
-- 길이: 이 스킬 옛 값 28~35초 · 플레이북 30~40초 · 파이프라인 문서 v1.8.3(카이엔 v13 승인) 45~55초가 서로 다르다. 결정 전에는 기준 영상(ED-PHOTO golden) 길이 ±10%로 맞추고 보고에 적는다.
-- 「무사고」: 카드 컷 금지 목록(`card_routine_rules.json` never)과 G350 인수인계(금지)는 막고, 파이프라인 문서 v1.8.3 첫 문장 예시는 쓴다. 결정 전에는 쓰지 않고 보험 이력 숫자(「보험 이력 0건」)로 말한다.
-
-바뀐 점: 2026-12-21 부의장 — 없는 문서 경로를 저장소 정본으로 바꿈, 대본 순서에서 「무사고」 뺌, 자가 검수 단계 추가, 길이·무사고 충돌을 열린 항목으로 표시. 근거: 11-17 조이모터스 사진 쇼츠 자가 검수(옛 노랑·기울기·무사고).
+바뀐 점: 2026-12-21 부의장 — 계정 v2를 저장소 정본으로 올림, 편집 구조(BE 뼈대·나세르식 추가·우리 결정) 표 추가, 길이 결정 반영.
