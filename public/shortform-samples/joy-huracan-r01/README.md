@@ -5,3 +5,9 @@
 - 입력: cfg.py · script.json · listing.json · voice.json · voice_a_words.json · plan.json · cut_plan.md · mkcfg_huracan.py(cfg 생성).
 - 사진 원본 17장(조이모터스 공개 사진)은 저장소에 넣지 않음. 번호판은 딜러가 가린 그대로.
 - 남은 것: 사진판 golden 재지정 뒤 비교 검사, 변형 3종(페이드·3D 아이콘·둘 다).
+
+## r02 (2026-12-21 15:40, 사용자 「제조사 모델은 벨기에처럼 이미지 위로 · 이미지 가리지 말자 · 음악 경쾌한걸로」)
+- 첫 화면 제조사·모델·사실 줄을 사진 위 흐린 띠로(HOOK_CY 0.1). 사진 12장 모두 4:3 원본 띠(FIT) → 칩·자막이 사진을 덮지 않음. 칩 자리 위쪽 130~142px.
+- 트렁크 자동 노란 선 끔(TRUNK_LINE False, 테두리를 따라 그어 지저분해 보였음).
+- 배경음: "Upbeat Corporate" by Soundrider/Dope, CC BY 3.0 — 게시글에 출처 표기 필수.
+- check_render 통과 · check_be 통과 · −14.1 LUFS. 설정 `cfg_r02.py`.
