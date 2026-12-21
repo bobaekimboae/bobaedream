@@ -125,6 +125,8 @@ def mileage_on_cluster(video, P):
     """주행거리 큰 숫자가 뜬 동안 원본 화면에 계기판이 보이는가(코덱스 ③: 계기판으로 분류한 컷에 센터 콘솔이 섞임).
     큰 숫자가 뜬 순간부터 0.5초 간격 3장을 SigLIP 2로 보고, 계기판이 2장 이상이어야 통과. 아니면 게시 차단."""
     ks = [b for b in P.get('bigs') or [] if b.get('label') in KM_LABELS or str(b.get('text', '')).endswith('km')]
+    if not ks and P.get('edition') == 'photo_listing':   # 2026-12-21 사진판은 계기판 영상이 없다: 주행거리 칩은 매물 정보 값(사실 검사는 check_cfg FACT_SOURCES)
+        ok('사진판 — 주행거리는 매물 정보 값(계기판 영상 검사 생략)'); return
     if not ks:
         if any('km' in str(c.get('label', '')) for c in P.get('chips') or []):
             bad('주행거리 칩이 있는데 큰 숫자 기록(bigs)이 없음 — 옛 렌더러, 계기판 검사 불가'); return
