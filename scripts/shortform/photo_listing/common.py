@@ -268,13 +268,17 @@ for k in range(len(CHIPS) - 1):
         CHIPS[k] = (CHIPS[k][0], CHIPS[k][1], CHIPS[k + 1][1])
 
 # ── 넘김 구간(페이드 개선 2026-11-17): 페이드는 다음 말 소리 0.05초 전에 끝나고, 숨 쉬는 틈이 짧으면 짧게 ──
-FADES = {'fade': .30, 'fade_long': .80, 'dip_black': .80, 'dip_white': .60, 'reveal': .18}  # reveal = 독립 컷 단계 공개(같은 카드에 한 줄씩 켜짐, 확대 없이 짧게 겹침)  # 같은 묶음 안은 짧게, 장이 바뀔 때만 길게
+FADES = {'fade_zoom': .60, 'fade_glow': .60, 'fade': .30, 'fade_long': .80, 'dip_black': .80, 'dip_white': .60, 'reveal': .18}  # reveal = 독립 컷 단계 공개(같은 카드에 한 줄씩 켜짐, 확대 없이 짧게 겹침)  # 같은 묶음 안은 짧게, 장이 바뀔 때만 길게
 _FADEMODE = os.environ.get('BBM_FADE') == '1'
 FW = {}
 for _j in range(1, len(CUTS)):
     _tr = CUTS[_j][5]
     if _FADEMODE and _tr and _tr not in FADES:
         _tr = 'fade'
+    # 2026-12-21 팀장 1 「페이드도 분명 동적 제작법 있을텐데」(스킬 bobae-dynamic-fade): cfg FADE_STYLE='dynamic'이면
+    #   기본 페이드 → ② 줌 페이드, FADE_GLOW_CUTS(인트로→본편·가격 컷 직전) → ④ 빛 번짐 페이드. 컷 시각은 그대로.
+    if _FADEMODE and getattr(C, 'FADE_STYLE', '') == 'dynamic' and _tr in ('fade', 'fade_long'):
+        _tr = 'fade_glow' if _j in getattr(C, 'FADE_GLOW_CUTS', ()) else 'fade_zoom'
     if _tr not in FADES:
         continue
     _end = onset(CUTS[_j][2]) - 0.05
@@ -509,6 +513,14 @@ def _base_frame(T):
             A, B = frame_of(j - 1, T), frame_of(j, T)
             if tr == 'reveal':
                 return cv2.addWeighted(A, 1 - ease(u), B, ease(u), 0)
+            if tr == 'fade_zoom':  # ② 앞 사진은 밀려 나가고 다음 사진은 1.12→1.0배로 들어옴
+                e = ease(u)
+                return cv2.addWeighted(scaled(A, 1 + .18 * e), 1 - e, scaled(B, 1.12 - .12 * e), e, 0)
+            if tr == 'fade_glow':  # ④ 가운데에서 흰 빛이 번지고 절반에서 다음 사진
+                w = np.sin(np.pi * u); src = A if u < .5 else B
+                g = cv2.GaussianBlur(src, (0, 0), 18)
+                out = cv2.addWeighted(src, 1, g, .9 * w, 0)
+                return cv2.addWeighted(out, 1 - .75 * w, np.full_like(out, 255), .75 * w, 0)
             if tr in ('fade', 'fade_long'):
                 k = ease(ease(u))  # 가운데(두 사진이 반반 겹치는 시간)를 짧게 → 이중상 줄임
                 B = scaled(B, 1.04 - 0.04 * ease(u))  # 들어오는 사진은 살짝 줄어들며 자리 잡음

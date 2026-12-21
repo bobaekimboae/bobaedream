@@ -54,6 +54,10 @@ description: "보배드림 사진 매물(서울오토갤러리·조이모터스 
 - **첫 화면 제목은 사진 위 띠**: `HOOK_CY`로 올리고, 사진 위로 겹치지 않게 정지컷으로 확인.
 - **제조사·모델은 한국어**: `HOOK = ('람보르기니', '우라칸 퍼포만테', '2018 · 6,400km · 가솔린')`. 숫자·코드(911, G63)는 그대로. (옛 「모델은 영문」 폐지, check_cfg 경고도 바뀜)
 - **배경음은 역동적으로**: 슈퍼카·스포츠카는 자체 제작 `BGM = 'bobae_supercar_v1.mp3'`(124BPM). 차분한 회사풍 곡은 쓰지 않는다. CC BY 곡이면 게시글에 출처.
+- **자막·칩 벨기에식 정리**(2026-12-21 「다시 벨기에 봐서 자막 칩 정리해봐」, BE 원본 be01~be09 대조): 말 자막은 한 덩어리 2낱말(남는 3낱말은 3), 한 줄. 한 컷 강조는 하나 — 칩이 있는 컷에 같은 문장의 큰 숫자를 또 띄우지 않고, 첫 화면에 있는 값(연식)도 다시 띄우지 않는다(`NUM_SKIP_PHOTOS`). 트렁크 리터·휠 인치처럼 칩과 다른 정보만 숫자로.
+- **움직이는 페이드**: 페이드판은 `FADE_STYLE = 'dynamic'` — 기본 ② 줌 페이드, `FADE_GLOW_CUTS`(인트로→본편·가격 컷)는 ④ 빛 번짐(스킬 `bobae-dynamic-fade`).
+- **말 등장**: 마력 컷은 렌더 뒤 `power_horse.py`(스킬 `bobae-power-horse`). 기본·페이드 둘 다.
+- **글꼴**: 영상 글자는 모두 Pretendard(`sag_reel_v1.py` fonts). 샘플 페이지도 Pretendard 웹폰트를 먼저.
 - **트렁크 자동 선**: 테두리를 따라 지저분하게 그어지면 `TRUNK_LINE = False`.
 - **렌더는 한 번에 하나만**: 같은 차 폴더로 `common.py`를 두 개 돌리면 영상이 깨진다(r01에서 7초로 깨짐).
 - **박자 맞춤 준비**: `beat_this`가 torchaudio를 찾으면 `PYTHONPATH=scripts/shortform/lib/torchaudio_shim` + `pip install librosa`.
