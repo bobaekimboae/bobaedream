@@ -1991,7 +1991,7 @@ def write_edition_plan(SFX):
     if any(abs(float(x)) > 1e-6 for x in tilts): T.add('chip_tilt')
     json.dump({'edition': 'photo_listing', 'edition_code': 'ED-PHOTO', 'renderer': 'common.py', 'order': 'script', 'total': round(TOTAL, 3),
                'techniques': sorted(T), 'chips': [dict({'label': a, 't0': round(b, 2), 't1': round(e, 2), 't_box': round(b + 0.3, 2), 'kind': 'point'}, **({'box': CHIP_BOX[k]} if k in CHIP_BOX else {})) for k, (a, b, e) in enumerate(CHIPS) if e > b],   # 화면에 한 번도 안 뜨는 칩(시작 ≥ 끝)은 계획에서 뺌
-               'sfx': [{'sound': n, 't': round(t, 3)} for n, t, v in SFX], 'cuts': [round(x, 3) for x in starts]},
+               'sfx': [{'sound': n, 't': round(t, 3)} for n, t, v in SFX], 'cuts': [round(x, 3) for x in starts], 'fades': [[round(a, 3), round(b, 3), tr] for a, b, tr in (FW[j] for j in sorted(FW))]},
               open(OUT_FILE + '.plan.json', 'w'), ensure_ascii=False, indent=1)
     print('계획 파일:', OUT_FILE + '.plan.json')
 
