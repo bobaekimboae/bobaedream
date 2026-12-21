@@ -1877,15 +1877,23 @@ def _sfx_plan():
         if hz:   # 비유 효과음 앞뒤 0.45초 안의 딩은 뺀다
             base = [e for e in base if all(abs(e[1] - h[1]) >= 0.45 for h in hz)]
         return sorted(base + hz, key=lambda e: e[1])
-    big = set(getattr(C, 'SFX_CHIPS', []))
+    # 2026-12-21 3자 검수: cfg SFX_CHIPS를 안 적으면 big이 비어 모든 칩이 pop으로 떨어져(딩·팝 다양성 규칙 무시·9/10 pop)
+    # 소리가 단조로웠다. SFX_CHIPS가 없으면 숫자 칩(큰 숫자 딩, big_number_ratio 1.0)을 자동으로 찾는다.
+    big = set(getattr(C, 'SFX_CHIPS', None) or [txt for (txt, _, _) in CHIPS if re.search(r'\d', txt)])
+    icon_ratio = _BR['sfx'].get('chip_ratio', 0.4)                 # 숫자 아닌 칩은 약 40%만 팝(나머지는 조용히 — 규칙대로)
+    icon_chips = [txt for (txt, _, _) in CHIPS if txt not in big]
+    icon_on = {txt for i, txt in enumerate(icon_chips) if int((i + 1) * icon_ratio) > int(i * icon_ratio)}   # 고른 간격으로 ratio만큼만 켬(예: 0.4 → 1,3,6…번째)
     ev = [('whoosh', 0.0, .30)]                                   # 엠블럼 확대 시작
     hz = getattr(C, 'HOOK_DELAY', 0.0)
     if INTRO:
         ev.append(('impact', INTRO_HERO_AT, .50))                 # 인트로 히어로 등장(쿵)
     else:
         ev.append(('pop', max(0.05, hz - 0.02), .42))             # 타이틀 올라옴
-    for (txt, st, en) in CHIPS:                                   # 칩: 큰 숫자 딩, 나머지 팝(벨기에 띠)
-        ev.append(('ding' if txt in big else 'pop', st - 0.02, .45 if txt in big else .40))
+    for (txt, st, en) in CHIPS:                                   # 칩: 큰 숫자 딩(100%), 나머지는 chip_ratio만큼만 팝
+        if txt in big:
+            ev.append(('ding', st - 0.02, .45))
+        elif txt in icon_on:
+            ev.append(('pop', st - 0.02, .40))
     _isfx = (_av_rules() or {}).get('layout', {}).get('icon_sfx')
     if _isfx:                                                     # v1.7: 자동 아이콘(열선·통풍·마사지·메모리·공조 등) 톡 나올 때 작은 팝
         for sk in STICKERS_R:
