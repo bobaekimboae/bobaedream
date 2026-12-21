@@ -94,6 +94,13 @@ def build(C, cuts, starts, ends, onset, words, W, H, fade):
             said = {k: w for k, w in said.items() if P[k]['small']}
         keys = sorted(said, key=lambda k: (said[k] is None, said[k] if said[k] is not None else 0))
         anc = _anchors(n, keys) if keys else {}
+        if 'gauge' in keys and c[4] and 'km' in c[4][0].lower():
+            # 2026-12-22: 주행거리를 말하는 컷은 계기판 전체가 아니라 읽힌 주행거리 숫자로 당김(296 GTB: 숫자가 왼쪽 아래 구석이라 화면 밖으로 잘림)
+            import odometer
+            km, approx = odometer.km_value(c[4][0])
+            hit = odometer.find('src2', [n], km, approx) if km else None
+            if hit:
+                anc['gauge'] = {'box': hit['box'], 'score': 1.0}
         ok = lambda k: k in anc and (anc[k].get('score') or 1) >= D['min_score'] and \
             (anc[k]['box'][2] - anc[k]['box'][0]) * (anc[k]['box'][3] - anc[k]['box'][1]) <= D['max_area']
         found = [k for k in keys if ok(k)][:D['max_parts_per_cut']]
