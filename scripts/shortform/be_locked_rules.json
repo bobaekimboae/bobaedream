@@ -1,171 +1,192 @@
 {
-    "version": "1.1",
-    "updated": "2026-11-22",
-    "_what": "보배드림 벨기에판(bobae_be) 화면·소리 규칙의 단일 기준. 렌더 코드는 이 파일만 읽고 숫자를 직접 쓰지 않는다. 바꿀 때는 이 파일만 고치고 check_be.py로 검사한다.",
-    "_source": "sag_reel_v1.py EDIT_PRESETS['bobae_be'] (200편 재교정 ad4e76e9d + 2026-11-19 AS24 7개국 웹 색 전수조사). 매뉴얼 v4 표의 64%·2.7°·#F7EC38, 교본 v3·자막 규칙 v2의 #EEEF05·67%·파랑 칩은 옛 값이라 쓰지 않는다.",
-    "color": {
-        "yellow": "#F5F200",
-        "yellow_flat": "#FAEB00",
-        "ink": "#141414",
-        "caption_text": "#FFFFFF",
-        "_rule": "붓칠 칩·말 자막 강조 낱말은 yellow 하나. 한 화면에 노랑은 한 종류만. 다른 강조색(주황·민트·파랑·빨강) 금지"
+  "version": "1.1",
+  "updated": "2026-11-22",
+  "_what": "보배드림 벨기에판(bobae_be) 화면·소리 규칙의 단일 기준. 렌더 코드는 이 파일만 읽고 숫자를 직접 쓰지 않는다. 바꿀 때는 이 파일만 고치고 check_be.py로 검사한다.",
+  "_source": "sag_reel_v1.py EDIT_PRESETS['bobae_be'] (200편 재교정 ad4e76e9d + 2026-11-19 AS24 7개국 웹 색 전수조사). 매뉴얼 v4 표의 64%·2.7°·#F7EC38, 교본 v3·자막 규칙 v2의 #EEEF05·67%·파랑 칩은 옛 값이라 쓰지 않는다.",
+  "color": {
+    "yellow": "#F5F200",
+    "yellow_flat": "#FAEB00",
+    "ink": "#141414",
+    "caption_text": "#FFFFFF",
+    "_rule": "붓칠 칩·말 자막 강조 낱말은 yellow 하나. 한 화면에 노랑은 한 종류만. 다른 강조색(주황·민트·파랑·빨강) 금지"
+  },
+  "caption": {
+    "style": "be3_shadow",
+    "font_px": 60,
+    "center_y_px": 1283,
+    "highlight": "spoken_word_only",
+    "entry": "instant",
+    "cut_gap_s": 0.3,
+    "hide_while_number_chip": true,
+    "brush_on_caption": false
+  },
+  "chip": {
+    "fill_fit": {
+      "band_to_ink": 2.0,
+      "side_pad_ink": [
+        0.5,
+        0.8
+      ],
+      "text_lift_ink": 0.06,
+      "shapes": [
+        "103_33",
+        "126_40",
+        "168_76",
+        "193_76",
+        "201_43",
+        "325_76",
+        "265_42",
+        "446_76"
+      ],
+      "_rule": "칠은 노션 원본 SVG(brush-fill/as24-theme) 그대로, 가로·세로 같은 배율로만 키움(늘이기·그리기 금지). 칠 높이 = 글자 높이 × 2.0(AS24 벨기에 실측 1.86~2.19). 좌우 여백이 글자 높이 0.5~0.8배에 가장 가까운 원본을 고름. 글자는 칠 가운데에서 글자 높이 6% 위(2026-11-22 사용자 확정)"
     },
-    "caption": {
-        "style": "be3_shadow",
-        "font_px": 60,
-        "center_y_px": 1283,
-        "highlight": "spoken_word_only",
-        "entry": "instant",
-        "cut_gap_s": 0.3,
-        "hide_while_number_chip": true,
-        "brush_on_caption": false
-    },
-    "chip": {
-        "fill_fit": {
-            "band_to_ink": 2.0,
-            "side_pad_ink": [
-                0.5,
-                0.8
-            ],
-            "text_lift_ink": 0.06,
-            "shapes": [
-                "103_33",
-                "126_40",
-                "168_76",
-                "193_76",
-                "201_43",
-                "325_76",
-                "265_42",
-                "446_76"
-            ],
-            "_rule": "칠은 노션 원본 SVG(brush-fill/as24-theme) 그대로, 가로·세로 같은 배율로만 키움(늘이기·그리기 금지). 칠 높이 = 글자 높이 × 2.0(AS24 벨기에 실측 1.86~2.19). 좌우 여백이 글자 높이 0.5~0.8배에 가장 가까운 원본을 고름. 글자는 칠 가운데에서 글자 높이 6% 위(2026-11-22 사용자 확정)"
-        },
-        "shape": "notion_plate_fill_fit",
-        "text_color": "ink",
-        "font_px": 70,
-        "title_font_px": 74,
-        "tilt_ccw_deg": 0,
-        "tilt_jitter_deg": [
-            0,
-            0,
-            0
-        ],
-        "_tilt_rule": "2026-11-22 사용자 확정: 칩은 기울이지 않는다(옛 붓 테이프 5.7° 폐지). 칠 모양은 fill_fit(노션 원본 판). 예외는 첫 컷 브랜드 칩 하나(title_plate)",
-        "title_text_level": true,
-        "title_plate_edge_deg_check": [
-            6.7,
-            1.0
-        ],
-        "_title_tilt_rule": "첫 컷 브랜드 칩 기울기는 title_plate 판(430_239) 자체 기울기다. 렌더러가 따로 돌리지 않는다. 검사 title_plate_edge_deg_check(윗선·아랫선 맞춤 6.7° ±1°)",
-        "y_top_px": 400,
-        "y_top_px_feature_video": 300,
-        "hold_feature_video": "cut_end",
-        "_feature_video_rule": "영상판 옵션 편집(나세르형, ED-SIMPLE)은 큰 숫자·✓ 목록·정보 알약을 칩 아래로 쌓기 때문에 위쪽 칩 줄이 300px이고, 칩은 그 부위 설명이 이어지는 컷 끝까지 둔다(2026-11-21 사용자 승인 G350 v7 배치를 그대로 기록, 값 변경 아님). 사진판·sag_reel은 y_top_px·hold_s",
-        "align": "center",
-        "delay_after_phrase_s": 0.05,
-        "hold_s": 1.8,
-        "never_cross_cut": true,
-        "same_slot_replace": true,
-        "text_is_spoken_word": true,
-        "_rule": "장소 칩·포인트 칩·숫자 칩 모두 같은 글자 크기·같은 칠·같은 자리. 같은 순간 두 칩이면 같은 자리에서 글자만 바뀜. 영상판 「부위 이름표」(화살표로 부위를 가리키는 칩, 2026-11-21 사용자 승인 기법)는 글자 크기·칠은 같고 자리만 부위를 따라감 — 자리 규칙은 feature_edit_rules.json mapping",
-        "title_plate": {
-            "shape": "430_239",
-            "side_pad_ink": [
-                0.45,
-                0.3
-            ],
-            "_rule": "2026-11-22 사용자 확정(「첫 컷 브랜드는 칠은 벨기에처럼 각도 있는 거 고정」 → 「좌우 마진 너무 많다, 칩 원본은 노션 테마 바탕색 36_20 · 63_34 · 430_239 중 하나」): 첫 컷 브랜드 칩 칠은 노션 「테마 바탕색_430_239」(36_20 · 63_34와 같은 모양, 가장 큰 원본) 하나만 쓴다. 노션 매핑에서 벨기에 제목 칩(Mercedes · Golf R · Luxe optie)이 이 판. 판 자체가 기울어 있어(윗선·아랫선 6.9°) 따로 돌리지 않고, 글자는 수평. 칠 폭 = 글자 폭 + 왼쪽 글자 높이 0.45배 + 오른쪽 0.3배, 높이는 같은 배율로 따라감(늘이기 금지). 근거: 벨기에 원본 6편 첫 컷 칠 가운데 줄 폭÷높이 2.11~2.13(430_239 판 2.11), 윗선·아랫선 5.8~9.2°(중앙 6.7°, 판 6.9°), 글자 좌우 여백 왼쪽 0.35~0.7 · 오른쪽 0.05~0.45배. 포인트 칩은 fill_fit · 0° 그대로"
-        }
-    },
-    "icon": {
-        "set": "fluent_3d",
-        "attach": "chip_right_end",
-        "height_vs_chip": 0.82,
-        "standalone_sticker": false
-    },
-    "sfx": {
-        "style": "nl_frequency_nasser_variety",
-        "min_gap_s": 0.3,
-        "same_sound_min_gap_s": 0.6,
-        "max_per_30s": 8,
-        "title_ding": true,
-        "chip_ratio": 0.4,
-        "big_number_ratio": 1.0,
-        "part_change_max": 4,
-        "kinds": {
-            "title": "ding",
-            "chip": "ding",
-            "big_number": "ding",
-            "emphasis": "impact",
-            "part_change": "whoosh",
-            "icon": "pop",
-            "metaphor": "photo_listing/option_visual_rules.json layout.metaphor_sfx"
-        },
-        "priority": [
-            "metaphor",
-            "big_number",
-            "title",
-            "chip",
-            "emphasis",
-            "part_change",
-            "icon"
-        ],
-        "volume": {
-            "ding": 0.7,
-            "impact": 0.5,
-            "whoosh": 0.45,
-            "pop": 0.3
-        },
-        "end_logo": false,
-        "cut": false,
-        "_rule": "2026-11-22 사용자 확정(「네덜란드 오토스카우트24처럼 다양하게, 나세르도 효과음 잘 살린다」): 빈도는 NL(칩 약 40%·큰 숫자·첫 화면 딩), 종류는 나세르처럼 여러 가지(딩·쿵·휙·팝 + 비유 효과음). 겹치면 priority 앞쪽만 남김. 끝 로고·단순 컷에는 넣지 않음. 사진판은 SFX_RICH 예외 그대로, ASMR판은 효과음 없음. 옛 규칙(음악 있으면 1번·한 종류·간격 1.0초) 폐지"
-    },
-    "audio": {
-        "loudness_lufs": -14,
-        "loudness_tol": 1.0,
-        "true_peak_db": -1.5
-    },
-    "end": {
-        "logo_scale_up": true,
-        "tail_s": 2.0
-    },
-    "user_locked": [
-        "2026-11-19 칩 옆 Fluent 3D 아이콘은 좋음 · 따로 툭 뜨는 이모지 스티커 금지",
-        "2026-11-19 노랑만 쓴다 · 주황 획·원·민트 화살표·반짝임 금지",
-        "2026-11-19 자막에는 붓칠·마커를 칠하지 않는다",
-        "2026-11-19 포인트 칩은 장소 칩과 같은 위쪽 고정 자리 · 위아래로 움직이지 않음",
-        "2026-11-19 모든 칩은 글자 크기·모양이 같다",
-        "2026-11-22 효과음은 네덜란드 AS24 빈도 + 나세르처럼 다양한 종류(sfx 규칙) · 사진 매물(photo_listing)은 SFX_RICH 그대로 · ASMR판은 효과음 없음",
-        "2026-11-22 칩은 기울이지 않는다 · 칠은 노션 원본 판을 같은 배율로만(그리기·늘이기 금지)",
-        "2026-11-22 첫 컷 브랜드 칩만 벨기에 원본 판(노션 테마 바탕색 430_239, 판 자체 기울기) · 좌우 여백 좁게 · 글자는 수평",
-        "번호판은 가리지 않고 개인 연락처만 가린다 · 없는 사실·할부 금액 금지"
+    "shape": "notion_plate_fill_fit",
+    "text_color": "ink",
+    "font_px": 70,
+    "title_font_px": 74,
+    "tilt_ccw_deg": 0,
+    "tilt_jitter_deg": [
+      0,
+      0,
+      0
     ],
-    "cut": {
-        "typical_s": [
-            2.0,
-            7.0
-        ],
-        "end_exception_s": 9.5,
-        "_rule": "2026-12-22 3자 검수 후 사용자 「컷당 시간 기준이 있어야」: 조이모터스 5대 plan.json 실측(55컷) 평균 4.5초 · 2.0~7.5초 분포. 한 컷(한 사진·한 문장)은 보통 2~7초. 7초를 넘기면 ①그 부위 사진이 더 있으면 컷을 둘로 나눈다 ②사진이 1장뿐이면 문장을 둘로 쪼개 같은 사진 안에서 연속 컷 2개로 만든다(각자 칩 1개, 2026-12-22 296 GTB 휠·타이어+브레이크 사례) ③끝 컷(가격+앱 안내처럼 사실 2개를 잇는 마무리 문장)만 9.5초까지 예외. 체크: check_cfg.py가 단일 컷 7초 초과를 경고(아래 cut_fields 참고)",
-        "checked_by": "photo_listing/check_cfg.py"
-    },
-    "fade": {
-        "durations_s": {
-            "zoomfade": 0.45,
-            "carfade": 0.6,
-            "glowfade": 0.6,
-            "fade": 0.3,
-            "fade_long": 0.8,
-            "dip_black": 0.8,
-            "dip_white": 0.6,
-            "reveal": 0.18
-        },
-        "dynamic": {
-            "first": "glowfade",
-            "exterior_cut": "carfade",
-            "default": "zoomfade"
-        },
-        "_rule": "2026-12-22 3자 검수 후 사용자 「페이드 효과 기준이 있어야」: photo_listing/common.py FADES·동적 페이드 분기(2026-12-21 bobae-dynamic-fade)가 이 파일에 없이 코드에만 있던 것을 옮김(bobae-single-source-guide 위반 수정). common.py는 이제 이 값을 읽는다. dynamic은 BBM_FADESTYLE=dynamic일 때만: 첫 넘김=glowfade, 정면·옆모습·뒷모습·3/4 진입=carfade, 그 밖=zoomfade. BBM_FADE=1(정적 전체 0.5초 페이드)·기본(동적 넘김 whip/push/zoom)은 이 값을 안 쓴다.",
-        "checked_by": "photo_listing/check_be.py"
+    "_tilt_rule": "2026-11-22 사용자 확정: 칩은 기울이지 않는다(옛 붓 테이프 5.7° 폐지). 칠 모양은 fill_fit(노션 원본 판). 예외는 첫 컷 브랜드 칩 하나(title_plate)",
+    "title_text_level": true,
+    "title_plate_edge_deg_check": [
+      6.7,
+      1.0
+    ],
+    "_title_tilt_rule": "첫 컷 브랜드 칩 기울기는 title_plate 판(430_239) 자체 기울기다. 렌더러가 따로 돌리지 않는다. 검사 title_plate_edge_deg_check(윗선·아랫선 맞춤 6.7° ±1°)",
+    "y_top_px": 400,
+    "y_top_px_feature_video": 300,
+    "hold_feature_video": "cut_end",
+    "_feature_video_rule": "영상판 옵션 편집(나세르형, ED-SIMPLE)은 큰 숫자·✓ 목록·정보 알약을 칩 아래로 쌓기 때문에 위쪽 칩 줄이 300px이고, 칩은 그 부위 설명이 이어지는 컷 끝까지 둔다(2026-11-21 사용자 승인 G350 v7 배치를 그대로 기록, 값 변경 아님). 사진판·sag_reel은 y_top_px·hold_s",
+    "align": "center",
+    "delay_after_phrase_s": 0.05,
+    "hold_s": 1.8,
+    "never_cross_cut": true,
+    "same_slot_replace": true,
+    "text_is_spoken_word": true,
+    "_rule": "장소 칩·포인트 칩·숫자 칩 모두 같은 글자 크기·같은 칠·같은 자리. 같은 순간 두 칩이면 같은 자리에서 글자만 바뀜. 영상판 「부위 이름표」(화살표로 부위를 가리키는 칩, 2026-11-21 사용자 승인 기법)는 글자 크기·칠은 같고 자리만 부위를 따라감 — 자리 규칙은 feature_edit_rules.json mapping",
+    "title_plate": {
+      "shape": "430_239",
+      "side_pad_ink": [
+        0.45,
+        0.3
+      ],
+      "_rule": "2026-11-22 사용자 확정(「첫 컷 브랜드는 칠은 벨기에처럼 각도 있는 거 고정」 → 「좌우 마진 너무 많다, 칩 원본은 노션 테마 바탕색 36_20 · 63_34 · 430_239 중 하나」): 첫 컷 브랜드 칩 칠은 노션 「테마 바탕색_430_239」(36_20 · 63_34와 같은 모양, 가장 큰 원본) 하나만 쓴다. 노션 매핑에서 벨기에 제목 칩(Mercedes · Golf R · Luxe optie)이 이 판. 판 자체가 기울어 있어(윗선·아랫선 6.9°) 따로 돌리지 않고, 글자는 수평. 칠 폭 = 글자 폭 + 왼쪽 글자 높이 0.45배 + 오른쪽 0.3배, 높이는 같은 배율로 따라감(늘이기 금지). 근거: 벨기에 원본 6편 첫 컷 칠 가운데 줄 폭÷높이 2.11~2.13(430_239 판 2.11), 윗선·아랫선 5.8~9.2°(중앙 6.7°, 판 6.9°), 글자 좌우 여백 왼쪽 0.35~0.7 · 오른쪽 0.05~0.45배. 포인트 칩은 fill_fit · 0° 그대로"
     }
+  },
+  "icon": {
+    "set": "fluent_3d",
+    "attach": "chip_right_end",
+    "height_vs_chip": 0.82,
+    "standalone_sticker": false
+  },
+  "sfx": {
+    "style": "nl_frequency_nasser_variety",
+    "min_gap_s": 0.3,
+    "same_sound_min_gap_s": 0.6,
+    "max_per_30s": 8,
+    "title_ding": true,
+    "chip_ratio": 0.4,
+    "big_number_ratio": 1.0,
+    "part_change_max": 4,
+    "kinds": {
+      "title": "ding",
+      "chip": "ding",
+      "big_number": "ding",
+      "emphasis": "impact",
+      "part_change": "whoosh",
+      "icon": "pop",
+      "metaphor": "photo_listing/option_visual_rules.json layout.metaphor_sfx"
+    },
+    "priority": [
+      "metaphor",
+      "big_number",
+      "title",
+      "chip",
+      "emphasis",
+      "part_change",
+      "icon"
+    ],
+    "volume": {
+      "ding": 0.7,
+      "impact": 0.5,
+      "whoosh": 0.45,
+      "pop": 0.3
+    },
+    "end_logo": false,
+    "cut": false,
+    "_rule": "2026-11-22 사용자 확정(「네덜란드 오토스카우트24처럼 다양하게, 나세르도 효과음 잘 살린다」): 빈도는 NL(칩 약 40%·큰 숫자·첫 화면 딩), 종류는 나세르처럼 여러 가지(딩·쿵·휙·팝 + 비유 효과음). 겹치면 priority 앞쪽만 남김. 끝 로고·단순 컷에는 넣지 않음. 사진판은 SFX_RICH 예외 그대로, ASMR판은 효과음 없음. 옛 규칙(음악 있으면 1번·한 종류·간격 1.0초) 폐지"
+  },
+  "audio": {
+    "loudness_lufs": -14,
+    "loudness_tol": 1.0,
+    "true_peak_db": -1.5
+  },
+  "end": {
+    "logo_scale_up": true,
+    "tail_s": 2.0
+  },
+  "user_locked": [
+    "2026-11-19 칩 옆 Fluent 3D 아이콘은 좋음 · 따로 툭 뜨는 이모지 스티커 금지",
+    "2026-11-19 노랑만 쓴다 · 주황 획·원·민트 화살표·반짝임 금지",
+    "2026-11-19 자막에는 붓칠·마커를 칠하지 않는다",
+    "2026-11-19 포인트 칩은 장소 칩과 같은 위쪽 고정 자리 · 위아래로 움직이지 않음",
+    "2026-11-19 모든 칩은 글자 크기·모양이 같다",
+    "2026-11-22 효과음은 네덜란드 AS24 빈도 + 나세르처럼 다양한 종류(sfx 규칙) · 사진 매물(photo_listing)은 SFX_RICH 그대로 · ASMR판은 효과음 없음",
+    "2026-11-22 칩은 기울이지 않는다 · 칠은 노션 원본 판을 같은 배율로만(그리기·늘이기 금지)",
+    "2026-11-22 첫 컷 브랜드 칩만 벨기에 원본 판(노션 테마 바탕색 430_239, 판 자체 기울기) · 좌우 여백 좁게 · 글자는 수평",
+    "번호판은 가리지 않고 개인 연락처만 가린다 · 없는 사실·할부 금액 금지"
+  ],
+  "cut": {
+    "typical_s": [
+      2.0,
+      7.0
+    ],
+    "end_exception_s": 9.5,
+    "_rule": "2026-12-22 3자 검수 후 사용자 「컷당 시간 기준이 있어야」: 조이모터스 5대 plan.json 실측(55컷) 평균 4.5초 · 2.0~7.5초 분포. 한 컷(한 사진·한 문장)은 보통 2~7초. 7초를 넘기면 ①그 부위 사진이 더 있으면 컷을 둘로 나눈다 ②사진이 1장뿐이면 문장을 둘로 쪼개 같은 사진 안에서 연속 컷 2개로 만든다(각자 칩 1개, 2026-12-22 296 GTB 휠·타이어+브레이크 사례) ③끝 컷(가격+앱 안내처럼 사실 2개를 잇는 마무리 문장)만 9.5초까지 예외. 체크: check_cfg.py가 단일 컷 7초 초과를 경고(아래 cut_fields 참고)",
+    "checked_by": "photo_listing/check_cfg.py"
+  },
+  "fade": {
+    "durations_s": {
+      "zoomfade": 0.45,
+      "carfade": 0.6,
+      "glowfade": 0.6,
+      "fade": 0.3,
+      "fade_long": 0.8,
+      "dip_black": 0.8,
+      "dip_white": 0.6,
+      "reveal": 0.18
+    },
+    "dynamic": {
+      "first": "glowfade",
+      "exterior_cut": "carfade",
+      "default": "zoomfade"
+    },
+    "_rule": "2026-12-22 3자 검수 후 사용자 「페이드 효과 기준이 있어야」: photo_listing/common.py FADES·동적 페이드 분기(2026-12-21 bobae-dynamic-fade)가 이 파일에 없이 코드에만 있던 것을 옮김(bobae-single-source-guide 위반 수정). common.py는 이제 이 값을 읽는다. dynamic은 BBM_FADESTYLE=dynamic일 때만: 첫 넘김=glowfade, 정면·옆모습·뒷모습·3/4 진입=carfade, 그 밖=zoomfade. BBM_FADE=1(정적 전체 0.5초 페이드)·기본(동적 넘김 whip/push/zoom)은 이 값을 안 쓴다.",
+    "checked_by": "photo_listing/check_be.py"
+  },
+  "numeric_display_benchmark": {
+    "_source": "2026-12-22 구글 드라이브 「나세르 300편 컷별 분석」(4,002컷 전수조사) + 「나세르 300편 수치 표기 분석과 매물 적용안」 교차 확인. 사용자 「나세르 영상 컷으로 나눈거 보고 수치 표기할것 파악해라」",
+    "font_size_tiers_pct_of_1920h": {
+      "_note": "나세르 캔버스도 1080×1920이라 %H를 그대로 비교 가능. 우리 chip.font_px=70(3.6%H)·caption.font_px=60(3.1%H)은 아래 '중형 부위라벨'·'하단 자막'과 그대로 맞음(수정 불필요).",
+      "특대 히어로(차명·트림)": "180~260px, 9~14%H",
+      "대형 제원·가격": "120~175px, 6~9%H",
+      "중형 부위라벨": "70~115px, 3.5~6%H",
+      "하단 자막": "56~68px, 3%H",
+      "소형 단위·보조": "42~68px, 2~3.5%H"
+    },
+    "flag_power_h_px": "우리 big_number.power_h_px=210px(10.9%H)은 위 '대형 제원·가격' 상한(175px)을 넘어 '특대 히어로' 영역에 들어간다. 마력을 일부러 더 강조하려는 선택이면 그대로 두고, 아니면 175px 이하로 낮추는 안을 사용자에게 확인 필요(렌더 값은 바꾸지 않음, 확인 전까지는 기록만)",
+    "cut_count_evidence": "4,002컷 평균 4.57초·중앙값 4.14초 — 2026-12-22 신설한 'cut' 기준(2~7초)을 55컷 표본보다 훨씬 큰 모수로 뒷받침",
+    "single_part_cut_evidence": "1컷 1부위 단독 707컷(17.7%) + 조작→작동 2단계 430컷(10.7%) — 우리 '한 문장=한 부위=한 컷' 원칙과 일치",
+    "caption_examples_not_yet_adopted": {
+      "_note": "드라이브 시트 '보배 표준 표기문구' 제안값. 우리 option_visual_rules.json narration_rules에 아직 없어 채택 여부는 사용자 확인 필요",
+      "토크": "800Nm → '81.6kg·m'(Nm을 kgf·m로 환산 표기, 국내 관행). 지금 코드는 토크 전용 문구 틀이 없음",
+      "배기량": "4000cc → '3,982cc'(천단위 쉼표, 실제 제원값 사용) — common.py count_disp는 이미 쉼표가 있으면 유지하므로 작성 단계에서만 넣으면 됨",
+      "1회 충전 거리": "930KM → '1회 충전 605km'",
+      "트렁크": "396 LITER → '트렁크 685L / 전장 5,465mm'(용량+전장 묶어 한 문장)"
+    }
+  }
 }
