@@ -3,7 +3,7 @@ name: "bobae-nasser-intro-hero"
 description: "보배드림 사진 매물 숏폼 첫 컷에 나세르식 인트로(플래시 몽타주 → 차만 또렷한 정면 히어로 → 차 뒤 3D 모델명 → 노랑 붓칠 제목)를 만들 때 사용."
 ---
 
-# 나세르식 인트로 — 사진 매물 히어로 컷 (v2, 2026-12-21)
+# 나세르식 인트로 — 사진 매물 히어로 컷 (v3, 2026-12-21)
 
 만든 사람: 부의장(클로드 마스터 2). 처음 구현 2026-11-24(세션 01SxHL, 커밋 ef3dbe497·ba478f5f0), v2는 e-조이모터스 5대 실제 제작으로 검증.
 정본 원칙: 위치·크기·시간 값은 코드(`nasser_intro.py`)와 규칙 파일(`scripts/shortform/be_locked_rules.json`)에만 있다. 이 문서는 순서와 금지만 적는다.
@@ -12,6 +12,7 @@ description: "보배드림 사진 매물 숏폼 첫 컷에 나세르식 인트�
 |---|---|
 | 합성(몽타주·히어로·제목·빛) | `scripts/shortform/video_listing/nasser_intro/nasser_intro.py` |
 | 3D 모델명 프레임 | `video_listing/nasser_intro/bl_hero_text.py` |
+| 차 흰 윤곽 | `nasser_intro.py` `outline()` — 히어로 0.1초부터 0.3초 동안 차 바깥 흰 테두리가 떠서 끝까지 남고 줌을 따라감 |
 | 실루엣 빛 | `video_listing/roma_rave/partfx.py` `rim()` |
 | 칩 색·글꼴·음량 | `scripts/shortform/be_locked_rules.json` |
 | 사진판 본편(인트로를 첫 컷 바탕으로 씀) | `bobae-photo-shorts-be` 스킬, `photo_listing/common.py`의 `INTRO_CLIP` |
@@ -32,7 +33,7 @@ description: "보배드림 사진 매물 숏폼 첫 컷에 나세르식 인트�
 4. 히어로 길이: 본편 음성을 먼저 만들고 받아쓰기 한 뒤 `NAS_HERO_T = 둘째 문장 시작 초 − 0.9`(몽타주 길이).
 5. 실행: `NAS_ROOT=<폴더>/ NAS_HERO_T=<초> NAS_OUT_V=<차폴더>/intro.mp4 python3 nasser_intro.py <키>` → 소리 없는 영상. 본편 cfg에 `INTRO_CLIP = 'intro.mp4'`, `INTRO_HERO_AT = 0.9`, `HOOK`은 cars.json 사실 줄과 같게.
    - 한 번에 한 대씩 돌린다(임시 파일 `/tmp/ni_v.mp4`를 같이 쓴다).
-6. 확인: 0.5·1.5·3.0·4.5초 정지 화면 — 배경 찌꺼기, 3D 글자가 차 뒤에 숨는지, 제목 한 줄.
+6. 확인: 0.5·1.5·3.0·4.5초 정지 화면 — 히어로 배경이 어둡게(밤하늘·후광) 나오는지, 차 흰 윤곽이 있는지, 배경 찌꺼기, 3D 글자가 차 뒤에 숨는지, 제목 한 줄.
 
 ## 본편과 이을 때 자주 걸리는 것
 - 마지막 안내 문장도 합니다체(「확인하실 수 있습니다」). 「확인하세요」는 check_cfg가 막는다. 고칠 때는 문장 하나만 `revoice_splice.py`로.
@@ -49,3 +50,5 @@ description: "보배드림 사진 매물 숏폼 첫 컷에 나세르식 인트�
 - 크레딧 드는 음성은 한 번만. 병합·배포는 사용자 승인 뒤에만.
 
 바뀐 점: 2026-12-21 부의장 — 제3자 크로스체크 반영(cars.json 분리, 설치 목록, 프레임 수 18·venv 불필요, 사실 줄 표기, HERO_T 계산식, 동시 실행 금지, 본편 연결 시 걸림 3가지), 숫자 값은 코드로 넘김.
+
+바뀐 점: 2026-12-21 v3 — 배경 「어둡게·밤하늘·후광」 줄이 주석에 묻혀 빠져 있던 것 복구, 차 흰 윤곽 `outline()` 추가(커밋 6eae4dedd, 사용자 「인트로 지난번처럼 멋지게」). 배경이 밝게 나오면 이 줄부터 본다.
