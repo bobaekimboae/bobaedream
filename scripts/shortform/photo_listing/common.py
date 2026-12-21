@@ -595,7 +595,7 @@ else:  # 딜러 로고 없음
     LOGO = Image.new('RGBA', (2, 2), (0, 0, 0, 0))
 LOGO_XY = (40, 96)
 def dealer_chip(txt, size=40, tilt=-1.5, font=None, hr=2.8, emo=None, tsc=1.0, fill='430_239', sliced=False,
-                txt_col=(0, 0, 0), pad=None, ty=0.0, fit_ink=False, tilt_text=True):
+                txt_col=(0, 0, 0), pad=None, ty=0.0, fit_ink=False, tilt_text=True, shown=None):
     """딜러 칩 = 노션 「스카우트24 테마별」 원본 로고 칠(테마 바탕색_430_239) 그대로, 가로로만 늘림. 색 #F5F200, 글자 검정.
     벨기에판 실측(tags_zoom: €56.490·€180·Auto): 칠 높이 ≈ 대문자 높이 2.8배, 글자 좌우 여백 ≈ 칠 높이 0.2배, 글자는 칠 세로 가운데.
     칠 가장자리가 들쭉날쭉하므로 글자 칸의 모든 세로줄이 칠 안(불투명)에 들 때까지 칠 폭을 넓힘 → 글자 잘림 없음."""
@@ -635,7 +635,11 @@ def dealer_chip(txt, size=40, tilt=-1.5, font=None, hr=2.8, emo=None, tsc=1.0, f
         return im.rotate(-rot, resample=Image.BICUBIC, expand=True)
     tl = Image.new('RGBA', mask.size, (0, 0, 0, 0))  # 글자(+흰 원 이모지) 층: 원본처럼 띠 안에서 작게→크게
     d = ImageDraw.Draw(tl)
-    d.text((x0 - bb[0], y0 - bb[1]), txt, font=fnt, fill=txt_col, anchor='ls')
+    if shown is not None and shown != txt:  # 2026-12-21 숫자 카운트업: 띠는 최종 글자 크기 그대로, 세는 숫자는 오른쪽 맞춤(단위 자리 고정)
+        sb = fnt.getbbox(shown, anchor='ls')
+        d.text((x0 + tw - (sb[2] - sb[0]) - sb[0], y0 - bb[1]), shown, font=fnt, fill=txt_col, anchor='ls')
+    else:
+        d.text((x0 - bb[0], y0 - bb[1]), txt, font=fnt, fill=txt_col, anchor='ls')
     if badge:
         bx = x0 + tw + gap
         d.ellipse((bx, by, bx + badge, by + badge), fill=(255, 255, 255, 255))
@@ -697,11 +701,31 @@ def fluent_emoji(mark, h=112):
     return out
 
 
-def be_chip(txt, size, tilt, tsc=1.0):
+COUNT_DUR = 0.7
+
+
+def count_disp(txt, k):
+    """2026-12-21 사용자 「계기판도 카운팅되는거 — 다 제작 가이드에 있다」(기법 MOVE-COUNTUP): 숫자 칩(주행거리·마력·용량 등)의 숫자가
+    글자가 뜨는 순간부터 0.7초 동안 0 → 값으로 올라감(끝으로 갈수록 느려짐). 가격(억·만원)·연월은 세지 않는다. cfg CHIP_COUNTUP=False면 끔."""
+    if not getattr(C, 'CHIP_COUNTUP', True) or any(x in txt for x in ('억', '만원', '년', '월')):
+        return None
+    m = re.search(r'\d[\d,]*(?:\.\d+)?', txt)
+    if not m:
+        return None
+    u = (k - CHIP_TXT_DELAY) / COUNT_DUR
+    if u >= 1:
+        return None
+    raw = m.group(0); val = float(raw.replace(',', '')); dec = len(raw.split('.')[1]) if '.' in raw else 0
+    e = 1 - (1 - max(0.0, u)) ** 3; v = val * e
+    s_ = f'{v:,.{dec}f}' if ',' in raw else f'{v:.{dec}f}'
+    return txt[:m.start()] + s_ + txt[m.end():]
+
+
+def be_chip(txt, size, tilt, tsc=1.0, disp=None):
     """벨기에 원본 키워드 칩: 노션 원본 로고 칠(430_239) + 검정 굵은 글자.
     2026-11-17 사용자 「아이콘이 장난 같다, 기존 이모지 쓰자」: MARKS 이모지는 기존(sticker) 방식 그대로 칠 안·글자 뒤 흰 원 위에 작게"""
     tsc = round(max(0.0, min(1.0, tsc)), 2)
-    k = (txt, size, tilt, tsc)
+    k = (txt, size, tilt, tsc, disp)
     if k in _BEC:
         return _BEC[k]
     mark = getattr(C, 'MARKS', {}).get(txt)
@@ -711,7 +735,7 @@ def be_chip(txt, size, tilt, tsc=1.0):
     if mark and mark != '✓' and emo is None:  # 2026-11-18 사용자 규정: 이모지는 마이크로소프트 Fluent 3D만. 다른 글꼴로 대신하지 않고 멈춤
         raise SystemExit(f'⛔ Fluent 3D 이모지 파일 없음: {mark!r} ({" ".join(f"{ord(c):x}" for c in mark)}) — fluent3d/에 공식 3D PNG를 받아 넣고 다시 렌더')
     # 2026-11-19 사용자: 첫 컷 브랜드·모델 외 타이틀 칩 = 노션 「리싱마크트 메인 사용 칩」(126_40) 칠
-    out = dealer_chip(txt, size, tilt, font=R.HEAVY, hr=getattr(C, 'CHIP_HR', 2.4), emo=emo, tsc=tsc, fill=getattr(C, 'CHIP_FILL', '126_40'))
+    out = dealer_chip(txt, size, tilt, font=R.HEAVY, hr=getattr(C, 'CHIP_HR', 2.4), emo=emo, tsc=tsc, fill=getattr(C, 'CHIP_FILL', '126_40'), shown=disp)
     _BEC[k] = out
     return out
 
@@ -1756,7 +1780,7 @@ def overlay(T):
             # 다음 프레임부터 글자가 띠 안에서 약 20% → 100%로 커짐(약 0.2초, 끝으로 갈수록 느려짐). 띠는 움직이지 않음
             tk = (k - CHIP_TXT_DELAY) / CHIP_TXT_DUR
             tsc = 0.0 if tk < 0 else (0.2 + 0.8 * (1 - (1 - min(1.0, tk)) ** 3))
-            im = be_chip(txt, chip_px(txt, num), tilt, round(tsc * 20) / 20)  # 2026-11-17: 키워드 칩도 노션 원본 로고 칠 430_239
+            im = be_chip(txt, chip_px(txt, num), tilt, round(tsc * 20) / 20, count_disp(txt, k) if num else None)  # 2026-11-17: 키워드 칩도 노션 원본 로고 칠 430_239
             full = be_chip(txt, chip_px(txt, num), tilt)
             out = R.ease((en - T) / .12)
             x = (W - full.width) / 2

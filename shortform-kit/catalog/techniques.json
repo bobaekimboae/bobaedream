@@ -762,9 +762,9 @@
         "simple",
         "3d"
       ],
-      "status": "일부",
-      "impl": "scripts/shortform/video_listing/feature_edit_planner.py",
-      "note": "실촬영만",
+      "status": "구현",
+      "impl": "scripts/shortform/video_listing/feature_edit_planner.py · scripts/shortform/photo_listing/common.py count_disp",
+      "note": "실촬영 + 사진판(2026-12-21: 숫자 칩 0.7초 카운트업, 띠 크기 고정·숫자 오른쪽 맞춤, 가격·연월 제외, cfg CHIP_COUNTUP=False로 끔)",
       "refs": [
         "T04",
         "S005"
