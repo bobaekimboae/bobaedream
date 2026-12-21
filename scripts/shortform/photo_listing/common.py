@@ -268,13 +268,17 @@ for k in range(len(CHIPS) - 1):
         CHIPS[k] = (CHIPS[k][0], CHIPS[k][1], CHIPS[k + 1][1])
 
 # ── 넘김 구간(페이드 개선 2026-11-17): 페이드는 다음 말 소리 0.05초 전에 끝나고, 숨 쉬는 틈이 짧으면 짧게 ──
-FADES = {'fade': .30, 'fade_long': .80, 'dip_black': .80, 'dip_white': .60, 'reveal': .18}  # reveal = 독립 컷 단계 공개(같은 카드에 한 줄씩 켜짐, 확대 없이 짧게 겹침)  # 같은 묶음 안은 짧게, 장이 바뀔 때만 길게
+_DYN = os.environ.get('BBM_FADESTYLE') == 'dynamic'
+FADES = {'zoomfade': .45, 'carfade': .60, 'glowfade': .60, 'fade': .30, 'fade_long': .80, 'dip_black': .80, 'dip_white': .60, 'reveal': .18}  # reveal = 독립 컷 단계 공개(같은 카드에 한 줄씩 켜짐, 확대 없이 짧게 겹침)  # 같은 묶음 안은 짧게, 장이 바뀔 때만 길게
 _FADEMODE = os.environ.get('BBM_FADE') == '1'
 FW = {}
 for _j in range(1, len(CUTS)):
     _tr = CUTS[_j][5]
     if _FADEMODE and _tr and _tr not in FADES:
         _tr = 'fade'
+    if _DYN and _tr == 'fade':  # 2026-12-21 움직이는 페이드(bobae-dynamic-fade): 기본 줌, 외관 컷 진입은 차 먼저, 인트로 다음은 빛 번짐
+        _pt = CUTS[_j][1]
+        _tr = 'glowfade' if _j == 1 else ('carfade' if any(k in _pt for k in ('정면', '옆모습', '뒷모습', '3/4')) else 'zoomfade')
     if _tr not in FADES:
         continue
     _end = onset(CUTS[_j][2]) - 0.05
@@ -406,6 +410,7 @@ FIT = set(getattr(C, 'FIT', []))
 AFF = {}  # 사진 번호 → (가로 배율, 세로 배율, x 이동, y 이동, 사진 폭, 사진 높이) 이번 프레임
 BG = {}
 FADE = os.environ.get('BBM_FADE') == '1'
+CARMASK = {}
 
 
 def blur_bg(n, img):
@@ -507,6 +512,24 @@ def _base_frame(T):
                 continue
             u = (T - a) / (b - a)
             A, B = frame_of(j - 1, T), frame_of(j, T)
+            if tr == 'zoomfade':
+                e = ease(u)
+                return cv2.addWeighted(scaled(A, 1 + .18 * e), 1 - e, scaled(B, 1.12 - .12 * e), e, 0)
+            if tr == 'glowfade':
+                w_ = np.sin(np.pi * u); src = A if u < .5 else B
+                sm = cv2.resize(src, (W // 4, H // 4)); g = cv2.resize(cv2.GaussianBlur(sm, (0, 0), 5), (W, H))
+                out = cv2.addWeighted(src, 1, g, .9 * w_, 0)
+                return cv2.addWeighted(out, 1 - .75 * w_, np.full_like(out, 255), .75 * w_, 0)
+            if tr == 'carfade':
+                if j not in CARMASK:
+                    from rembg import remove as _rm, new_session as _ns
+                    Bm = frame_of(j, b)
+                    sm = cv2.resize(Bm, (W // 2, H // 2))
+                    mk = np.array(_rm(Image.fromarray(cv2.cvtColor(sm, cv2.COLOR_BGR2RGB)), session=_ns('isnet-general-use'), only_mask=True))
+                    CARMASK[j] = cv2.GaussianBlur(cv2.resize(mk, (W, H)), (0, 0), 4).astype(np.float32) / 255
+                ac = ease(u / .5); ab = ease((u - .4) / .6)
+                a = np.maximum(CARMASK[j] * ac, ab)[..., None]
+                return (A * (1 - a) + B * a).astype(np.uint8)
             if tr == 'reveal':
                 return cv2.addWeighted(A, 1 - ease(u), B, ease(u), 0)
             if tr in ('fade', 'fade_long'):
@@ -794,7 +817,7 @@ OVIMG = {o['img']: _ov_card(os.path.join(SC, o['img']), o.get('wd', 700), o.get(
 
 # ── 3D 아이콘 칩(나세르식): 칩 오른쪽 끝에 큰 3D 아이콘이 튀어나와 살짝 떠 있음 ──
 ICON3D = os.environ.get('BBM_ICON3D') == '1'
-OUT_FILE = C.OUT.replace('.mp4', ('_fade' if FADE else '') + ('_3d' if ICON3D else '') + '.mp4')
+OUT_FILE = C.OUT.replace('.mp4', (('_fadedyn' if _DYN else '_fade') if FADE else '') + ('_3d' if ICON3D else '') + '.mp4')
 ICDIR = os.path.join(os.path.dirname(SC), 'icons3d')
 ICMAP = {'마력': 'ns_peak_power', '카메라': 'ns_camera', '어라운드뷰': 'ns_camera', '드라이브 모드': 'ns_race_mode',
          '제로백': 'fl_stopwatch', 'km/h': 'fl_racing_car', 'EV ': 'fl_battery', 'km': 'fl_motorway',
