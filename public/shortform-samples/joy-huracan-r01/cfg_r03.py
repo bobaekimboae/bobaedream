@@ -7,7 +7,7 @@ HOOK_HIDE_CAPS = False
 HOOK_DROP = True
 CAPS_ALWAYS = True
 CAPS_UNDER_PHOTO = True
-CHIP_Y = 205
+CHIP_Y = 212
 FIT = [1, 2, 3, 4, 5, 6, 7, 9, 13, 14, 15, 16]
 WHOOSH_AT = [1, 3, 5, 6, 10, 12]
 SFX_RICH = True
@@ -22,7 +22,7 @@ DEALER_CHIP_LINES = ['e-조이모터스', 'SK V1 모터스']
 DEALER_FOOTER = True
 DEALER_FOOTER_STYLE = 'text'
 MARKS = {'6,400km': '🛣️', '일체형 리어 윙': '💨', '640마력': '🐎', '0→100 2.9초': '⏱️', '7단 듀얼클러치': '⚙️', '버킷 시트': '💺', '후방 카메라': '📷', '앞 트렁크': '🧳', '빨간 캘리퍼': '🛞', '상단 배기': '💨', '가격 문의': '🏷️'}
-FACT_SOURCES = {'trunk': 'photo p14', 'cluster': 'photo p06·p07', 'camera': 'photo p07', 'engine': 'lamborghini press 2017-03-07', 'torque': 'lamborghini press 2017-03-07', 'seat': 'photo p09', 'wheel': 'photo p15'}
+FACT_SOURCES = {'trunk': 'photo p14', 'cluster': 'photo p06·p07', 'camera': 'photo p07', 'screen': 'photo p07 (rear camera screen)', 'engine': 'lamborghini press 2017-03-07', 'torque': 'lamborghini press 2017-03-07', 'seat': 'photo p09', 'wheel': 'photo p15'}
 B = '|'
 CUTS = [
     (1, '정면 3/4', 0, [('블랙', 0), ('람보르기니', 1), ('우라칸', 2), '|', ('퍼포만테', 3), ('조이모터스', 4), ('매물입니다', 6)], None, None, (0.5, 0.5, 1.0, 1.08, 0.5)),
@@ -41,5 +41,6 @@ CUTS = [
     (2, '옆', 73, [('보배드림', 73), ('앱에서', 74), ('자세한', 75), ('정보를', 76), '|', ('보시거나', 77), ('구글·애플', 78), ('스토어에서', 79), ('다운받으세요', 80)], None, 'blur', (0.5, 0.5, 1.08, 1.0, 0.5)),
 ]
 HOOK_CY = 0.1
-BGM = 'orshot_sports_highlights_bed_v1.mp3'
+BGM = 'bobae_supercar_v1.mp3'  # 자체 제작 124BPM 슈퍼카용(매뉴얼 v4 「자체 곡만」)
 TRUNK_LINE = False
+CAP_GAP = 26

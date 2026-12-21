@@ -53,7 +53,7 @@ description: "보배드림 사진 매물(서울오토갤러리·조이모터스 
 - **사진은 가리지 않는다**: 가로 4:3 매물 사진은 모두 `FIT`에 넣어 원본 비율 띠로 보인다(세로 꽉 채움 금지). 위·아래는 같은 사진 흐림. 칩은 사진 위 띠, 말 자막은 사진 아래. 기준: 911 GTS·우라칸 STO 사진판. 값 예시는 `public/shortform-samples/joy-huracan-r01/cfg_r03.py`(`FIT`·`CHIP_Y`·`HOOK_CY`) — 규칙 파일에 사진판 칩 높이 칸이 생기면 그 값을 따른다.
 - **첫 화면 제목은 사진 위 띠**: `HOOK_CY`로 올리고, 사진 위로 겹치지 않게 정지컷으로 확인.
 - **제조사·모델은 한국어**: `HOOK = ('람보르기니', '우라칸 퍼포만테', '2018 · 6,400km · 가솔린')`. 숫자·코드(911, G63)는 그대로. (옛 「모델은 영문」 폐지, check_cfg 경고도 바뀜)
-- **배경음은 역동적으로**: 슈퍼카·스포츠카는 `BGM = 'orshot_sports_highlights_bed_v1.mp3'`(136BPM, 출처 표기 의무 없음). 차분한 회사풍 곡은 쓰지 않는다. CC BY 곡이면 게시글에 출처.
+- **배경음은 역동적으로**: 슈퍼카·스포츠카는 자체 제작 `BGM = 'bobae_supercar_v1.mp3'`(124BPM). 차분한 회사풍 곡은 쓰지 않는다. CC BY 곡이면 게시글에 출처.
 - **트렁크 자동 선**: 테두리를 따라 지저분하게 그어지면 `TRUNK_LINE = False`.
 - **렌더는 한 번에 하나만**: 같은 차 폴더로 `common.py`를 두 개 돌리면 영상이 깨진다(r01에서 7초로 깨짐).
 - **박자 맞춤 준비**: `beat_this`가 torchaudio를 찾으면 `PYTHONPATH=scripts/shortform/lib/torchaudio_shim` + `pip install librosa`.

@@ -14,5 +14,5 @@
 
 ## r03 (2026-12-21 15:50, 「제조사 모델 한국 문화 맞게 한국어로 · 배경음 역동적인거 · 왜이리 칙칙해」)
 - 첫 화면 「람보르기니 | 우라칸 퍼포만테」 한국어. check_cfg의 옛 「영문 모델명 권장」 경고를 한국어 권장으로 바꿈.
-- 배경음 orshot_sports_highlights_bed_v1.mp3(136BPM, 출처 표기 의무 없음, 92초). r02의 Upbeat Corporate는 뺌.
+- 배경음 bobae_supercar_v1.mp3(자체 제작 124BPM, 매뉴얼 v4 「자체 곡만」). common.py 배경음 반복(-stream_loop) 추가. 칩 안전영역 맞춤(CAP_GAP 26).
 - check_render 통과 · check_be 통과 · −14.1 LUFS. 설정 `cfg_r03.py`.

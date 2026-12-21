@@ -1918,7 +1918,7 @@ def mix_audio():
     # ── 5) 소리: 목소리 + 배경음(살짝, 목소리 나오면 줄임) + 효과음 → -14 LUFS ──
     SFX = sfx_plan()
     print('sfx', [(n, round(t, 2)) for n, t, v in SFX])
-    ins = ['-i', 'voice.wav', '-i', f'{ASSET}/bgm/' + getattr(C, 'BGM', 'bobae_showroom_v1.mp3')]
+    ins = ['-i', 'voice.wav', '-stream_loop', '-1', '-i', f'{ASSET}/bgm/' + getattr(C, 'BGM', 'bobae_showroom_v1.mp3')]
     ALT = getattr(C, 'BGM_ALT', None)  # 자료(카탈로그) 컷 동안 다른 배경음으로 바꿈: (파일, [(첫 어절, 끝 어절), ...])
     segs = [(max(0, onset(a) - 0.35), onset(b) - 0.1) for a, b in ALT[1]] if ALT else []
     g = '+'.join(f'clip(min((t-{a:.2f})/0.45,({b:.2f}-t)/0.45),0,1)' for a, b in segs) or '0'
