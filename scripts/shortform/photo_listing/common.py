@@ -283,7 +283,7 @@ for _j in range(1, len(CUTS)):
         continue
     _end = onset(CUTS[_j][2]) - 0.05
     _prev = WRD[CUTS[_j][2] - 1][1] / SPEED if CUTS[_j][2] > 0 else 0  # 앞 문장 마지막 어절 끝
-    _d = min(FADES[_tr], max(0.25, _end - _prev + 0.10))
+    _d = min(FADES[_tr], max(0.25, _end - _prev + (-0.10 if _tr in ('fade_zoom', 'fade_glow') else 0.10)))  # 움직이는 페이드는 앞 말이 끝난 뒤 시작(자막이 말 도중 사라지지 않게)
     FW[_j] = (_end - _d, _end, _tr)
 # 칩: 새 컷 칩은 페이드가 끝난 뒤, 앞 컷 칩은 페이드 시작 전에 내려감
 CHIP_MIN = getattr(C, 'CHIP_MIN', 0.9)
