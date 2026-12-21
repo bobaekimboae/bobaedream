@@ -51,8 +51,8 @@ def main(car, speed=1.1):
     hk = tuple(getattr(C, 'HOOK', ())) + ('', '', '')
     if not hk[0].strip() or not hk[1].strip():  # 2026-11-17 사용자: 첫 컷 브랜드·모델명은 필수
         err.append('첫 컷 제목에 브랜드(HOOK[0])와 모델명(HOOK[1])이 둘 다 있어야 함')
-    elif not re.search(r'[A-Za-z0-9]', hk[1]):
-        warn.append(f'첫 컷 모델명 「{hk[1]}」 → 영문 모델명 권장(브랜드는 한국어, 모델은 영문)')
+    elif re.search(r'[A-Za-z]{3,}', hk[1]) and not re.search('[가-힣]', hk[1]):  # 2026-12-21 팀장 1 「제조사 모델 한국 문화 맞게 한국어로」(옛 「영문 모델명 권장」 폐지)
+        warn.append(f'첫 컷 모델명 「{hk[1]}」 → 한국어 모델명으로(예: 우라칸 퍼포만테). 숫자·코드(911, G63, E-클래스)는 그대로')
     if getattr(C, 'HOOK_DELAY', 0.0) > 0.3:
         warn.append('첫 컷 제목이 늦게 나옴(HOOK_DELAY) → 처음부터 띄우기(HOOK_DELAY=0, HOOK_DROP=True)')
     if not getattr(C, 'HOOK_ZOOM', None):

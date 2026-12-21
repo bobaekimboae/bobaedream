@@ -1,8 +1,8 @@
 # 람보르기니 우라칸 퍼포만테 · 조이모터스 · 사진판(ED-PHOTO) · 클로드 의장 2026-12-21
 # 사실 출처: 조이모터스 매물 상세(2018 · 6,400km · 가솔린 · 블랙 · 가격문의) + 람보르기니 공식 보도자료 2017-03-07(5.2 V10 · 640hp · 600Nm · 2.9s · 7단 LDF · AWD · 포르지드 컴포지트 리어 윙·실내)
-OUT = 'bobae_be_joy_huracan_r02.mp4'
+OUT = 'bobae_be_joy_huracan_r03.mp4'
 SPEED = 1.1
-HOOK = ('람보르기니', 'Huracan Performante', '2018 · 6,400km · 가솔린')
+HOOK = ('람보르기니', '우라칸 퍼포만테', '2018 · 6,400km · 가솔린')
 HOOK_HIDE_CAPS = False
 HOOK_DROP = True
 CAPS_ALWAYS = True
@@ -41,5 +41,5 @@ CUTS = [
     (2, '옆', 73, [('보배드림', 73), ('앱에서', 74), ('자세한', 75), ('정보를', 76), '|', ('보시거나', 77), ('구글·애플', 78), ('스토어에서', 79), ('다운받으세요', 80)], None, 'blur', (0.5, 0.5, 1.08, 1.0, 0.5)),
 ]
 HOOK_CY = 0.1
-BGM = 'opensource/soundrider_dope_upbeat_corporate.mp3'
+BGM = 'orshot_sports_highlights_bed_v1.mp3'
 TRUNK_LINE = False

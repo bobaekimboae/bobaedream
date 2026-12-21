@@ -11,3 +11,8 @@
 - 트렁크 자동 노란 선 끔(TRUNK_LINE False, 테두리를 따라 그어 지저분해 보였음).
 - 배경음: "Upbeat Corporate" by Soundrider/Dope, CC BY 3.0 — 게시글에 출처 표기 필수.
 - check_render 통과 · check_be 통과 · −14.1 LUFS. 설정 `cfg_r02.py`.
+
+## r03 (2026-12-21 15:50, 「제조사 모델 한국 문화 맞게 한국어로 · 배경음 역동적인거 · 왜이리 칙칙해」)
+- 첫 화면 「람보르기니 | 우라칸 퍼포만테」 한국어. check_cfg의 옛 「영문 모델명 권장」 경고를 한국어 권장으로 바꿈.
+- 배경음 orshot_sports_highlights_bed_v1.mp3(136BPM, 출처 표기 의무 없음, 92초). r02의 Upbeat Corporate는 뺌.
+- check_render 통과 · check_be 통과 · −14.1 LUFS. 설정 `cfg_r03.py`.
