@@ -1,4 +1,4 @@
-# 숏폼 편집 기법 사전 v0.6.2
+# 숏폼 편집 기법 사전 v0.7.0
 
 > 이 파일은 `build.py`가 `techniques.json`으로 자동으로 만듭니다. 직접 고치지 마세요. 갱신: 2026-11-23
 
@@ -79,7 +79,7 @@
 | `MOVE-FIT-BLURFILL` | 움직임 | 차 전체 맞춤 + 흐린 채움 | Fit with blurred fill | 재미 | 가운데 선명한 가로 사진, 위아래 흐림 | ○ |  |  |  | 구현 | `scripts/shortform/photo_listing/common.py:fit_frame` |
 | `MOVE-PUNCH` | 움직임 | 펀치 확대 | Punch zoom | 재미 | 화면이 툭 커짐 | ○ |  |  |  | 구현 | `scripts/shortform/photo_listing/common.py:punch` |
 | `MOVE-JUMPCUT` | 움직임 | 점프컷 | Jump cut | 재미 | 같은 장면이 단계별로 커짐 |  | ○ | ○ |  | 구현 | `scripts/shortform/video_listing/feature_edit_planner.py` |
-| `MOVE-COUNTUP` | 움직임 | 숫자 카운트업 | Count up | 재미 | 숫자가 빠르게 증가 ⚠ 실촬영만 | ○ | ○ | ○ |  | 일부 | `scripts/shortform/video_listing/feature_edit_planner.py` |
+| `MOVE-COUNTUP` | 움직임 | 숫자 카운트업 | Count up | 재미 | 숫자가 빠르게 증가 ⚠ 사진판(2026-12-21: 숫자 칩 0.7초 카운트업, 띠 크기 고정·숫자 오른쪽 맞춤, 가격·연월 제외, cfg CHIP_COUNTUP=False로 끔). 영상판(video_listing/feature_edit_planner.py)은 아직 T04만 있고 이 함수는 안 씀 — ed 목록의 simple·3d는 계획뿐 | ○ |  |  |  | 구현 | `scripts/shortform/photo_listing/common.py:count_disp` |
 | `MOVE-SHAKE` | 움직임 | 마력 흔들림 | Power shake | 재미 | 화면 떨림 |  | ○ | ○ |  | 구현 | `scripts/shortform/video_listing/feature_edit_planner.py` |
 | `MOVE-TRACK` | 움직임 | 부위 따라가기 | Motion tracking | 재미 | 칩이 부위와 함께 움직임 |  | ○ | ○ |  | 일부 | `scripts/shortform/video_listing/g350_track.py` |
 | `TR-WHIP` | 컷 넘김 | 휙 넘김(좌·우) | Whip pan | 재미 | 옆으로 번지며 넘어감 | ○ |  |  |  | 구현 | `scripts/shortform/photo_listing/common.py:_base_frame` |
@@ -373,7 +373,7 @@
 재미 36 · 정보 51 · 둘 다 14 — 한 영상에 재미 기법과 정보 기법이 둘 다 들어가야 한다.
 
 
-## 해야 할 일 — 상태가 일부·계획인 항목 (20개)
+## 해야 할 일 — 상태가 일부·계획인 항목 (19개)
 
 - `SG-INTRO-IMPACT` 첫 컷 임팩트(로고·모델명 현란 등장) — 계획
 - `SG-CARD-BASIC` 차량 기본 정보 카드 — 일부: 지금은 칩 한 줄(주행 N km)로만 나옴 → 카드로 바꿔야 함
@@ -387,7 +387,6 @@
 - `CHIP-POINT` 포인트 칩 — 일부: 기울기 0 · 칠은 chip.fill_fit(노션 원본 판 8개 중 고름, 같은 배율, 칠 높이 = 글자 × 2.0) — 영상판 g350_v5_lib.py 반영(v0.4.0). 사진판 · 실촬영 릴스는 기울기 0만 반영, 칠 모양은 아직 옛 붓 테이프 · 126_40 늘림(ROADMAP 1-12)
 - `LIST-CHECK` 옵션 체크 목록 — 일부: 실촬영(T02)만 구현, 사진판은 아직
 - `FX-CALLOUT-3D` 부위 3D 말풍선 — 계획
-- `MOVE-COUNTUP` 숫자 카운트업 — 일부: 실촬영만
 - `MOVE-TRACK` 부위 따라가기 — 일부
 - `INS-MAGNIFIER` 돋보기 원 — 일부: 나타날 때 쿵(sfx emphasis, v0.4.0)
 - `SFX-CONTEXT` 문맥 효과음 — 일부: 마력 = 말 울음은 SFX-HORSE로 확정·구현(2026-11-22). 그 밖의 낱말(배기음·문 닫힘 등)은 아직
