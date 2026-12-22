@@ -268,13 +268,17 @@ for k in range(len(CHIPS) - 1):
         CHIPS[k] = (CHIPS[k][0], CHIPS[k][1], CHIPS[k + 1][1])
 
 # ── 넘김 구간(페이드 개선 2026-11-17): 페이드는 다음 말 소리 0.05초 전에 끝나고, 숨 쉬는 틈이 짧으면 짧게 ──
-FADES = {'fade': .30, 'fade_long': .80, 'dip_black': .80, 'dip_white': .60, 'reveal': .18}  # reveal = 독립 컷 단계 공개(같은 카드에 한 줄씩 켜짐, 확대 없이 짧게 겹침)  # 같은 묶음 안은 짧게, 장이 바뀔 때만 길게
+_DYN = os.environ.get('BBM_FADESTYLE') == 'dynamic'
+FADES = _BR['fade']['durations_s']  # 2026-12-22 단일 기준: be_locked_rules.json fade(옛 코드 직접 값은 3자 검수로 이리 옮김). reveal = 독립 컷 단계 공개(같은 카드에 한 줄씩 켜짐, 확대 없이 짧게 겹침). 같은 묶음 안은 짧게, 장이 바뀔 때만 길게
 _FADEMODE = os.environ.get('BBM_FADE') == '1'
 FW = {}
 for _j in range(1, len(CUTS)):
     _tr = CUTS[_j][5]
     if _FADEMODE and _tr and _tr not in FADES:
         _tr = 'fade'
+    if _DYN and _tr == 'fade':  # 2026-12-21 움직이는 페이드(bobae-dynamic-fade): 기본 줌, 외관 컷 진입은 차 먼저, 인트로 다음은 빛 번짐
+        _pt = CUTS[_j][1]
+        _tr = 'glowfade' if _j == 1 else ('carfade' if any(k in _pt for k in ('정면', '옆모습', '뒷모습', '3/4')) else 'zoomfade')
     if _tr not in FADES:
         continue
     _end = onset(CUTS[_j][2]) - 0.05
@@ -406,6 +410,7 @@ FIT = set(getattr(C, 'FIT', []))
 AFF = {}  # 사진 번호 → (가로 배율, 세로 배율, x 이동, y 이동, 사진 폭, 사진 높이) 이번 프레임
 BG = {}
 FADE = os.environ.get('BBM_FADE') == '1'
+CARMASK = {}
 
 
 def blur_bg(n, img):
@@ -507,6 +512,24 @@ def _base_frame(T):
                 continue
             u = (T - a) / (b - a)
             A, B = frame_of(j - 1, T), frame_of(j, T)
+            if tr == 'zoomfade':
+                e = ease(u)
+                return cv2.addWeighted(scaled(A, 1 + .18 * e), 1 - e, scaled(B, 1.12 - .12 * e), e, 0)
+            if tr == 'glowfade':
+                w_ = np.sin(np.pi * u); src = A if u < .5 else B
+                sm = cv2.resize(src, (W // 4, H // 4)); g = cv2.resize(cv2.GaussianBlur(sm, (0, 0), 5), (W, H))
+                out = cv2.addWeighted(src, 1, g, .9 * w_, 0)
+                return cv2.addWeighted(out, 1 - .75 * w_, np.full_like(out, 255), .75 * w_, 0)
+            if tr == 'carfade':
+                if j not in CARMASK:
+                    from rembg import remove as _rm, new_session as _ns
+                    Bm = frame_of(j, b)
+                    sm = cv2.resize(Bm, (W // 2, H // 2))
+                    mk = np.array(_rm(Image.fromarray(cv2.cvtColor(sm, cv2.COLOR_BGR2RGB)), session=_ns('isnet-general-use'), only_mask=True))
+                    CARMASK[j] = cv2.GaussianBlur(cv2.resize(mk, (W, H)), (0, 0), 4).astype(np.float32) / 255
+                ac = ease(u / .5); ab = ease((u - .4) / .6)
+                a = np.maximum(CARMASK[j] * ac, ab)[..., None]
+                return (A * (1 - a) + B * a).astype(np.uint8)
             if tr == 'reveal':
                 return cv2.addWeighted(A, 1 - ease(u), B, ease(u), 0)
             if tr in ('fade', 'fade_long'):
@@ -572,7 +595,7 @@ else:  # 딜러 로고 없음
     LOGO = Image.new('RGBA', (2, 2), (0, 0, 0, 0))
 LOGO_XY = (40, 96)
 def dealer_chip(txt, size=40, tilt=-1.5, font=None, hr=2.8, emo=None, tsc=1.0, fill='430_239', sliced=False,
-                txt_col=(0, 0, 0), pad=None, ty=0.0, fit_ink=False, tilt_text=True):
+                txt_col=(0, 0, 0), pad=None, ty=0.0, fit_ink=False, tilt_text=True, shown=None):
     """딜러 칩 = 노션 「스카우트24 테마별」 원본 로고 칠(테마 바탕색_430_239) 그대로, 가로로만 늘림. 색 #F5F200, 글자 검정.
     벨기에판 실측(tags_zoom: €56.490·€180·Auto): 칠 높이 ≈ 대문자 높이 2.8배, 글자 좌우 여백 ≈ 칠 높이 0.2배, 글자는 칠 세로 가운데.
     칠 가장자리가 들쭉날쭉하므로 글자 칸의 모든 세로줄이 칠 안(불투명)에 들 때까지 칠 폭을 넓힘 → 글자 잘림 없음."""
@@ -612,7 +635,11 @@ def dealer_chip(txt, size=40, tilt=-1.5, font=None, hr=2.8, emo=None, tsc=1.0, f
         return im.rotate(-rot, resample=Image.BICUBIC, expand=True)
     tl = Image.new('RGBA', mask.size, (0, 0, 0, 0))  # 글자(+흰 원 이모지) 층: 원본처럼 띠 안에서 작게→크게
     d = ImageDraw.Draw(tl)
-    d.text((x0 - bb[0], y0 - bb[1]), txt, font=fnt, fill=txt_col, anchor='ls')
+    if shown is not None and shown != txt:  # 2026-12-21 숫자 카운트업: 띠는 최종 글자 크기 그대로, 세는 숫자는 오른쪽 맞춤(단위 자리 고정)
+        sb = fnt.getbbox(shown, anchor='ls')
+        d.text((x0 + tw - (sb[2] - sb[0]) - sb[0], y0 - bb[1]), shown, font=fnt, fill=txt_col, anchor='ls')
+    else:
+        d.text((x0 - bb[0], y0 - bb[1]), txt, font=fnt, fill=txt_col, anchor='ls')
     if badge:
         bx = x0 + tw + gap
         d.ellipse((bx, by, bx + badge, by + badge), fill=(255, 255, 255, 255))
@@ -674,11 +701,31 @@ def fluent_emoji(mark, h=112):
     return out
 
 
-def be_chip(txt, size, tilt, tsc=1.0):
+COUNT_DUR = 0.7
+
+
+def count_disp(txt, k):
+    """2026-12-21 사용자 「계기판도 카운팅되는거 — 다 제작 가이드에 있다」(기법 MOVE-COUNTUP): 숫자 칩(주행거리·마력·용량 등)의 숫자가
+    글자가 뜨는 순간부터 0.7초 동안 0 → 값으로 올라감(끝으로 갈수록 느려짐). 가격(억·만원)·연월은 세지 않는다. cfg CHIP_COUNTUP=False면 끔."""
+    if not getattr(C, 'CHIP_COUNTUP', True) or any(x in txt for x in ('억', '만원', '년', '월')):
+        return None
+    m = re.search(r'\d[\d,]*(?:\.\d+)?', txt)
+    if not m:
+        return None
+    u = (k - CHIP_TXT_DELAY) / COUNT_DUR
+    if u >= 1:
+        return None
+    raw = m.group(0); val = float(raw.replace(',', '')); dec = len(raw.split('.')[1]) if '.' in raw else 0
+    e = 1 - (1 - max(0.0, u)) ** 3; v = val * e
+    s_ = f'{v:,.{dec}f}' if ',' in raw else f'{v:.{dec}f}'
+    return txt[:m.start()] + s_ + txt[m.end():]
+
+
+def be_chip(txt, size, tilt, tsc=1.0, disp=None):
     """벨기에 원본 키워드 칩: 노션 원본 로고 칠(430_239) + 검정 굵은 글자.
     2026-11-17 사용자 「아이콘이 장난 같다, 기존 이모지 쓰자」: MARKS 이모지는 기존(sticker) 방식 그대로 칠 안·글자 뒤 흰 원 위에 작게"""
     tsc = round(max(0.0, min(1.0, tsc)), 2)
-    k = (txt, size, tilt, tsc)
+    k = (txt, size, tilt, tsc, disp)
     if k in _BEC:
         return _BEC[k]
     mark = getattr(C, 'MARKS', {}).get(txt)
@@ -688,7 +735,7 @@ def be_chip(txt, size, tilt, tsc=1.0):
     if mark and mark != '✓' and emo is None:  # 2026-11-18 사용자 규정: 이모지는 마이크로소프트 Fluent 3D만. 다른 글꼴로 대신하지 않고 멈춤
         raise SystemExit(f'⛔ Fluent 3D 이모지 파일 없음: {mark!r} ({" ".join(f"{ord(c):x}" for c in mark)}) — fluent3d/에 공식 3D PNG를 받아 넣고 다시 렌더')
     # 2026-11-19 사용자: 첫 컷 브랜드·모델 외 타이틀 칩 = 노션 「리싱마크트 메인 사용 칩」(126_40) 칠
-    out = dealer_chip(txt, size, tilt, font=R.HEAVY, hr=getattr(C, 'CHIP_HR', 2.4), emo=emo, tsc=tsc, fill=getattr(C, 'CHIP_FILL', '126_40'))
+    out = dealer_chip(txt, size, tilt, font=R.HEAVY, hr=getattr(C, 'CHIP_HR', 2.4), emo=emo, tsc=tsc, fill=getattr(C, 'CHIP_FILL', '126_40'), shown=disp)
     _BEC[k] = out
     return out
 
@@ -794,7 +841,7 @@ OVIMG = {o['img']: _ov_card(os.path.join(SC, o['img']), o.get('wd', 700), o.get(
 
 # ── 3D 아이콘 칩(나세르식): 칩 오른쪽 끝에 큰 3D 아이콘이 튀어나와 살짝 떠 있음 ──
 ICON3D = os.environ.get('BBM_ICON3D') == '1'
-OUT_FILE = C.OUT.replace('.mp4', ('_fade' if FADE else '') + ('_3d' if ICON3D else '') + '.mp4')
+OUT_FILE = C.OUT.replace('.mp4', (('_fadedyn' if _DYN else '_fade') if FADE else '') + ('_3d' if ICON3D else '') + '.mp4')
 ICDIR = os.path.join(os.path.dirname(SC), 'icons3d')
 ICMAP = {'마력': 'ns_peak_power', '카메라': 'ns_camera', '어라운드뷰': 'ns_camera', '드라이브 모드': 'ns_race_mode',
          '제로백': 'fl_stopwatch', 'km/h': 'fl_racing_car', 'EV ': 'fl_battery', 'km': 'fl_motorway',
@@ -1733,7 +1780,7 @@ def overlay(T):
             # 다음 프레임부터 글자가 띠 안에서 약 20% → 100%로 커짐(약 0.2초, 끝으로 갈수록 느려짐). 띠는 움직이지 않음
             tk = (k - CHIP_TXT_DELAY) / CHIP_TXT_DUR
             tsc = 0.0 if tk < 0 else (0.2 + 0.8 * (1 - (1 - min(1.0, tk)) ** 3))
-            im = be_chip(txt, chip_px(txt, num), tilt, round(tsc * 20) / 20)  # 2026-11-17: 키워드 칩도 노션 원본 로고 칠 430_239
+            im = be_chip(txt, chip_px(txt, num), tilt, round(tsc * 20) / 20, count_disp(txt, k) if num else None)  # 2026-11-17: 키워드 칩도 노션 원본 로고 칠 430_239
             full = be_chip(txt, chip_px(txt, num), tilt)
             out = R.ease((en - T) / .12)
             x = (W - full.width) / 2
@@ -1830,15 +1877,23 @@ def _sfx_plan():
         if hz:   # 비유 효과음 앞뒤 0.45초 안의 딩은 뺀다
             base = [e for e in base if all(abs(e[1] - h[1]) >= 0.45 for h in hz)]
         return sorted(base + hz, key=lambda e: e[1])
-    big = set(getattr(C, 'SFX_CHIPS', []))
+    # 2026-12-21 3자 검수: cfg SFX_CHIPS를 안 적으면 big이 비어 모든 칩이 pop으로 떨어져(딩·팝 다양성 규칙 무시·9/10 pop)
+    # 소리가 단조로웠다. SFX_CHIPS가 없으면 숫자 칩(큰 숫자 딩, big_number_ratio 1.0)을 자동으로 찾는다.
+    big = set(getattr(C, 'SFX_CHIPS', None) or [txt for (txt, _, _) in CHIPS if re.search(r'\d', txt)])
+    icon_ratio = _BR['sfx'].get('chip_ratio', 0.4)                 # 숫자 아닌 칩은 약 40%만 팝(나머지는 조용히 — 규칙대로)
+    icon_chips = [txt for (txt, _, _) in CHIPS if txt not in big]
+    icon_on = {txt for i, txt in enumerate(icon_chips) if int((i + 1) * icon_ratio) > int(i * icon_ratio)}   # 고른 간격으로 ratio만큼만 켬(예: 0.4 → 1,3,6…번째)
     ev = [('whoosh', 0.0, .30)]                                   # 엠블럼 확대 시작
     hz = getattr(C, 'HOOK_DELAY', 0.0)
     if INTRO:
         ev.append(('impact', INTRO_HERO_AT, .50))                 # 인트로 히어로 등장(쿵)
     else:
         ev.append(('pop', max(0.05, hz - 0.02), .42))             # 타이틀 올라옴
-    for (txt, st, en) in CHIPS:                                   # 칩: 큰 숫자 딩, 나머지 팝(벨기에 띠)
-        ev.append(('ding' if txt in big else 'pop', st - 0.02, .45 if txt in big else .40))
+    for (txt, st, en) in CHIPS:                                   # 칩: 큰 숫자 딩(100%), 나머지는 chip_ratio만큼만 팝
+        if txt in big:
+            ev.append(('ding', st - 0.02, .45))
+        elif txt in icon_on:
+            ev.append(('pop', st - 0.02, .40))
     _isfx = (_av_rules() or {}).get('layout', {}).get('icon_sfx')
     if _isfx:                                                     # v1.7: 자동 아이콘(열선·통풍·마사지·메모리·공조 등) 톡 나올 때 작은 팝
         for sk in STICKERS_R:
@@ -1968,7 +2023,7 @@ def write_edition_plan(SFX):
     if any(abs(float(x)) > 1e-6 for x in tilts): T.add('chip_tilt')
     json.dump({'edition': 'photo_listing', 'edition_code': 'ED-PHOTO', 'renderer': 'common.py', 'order': 'script', 'total': round(TOTAL, 3),
                'techniques': sorted(T), 'chips': [dict({'label': a, 't0': round(b, 2), 't1': round(e, 2), 't_box': round(b + 0.3, 2), 'kind': 'point'}, **({'box': CHIP_BOX[k]} if k in CHIP_BOX else {})) for k, (a, b, e) in enumerate(CHIPS) if e > b],   # 화면에 한 번도 안 뜨는 칩(시작 ≥ 끝)은 계획에서 뺌
-               'sfx': [{'sound': n, 't': round(t, 3)} for n, t, v in SFX], 'cuts': [round(x, 3) for x in starts]},
+               'sfx': [{'sound': n, 't': round(t, 3)} for n, t, v in SFX], 'cuts': [round(x, 3) for x in starts], 'fades': [[round(a, 3), round(b, 3), tr] for a, b, tr in (FW[j] for j in sorted(FW))]},
               open(OUT_FILE + '.plan.json', 'w'), ensure_ascii=False, indent=1)
     print('계획 파일:', OUT_FILE + '.plan.json')
 

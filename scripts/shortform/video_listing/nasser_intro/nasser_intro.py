@@ -68,7 +68,22 @@ sk = np.zeros((H, W, 4), np.uint8)
 for c in range(3): sk[..., c] = np.clip([8, 12, 40][c] * g_ + GLOW[c] * r_, 0, 255)
 b_ = np.clip((yy - 1380) / 540.0, 0, 1) ** 1.2   # 아래쪽 바닥 어둡게
 sk[..., 3] = np.clip(190 * g_ + 200 * r_ + 200 * b_, 0, 255); SKY = Image.fromarray(sk)
-BGI = cover(hero, 1.15).filter(ImageFilter.GaussianBlur(22)).convert('RGBA')   # 사진 테두리가 비치지 않게 꽉 채운 흐림만; BGI = Image.alpha_composite(BGI, Image.new('RGBA', (W, H), (0, 0, 0, 125))); BGI = Image.alpha_composite(BGI, SKY)
+BGI = cover(hero, 1.15).filter(ImageFilter.GaussianBlur(22)).convert('RGBA')   # 사진 테두리가 비치지 않게 꽉 채운 흐림만
+# 2026-12-21 부의장: 어둡게·하늘·후광이 주석 안에 들어가 빠져 있던 것을 되살림(Q8 v7처럼 차만 떠 보이게)
+BGI = Image.alpha_composite(BGI, Image.new('RGBA', (W, H), (0, 0, 0, 125))); BGI = Image.alpha_composite(BGI, SKY)
+_d = cv2.dilate((m > 0.5).astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (17, 17))).astype(np.float32)
+EDGE = np.clip(_d - (m > 0.5), 0, 1); EDGE_G = cv2.GaussianBlur(EDGE, (0, 0), 14)   # 차 바깥 흰 테두리(스티커 윤곽) + 번짐
+
+
+def outline(cv, mz, th):   # 히어로 시작 0.1초부터 0.3초에 걸쳐 흰 윤곽이 뜨고 그대로 남음(줌을 따라감)
+    k = ease((th - 0.1) / 0.3)
+    if k <= 0: return cv
+    zf = 1.0 + 0.07 * ease(th / HERO_T)
+    e = np.array(zoomed(Image.fromarray((EDGE * 255).astype(np.uint8)), zf)).astype(np.float32) / 255
+    g = np.array(zoomed(Image.fromarray(np.clip(EDGE_G * 255 * 1.6, 0, 255).astype(np.uint8)), zf)).astype(np.float32) / 255
+    a = np.clip((e * 0.92 + g * 0.55) * k, 0, 1)[..., None]
+    rgb = np.array(cv.convert('RGB')).astype(np.float32); rgb = rgb + (255 - rgb) * a
+    return Image.fromarray(rgb.astype(np.uint8)).convert('RGBA')
 SHARP = base.convert('RGBA')
 
 # 3D 글자 프레임
@@ -135,7 +150,7 @@ for f in range(int(round(TOTAL * FPS))):
             acx(lay, im, x, y)
             a = np.array(lay.getchannel('A')).astype(float) * (1 - np.array(mz).astype(float) / 255); lay.putalpha(Image.fromarray(a.astype(np.uint8)))
             cv = Image.alpha_composite(cv, lay)
-        cv = PFX.rim(cv, mz, th)
+        cv = outline(cv, mz, th); cv = PFX.rim(cv, mz, th)
         if th < 0.12: cv = Image.alpha_composite(cv, Image.new('RGBA', (W, H), (255, 255, 255, int(230 * (1 - th / 0.12)))))
         slam(cv, HB, (M - 10, YB), th, 0.45); hb = HB.getbbox()
         slam(cv, HM, (M - 10 + hb[2] + 6, YB + (hb[1] + hb[3] - HM.height) // 2), th, 0.6); pop(cv, HS, (M - 4, YB + hb[3] + 16), th, 0.85)

@@ -53,7 +53,7 @@
   },
   "big_number": {
     "h_px": 180,
-    "power_h_px": 210,
+    "power_h_px": 180,
     "y_px": 230,
     "power_y_px": 460,
     "unit_scale": 0.62,
