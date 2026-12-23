@@ -811,7 +811,6 @@
 .detail-seller-avatar { width: 48px; height: 48px; }
 .detail-seller-text { flex: 1 1 auto; gap: 2px; min-width: 0; padding-top: 0; }
 .detail-seller-text > span { color: #8c8c8c; font-size: 14px; line-height: 20px; }
-.detail-seller-text .detail-seller-activity { color: #8c8c8c; font-size: 14px; line-height: 20px; }
 /* 상세 지역 2줄: 1줄 = 지역 + 단지, 2줄 = 딜러 이름ㆍ상사명 */
 .is-list-summary .bbm-card-location-row { display: flex; flex-wrap: wrap; }
 .is-list-summary .bbm-card-location-row.is-first .bbm-card-location-part { margin-left: 4px; }

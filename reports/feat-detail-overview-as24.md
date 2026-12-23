@@ -10,3 +10,5 @@
 ⑧ 확인 주소(배포 뒤): nuxt/?qf=guazi&category=서울오토갤러리&maker=BMW&facts=overview
 ⑩ 칸 순서 변경(06:18): 두비카 화면 순서대로 배기량을 구동방식 위로. 바디타입 · 배기량 → 마력 · 구동방식 → 인승 · 도어 수 → 외관 · 시트 색상 → 소유자 변경 · 수입구분.
 ⑪ 알파 연결 확인(프런트 4702c36 · 백엔드 9cb4ace, 알파 승용 매물 80대 상세 응답 읽기만, 이 중 약 20대는 같은 시험 매물): 값 있음 = 연식 · 주행거리 · 연료 · 변속기 · 배기량 · 외관 색상 80, 마력 50, 인승 46, 바디타입 번호 37(이름 없음), 수입구분 20. 화면이 받는 응답에 칸이 없음 = 구동방식, 도어 수, 시트 색상. 구동방식은 CarDetailSummaryService::specInfoDisplaySection 에 한 줄(drivetrain, 없으면 제원표 drive)을 더하면 된다. 고칠 화면 = CarDetailOverviewSection.vue(요약 줄) · CarDetailVehicleInfoSection.vue(차량 정보) · car-detail.css.
+
+⑫ 딜러 경력 제거(「딜러경력 빼자 복잡하다」): 상세 판매자 칸의 `딜러 경력 7년`(가상 값) 줄을 넉스트 · 리액트 둘 다에서 뺐다. 알파 화면에는 원래 없는 줄이다.
