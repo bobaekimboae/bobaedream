@@ -4,7 +4,7 @@
 // 원본은 desktop 이면 BbmModal, 아니면 BbmSheet 로 같은 본문을 감싼다 → 두 갈래로 같은 본문을 그린다(모달에는 onBack 을 주지 않음).
 import { computed, ref, shallowRef, watch } from "vue";
 import { asset } from "@proto/data";
-import { truckFormatImageFor, truckSubtypeImageFor, truckSubtypeSecondaryLabel, truckTypeTree, type TruckTypeNode } from "@proto/data/truck-format-catalog";
+import { truckTypePickerImageFor, truckSubtypePickerImageFor, truckSubtypeSecondaryLabel, truckTypeTree, type TruckTypeNode } from "@proto/data/truck-format-catalog";
 import type { BbTruckFilter } from "@proto/listing/pc-bbmuseum";
 import BbmActionBar from "./BbmActionBar.vue";
 import BbmModal from "./BbmModal.vue";
@@ -67,7 +67,7 @@ const goBack = () => { path.value = path.value.slice(0, -1); };
 const rows = computed(() => options.value.map((node) => {
   const next = nodeValue(node);
   const count = nodeCount(node);
-  const image = current.value ? truckSubtypeImageFor(nodeValue(root.value!), next) : truckFormatImageFor(next);
+  const image = current.value ? truckSubtypePickerImageFor(nodeValue(root.value!), next) : truckTypePickerImageFor(next);
   const secondaryLabel = current.value ? truckSubtypeSecondaryLabel(nodeValue(root.value!), next) : null;
   const isSelected = selected(node);
   const isPartial = !isSelected && Boolean(selectedWithin(node));
