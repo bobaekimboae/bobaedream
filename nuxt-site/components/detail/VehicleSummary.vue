@@ -68,6 +68,8 @@ const noop = () => undefined;
 .vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-location-text,
 .vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-location-text > span,
 .vehicle-summary.is-list-summary.is-overview .bbm-card-location-row > span:first-child { color: #595959; font-size: 14px; line-height: 20px; }
+.vehicle-summary.is-list-summary.is-overview .bbm-card-location-part.is-complex { color: #595959; }
+.vehicle-summary.is-list-summary.is-overview .bbm-card-location-part.is-complex.is-link { color: #595959; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 .vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-price-badges { margin-top: 12px; }
 .vehicle-summary.is-list-summary.is-overview .detail-posted-line { gap: 3px; margin: 8px 16px 20px; color: #595959; font-size: 14px; line-height: 20px; }
 .vehicle-summary.is-list-summary.is-overview .detail-posted-line img { width: 16px; height: 16px; flex: 0 0 16px; margin: 0; transform: none; }
