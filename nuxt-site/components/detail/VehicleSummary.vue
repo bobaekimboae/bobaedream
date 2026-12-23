@@ -9,7 +9,7 @@ import BbmResultCard from "../listing/BbmResultCard.vue";
 import HeartFilledIcon from "../icons/HeartFilledIcon.vue";
 import HeartIcon from "../icons/HeartIcon.vue";
 import DetailSellerInfo from "./DetailSellerInfo.vue";
-import { isOverviewMode } from "./overview-facts";
+import { isOverviewMode, overviewSpecIcon, overviewTransmission } from "./overview-facts";
 import { carFacts, detailLocationDong, isBmwM3CompetitionXDrive, NO_INFO } from "./detail-local";
 
 const ui = useDetailUi();
@@ -21,13 +21,13 @@ useLocationLinks(summaryRef, car);
 // 상단 메타의 마력은 유지한다. 아래 차량 정보 8칸에서만 마력을 제외한다.
 const detailPower = car && !car.deutschSource ? (isBmwM3CompetitionXDrive(car, (car.modelGroup ?? car.title).trim()) ? "510마력" : bbmSampleHorsepower(car.id)) : undefined;
 const detailBodyType = car ? carFacts(car).find(([label]) => label === "바디타입")?.[1] : undefined;
-// &facts=overview: 마력 · 바디타입은 아래 차량 정보에만 두고, 요약 줄은 연식 · 정확한 주행거리 · 연료만
+// &facts=overview: 마력 · 바디타입은 아래 차량 정보에만 두고, 요약 줄은 연식 · 정확한 주행거리 · 연료 · 변속기(마력 자리에 넣는다)
 const overview = isOverviewMode(car);
 const noop = () => undefined;
 </script>
 <template>
-  <section v-if="car" ref="summaryRef" class="vehicle-summary is-list-summary marketplace is-bbm-m is-qf-guazi"><div class="bbm-m-list">
-    <BbmResultCard :car="car" :location-dong="detailLocationDong(car)" :detail-location="{}" variant="mobile" detail-summary :detail-power="overview ? undefined : detailPower" :detail-body-type="overview || detailBodyType === NO_INFO ? undefined : detailBodyType" :full-mileage="overview" :liked="ui.liked" @toggle-like="ui.setLiked(!ui.liked)" @open="noop" @chat="noop" />
+  <section v-if="car" ref="summaryRef" class="vehicle-summary is-list-summary marketplace is-bbm-m is-qf-guazi" :class="{ 'is-overview': overview }"><div class="bbm-m-list">
+    <BbmResultCard :car="car" :location-dong="detailLocationDong(car)" :detail-location="{}" variant="mobile" detail-summary :detail-power="overview && car ? overviewTransmission(car) : detailPower" :detail-body-type="overview || detailBodyType === NO_INFO ? undefined : detailBodyType" :full-mileage="overview" :spec-icon="overview ? overviewSpecIcon : undefined" :liked="ui.liked" @toggle-like="ui.setLiked(!ui.liked)" @open="noop" @chat="noop" />
   </div>
     <p class="detail-posted-line"><img :src="asset('bbm/autoscout24-clock-54b8e0b2-balanced.svg')" alt="" aria-hidden="true" :draggable="false" /><span>{{ car.posted }}</span></p>
     <DetailSellerInfo :car="car" /></section>
@@ -53,3 +53,12 @@ const noop = () => undefined;
     </div>
   </section>
 </template>
+<style>
+/* &facts=overview: 요약 줄 아이콘 16 · 글자와 3 · 항목 사이 10(넘치면 항목째 줄바꿈), 지역은 목록 카드처럼 가격 바로 아래 8 */
+.vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-spec { display: flex; height: auto; min-height: 20px; flex-wrap: wrap; gap: 2px 10px; overflow: visible; white-space: nowrap; }
+.is-overview .bbm-card-spec-pair { display: inline-flex; align-items: center; gap: 3px; }
+.is-overview .bbm-card-spec-pair i { display: block; width: 16px; height: 16px; flex: 0 0 16px; }
+.is-overview .bbm-card-spec-pair b { display: block; width: 16px; height: 16px; background: #222; -webkit-mask: var(--pair-icon) center / contain no-repeat; mask: var(--pair-icon) center / contain no-repeat; }
+.is-overview .bbm-card-spec-seller { display: none; }
+.vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-location { margin-top: 0; }
+</style>

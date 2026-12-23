@@ -30,6 +30,8 @@ const props = withDefaults(defineProps<{
   detailBodyType?: string;
   /** 상세 상단에서 주행거리를 「2.2만km」 대신 「22,000km」로(2026-12-24) */
   fullMileage?: boolean;
+  /** 상세 상단 요약 줄 항목 앞 아이콘(2026-12-24). 주면 가운데 점 대신 아이콘으로 나눈다 */
+  specIcon?: (item: string) => { path: string; transform: string };
   feedPhotos?: string[];
   liked: boolean;
 }>(), { eagerPhoto: true, featured: false, detailSummary: false });
@@ -161,7 +163,7 @@ const wishOff = bbmIcon("card-wish-off");
           <span v-if="car.bike?.listingTitle" class="bbm-card-listing-title">{{ car.bike.listingTitle }}</span>
           <strong v-if="car.uiTest && view.headlinePosition === 'after-model'" :class="`bbm-card-headline is-${view.headlinePosition}${view.headlineTone === 'blue' ? ' is-blue' : ''}`">{{ car.uiTest.headline }}</strong>
           <span v-if="view.prioritizeTruckCapacity" class="bbm-card-spec is-capacity is-priority">{{ view.specCapacity }}</span>
-          <span :class="`bbm-card-spec${view.prioritizeTruckCapacity ? ' is-secondary' : ''}${car.adDescription ? ' is-ad-description' : ''}`"><template v-if="car.adDescription">{{ car.adDescription }}</template><template v-else-if="featured"><span v-for="spec in view.feedItems" :key="spec.index" class="bbm-card-spec-item"><span v-if="spec.dot" class="bbm-card-spec-dot" aria-hidden="true" /><i v-if="spec.icon" class="bbm-card-spec-icon" aria-hidden="true" :style="{ '--spec-icon': `url(${asset(`bbm/meta-icons/${spec.icon}.svg`)})` }" /><span class="bbm-card-spec-text">{{ spec.item }}</span></span></template><template v-else>{{ view.specMain }}</template><span v-if="!(car.adDescription || (variant === 'pc' && Boolean(car.bike)))" class="bbm-card-spec-seller"> · {{ seller }}</span></span>
+          <span :class="`bbm-card-spec${view.prioritizeTruckCapacity ? ' is-secondary' : ''}${car.adDescription ? ' is-ad-description' : ''}`"><template v-if="car.adDescription">{{ car.adDescription }}</template><template v-else-if="featured"><span v-for="spec in view.feedItems" :key="spec.index" class="bbm-card-spec-item"><span v-if="spec.dot" class="bbm-card-spec-dot" aria-hidden="true" /><i v-if="spec.icon" class="bbm-card-spec-icon" aria-hidden="true" :style="{ '--spec-icon': `url(${asset(`bbm/meta-icons/${spec.icon}.svg`)})` }" /><span class="bbm-card-spec-text">{{ spec.item }}</span></span></template><template v-else-if="specIcon"><span v-for="item in view.specMain.split(' · ')" :key="item" class="bbm-card-spec-pair"><i aria-hidden="true"><b :style="{ '--pair-icon': `url(${asset(specIcon(item).path)})`, transform: specIcon(item).transform }" /></i>{{ item }}</span></template><template v-else>{{ view.specMain }}</template><span v-if="!(car.adDescription || (variant === 'pc' && Boolean(car.bike)))" class="bbm-card-spec-seller"> · {{ seller }}</span></span>
           <span v-if="!view.prioritizeTruckCapacity && !car.adDescription && view.specCapacity" class="bbm-card-spec is-capacity">{{ view.specCapacity }}</span>
           <div class="bbm-card-price-badges">
             <span class="bbm-card-price-pair">
