@@ -7,6 +7,8 @@ html:not([data-site="bike"]):not([data-site="truck"]) body:has(.marketplace.is-q
   --bbmf-accent-soft: #edf3ff;
   --bbmf-accent-hover: #2456b3;
   --bbmf-accent-line: #c2d3f5;
+  /* 선택한 칩은 목록의 적용 칩과 같은 검정(2026-12-23). 실행 버튼·슬라이더·체크박스는 파랑 유지 */
+  --bbmf-chip-selected: #222;
 }
 
 /* Price panels previously took a different navy from the page branding token. */
@@ -21,23 +23,24 @@ html:not([data-site="bike"]):not([data-site="truck"]) body:has(.marketplace.is-q
   .bbmf-tabs.is-side button.is-selected:not(:disabled),
   .stable-region-cell.is-selected:not(:disabled),
   .bbmf-overlay .bbm-category-child-pills button.is-selected:not(:disabled),
+  .pf-chips button.is-selected:not(:disabled),
   .price-presets button.is-selected:not(:disabled),
   .bottom-sheet .chotot-choice-chips button.is-selected:not(:disabled),
   .bottom-sheet .chotot-category-child-chips button.is-selected:not(:disabled),
   .bbmf-overlay .car-list-toolbar-pop-modal__options .ui-btn.is-selected:not(:disabled):not(.is-loading),
   .category-filter-children button.is-selected:not(:disabled)
 ) {
-  border-color: var(--bbmf-accent);
-  background: var(--bbmf-accent);
+  border-color: var(--bbmf-chip-selected);
+  background: var(--bbmf-chip-selected);
   color: #fff;
   box-shadow: none;
 }
 html:not([data-site="bike"]):not([data-site="truck"]) body:has(.marketplace.is-qf-guazi) .bbmf-overlay .bbm-category-row.is-selected:not(.is-expandable) .bbm-category-row__name > span:last-child {
-  background: var(--bbmf-accent);
+  background: var(--bbmf-chip-selected);
   color: #fff;
 }
 
-/* Outline selections, including seat/body color choices. Never tint .bbmf-swatch. */
+/* Presets, seat/body color choices and picked-path chips use the same black fill. Never tint .bbmf-swatch. */
 html:not([data-site="bike"]):not([data-site="truck"]) body:has(.marketplace.is-qf-guazi) :is(
   .bbmf-presets button.is-selected:not(:disabled),
   .bbmf-color-chips button.is-selected:not(:disabled),
@@ -48,11 +51,15 @@ html:not([data-site="bike"]):not([data-site="truck"]) body:has(.marketplace.is-q
   .sheet-options button.is-selected:not(:disabled),
   .bbmf-overlay .bbm-truck-spec-chips button.is-selected:not(:disabled)
 ) {
-  border-color: var(--bbmf-accent);
-  background: var(--bbmf-accent-soft);
-  color: var(--bbmf-accent-ink);
-  box-shadow: inset 0 0 0 1px var(--bbmf-accent);
+  border-color: var(--bbmf-chip-selected);
+  background: var(--bbmf-chip-selected);
+  color: #fff;
+  box-shadow: none;
 }
+/* 검정 칩 위에서 검정·진한 색 견본이 묻히지 않게 흰 테 */
+html:not([data-site="bike"]):not([data-site="truck"]) body:has(.marketplace.is-qf-guazi) .bbmf-color-chips button.is-selected .bbmf-swatch { box-shadow: 0 0 0 1px #fff; }
+
+html:not([data-site="bike"]):not([data-site="truck"]) body:has(.marketplace.is-qf-guazi) .maker-hierarchy-path svg { color: #fff; }
 
 /* Slider rail has neutral unselected track, blue selected interval and handles. */
 html:not([data-site="bike"]):not([data-site="truck"]) body:has(.marketplace.is-qf-guazi) :is(.mf-fill, .mf-handle-dot, .mf-bubble, .bbmf-slider i) {
@@ -107,7 +114,6 @@ html:not([data-site="bike"]):not([data-site="truck"]) body:has(.marketplace.is-q
   .bbmf-full-value,
   .bbmf-overlay .bbm-grade-row.is-checked,
   .bbmf-overlay .bbm-maker-row.is-selected:not(:disabled) .bbm-maker-name,
-  .bbmf-overlay .bbm-category-row.is-selected.is-expandable .bbm-category-row__name,
   .bbmf-overlay .bbm-category-menu__button.is-selected .bbm-category-menu__label
 ) { color: var(--bbmf-accent-ink); }
 html:not([data-site="bike"]):not([data-site="truck"]) body:has(.marketplace.is-qf-guazi) .bbmf-overlay .bbm-category-menu__button.is-selected .bbm-category-menu__icon-box.is-category-icon {

@@ -303,7 +303,7 @@ const subtypeImageAliases: Readonly<Record<string, string>> = {
 export const truckSubtypeLabel = (subtype: string) => subtype.includes(" - ") ? subtype.split(" - ").at(-1) ?? subtype : subtype;
 export const truckFormatImageFor = (format: string) => truckFormatImages[format] ?? truckFormatImages[formatImageAliases[format]] ?? null;
 
-// 비교 시안(2026-12-23): 주소 끝 `&truckicon=line`이면 트럭 유형 고르기 창이 실사 대신 선 아이콘(1단계 13종 · 세부유형 90종)을 쓴다.
+// 2026-12-23 「이렇게 가자는거지」(초톳 카테고리 시트): 트럭 유형 고르기 창은 선 아이콘(1단계 13종 · 세부유형 90종)이 기본이고, 이전 실사는 주소 끝 `&truckicon=photo`로만 본다.
 const truckFormatLineIcons: Readonly<Record<string, string>> = {
   "카고(화물)트럭": "cargo", "윙바디/탑": "wing_box", "버스": "bus", "덤프/건설/중기": "dump", "크레인 형태": "crane",
   "탱크로리": "tank", "캠핑카/캠핑 트레일러": "camper", "폐기/음식물수송": "waste", "활어차": "live_fish",
@@ -324,7 +324,7 @@ const truckSubtypeLineIcons: Readonly<Record<string, Readonly<Record<string, str
   "트레일러": { "LPG/LNG트레일러": "tr_gas", "곡물트레일러": "tr_grain", "덤프트레일러": "tr_dump", "로우베드/릴리리": "tr_lowbed", "벌크시멘트트레일러": "tr_bulk", "윙트레일러": "tr_wing", "유류/액상탱크트레일러": "tr_fuel", "컨테이너 샤시": "tr_container", "평판트레일러": "tr_flatbed", "기타": "tr_etc" },
   "기타": { "기타": "etc" },
 };
-const useTruckLineIcons = () => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("truckicon") === "line";
+const useTruckLineIcons = () => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("truckicon") !== "photo";
 export const truckTypePickerImageFor = (format: string) => {
   const icon = useTruckLineIcons() ? truckFormatLineIcons[format] : undefined;
   return icon ? `truck/types/line-v01/${icon}.svg` : truckFormatImageFor(format);
