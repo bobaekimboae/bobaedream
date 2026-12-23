@@ -60,12 +60,12 @@ export function overviewFacts(car: Car): { main: OverviewFact[]; more: OverviewF
   const power = (groups.get("최고출력") ?? bbmSampleHorsepower(car.id)).split("(")[0].trim();
   const owners: OverviewFact = { label: "소유자 변경", value: groups.get("소유자 변경") ?? NO_INFO, icon: "owners" };
   const insurance: OverviewFact = { label: "보험이력", value: get("보험이력 조회"), icon: "insurance" };
-  // 순서: 차 성격(바디타입 · 구동) → 성능(마력 · 배기량) → 공간 → 색 → 이력. 둘 다 10칸
+  // 순서: 두비카와 같게 바디타입 → 배기량 → 마력 → 구동방식 → 공간 → 색, 그 뒤에 이력. 둘 다 10칸
   const main: OverviewFact[] = [
     { label: "바디타입", value: body, icon: BODY_ICON[body] ?? "other" },
-    { label: "구동방식", value: driveOf(car), icon: "drive" },
-    { label: "마력", value: power, icon: "power" },
     { label: "배기량", value: groups.get("배기량") ?? NO_INFO, icon: "displacement" },
+    { label: "마력", value: power, icon: "power" },
+    { label: "구동방식", value: driveOf(car), icon: "drive" },
     { label: "인승", value: get("인승"), icon: "seats" },
     { label: "도어 수", value: get("도어 수"), icon: "doors" },
     { label: "외관 색상", value: get("외관 색상"), icon: "color" },
