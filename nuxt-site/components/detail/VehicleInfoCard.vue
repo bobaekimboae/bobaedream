@@ -4,10 +4,13 @@ import { ref } from "vue";
 import { asset, extraInfo, getActiveDetailCar, vehicleInfo } from "@proto/data";
 import SectionCard from "./SectionCard.vue";
 import FactValue from "./FactValue.vue";
+import VehicleOverview from "./VehicleOverview.vue";
+import { isOverviewMode } from "./overview-facts";
 import { carFactGroups, carFacts, chototFactRows, FACT_ICONS, FACTS_VISIBLE, FACTS_VISIBLE_ICONS, VEHICLE_INFO_TOTAL_LABEL } from "./detail-local";
 
 const expanded = ref(false);
 const car = getActiveDetailCar();
+const overview = isOverviewMode(car);
 const facts = car ? carFacts(car) : [];
 const factGroups = car ? carFactGroups(car) : [];
 const factsMode = new URLSearchParams(window.location.search).get("facts");
@@ -15,7 +18,8 @@ const chototRows = car && factsMode === "chotot" ? chototFactRows(car, factGroup
 const iconsMode = factsMode === "icons" || factsMode === "mudah" || factsMode === "icons-charancha";
 </script>
 <template>
-  <SectionCard v-if="car?.deutschSource" title="차량 정보" class-name="vehicle-info-card">
+  <VehicleOverview v-if="car && overview" :car="car" />
+  <SectionCard v-else-if="car?.deutschSource" title="차량 정보" class-name="vehicle-info-card">
     <dl class="detail-facts"><div v-for="[label, value] in facts" :key="label"><dt>{{ label }}</dt><dd>{{ value }}</dd></div></dl>
     <p>도이치오토월드 · {{ car.deutschSource.collectedAt }} 확인</p>
     <a class="detail-more" :href="car.deutschSource.url" target="_blank" rel="noreferrer">원본 매물 보기</a>

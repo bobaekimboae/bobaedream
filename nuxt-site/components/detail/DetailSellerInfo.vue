@@ -21,7 +21,6 @@ const view = computed(() => {
     <div class="detail-seller-text">
       <div class="detail-seller-name"><strong>{{ view.sellerName }}</strong><span v-if="view.isDealer && view.shop" class="bbm-card-location-part detail-seller-shop">{{ view.shop }}</span></div>
       <span v-if="view.isDealer"><b>{{ car.stock }}대</b> 판매중 · <b>{{ view.soldCount }}대</b> 판매완료</span>
-      <span v-if="view.isDealer" class="detail-seller-activity">딜러 경력 7년</span>
     </div>
   </section>
 </template>

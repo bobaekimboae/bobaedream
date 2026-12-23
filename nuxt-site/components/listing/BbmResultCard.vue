@@ -28,6 +28,10 @@ const props = withDefaults(defineProps<{
   detailSummary?: boolean;
   detailPower?: string;
   detailBodyType?: string;
+  /** 상세 상단에서 주행거리를 「2.2만km」 대신 「22,000km」로(2026-12-24) */
+  fullMileage?: boolean;
+  /** 상세 상단 요약 줄 항목 앞 아이콘(2026-12-24). 주면 가운데 점 대신 아이콘으로 나눈다 */
+  specIcon?: (item: string) => { path: string; transform: string };
   feedPhotos?: string[];
   liked: boolean;
 }>(), { eagerPhoto: true, featured: false, detailSummary: false });
@@ -63,9 +67,11 @@ const view = computed(() => {
   // 모바일 목록형 트럭은 적재를 뺀다(2026-10-10 「적재는 빼는게 어떨까, 목록형에서」): 2행에 톤수가 이미 있다. 피드·PC·트레일러는 그대로
   // 올드카 피드형은 메타정보 맨 끝에 세대(코드네임)를 붙인다(2026-10-12). 값은 old-car-generation-v01.ts
   const oldCarGen = featured && car.oldCar ? oldCarGeneration[car.oldCar.number] : undefined;
-  const specBase = car.truck && !car.truck.trailer && !featured && variant !== "pc"
+  const compactSpec = car.truck && !car.truck.trailer && !featured && variant !== "pc"
     ? bbmCardSpec(car, false).split(" · ").filter((part) => !/^적재 [\d.]+톤$/.test(part)).join(" · ")
     : bbmCardSpec(car, variant === "pc");
+  const exactKm = props.fullMileage ? car.filter?.mileage : undefined;
+  const specBase = exactKm ? compactSpec.replace(/(^| · )[\d.]+[만천]?km(?= · |$)/, (_, lead: string) => `${lead}${exactKm.toLocaleString("ko-KR")}km`) : compactSpec;
   // 피드형은 승용·지시값 매물도 연료 뒤에 마력을 붙인다(트럭은 이미 있고, 바이크·건설기계·캠핑카는 해당 없음). 올드카 세대는 그 뒤 맨 끝
   const isPassengerCar = !(car.truck || car.bike || car.heavy || car.virtualCategory);
   const withFeedPower = featured && isPassengerCar && !car.deutschSource && !specBase.includes("마력") ? `${specBase} · ${bbmSampleHorsepower(car.id)}` : specBase;
@@ -157,7 +163,7 @@ const wishOff = bbmIcon("card-wish-off");
           <span v-if="car.bike?.listingTitle" class="bbm-card-listing-title">{{ car.bike.listingTitle }}</span>
           <strong v-if="car.uiTest && view.headlinePosition === 'after-model'" :class="`bbm-card-headline is-${view.headlinePosition}${view.headlineTone === 'blue' ? ' is-blue' : ''}`">{{ car.uiTest.headline }}</strong>
           <span v-if="view.prioritizeTruckCapacity" class="bbm-card-spec is-capacity is-priority">{{ view.specCapacity }}</span>
-          <span :class="`bbm-card-spec${view.prioritizeTruckCapacity ? ' is-secondary' : ''}${car.adDescription ? ' is-ad-description' : ''}`"><template v-if="car.adDescription">{{ car.adDescription }}</template><template v-else-if="featured"><span v-for="spec in view.feedItems" :key="spec.index" class="bbm-card-spec-item"><span v-if="spec.dot" class="bbm-card-spec-dot" aria-hidden="true" /><i v-if="spec.icon" class="bbm-card-spec-icon" aria-hidden="true" :style="{ '--spec-icon': `url(${asset(`bbm/meta-icons/${spec.icon}.svg`)})` }" /><span class="bbm-card-spec-text">{{ spec.item }}</span></span></template><template v-else>{{ view.specMain }}</template><span v-if="!(car.adDescription || (variant === 'pc' && Boolean(car.bike)))" class="bbm-card-spec-seller"> · {{ seller }}</span></span>
+          <span :class="`bbm-card-spec${view.prioritizeTruckCapacity ? ' is-secondary' : ''}${car.adDescription ? ' is-ad-description' : ''}`"><template v-if="car.adDescription">{{ car.adDescription }}</template><template v-else-if="featured"><span v-for="spec in view.feedItems" :key="spec.index" class="bbm-card-spec-item"><span v-if="spec.dot" class="bbm-card-spec-dot" aria-hidden="true" /><i v-if="spec.icon" class="bbm-card-spec-icon" aria-hidden="true" :style="{ '--spec-icon': `url(${asset(`bbm/meta-icons/${spec.icon}.svg`)})` }" /><span class="bbm-card-spec-text">{{ spec.item }}</span></span></template><template v-else-if="specIcon"><span v-for="item in view.specMain.split(' · ')" :key="item" class="bbm-card-spec-pair"><i aria-hidden="true"><b :style="{ '--pair-icon': `url(${asset(specIcon(item).path)})`, transform: specIcon(item).transform }" /></i>{{ item }}</span></template><template v-else>{{ view.specMain }}</template><span v-if="!(car.adDescription || (variant === 'pc' && Boolean(car.bike)))" class="bbm-card-spec-seller"> · {{ seller }}</span></span>
           <span v-if="!view.prioritizeTruckCapacity && !car.adDescription && view.specCapacity" class="bbm-card-spec is-capacity">{{ view.specCapacity }}</span>
           <div class="bbm-card-price-badges">
             <span class="bbm-card-price-pair">
