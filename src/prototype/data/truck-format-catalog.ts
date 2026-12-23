@@ -302,6 +302,18 @@ const subtypeImageAliases: Readonly<Record<string, string>> = {
 
 export const truckSubtypeLabel = (subtype: string) => subtype.includes(" - ") ? subtype.split(" - ").at(-1) ?? subtype : subtype;
 export const truckFormatImageFor = (format: string) => truckFormatImages[format] ?? truckFormatImages[formatImageAliases[format]] ?? null;
+
+// 비교 시안(2026-12-23): 주소 끝 `&truckicon=line`이면 트럭 유형 고르기 창 1단계만 실사 대신 선 아이콘 13종을 쓴다.
+const truckFormatLineIcons: Readonly<Record<string, string>> = {
+  "카고(화물)트럭": "cargo", "윙바디/탑": "wing_box", "버스": "bus", "덤프/건설/중기": "dump", "크레인 형태": "crane",
+  "탱크로리": "tank", "캠핑카/캠핑 트레일러": "camper", "폐기/음식물수송": "waste", "활어차": "live_fish",
+  "차량견인/운송": "towing", "트렉터": "tractor", "트레일러": "trailer", "기타": "etc",
+};
+export const truckTypePickerImageFor = (format: string) => {
+  const line = typeof window !== "undefined" && new URLSearchParams(window.location.search).get("truckicon") === "line";
+  const icon = line ? truckFormatLineIcons[format] : undefined;
+  return icon ? `truck/types/line-v01/${icon}.svg` : truckFormatImageFor(format);
+};
 export const truckSubtypeImageFor = (format: string | null, subtype: string) => {
   if (!format) return null;
   const imageFormat = formatImageAliases[format] ?? format;

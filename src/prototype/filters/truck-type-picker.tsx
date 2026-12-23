@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { asset } from "../data";
-import { truckFormatImageFor, truckSubtypeImageFor, truckSubtypeSecondaryLabel, truckTypeTree, type TruckTypeNode } from "../data/truck-format-catalog";
+import { truckTypePickerImageFor, truckSubtypeImageFor, truckSubtypeSecondaryLabel, truckTypeTree, type TruckTypeNode } from "../data/truck-format-catalog";
 import type { BbTruckFilter } from "../listing/pc-bbmuseum";
 import { BbmActionBar, BbmModal, BbmSheet } from "./bbm-filter-parts";
 import "./truck-type-picker.css";
@@ -73,7 +73,7 @@ export function TruckTypePicker({ desktop, open, onClose, value }: Props) {
         const next = nodeValue(node);
         const count = nodeCount(node);
         const hasChildren = Boolean(node.children?.length);
-        const image = current ? truckSubtypeImageFor(nodeValue(root), next) : truckFormatImageFor(next);
+        const image = current ? truckSubtypeImageFor(nodeValue(root), next) : truckTypePickerImageFor(next);
         const secondaryLabel = current ? truckSubtypeSecondaryLabel(nodeValue(root), next) : null;
         const isSelected = selected(node);
         const isPartial = !isSelected && Boolean(selectedWithin(node));
