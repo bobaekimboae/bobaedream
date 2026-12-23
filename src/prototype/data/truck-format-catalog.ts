@@ -303,16 +303,35 @@ const subtypeImageAliases: Readonly<Record<string, string>> = {
 export const truckSubtypeLabel = (subtype: string) => subtype.includes(" - ") ? subtype.split(" - ").at(-1) ?? subtype : subtype;
 export const truckFormatImageFor = (format: string) => truckFormatImages[format] ?? truckFormatImages[formatImageAliases[format]] ?? null;
 
-// 비교 시안(2026-12-23): 주소 끝 `&truckicon=line`이면 트럭 유형 고르기 창 1단계만 실사 대신 선 아이콘 13종을 쓴다.
+// 비교 시안(2026-12-23): 주소 끝 `&truckicon=line`이면 트럭 유형 고르기 창이 실사 대신 선 아이콘(1단계 13종 · 세부유형 90종)을 쓴다.
 const truckFormatLineIcons: Readonly<Record<string, string>> = {
   "카고(화물)트럭": "cargo", "윙바디/탑": "wing_box", "버스": "bus", "덤프/건설/중기": "dump", "크레인 형태": "crane",
   "탱크로리": "tank", "캠핑카/캠핑 트레일러": "camper", "폐기/음식물수송": "waste", "활어차": "live_fish",
   "차량견인/운송": "towing", "트렉터": "tractor", "트레일러": "trailer", "기타": "etc",
 };
+const truckSubtypeLineIcons: Readonly<Record<string, Readonly<Record<string, string>>>> = {
+  "카고(화물)트럭": { "카고(화물)트럭": "cargo", "파워게이트": "cargo_gate", "트랜스/와이드 파워게이트": "cargo_gate_wide" },
+  "윙바디/탑": { "윙바디": "wing", "윙바디 파워게이트": "wing_gate", "상승 윙바디": "wing_lift", "저상형 윙바디": "wing_low", "냉동윙": "wing_frozen", "냉장윙": "wing_chilled", "보냉윙": "wing_keep_cold", "보온윙": "wing_keep_warm", "내장탑": "box", "상승내장탑": "box_lift", "내장탑 파워게이트": "box_gate", "저상형 내장탑": "box_low", "저상형 내장탑 파워게이트": "box_low_gate", "익스(하이)내장탑": "box_high", "익스(하이)내장탑 파워게이트": "box_high_gate", "냉동탑": "frozen", "냉동탑 파워게이트": "frozen_gate", "익스(하이)냉동탑": "frozen_high", "익스(하이)냉동탑 파워게이트": "frozen_high_gate", "저상형 냉동탑": "frozen_low", "냉장탑": "chilled", "냉장탑 파워게이트": "chilled_gate", "익스(하이)냉장탑": "chilled_high", "익스(하이)냉장탑 파워게이트": "chilled_high_gate", "저상형 냉장탑": "chilled_low", "저상형 냉장탑 파워게이트": "chilled_low_gate", "보냉탑": "keep_cold", "냉온장탑": "cold_warm", "다용도탑": "multi", "씨티/워크스루밴": "walk_through", "이동/광고/응급차": "ad_ambulance", "이동식 목욕차": "bath", "기타": "box_etc" },
+  "버스": { "버스": "bus", "기타": "bus_etc" },
+  "덤프/건설/중기": { "덤프": "dump", "레미콘": "mixer", "지게차": "forklift", "굴삭기": "excavator", "기타": "dump_etc" },
+  "크레인 형태": { "바가지차": "aerial", "사다리차": "ladder", "오가크레인": "auger", "집게차": "grapple", "카고크레인": "cargo_crane", "활선차(고소작업)": "live_line", "기타": "crane_etc" },
+  "탱크로리": { "LPG/LNG탱크로리": "tank_gas", "버큠로리": "vacuum", "사료운반차": "feed", "살수차": "water", "유류/액상탱크로리": "tank_fuel", "이동방제차": "disinfect", "주정운반차": "alcohol", "소맥분/분말탱크로리": "tank_powder", "특수/케미컬(VOC,테플론)탱크로리": "tank_chemical", "기타": "tank_etc" },
+  "캠핑카/캠핑 트레일러": { "캠핑카": "camper", "캠핑트레일러": "camping_trailer" },
+  "폐기/음식물수송": { "암롤/롤온": "arm_roll", "압착진개": "press_pack", "압축진개": "compactor", "진개덤프": "waste_dump", "음식물수거": "food_waste", "노면청소차": "sweeper", "준설차": "dredge", "재활용품수집차": "recycle", "워킹플로어": "walking_floor", "톱밥운반차": "sawdust", "기타": "waste_etc" },
+  "활어차": { "활어차": "live_fish" },
+  "차량견인/운송": { "셀프로더": "self_loader", "언더리프트": "wrecker", "카케리어": "car_carrier", "기타": "tow_etc" },
+  "트렉터": { "트렉터": "tractor" },
+  "트레일러": { "LPG/LNG트레일러": "tr_gas", "곡물트레일러": "tr_grain", "덤프트레일러": "tr_dump", "로우베드/릴리리": "tr_lowbed", "벌크시멘트트레일러": "tr_bulk", "윙트레일러": "tr_wing", "유류/액상탱크트레일러": "tr_fuel", "컨테이너 샤시": "tr_container", "평판트레일러": "tr_flatbed", "기타": "tr_etc" },
+  "기타": { "기타": "etc" },
+};
+const useTruckLineIcons = () => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("truckicon") === "line";
 export const truckTypePickerImageFor = (format: string) => {
-  const line = typeof window !== "undefined" && new URLSearchParams(window.location.search).get("truckicon") === "line";
-  const icon = line ? truckFormatLineIcons[format] : undefined;
+  const icon = useTruckLineIcons() ? truckFormatLineIcons[format] : undefined;
   return icon ? `truck/types/line-v01/${icon}.svg` : truckFormatImageFor(format);
+};
+export const truckSubtypePickerImageFor = (format: string | null, subtype: string) => {
+  const icon = format && useTruckLineIcons() ? truckSubtypeLineIcons[format]?.[subtype] : undefined;
+  return icon ? `truck/types/line-v01/sub/${icon}.svg` : truckSubtypeImageFor(format, subtype);
 };
 export const truckSubtypeImageFor = (format: string | null, subtype: string) => {
   if (!format) return null;
