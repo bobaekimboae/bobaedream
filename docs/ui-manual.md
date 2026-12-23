@@ -46,7 +46,7 @@
 | 관리자 인기글 지정 | 기록 타임라인 · 규칙 서랍 | 점 10(파랑 지정 · 빨강 해제 · 회색 자동 · 주황 요청) · 규칙은 오른쪽 서랍 420 | 감사 기록 타임라인 | featured.vue .timeline | 거르기 알약 | 2026-12-03 |
 | 관리자 인기글 지정 | 끝나는 시각 안내 | 기간 알약 아래 13px #2456B3 「12월 4일 20:36에 자동으로 내려가요」 | 디스코스 고정 기한(pinned until) | components/DesignateDialog.vue | 예약 시각 반영 | 2026-12-03 |
 | 관리자 공통 | 포커스 · 보조 글자 | 키보드 포커스 2px #306BD9 · 간격 2 / 12px 회색 #707070(대비 4.95:1) · 준비 중 메뉴 #8C8C8C | 필터 색 체계(2026-11-01) · 대비 4.5:1 | nuxt-admin/app/assets/admin.scss | Tab 이동 · 대비 측정 | 2026-12-03 |
-| 트럭 유형 고르기 창(비교) | 선 아이콘 | 칸 64×40 그대로 · 아이콘 36×36, 1px 올림 · #222 · 1단계 13 + 세부유형 90 | 우리 칸 기준(원본 실측 아님) | src/prototype/filters/truck-type-picker.css | 주소 끝 &truckicon=line | PR #1308 배포 전 |
+| 트럭 유형 고르기 창(비교) | 선 아이콘 | 상자 없음 · 줄 49 · 아이콘 28 · 이름 16/22 400 · 1단계 13 + 세부유형 90(실사는 &truckicon=photo) | 우리 칸 기준(원본 실측 아님) | src/prototype/filters/truck-type-picker.css | 주소 끝 &truckicon=line | PR #1308 배포 전 |
 
 ## 2. 아이콘
 
@@ -67,7 +67,7 @@
 | 커뮤니티 · 결함·불만 · 리뷰 저장 / 사진 / 필터 | icon-save-outline.svg / icon-camera-outline.svg / icon-filter-outline.svg | 같음 | 기존 크기(필터 14) | — | 치지직 bookmark · camera · filter 대체 |
 | 커뮤니티 · 그대로 둔 것 | 댓글·추천·비추천(네이버), 평점 별(초톳), 마이·찜·PC 머리줄(assets/icons/bb) | — | — | — | 사용자 지시·사이트 공용이라 유지 |
 | 커뮤니티 폴더 | public/community/assets/reddit-ui/icon-*.svg |  |  |  | 레딧 원본 파일 이름 그대로(icon- 접두어 유지) |
-| 트럭 분류 13개 + 엔카 세부유형 90개(비교) | public/assets/truck/types/line-v01/*.svg · sub/*.svg | 트럭스카우트24 옛 판 좌표 뼈대 + 적재함 새로 그림 | 36 | img + opacity .867(#222) | 사용자 지시 예외 · 외부 사용 허락 기록 없음 |
+| 트럭 분류 13개 + 엔카 세부유형 90개(비교) | public/assets/truck/types/line-v01/*.svg · sub/*.svg | 트럭스카우트24 옛 판 좌표 뼈대 + 적재함 새로 그림 | 28 | img + opacity .867(#222) | 사용자 지시 예외 · 외부 사용 허락 기록 없음 |
 
 ## 3. 작업 매뉴얼
 
