@@ -54,11 +54,22 @@ const noop = () => undefined;
   </section>
 </template>
 <style>
-/* &facts=overview: 요약 줄 아이콘 16 · 글자와 3 · 항목 사이 10(넘치면 항목째 줄바꿈), 지역은 목록 카드처럼 가격 바로 아래 8 */
-.vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-spec { display: flex; height: auto; min-height: 20px; flex-wrap: wrap; gap: 2px 10px; overflow: visible; white-space: nowrap; }
+/* &facts=overview: 차명 → 메타 → 지역 → 가격 → 등록시간. 아이콘은 모두 16 · 글자와 3으로 맞춰 줄마다 글자 시작선이 같다. */
+.vehicle-summary.is-list-summary.is-overview .bbm-card-content { display: flex !important; flex-direction: column; align-items: stretch; }
+.is-overview .bbm-card-text, .is-overview .bbm-card-meta { display: contents !important; }
+.is-overview .bbm-card-price-badges { order: 2; }
+.vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-spec { display: flex; height: auto; min-height: 20px; flex-wrap: wrap; gap: 2px 10px; margin-top: 6px; overflow: visible; white-space: nowrap; }
 .is-overview .bbm-card-spec-pair { display: inline-flex; align-items: center; gap: 3px; }
 .is-overview .bbm-card-spec-pair i { display: block; width: 16px; height: 16px; flex: 0 0 16px; }
 .is-overview .bbm-card-spec-pair b { display: block; width: 16px; height: 16px; background: #222; -webkit-mask: var(--pair-icon) center / contain no-repeat; mask: var(--pair-icon) center / contain no-repeat; }
 .is-overview .bbm-card-spec-seller { display: none; }
-.vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-location { margin-top: 0; }
+.vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-location { order: 1; align-items: flex-start; gap: 3px; margin: 4px 0 0; }
+.vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-location img { width: 16px; height: 16px; flex: 0 0 16px; margin: 2px 0 0; }
+.vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-location-text,
+.vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-location-text > span,
+.vehicle-summary.is-list-summary.is-overview .bbm-card-location-row > span:first-child { color: #595959; font-size: 14px; line-height: 20px; }
+.vehicle-summary.is-list-summary.is-overview .bbm-result-card.is-mobile .bbm-card-price-badges { margin-top: 12px; }
+.vehicle-summary.is-list-summary.is-overview .detail-posted-line { gap: 3px; margin: 8px 16px 20px; color: #595959; font-size: 14px; line-height: 20px; }
+.vehicle-summary.is-list-summary.is-overview .detail-posted-line img { width: 16px; height: 16px; flex: 0 0 16px; margin: 0; transform: none; }
+.vehicle-summary.is-list-summary.is-overview .bbm-card-detail-title-row .bbm-card-wish { margin-bottom: -2px; }
 </style>
