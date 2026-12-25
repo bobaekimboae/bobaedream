@@ -57,6 +57,7 @@ export const carMakerLogosV4: Record<string, CarMakerLogoV4> = {
   "이네오스": logo("093_Ineos.png", 26.2, 25.8),
   "인피니티": logo("058_Infiniti.png", 36, 18.8),
   "재규어": logo("019_Jaguar.png", 38, 15.2),
+  "지커": logo("095_Zeekr.png", 26, 26),
   "지프": logo("083_Jeep.png", 38, 15.4),
   "캐딜락": logo("043_Cadillac.png", 38, 14.4),
   "크라이슬러": logo("023_Chrysler.png", 38, 3.3),

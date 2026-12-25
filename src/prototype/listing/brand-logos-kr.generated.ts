@@ -60,6 +60,7 @@ export const krBrandLogos: Record<string, { slug: string; ratio: number }> = {
   "이스즈": { slug: "isuzu", ratio: 5.714 },
   "인피니티": { slug: "infiniti", ratio: 1.921 },
   "재규어": { slug: "jaguar", ratio: 8.082 },
+  "지커": { slug: "zeekr", ratio: 1 },
   "지프": { slug: "jeep", ratio: 2.615 },
   "캐딜락": { slug: "cadillac", ratio: 2.635 },
   "코닉세크": { slug: "koenigsegg", ratio: 0.72 },

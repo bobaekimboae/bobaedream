@@ -19,15 +19,15 @@ same("원본 세대", manifest.cars.sourceCounts.generations, 1_256);
 same("원본 연료·구동", manifest.cars.sourceCounts.fuelDrive, 2_160);
 same("원본 등급", manifest.cars.sourceCounts.grades, 5_978);
 same("원본 세부등급", manifest.cars.sourceCounts.subgrades, 3_297);
-same("공개 제조사", cars.manufacturers.length, 62);
-same("공개 모델그룹", cars.modelGroups.length, 662);
-same("공개 세대", cars.generations.length, 1_255);
-same("검색 레코드", search.records.length, 13_412);
+same("공개 제조사", cars.manufacturers.length, 63);
+same("공개 모델그룹", cars.modelGroups.length, 663);
+same("공개 세대", cars.generations.length, 1_256);
+same("검색 레코드", search.records.length, 13_420);
 same("공개 바이크 제조사", bikes.manufacturers.length, 63);
 same("공개 바이크 모델", bikes.models.length, 2_811);
 
 if (JSON.stringify({ cars, search, bikes }).includes("지리")) fail("숨김 제조사 지리가 공개 JSON에 포함됨");
-for (const [directory, expected] of [["cars", 62], ["bikes", 63]]) {
+for (const [directory, expected] of [["cars", 63], ["bikes", 63]]) {
   same(`${directory} 제조사별 파일`, (await readdir(join(root, directory))).filter((name) => name.endsWith(".json")).length, expected);
 }
 
@@ -46,8 +46,8 @@ for (const file of carFiles) {
   totals.subgrades += payload.subgrades.length;
   if (payload.fuelDrive.some((row) => !generationIds.has(row.generationId))) fail(`${file}: 부모가 없는 연료·구동`);
 }
-same("공개 연료·구동", totals.fuelDrive, 2_159);
-same("공개 등급", totals.grades, 5_977);
+same("공개 연료·구동", totals.fuelDrive, 2_161);
+same("공개 등급", totals.grades, 5_980);
 same("공개 세부등급", totals.subgrades, 3_297);
 
 const forbiddenPatterns = [
