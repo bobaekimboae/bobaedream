@@ -1257,6 +1257,27 @@
       "ratio": 8.082,
       "replaceWithOfficial": false
     },
+    "지커": {
+      "group": "수입",
+      "slug": "zeekr",
+      "file": "zeekr.png",
+      "source": "Brandfetch",
+      "url": "public/assets/maker-model/logos/encar-1005-trim/095_Zeekr.png",
+      "originalSize": [
+        500,
+        500
+      ],
+      "trimmedSize": [
+        500,
+        500
+      ],
+      "finalSize": [
+        112,
+        112
+      ],
+      "ratio": 1.0,
+      "replaceWithOfficial": true
+    },
     "지프": {
       "group": "수입",
       "slug": "jeep",

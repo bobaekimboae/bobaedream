@@ -74,6 +74,7 @@ const TABLE = `국산	현대	hyundai	당근	https://assetstorage.krrt.io/1584808
 수입	이스즈	isuzu	당근	https://assetstorage.krrt.io/1584808088326110608/673407c7-7f7e-40fd-a978-94bee1496528/width_360_height_240.webp
 수입	인피니티	infiniti	당근	https://assetstorage.krrt.io/1584808088326110608/ad881355-aebd-49c2-ab7a-ace016e269ef/width_360_height_240.webp
 수입	재규어	jaguar	당근	https://assetstorage.krrt.io/1584808088326110608/fade6361-8103-4640-95fe-88f81e7b7fe7/width_360_height_240.webp
+수입	지커	zeekr	Brandfetch	public/assets/maker-model/logos/encar-1005-trim/095_Zeekr.png
 수입	지프	jeep	당근	https://assetstorage.krrt.io/1584808088326110608/45e8090d-f769-4c1b-8eed-fe767db9e4d7/width_360_height_240.webp
 수입	캐딜락	cadillac	오토홈	https://car3.autoimg.cn/cardfs/series/g24/M06/68/22/autohomecar__Chxky2TIooeAbfRIAABmwXa1Tbc408.png
 수입	코닉세크	koenigsegg	당근	https://assetstorage.krrt.io/1584808088326110608/31014aac-f57f-4248-86c0-018d22c2375d/width_360_height_240.webp
@@ -127,7 +128,8 @@ for (const row of rows) {
     // 위키미디어는 요청이 몰리면 429 — 잠시 기다렸다 다시 받는다
     let response;
     for (let attempt = 0; attempt < 5; attempt += 1) {
-      response = await fetch(refresh?.url ?? row.url, { headers: refresh ? { "User-Agent": "bobaedream-prototype-logo-check/1.0" } : row.source === AUTOHOME ? { Referer: "https://www.autohome.com.cn/" } : {} });
+      const target = refresh?.url ?? row.url;
+      response = target.startsWith("http") ? await fetch(target, { headers: refresh ? { "User-Agent": "bobaedream-prototype-logo-check/1.0" } : row.source === AUTOHOME ? { Referer: "https://www.autohome.com.cn/" } : {} }) : new Response(readFileSync(target)); // 저장소 파일
       if (response.status !== 429) break;
       await new Promise((resolve) => setTimeout(resolve, 15000));
     }

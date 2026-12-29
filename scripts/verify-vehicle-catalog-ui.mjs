@@ -63,7 +63,7 @@ try {
   await desktop.getByRole("button", { name: "제조사", exact: true }).click();
   const hierarchy = desktop.locator("[data-testid=maker-hierarchy]");
   await hierarchy.waitFor({ state: "visible" });
-  assert(await hierarchy.locator(".maker-hierarchy-row.is-maker").count() === 62, "PC 전체 제조사 62개 노출");
+  assert(await hierarchy.locator(".maker-hierarchy-row.is-maker").count() === 63, "PC 전체 제조사 63개 노출");
   await hierarchy.locator(".maker-hierarchy-row.is-maker").filter({ hasText: "BMW" }).click();
   await hierarchy.getByText("5시리즈", { exact: true }).waitFor({ state: "visible" });
   await hierarchy.locator(".maker-hierarchy-row.is-vehicle").filter({ hasText: "5시리즈" }).first().click();
@@ -83,7 +83,7 @@ try {
   await mobile.getByRole("button", { name: "제조사", exact: true }).tap();
   const mobileHierarchy = mobile.locator("[data-testid=maker-hierarchy]");
   await mobileHierarchy.waitFor({ state: "visible" });
-  assert(await mobileHierarchy.locator(".maker-hierarchy-row.is-maker").count() === 62, "모바일 전체 제조사 62개 노출");
+  assert(await mobileHierarchy.locator(".maker-hierarchy-row.is-maker").count() === 63, "모바일 전체 제조사 63개 노출");
   const genesisRow = mobileHierarchy.locator('[data-maker="제네시스"]');
   const genesisRowBox = await genesisRow.boundingBox();
   const genesisLogoBox = await genesisRow.locator(".maker-hierarchy-logo").boundingBox();

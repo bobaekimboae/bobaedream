@@ -1,0 +1,22 @@
+{
+  "note": "엔카 기준표(1004)에 없는 국내 시판 제조사·모델을 더하는 목록. 가격·매물 수·외부 주소는 넣지 않는다.",
+  "manufacturers": [
+    {
+      "kind": "수입", "name": "지커", "englishName": "Zeekr", "countryCode": "CN", "sortOrder": 605, "logoSlug": "zeekr",
+      "modelGroups": [
+        {
+          "name": "7X", "englishName": "7X",
+          "generations": [
+            {
+              "name": "7X", "releaseYm": "2026.09", "saleStatus": "판매중",
+              "fuelDrive": [
+                { "name": "전기 2WD", "grades": ["프로", "맥스"] },
+                { "name": "전기 4WD", "grades": ["울트라"] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
