@@ -7,28 +7,1180 @@
   "displayName": "해외 자동차뉴스",
   "idStart": 920000001,
   "defaultView": "naver-discussion-thumb-right",
-  "updatedAt": "2026-12-31T22:56:47.603Z",
+  "updatedAt": "2027-01-01T03:36:48.236Z",
   "topics": [
     "전체",
+    "전기차·하이브리드",
     "해외소식",
-    "신차",
-    "상용차",
     "시승·리뷰",
     "모터스포츠",
-    "바이크",
+    "신차",
     "산업·정책",
-    "전기차·하이브리드",
-    "기술·부품",
     "리콜·안전",
-    "튜닝·클래식"
+    "튜닝·클래식",
+    "상용차",
+    "바이크",
+    "기술·부품"
   ],
   "rows": [
     {
-      "id": "971766142",
+      "id": "983606714",
+      "category": "전기차·하이브리드",
+      "title": "일본 자동차 전기차·하이브리드 관련 해외 보도",
+      "summary": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n전기차·하이브리드 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n전기차·하이브리드 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "리스펀스 (Response.jp)",
+      "sourceUrl": "https://response.jp/article/2027/01/01/420906.html",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T03:30:03.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://response.jp/article/2027/01/01/420906.html",
+      "embedTitle": "일본 자동차 전기차·하이브리드 관련 해외 보도",
+      "embedDescription": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n전기차·하이브리드 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://response.jp/imgs/rss/2274113.jpg",
+      "embedLogo": "",
+      "embedSite": "리스펀스 (Response.jp)",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|전기차·하이브리드",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "992405168",
       "category": "해외소식",
       "title": "일본 자동차 해외소식 관련 해외 보도",
       "summary": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
       "body": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "오토카 재팬 AUTOCAR JAPAN",
+      "sourceUrl": "https://www.autocar.jp/post/1297287",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T03:15:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.autocar.jp/post/1297287",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://www.autocar.jp/wp-content/uploads/2026/11/28-rs-museum-firebird_1.jpg",
+      "embedLogo": "",
+      "embedSite": "오토카 재팬 AUTOCAR JAPAN",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "954539479",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "오토카 재팬 AUTOCAR JAPAN",
+      "sourceUrl": "https://www.autocar.jp/post/1297283",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T03:10:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.autocar.jp/post/1297283",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://www.autocar.jp/wp-content/uploads/2026/11/14-rs-museum-fiat-500.jpg",
+      "embedLogo": "",
+      "embedSite": "오토카 재팬 AUTOCAR JAPAN",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "932483581",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "오토카 재팬 AUTOCAR JAPAN",
+      "sourceUrl": "https://www.autocar.jp/post/1297234",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T03:05:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.autocar.jp/post/1297234",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://www.autocar.jp/wp-content/uploads/2026/11/new-new-rainbow-sheikh-intro_.jpg",
+      "embedLogo": "",
+      "embedSite": "오토카 재팬 AUTOCAR JAPAN",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "996054721",
+      "category": "시승·리뷰",
+      "title": "일본 자동차 시승·리뷰 관련 해외 보도",
+      "summary": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n시승·리뷰 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n시승·리뷰 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "리스펀스 (Response.jp)",
+      "sourceUrl": "https://response.jp/article/2027/01/01/420905.html",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T03:00:03.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://response.jp/article/2027/01/01/420905.html",
+      "embedTitle": "일본 자동차 시승·리뷰 관련 해외 보도",
+      "embedDescription": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n시승·리뷰 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://response.jp/imgs/rss/2275523.jpg",
+      "embedLogo": "",
+      "embedSite": "리스펀스 (Response.jp)",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|시승·리뷰",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "971910281",
+      "category": "해외소식",
+      "title": "닛산 해외소식 관련 해외 보도",
+      "summary": "zr.ru가 전한 러시아 자동차 소식입니다.\n닛산 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "zr.ru가 전한 러시아 자동차 소식입니다.\n닛산 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "zr.ru",
+      "sourceUrl": "https://www.zr.ru/content/articles/990625-nissan-nachal-predstavlyat-nov",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T03:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.zr.ru/content/articles/990625-nissan-nachal-predstavlyat-nov",
+      "embedTitle": "닛산 해외소식 관련 해외 보도",
+      "embedDescription": "zr.ru가 전한 러시아 자동차 소식입니다.\n닛산 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://www.zr.ru/_ah/img/lXLyCZ2wsFEBX5Zq6_43Ow",
+      "embedLogo": "",
+      "embedSite": "zr.ru",
+      "embedProvider": "RSS",
+      "embedLang": "ru",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "러시아|해외소식|닛산",
+      "country": "러시아",
+      "region": "러시아/구소련/중앙아시아",
+      "originalTitle": "",
+      "originalLanguage": "ru",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "929090840",
+      "category": "모터스포츠",
+      "title": "일본 자동차 모터스포츠 관련 해외 보도",
+      "summary": "베스트카웹가 전한 일본 자동차 소식입니다.\n모터스포츠 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "베스트카웹가 전한 일본 자동차 소식입니다.\n모터스포츠 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "베스트카웹",
+      "sourceUrl": "https://bestcarweb.jp/tokyo-autosalon/1711774",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T03:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://bestcarweb.jp/tokyo-autosalon/1711774",
+      "embedTitle": "일본 자동차 모터스포츠 관련 해외 보도",
+      "embedDescription": "베스트카웹가 전한 일본 자동차 소식입니다.\n모터스포츠 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2026/12/31213417/c38539b7a2e039fd3a0f894ffeb5e73f-1-768x610.jpg",
+      "embedLogo": "",
+      "embedSite": "베스트카웹",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|모터스포츠",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "933761308",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "베스트카웹",
+      "sourceUrl": "https://bestcarweb.jp/feature/column/1711905",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T03:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://bestcarweb.jp/feature/column/1711905",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2027/01/01112959/s-namine-768x576.jpg",
+      "embedLogo": "",
+      "embedSite": "베스트카웹",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "933443315",
+      "category": "신차",
+      "title": "일본 자동차 신차 관련 해외 보도",
+      "summary": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "쿠르마뉴스 kuruma-news.jp/",
+      "sourceUrl": "https://kuruma-news.jp/post/1151453",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T03:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://kuruma-news.jp/post/1151453",
+      "embedTitle": "일본 자동차 신차 관련 해외 보도",
+      "embedDescription": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://kuruma-news.jp/wp-content/uploads/2027/12/20261204_kai_001ai.jpg?v=1796358253",
+      "embedLogo": "",
+      "embedSite": "쿠르마뉴스 kuruma-news.jp/",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|신차",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "961866299",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "오토카 재팬 AUTOCAR JAPAN",
+      "sourceUrl": "https://www.autocar.jp/post/1309914",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T02:50:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.autocar.jp/post/1309914",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://www.autocar.jp/wp-content/uploads/2027/01/jaguar_type01_20270101_official_15.jpg",
+      "embedLogo": "",
+      "embedSite": "오토카 재팬 AUTOCAR JAPAN",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "934079803",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "오토카 재팬 AUTOCAR JAPAN",
+      "sourceUrl": "https://www.autocar.jp/post/1309913",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T02:45:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.autocar.jp/post/1309913",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://www.autocar.jp/wp-content/uploads/2027/01/jaguar_type01_20270101_official_01.jpg",
+      "embedLogo": "",
+      "embedSite": "오토카 재팬 AUTOCAR JAPAN",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "975521027",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "웹 카탑 WEB CARTOP",
+      "sourceUrl": "https://www.webcartop.jp/2027/01/1908685",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T02:40:42.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.webcartop.jp/2027/01/1908685",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "",
+      "embedLogo": "",
+      "embedSite": "웹 카탑 WEB CARTOP",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "973084462",
+      "category": "신차",
+      "title": "일본 자동차 신차 관련 해외 보도",
+      "summary": "모터매거진가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "모터매거진가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "모터매거진",
+      "sourceUrl": "https://web.motormagazine.co.jp/_ct/17884659",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T02:15:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://web.motormagazine.co.jp/_ct/17884659",
+      "embedTitle": "일본 자동차 신차 관련 해외 보도",
+      "embedDescription": "모터매거진가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://d1uzk9o9cg136f.cloudfront.net/f/16783018/rc/2026/10/29/5f1080083d13317eadd2ce291972b8d34b212000_normal.jpg?pr=web-motormagazine",
+      "embedLogo": "",
+      "embedSite": "모터매거진",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|신차",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "976198714",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "쿠르마뉴스 kuruma-news.jp/",
+      "sourceUrl": "https://kuruma-news.jp/post/1154034",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T02:10:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://kuruma-news.jp/post/1154034",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://kuruma-news.jp/wp-content/uploads/2027/12/20261208_alfa-romeo-cuorerosso_YG_1.jpg?v=1796807838",
+      "embedLogo": "",
+      "embedSite": "쿠르마뉴스 kuruma-news.jp/",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "1007186138",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "리스펀스 (Response.jp)",
+      "sourceUrl": "https://response.jp/article/2027/01/01/420904.html",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T02:00:03.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://response.jp/article/2027/01/01/420904.html",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://response.jp/imgs/rss/2275497.jpg",
+      "embedLogo": "",
+      "embedSite": "리스펀스 (Response.jp)",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "996324602",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "베스트카웹",
+      "sourceUrl": "https://bestcarweb.jp/busmagazine/1699227",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T02:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://bestcarweb.jp/busmagazine/1699227",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://s3-ap-northeast-1.amazonaws.com/bestcarweb.com/wp-content/uploads/2027/01/DSC04658-1024x684-1.jpg",
+      "embedLogo": "",
+      "embedSite": "베스트카웹",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "972652343",
+      "category": "신차",
+      "title": "일본 자동차 신차 관련 해외 보도",
+      "summary": "베스트카웹가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "베스트카웹가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "베스트카웹",
+      "sourceUrl": "https://bestcarweb.jp/news/scoop/1711885",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T02:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://bestcarweb.jp/news/scoop/1711885",
+      "embedTitle": "일본 자동차 신차 관련 해외 보도",
+      "embedDescription": "베스트카웹가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2027/01/01052051/P90-91_1tobira.jpg?v=1798748452",
+      "embedLogo": "",
+      "embedSite": "베스트카웹",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|신차",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "963952493",
+      "category": "신차",
+      "title": "테슬라 신차 관련 해외 보도",
+      "summary": "폴타가 전한 말레이시아 자동차 소식입니다.\n테슬라 관련 신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "폴타가 전한 말레이시아 자동차 소식입니다.\n테슬라 관련 신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "폴타",
+      "sourceUrl": "https://paultan.org/2027/01/01/tesla-employees-testing-fsd-supervised-malaysia-thailand",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T01:41:25.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://paultan.org/2027/01/01/tesla-employees-testing-fsd-supervised-malaysia-thailand",
+      "embedTitle": "테슬라 신차 관련 해외 보도",
+      "embedDescription": "폴타가 전한 말레이시아 자동차 소식입니다.\n테슬라 관련 신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "",
+      "embedLogo": "",
+      "embedSite": "폴타",
+      "embedProvider": "RSS",
+      "embedLang": "ms",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "말레이시아|신차|테슬라",
+      "country": "말레이시아",
+      "region": "동남아시아",
+      "originalTitle": "",
+      "originalLanguage": "ms",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "997393364",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "쿠르마뉴스 kuruma-news.jp/",
+      "sourceUrl": "https://kuruma-news.jp/post/1153503",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T01:10:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://kuruma-news.jp/post/1153503",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://kuruma-news.jp/wp-content/uploads/2027/12/20261209_sirobai_01.jpg?v=1796792846",
+      "embedLogo": "",
+      "embedSite": "쿠르마뉴스 kuruma-news.jp/",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "999841889",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "웹 카탑 WEB CARTOP",
+      "sourceUrl": "https://www.webcartop.jp/2027/01/1907632",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T01:00:17.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.webcartop.jp/2027/01/1907632",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "",
+      "embedLogo": "",
+      "embedSite": "웹 카탑 WEB CARTOP",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "965907815",
+      "category": "해외소식",
+      "title": "BYD 해외소식 관련 해외 보도",
+      "summary": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\nBYD 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\nBYD 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "리스펀스 (Response.jp)",
+      "sourceUrl": "https://response.jp/article/2027/01/01/420903.html",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T01:00:03.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://response.jp/article/2027/01/01/420903.html",
+      "embedTitle": "BYD 해외소식 관련 해외 보도",
+      "embedDescription": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\nBYD 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://response.jp/imgs/rss/2274341.jpg",
+      "embedLogo": "",
+      "embedSite": "리스펀스 (Response.jp)",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식|BYD",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "989317983",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "베스트카웹",
+      "sourceUrl": "https://bestcarweb.jp/fullload/1709738",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T01:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://bestcarweb.jp/fullload/1709738",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://s3-ap-northeast-1.amazonaws.com/bestcarweb.com/wp-content/uploads/2027/01/01_AR5I2784-1024x683-1.jpg",
+      "embedLogo": "",
+      "embedSite": "베스트카웹",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "1003422459",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "베스트카웹",
+      "sourceUrl": "https://bestcarweb.jp/news/scoop/1711867",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T01:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://bestcarweb.jp/news/scoop/1711867",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2027/01/01044845/AW2I8964-768x512.jpg",
+      "embedLogo": "",
+      "embedSite": "베스트카웹",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "924050860",
+      "category": "산업·정책",
+      "title": "일본 자동차 산업·정책 관련 해외 보도",
+      "summary": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n산업·정책 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n산업·정책 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "리스펀스 (Response.jp)",
+      "sourceUrl": "https://response.jp/article/2027/01/01/420902.html",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T00:45:02.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://response.jp/article/2027/01/01/420902.html",
+      "embedTitle": "일본 자동차 산업·정책 관련 해외 보도",
+      "embedDescription": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n산업·정책 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://response.jp/imgs/rss/2275615.jpg",
+      "embedLogo": "",
+      "embedSite": "리스펀스 (Response.jp)",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|산업·정책",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "945429919",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "쿠르마뉴스 kuruma-news.jp/",
+      "sourceUrl": "https://kuruma-news.jp/post/1161707",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T00:10:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://kuruma-news.jp/post/1161707",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://kuruma-news.jp/wp-content/uploads/2027/12/pixta_78659975_M.jpg?v=1798025232",
+      "embedLogo": "",
+      "embedSite": "쿠르마뉴스 kuruma-news.jp/",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "1008385809",
+      "category": "산업·정책",
+      "title": "일본 자동차 산업·정책 관련 해외 보도",
+      "summary": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n산업·정책 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n산업·정책 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "리스펀스 (Response.jp)",
+      "sourceUrl": "https://response.jp/article/2027/01/01/420901.html",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T00:00:03.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://response.jp/article/2027/01/01/420901.html",
+      "embedTitle": "일본 자동차 산업·정책 관련 해외 보도",
+      "embedDescription": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n산업·정책 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://response.jp/imgs/rss/2275182.jpg",
+      "embedLogo": "",
+      "embedSite": "리스펀스 (Response.jp)",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|산업·정책",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "991870417",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "베스트카웹",
+      "sourceUrl": "https://bestcarweb.jp/feature/column/1685779",
+      "author": "자동차뉴스",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://bestcarweb.jp/feature/column/1685779",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2026/11/29130906/00_s_261210_p18-28_best5_016_head-768x512.jpg",
+      "embedLogo": "",
+      "embedSite": "베스트카웹",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "976491921",
+      "category": "해외소식",
+      "title": "기아·토요타 해외소식 관련 해외 보도",
+      "summary": "오토 토크가 전한 호주 자동차 소식입니다.\n기아·토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "오토 토크가 전한 호주 자동차 소식입니다.\n기아·토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "오토 토크",
+      "sourceUrl": "https://autotalk.com.au/industry-news/sorento-defender-and-yaris-lose-ancap-ratings",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-31T23:53:21.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://autotalk.com.au/industry-news/sorento-defender-and-yaris-lose-ancap-ratings",
+      "embedTitle": "기아·토요타 해외소식 관련 해외 보도",
+      "embedDescription": "오토 토크가 전한 호주 자동차 소식입니다.\n기아·토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "",
+      "embedLogo": "",
+      "embedSite": "오토 토크",
+      "embedProvider": "RSS",
+      "embedLang": "en",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "호주|해외소식|기아|토요타",
+      "country": "호주",
+      "region": "오세아니아",
+      "originalTitle": "",
+      "originalLanguage": "en",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.307Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "941675519",
+      "category": "리콜·안전",
+      "title": "포드 리콜·안전 관련 해외 보도",
+      "summary": "오토 토크가 전한 호주 자동차 소식입니다.\n포드 관련 리콜·안전 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "오토 토크가 전한 호주 자동차 소식입니다.\n포드 관련 리콜·안전 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "오토 토크",
+      "sourceUrl": "https://autotalk.com.au/industry-news/ford-recalls-15839-mustangs-over-passenger-airbags",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-31T23:53:18.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://autotalk.com.au/industry-news/ford-recalls-15839-mustangs-over-passenger-airbags",
+      "embedTitle": "포드 리콜·안전 관련 해외 보도",
+      "embedDescription": "오토 토크가 전한 호주 자동차 소식입니다.\n포드 관련 리콜·안전 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "",
+      "embedLogo": "",
+      "embedSite": "오토 토크",
+      "embedProvider": "RSS",
+      "embedLang": "en",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "호주|리콜·안전|포드",
+      "country": "호주",
+      "region": "오세아니아",
+      "originalTitle": "",
+      "originalLanguage": "en",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.307Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "949412976",
+      "category": "해외소식",
+      "title": "호주 자동차 해외소식 관련 해외 보도",
+      "summary": "오토 토크가 전한 호주 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "오토 토크가 전한 호주 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "오토 토크",
+      "sourceUrl": "https://autotalk.com.au/industry-news/tighter-nves-limits-take-effect",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-31T23:48:12.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://autotalk.com.au/industry-news/tighter-nves-limits-take-effect",
+      "embedTitle": "호주 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "오토 토크가 전한 호주 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "",
+      "embedLogo": "",
+      "embedSite": "오토 토크",
+      "embedProvider": "RSS",
+      "embedLang": "en",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "호주|해외소식",
+      "country": "호주",
+      "region": "오세아니아",
+      "originalTitle": "",
+      "originalLanguage": "en",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.307Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "999236830",
+      "category": "해외소식",
+      "title": "토요타 해외소식 관련 해외 보도",
+      "summary": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "탑스피드 Top Speed",
+      "sourceUrl": "https://www.topspeed.com/toyota-suvs-almost-impossible-to-kill",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-31T23:15:21.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.topspeed.com/toyota-suvs-almost-impossible-to-kill",
+      "embedTitle": "토요타 해외소식 관련 해외 보도",
+      "embedDescription": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/2026/11/2018-toyota-land-cruiser-spashing-through-the-mud.jpg",
+      "embedLogo": "",
+      "embedSite": "탑스피드 Top Speed",
+      "embedProvider": "RSS",
+      "embedLang": "en",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "미국|해외소식|토요타",
+      "country": "미국",
+      "region": "북미",
+      "originalTitle": "",
+      "originalLanguage": "en",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "974760943",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "쿠르마뉴스 kuruma-news.jp/",
+      "sourceUrl": "https://kuruma-news.jp/post/1161342",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-31T23:10:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://kuruma-news.jp/post/1161342",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://kuruma-news.jp/wp-content/uploads/2025/11/20241112_Traffic_pixta_56640359_M.jpg?v=1731406737",
+      "embedLogo": "",
+      "embedSite": "쿠르마뉴스 kuruma-news.jp/",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "937483402",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "웹 카탑 WEB CARTOP",
+      "sourceUrl": "https://www.webcartop.jp/2027/01/1908654",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-31T23:00:34.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.webcartop.jp/2027/01/1908654",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "",
+      "embedLogo": "",
+      "embedSite": "웹 카탑 WEB CARTOP",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "951893976",
+      "category": "튜닝·클래식",
+      "title": "메르세데스-벤츠 튜닝·클래식 관련 해외 보도",
+      "summary": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n메르세데스-벤츠 관련 튜닝·클래식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n메르세데스-벤츠 관련 튜닝·클래식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "탑스피드 Top Speed",
+      "sourceUrl": "https://www.topspeed.com/run-what-you-brung-car-culture-formula-drift",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-31T23:00:21.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.topspeed.com/run-what-you-brung-car-culture-formula-drift",
+      "embedTitle": "메르세데스-벤츠 튜닝·클래식 관련 해외 보도",
+      "embedDescription": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n메르세데스-벤츠 관련 튜닝·클래식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/wm/2026/11/1971-mercedes-benz-300-sel-3.jpeg",
+      "embedLogo": "",
+      "embedSite": "탑스피드 Top Speed",
+      "embedProvider": "RSS",
+      "embedLang": "en",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "미국|튜닝·클래식|메르세데스-벤츠",
+      "country": "미국",
+      "region": "북미",
+      "originalTitle": "",
+      "originalLanguage": "en",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "967363108",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "리스펀스 (Response.jp)",
+      "sourceUrl": "https://response.jp/article/2027/01/01/420900.html",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-31T23:00:03.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://response.jp/article/2027/01/01/420900.html",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://response.jp/imgs/rss/2272859.jpg",
+      "embedLogo": "",
+      "embedSite": "리스펀스 (Response.jp)",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "930193644",
+      "category": "해외소식",
+      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "summary": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "body": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "source": "베스트카웹",
+      "sourceUrl": "https://bestcarweb.jp/news/scoop/1711846",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-31T23:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://bestcarweb.jp/news/scoop/1711846",
+      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedDescription": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2027/01/01032521/s-2026_Subaru_Outback_Wilderness_06-600x431-1.jpg?v=1798741522",
+      "embedLogo": "",
+      "embedSite": "베스트카웹",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|해외소식",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "971766142",
+      "category": "해외소식",
+      "title": "【사사모토 총 편집장 칼럼】2027년은 평화로운 해가 되기를 바란다",
+      "summary": "2027년 최초의 사사모토 총 편집장 칼럼은 작년의 총괄과 신년에의 의욕을 총 편집장이 말한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "2027년 최초의 사사모토 총 편집장 칼럼은 작년의 총괄과 신년에의 의욕을 총 편집장이 말한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "오토카 재팬 AUTOCAR JAPAN",
       "sourceUrl": "https://www.autocar.jp/post/1310056",
       "author": "자동차뉴스",
@@ -36,8 +1188,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.autocar.jp/post/1310056",
-      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "【사사모토 총 편집장 칼럼】2027년은 평화로운 해가 되기를 바란다",
+      "embedDescription": "2027년 최초의 사사모토 총 편집장 칼럼은 작년의 총괄과 신년에의 의욕을 총 편집장이 말한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://www.autocar.jp/wp-content/uploads/2026/12/ks_column_2701_top.jpg",
       "embedLogo": "",
       "embedSite": "오토카 재팬 AUTOCAR JAPAN",
@@ -52,15 +1204,15 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "994255058",
       "category": "해외소식",
-      "title": "일본 자동차 해외소식 관련 해외 보도",
-      "summary": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "미쓰비시·신형 「데리카」 어떤 차에? 트윈 모터의 고성능 「4WD」×PHEV도 개미인가… 현실적인 시나리오와는",
+      "summary": "이제 등장이 기대되는 미쓰비시 「데리카 D:5」의 차기형을, 자동차 연구가의 야마모토 신야씨가 독자적으로 상품 기획했다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "이제 등장이 기대되는 미쓰비시 「데리카 D:5」의 차기형을, 자동차 연구가의 야마모토 신야씨가 독자적으로 상품 기획했다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "쿠르마뉴스 kuruma-news.jp/",
       "sourceUrl": "https://kuruma-news.jp/post/1156899",
       "author": "자동차뉴스",
@@ -68,8 +1220,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://kuruma-news.jp/post/1156899",
-      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "미쓰비시·신형 「데리카」 어떤 차에? 트윈 모터의 고성능 「4WD」×PHEV도 개미인가… 현실적인 시나리오와는",
+      "embedDescription": "이제 등장이 기대되는 미쓰비시 「데리카 D:5」의 차기형을, 자동차 연구가의 야마모토 신야씨가 독자적으로 상품 기획했다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://kuruma-news.jp/wp-content/uploads/2027/12/6678913ba73036f7f5035be1668c8056.jpg?v=1797324448",
       "embedLogo": "",
       "embedSite": "쿠르마뉴스 kuruma-news.jp/",
@@ -84,13 +1236,13 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "985102646",
       "category": "해외소식",
-      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "title": "새해 복 많이 받으세요",
       "summary": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
       "body": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
       "source": "오토카 재팬 AUTOCAR JAPAN",
@@ -100,7 +1252,7 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.autocar.jp/specialshop/2027/01/01/1310088",
-      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedTitle": "새해 복 많이 받으세요",
       "embedDescription": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
       "embedImage": "https://www.autocar.jp/wp-content/uploads/2026/12/270101_ENO-101.jpg",
       "embedLogo": "",
@@ -116,15 +1268,15 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "967742779",
       "category": "해외소식",
-      "title": "일본 자동차 해외소식 관련 해외 보도",
-      "summary": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "『스바루 임프레사』가 올 여름 무렵에 생산 종료! 34년에 걸친 일본에서의 판매에 막 고객 요구 다양화 등 판매 환경이 변화",
+      "summary": "1월 1일, 스바루는 「인프레사」(일본 사양차)의 생산을 2027년 여름 무렵에 종료한다고 발표했다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "1월 1일, 스바루는 「인프레사」(일본 사양차)의 생산을 2027년 여름 무렵에 종료한다고 발표했다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "오토카 재팬 AUTOCAR JAPAN",
       "sourceUrl": "https://www.autocar.jp/post/1309683",
       "author": "자동차뉴스",
@@ -132,8 +1284,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.autocar.jp/post/1309683",
-      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "『스바루 임프레사』가 올 여름 무렵에 생산 종료! 34년에 걸친 일본에서의 판매에 막 고객 요구 다양화 등 판매 환경이 변화",
+      "embedDescription": "1월 1일, 스바루는 「인프레사」(일본 사양차)의 생산을 2027년 여름 무렵에 종료한다고 발표했다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://www.autocar.jp/wp-content/uploads/2026/12/subaru_impreza_20270101_official_01.jpg",
       "embedLogo": "",
       "embedSite": "오토카 재팬 AUTOCAR JAPAN",
@@ -148,15 +1300,15 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "963648906",
       "category": "해외소식",
-      "title": "일본 자동차 해외소식 관련 해외 보도",
-      "summary": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "스바루 '임프레사'가 올 여름에 일본용 생산 종료에 약 35년의 역사에 막",
+      "summary": "스바루 팬에게는 전날부터 쇼킹한 뉴스일지도 모른다.\n스바루는 2027년 1월 1일 동사의 대표 차종인 '임프레사'(일본 사양차)의 생산을 올여름 종료한다고 발표했다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "스바루 팬에게는 전날부터 쇼킹한 뉴스일지도 모른다.\n스바루는 2027년 1월 1일 동사의 대표 차종인 '임프레사'(일본 사양차)의 생산을 올여름 종료한다고 발표했다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "리스펀스 (Response.jp)",
       "sourceUrl": "https://response.jp/article/2027/01/01/420899.html",
       "author": "자동차뉴스",
@@ -164,8 +1316,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://response.jp/article/2027/01/01/420899.html",
-      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "리스펀스 (Response.jp)가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "스바루 '임프레사'가 올 여름에 일본용 생산 종료에 약 35년의 역사에 막",
+      "embedDescription": "스바루 팬에게는 전날부터 쇼킹한 뉴스일지도 모른다.\n스바루는 2027년 1월 1일 동사의 대표 차종인 '임프레사'(일본 사양차)의 생산을 올여름 종료한다고 발표했다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://response.jp/imgs/rss/2275463.jpg",
       "embedLogo": "",
       "embedSite": "리스펀스 (Response.jp)",
@@ -180,15 +1332,15 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "970572823",
       "category": "해외소식",
-      "title": "러시아 자동차 해외소식 관련 해외 보도",
-      "summary": "zr.ru가 전한 러시아 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "zr.ru가 전한 러시아 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "\"Behind the Wheel\"에서 새해 복 많이 받으시길 기원한다!",
+      "summary": "편집진은 자동차 애호가 여러분의 소중한 의견에 감사드리며, 새해에도 안전운전하시기를 기원한다.\nzr.ru가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "편집진은 자동차 애호가 여러분의 소중한 의견에 감사드리며, 새해에도 안전운전하시기를 기원한다.\nzr.ru가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "zr.ru",
       "sourceUrl": "https://www.zr.ru/content/news/990570-za-rulem-pozdravlyaet-chitatel",
       "author": "자동차뉴스",
@@ -196,8 +1348,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.zr.ru/content/news/990570-za-rulem-pozdravlyaet-chitatel",
-      "embedTitle": "러시아 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "zr.ru가 전한 러시아 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "\"Behind the Wheel\"에서 새해 복 많이 받으시길 기원한다!",
+      "embedDescription": "편집진은 자동차 애호가 여러분의 소중한 의견에 감사드리며, 새해에도 안전운전하시기를 기원한다.\nzr.ru가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://www.zr.ru/_ah/img/u4XvdsIwwOT7Rz2vW7kshQ",
       "embedLogo": "",
       "embedSite": "zr.ru",
@@ -212,15 +1364,15 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "986601075",
       "category": "신차",
-      "title": "일본 자동차 신차 관련 해외 보도",
-      "summary": "베스트카웹가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "베스트카웹가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "신형 CX-3이 부활! CX-5는 대망의 스트롱 HV에! 6단 MT의 마쓰다 3도 등장! 2027년 주목 마즈다 SCOOP 정보",
+      "summary": "2027년 마쓰다는 놓칠 수 없어!\n마쓰다 2를 대신하는 새로운 엔트리 모델로서 신형 CX-3가 등장해, 인기의 CX-5에는 대망의 스트롱 하이브리드가 추가된다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "2027년 마쓰다는 놓칠 수 없어!\n마쓰다 2를 대신하는 새로운 엔트리 모델로서 신형 CX-3가 등장해, 인기의 CX-5에는 대망의 스트롱 하이브리드가 추가된다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "베스트카웹",
       "sourceUrl": "https://bestcarweb.jp/news/scoop/1711344",
       "author": "자동차뉴스",
@@ -228,8 +1380,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://bestcarweb.jp/news/scoop/1711344",
-      "embedTitle": "일본 자동차 신차 관련 해외 보도",
-      "embedDescription": "베스트카웹가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "신형 CX-3이 부활! CX-5는 대망의 스트롱 HV에! 6단 MT의 마쓰다 3도 등장! 2027년 주목 마즈다 SCOOP 정보",
+      "embedDescription": "2027년 마쓰다는 놓칠 수 없어!\n마쓰다 2를 대신하는 새로운 엔트리 모델로서 신형 CX-3가 등장해, 인기의 CX-5에는 대망의 스트롱 하이브리드가 추가된다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2027/01/01062353/3c8b1a7a4c87caba428d4670b84f0872-768x508.jpg",
       "embedLogo": "",
       "embedSite": "베스트카웹",
@@ -244,13 +1396,13 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "967435029",
       "category": "해외소식",
-      "title": "일본 자동차 해외소식 관련 해외 보도",
+      "title": "시가 신년",
       "summary": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
       "body": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
       "source": "오토카 재팬 AUTOCAR JAPAN",
@@ -260,7 +1412,7 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.autocar.jp/specialshop/2027/01/01/1310081",
-      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
+      "embedTitle": "시가 신년",
       "embedDescription": "오토카 재팬 AUTOCAR JAPAN가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
       "embedImage": "https://www.autocar.jp/wp-content/uploads/2026/12/IMG_1735.jpg",
       "embedLogo": "",
@@ -276,15 +1428,15 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "961414044",
       "category": "해외소식",
-      "title": "토요타 해외소식 관련 해외 보도",
-      "summary": "오토 토크가 전한 호주 자동차 소식입니다.\n토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "오토 토크가 전한 호주 자동차 소식입니다.\n토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "스콧 톰슨이 토요타 오스트레일리아에서 운전대를 잡았다",
+      "summary": "스콧 톰슨이 1월 1일부터 도요타 오스트레일리아의 사장 겸 최고경영자로 취임하며, 은퇴하는 매튜 칼라코르의 후임이 된다.\n오토 토크가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "스콧 톰슨이 1월 1일부터 도요타 오스트레일리아의 사장 겸 최고경영자로 취임하며, 은퇴하는 매튜 칼라코르의 후임이 된다.\n오토 토크가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "오토 토크",
       "sourceUrl": "https://autotalk.com.au/industry-news/scott-thompson-takes-the-wheel-at-toyota-australia",
       "author": "자동차뉴스",
@@ -292,8 +1444,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://autotalk.com.au/industry-news/scott-thompson-takes-the-wheel-at-toyota-australia",
-      "embedTitle": "토요타 해외소식 관련 해외 보도",
-      "embedDescription": "오토 토크가 전한 호주 자동차 소식입니다.\n토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "스콧 톰슨이 토요타 오스트레일리아에서 운전대를 잡았다",
+      "embedDescription": "스콧 톰슨이 1월 1일부터 도요타 오스트레일리아의 사장 겸 최고경영자로 취임하며, 은퇴하는 매튜 칼라코르의 후임이 된다.\n오토 토크가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "",
       "embedLogo": "",
       "embedSite": "오토 토크",
@@ -308,15 +1460,15 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.269Z",
+      "collectedAt": "2027-01-01T03:36:42.307Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "986419726",
       "category": "해외소식",
-      "title": "일본 자동차 해외소식 관련 해외 보도",
-      "summary": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "【차명 맞추기 퀴즈】이 명차, 진차, 알고 계십니까? 제913회",
+      "summary": "자동차를 좋아한다면 한 번에 알 수 있지만, \"조금 상세한\"정도로 확 차명이 떠오르지 않는다는 자동차도 많을 것이다.\n그래도 한 대 한 대에는 제작자와 판매자와 구매자의 생각이 가득한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "자동차를 좋아한다면 한 번에 알 수 있지만, \"조금 상세한\"정도로 확 차명이 떠오르지 않는다는 자동차도 많을 것이다.\n그래도 한 대 한 대에는 제작자와 판매자와 구매자의 생각이 가득한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "베스트카웹",
       "sourceUrl": "https://bestcarweb.jp/feature/column/1693509",
       "author": "자동차뉴스",
@@ -324,8 +1476,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://bestcarweb.jp/feature/column/1693509",
-      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "베스트카웹가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "【차명 맞추기 퀴즈】이 명차, 진차, 알고 계십니까? 제913회",
+      "embedDescription": "자동차를 좋아한다면 한 번에 알 수 있지만, \"조금 상세한\"정도로 확 차명이 떠오르지 않는다는 자동차도 많을 것이다.\n그래도 한 대 한 대에는 제작자와 판매자와 구매자의 생각이 가득한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2026/12/10160427/de66d390b983ab828c2f9d70b4e75f6b-768x512.jpg",
       "embedLogo": "",
       "embedSite": "베스트카웹",
@@ -340,15 +1492,15 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "982548773",
       "category": "상용차",
-      "title": "핀란드 자동차 상용차 관련 해외 보도",
-      "summary": "오토투데이 Autotoday가 전한 핀란드 자동차 소식입니다.\n상용차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "오토투데이 Autotoday가 전한 핀란드 자동차 소식입니다.\n상용차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "Uusikaarlepy에서 치명적인 교통사고",
+      "summary": "2026년 12월 31일 목요일, 우시카를레피(Uusikaarlepy)의 8번 고속도로에서 승용차와 트럭이 충돌하는 교통사고로 승용차 운전자가 사망했다.\n오토투데이 Autotoday가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "2026년 12월 31일 목요일, 우시카를레피(Uusikaarlepy)의 8번 고속도로에서 승용차와 트럭이 충돌하는 교통사고로 승용차 운전자가 사망했다.\n오토투데이 Autotoday가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "오토투데이 Autotoday",
       "sourceUrl": "https://autotoday.fi/kuolemaan-johtanut-liikenneonnettomuus-uudessakaarlepyyssa",
       "author": "자동차뉴스",
@@ -356,8 +1508,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://autotoday.fi/kuolemaan-johtanut-liikenneonnettomuus-uudessakaarlepyyssa",
-      "embedTitle": "핀란드 자동차 상용차 관련 해외 보도",
-      "embedDescription": "오토투데이 Autotoday가 전한 핀란드 자동차 소식입니다.\n상용차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "Uusikaarlepy에서 치명적인 교통사고",
+      "embedDescription": "2026년 12월 31일 목요일, 우시카를레피(Uusikaarlepy)의 8번 고속도로에서 승용차와 트럭이 충돌하는 교통사고로 승용차 운전자가 사망했다.\n오토투데이 Autotoday가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://autotoday.fi/wp-content/uploads/2018/12/Ambulanssi-ruutu-Kuva-CvB.jpg",
       "embedLogo": "",
       "embedSite": "오토투데이 Autotoday",
@@ -372,15 +1524,15 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "955414873",
       "category": "신차",
-      "title": "일본 자동차 신차 관련 해외 보도",
-      "summary": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "레드 윙커' 그대로 판매!?",
+      "summary": "스텔란티스 재팬이 2027년 발매 예정인 RAM 1500 Limited와 6.\n4리터 V8 HEMI 엔진을 탑재하는 지프 랭글러 「MOAB 392」.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "스텔란티스 재팬이 2027년 발매 예정인 RAM 1500 Limited와 6.\n4리터 V8 HEMI 엔진을 탑재하는 지프 랭글러 「MOAB 392」.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "웹 카탑 WEB CARTOP",
       "sourceUrl": "https://www.webcartop.jp/2027/01/1908126",
       "author": "자동차뉴스",
@@ -388,8 +1540,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.webcartop.jp/2027/01/1908126",
-      "embedTitle": "일본 자동차 신차 관련 해외 보도",
-      "embedDescription": "웹 카탑 WEB CARTOP가 전한 일본 자동차 소식입니다.\n신차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "레드 윙커' 그대로 판매!?",
+      "embedDescription": "스텔란티스 재팬이 2027년 발매 예정인 RAM 1500 Limited와 6.\n4리터 V8 HEMI 엔진을 탑재하는 지프 랭글러 「MOAB 392」.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "",
       "embedLogo": "",
       "embedSite": "웹 카탑 WEB CARTOP",
@@ -404,15 +1556,15 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "981656212",
       "category": "해외소식",
-      "title": "스바루 해외소식 관련 해외 보도",
-      "summary": "모터매거진가 전한 일본 자동차 소식입니다.\n스바루 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "모터매거진가 전한 일본 자동차 소식입니다.\n스바루 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "새로운 스카이 라인에 WRX MT! 지금 다시 스포츠 세단의 시대가 왔다!? 【모터 매거진 여기만의 이야기. 제2회】",
+      "summary": "닛산이 새로운 스카이 라인을, SUBARU가 WRX STI 스포츠 R을 발표.\n또한 혼다는 북미에서 아큘라 인테그라 타입 S를 도입 .\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "닛산이 새로운 스카이 라인을, SUBARU가 WRX STI 스포츠 R을 발표.\n또한 혼다는 북미에서 아큘라 인테그라 타입 S를 도입 .\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "모터매거진",
       "sourceUrl": "https://web.motormagazine.co.jp/_ct/17885354",
       "author": "자동차뉴스",
@@ -420,8 +1572,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://web.motormagazine.co.jp/_ct/17885354",
-      "embedTitle": "스바루 해외소식 관련 해외 보도",
-      "embedDescription": "모터매거진가 전한 일본 자동차 소식입니다.\n스바루 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "새로운 스카이 라인에 WRX MT! 지금 다시 스포츠 세단의 시대가 왔다!? 【모터 매거진 여기만의 이야기. 제2회】",
+      "embedDescription": "닛산이 새로운 스카이 라인을, SUBARU가 WRX STI 스포츠 R을 발표.\n또한 혼다는 북미에서 아큘라 인테그라 타입 S를 도입 .\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://d1uzk9o9cg136f.cloudfront.net/f/16783018/rc/2026/12/29/ec68c09bd70c5c9cede7d301fe003b513da79a20_normal.jpg?pr=web-motormagazine",
       "embedLogo": "",
       "embedSite": "모터매거진",
@@ -436,15 +1588,15 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.259Z",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "974799380",
       "category": "해외소식",
-      "title": "마쓰다 해외소식 관련 해외 보도",
-      "summary": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n마쓰다 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n마쓰다 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "마쓰다 \"신형\" \"마쓰다 2\"!? 전체 길이 3.8m의 \"\"작은\"몸) & 둥근 디자인 채용! \"친한 친구와 같은 존재\"목표하는 \"비전 크로스 컴팩트\"란",
+      "summary": "대화형 AI 기능과 컴팩트한 디자인을 도입한 마즈다의 컨셉카 「MAZDA VISION X-COMPACT」는 2035년의 모빌리티상을 제시하는 한대이다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "대화형 AI 기능과 컴팩트한 디자인을 도입한 마즈다의 컨셉카 「MAZDA VISION X-COMPACT」는 2035년의 모빌리티상을 제시하는 한대이다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "쿠르마뉴스 kuruma-news.jp/",
       "sourceUrl": "https://kuruma-news.jp/post/1153504",
       "author": "자동차뉴스",
@@ -452,8 +1604,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://kuruma-news.jp/post/1153504",
-      "embedTitle": "마쓰다 해외소식 관련 해외 보도",
-      "embedDescription": "쿠르마뉴스 kuruma-news.jp/가 전한 일본 자동차 소식입니다.\n마쓰다 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "마쓰다 \"신형\" \"마쓰다 2\"!? 전체 길이 3.8m의 \"\"작은\"몸) & 둥근 디자인 채용! \"친한 친구와 같은 존재\"목표하는 \"비전 크로스 컴팩트\"란",
+      "embedDescription": "대화형 AI 기능과 컴팩트한 디자인을 도입한 마즈다의 컨셉카 「MAZDA VISION X-COMPACT」는 2035년의 모빌리티상을 제시하는 한대이다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://kuruma-news.jp/wp-content/uploads/2026/10/mazda_vision_model2_ext_01_l.jpg?v=1761907079",
       "embedLogo": "",
       "embedSite": "쿠르마뉴스 kuruma-news.jp/",
@@ -468,15 +1620,15 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "1007234464",
       "category": "상용차",
-      "title": "페라리 상용차 관련 해외 보도",
-      "summary": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n페라리 관련 상용차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n페라리 관련 상용차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "페라리: 루이스 해밀턴이 스쿠데리아 직원들에게 예상치 못한 선물을 선사하며 놀라움을 안겨줬다",
+      "summary": "루이스 해밀턴은 연말에 페라리 직원들에게 특별히 관대한 선물로 감사의 마음을 전했다.\n영국 출신 드라이버인 그는 스쿠데리아 페라리의 직원 1,600명 한 명 한 명에게 선물 상자를 전달했다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "루이스 해밀턴은 연말에 페라리 직원들에게 특별히 관대한 선물로 감사의 마음을 전했다.\n영국 출신 드라이버인 그는 스쿠데리아 페라리의 직원 1,600명 한 명 한 명에게 선물 상자를 전달했다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "오토모토 Auto moto",
       "sourceUrl": "https://sports.auto-moto.com/ferrari/ferrari-lewis-hamilton-a-reserve-une-surprise-inattendue-aux-employes-de-la-scuderia-45773",
       "author": "자동차뉴스",
@@ -484,8 +1636,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://sports.auto-moto.com/ferrari/ferrari-lewis-hamilton-a-reserve-une-surprise-inattendue-aux-employes-de-la-scuderia-45773",
-      "embedTitle": "페라리 상용차 관련 해외 보도",
-      "embedDescription": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n페라리 관련 상용차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "페라리: 루이스 해밀턴이 스쿠데리아 직원들에게 예상치 못한 선물을 선사하며 놀라움을 안겨줬다",
+      "embedDescription": "루이스 해밀턴은 연말에 페라리 직원들에게 특별히 관대한 선물로 감사의 마음을 전했다.\n영국 출신 드라이버인 그는 스쿠데리아 페라리의 직원 1,600명 한 명 한 명에게 선물 상자를 전달했다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://static.wui.fr/28/2026/12/photo_article/45773/394275/1200-L-ferrari-lewis-hamilton-a-rserv-une-surprise-inattendue-aux-employs-de-la-scuderia.jpg",
       "embedLogo": "",
       "embedSite": "오토모토 Auto moto",
@@ -500,15 +1652,15 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "950385470",
       "category": "해외소식",
-      "title": "일본 자동차 해외소식 관련 해외 보도",
-      "summary": "모터매거진가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "모터매거진가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "\"어느 쪽이 얼굴?\" 등 맞추기에 타는 이색의 미드쉽. 디자인은 걸작, 장사는 실패한 초희소 마이크로카",
+      "summary": "툰 답이라고 들으면, 독일의 질실 강건한 오토바이를 떠올리는 베테랑 팬은 적지 않을 것이다.\n하지만 이 회사가 한때 사륜차를 생산하고 있었다는 것을 아십니까?\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "툰 답이라고 들으면, 독일의 질실 강건한 오토바이를 떠올리는 베테랑 팬은 적지 않을 것이다.\n하지만 이 회사가 한때 사륜차를 생산하고 있었다는 것을 아십니까?\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "모터매거진",
       "sourceUrl": "https://web.motormagazine.co.jp/_ct/17884583",
       "author": "자동차뉴스",
@@ -516,8 +1668,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://web.motormagazine.co.jp/_ct/17884583",
-      "embedTitle": "일본 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "모터매거진가 전한 일본 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "\"어느 쪽이 얼굴?\" 등 맞추기에 타는 이색의 미드쉽. 디자인은 걸작, 장사는 실패한 초희소 마이크로카",
+      "embedDescription": "툰 답이라고 들으면, 독일의 질실 강건한 오토바이를 떠올리는 베테랑 팬은 적지 않을 것이다.\n하지만 이 회사가 한때 사륜차를 생산하고 있었다는 것을 아십니까?\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://d1uzk9o9cg136f.cloudfront.net/f/16783018/rc/2026/12/24/a4e296b4292f10d3a28465be9e43ff8e4d99462d_normal.jpg?pr=web-motormagazine",
       "embedLogo": "",
       "embedSite": "모터매거진",
@@ -532,15 +1684,15 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.259Z",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "978053637",
       "category": "시승·리뷰",
-      "title": "일본 자동차 시승·리뷰 관련 해외 보도",
-      "summary": "모터매거진가 전한 일본 자동차 소식입니다.\n시승·리뷰 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "모터매거진가 전한 일본 자동차 소식입니다.\n시승·리뷰 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "「폭스바겐의 S클래스」7대째 골프는 MQB 모듈러 시스템하에서 개발된 완전히 새로운 차량이었다【10년 옛날의 신차】",
+      "summary": "2012년 9월 파리 오토 살롱에서 충격적인 월드 데뷔를 장식하자마자 바로 이곳을 이탈리아의 사르디니아 섬으로 옮겨 폭스바겐 골프 VII의 국제 시승회가 개최되었다.\n모터매거진가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "2012년 9월 파리 오토 살롱에서 충격적인 월드 데뷔를 장식하자마자 바로 이곳을 이탈리아의 사르디니아 섬으로 옮겨 폭스바겐 골프 VII의 국제 시승회가 개최되었다.\n모터매거진가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "모터매거진",
       "sourceUrl": "https://web.motormagazine.co.jp/_ct/17880498",
       "author": "자동차뉴스",
@@ -548,8 +1700,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://web.motormagazine.co.jp/_ct/17880498",
-      "embedTitle": "일본 자동차 시승·리뷰 관련 해외 보도",
-      "embedDescription": "모터매거진가 전한 일본 자동차 소식입니다.\n시승·리뷰 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "「폭스바겐의 S클래스」7대째 골프는 MQB 모듈러 시스템하에서 개발된 완전히 새로운 차량이었다【10년 옛날의 신차】",
+      "embedDescription": "2012년 9월 파리 오토 살롱에서 충격적인 월드 데뷔를 장식하자마자 바로 이곳을 이탈리아의 사르디니아 섬으로 옮겨 폭스바겐 골프 VII의 국제 시승회가 개최되었다.\n모터매거진가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://d1uzk9o9cg136f.cloudfront.net/f/16783018/rc/2026/12/05/7019d164839f06016f5a03a72b7b0b86c956a446_normal.jpg?pr=web-motormagazine",
       "embedLogo": "",
       "embedSite": "모터매거진",
@@ -564,15 +1716,15 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.259Z",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "929363416",
       "category": "해외소식",
-      "title": "니오 해외소식 관련 해외 보도",
-      "summary": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "2027년에 운전면허증을 갱신해야 하는 사람은 누구이며, 언제 갱신해야 할까? 제가 방대한 질의응답 자료를 준비했다. 갱신 날짜와 벌금 정보도 포함되어 있다",
+      "summary": "최근 운전면허에 관한 불안한 기사들을 접하셨다면 안심하세요.\n2027년에는 규정에 큰 변화가 없을 것이다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "최근 운전면허에 관한 불안한 기사들을 접하셨다면 안심하세요.\n2027년에는 규정에 큰 변화가 없을 것이다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "폴란드 Auto Świat",
       "sourceUrl": "https://www.auto-swiat.pl/porady/prawo/kto-i-kiedy-musi-wymienic-prawo-jazdy-w-2027-r-wszystkie-daty-i-mandat/sk7yvh6",
       "author": "자동차뉴스",
@@ -580,8 +1732,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.auto-swiat.pl/porady/prawo/kto-i-kiedy-musi-wymienic-prawo-jazdy-w-2027-r-wszystkie-daty-i-mandat/sk7yvh6",
-      "embedTitle": "니오 해외소식 관련 해외 보도",
-      "embedDescription": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "2027년에 운전면허증을 갱신해야 하는 사람은 누구이며, 언제 갱신해야 할까? 제가 방대한 질의응답 자료를 준비했다. 갱신 날짜와 벌금 정보도 포함되어 있다",
+      "embedDescription": "최근 운전면허에 관한 불안한 기사들을 접하셨다면 안심하세요.\n2027년에는 규정에 큰 변화가 없을 것이다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://cdn.auto-swiat.pl/1/79nk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83YTBiM2U0OWEyOGU4ZTZlODRhNmMyMzFiOWMxNDRjOS5qcGeSlQMAzInNBADNAkCTBc0JYM0GQN4AAqEwB6ExBA",
       "embedLogo": "",
       "embedSite": "폴란드 Auto Świat",
@@ -596,15 +1748,15 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "954836956",
       "category": "모터스포츠",
-      "title": "프랑스 자동차 모터스포츠 관련 해외 보도",
-      "summary": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n모터스포츠 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n모터스포츠 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "WRC: 프로젝트 랠리 원이 물밑에서 속도를 내고 있으며, 2027년을 위한 두 가지 공세가 준비되고 있다",
+      "summary": "월드 랠리 챔피언십(WRC) 데뷔를 불과 몇 주 앞둔 프로젝트 랠리 원(Project Rally One)은 차량 개발을 활발히 진행하고 있다.\n오토모토 Auto moto가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "월드 랠리 챔피언십(WRC) 데뷔를 불과 몇 주 앞둔 프로젝트 랠리 원(Project Rally One)은 차량 개발을 활발히 진행하고 있다.\n오토모토 Auto moto가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "오토모토 Auto moto",
       "sourceUrl": "https://sports.auto-moto.com/wrc/wrc-project-rally-one-accelere-en-coulisses-une-double-offensive-se-prepare-pour-2027-45763",
       "author": "자동차뉴스",
@@ -612,8 +1764,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://sports.auto-moto.com/wrc/wrc-project-rally-one-accelere-en-coulisses-une-double-offensive-se-prepare-pour-2027-45763",
-      "embedTitle": "프랑스 자동차 모터스포츠 관련 해외 보도",
-      "embedDescription": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n모터스포츠 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "WRC: 프로젝트 랠리 원이 물밑에서 속도를 내고 있으며, 2027년을 위한 두 가지 공세가 준비되고 있다",
+      "embedDescription": "월드 랠리 챔피언십(WRC) 데뷔를 불과 몇 주 앞둔 프로젝트 랠리 원(Project Rally One)은 차량 개발을 활발히 진행하고 있다.\n오토모토 Auto moto가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://static.wui.fr/28/2026/12/photo_article/45763/394272/1200-L-wrc-project-rally-one-acclre-en-coulisses-une-double-offensive-se-prpare-pour-2027.jpg",
       "embedLogo": "",
       "embedSite": "오토모토 Auto moto",
@@ -628,15 +1780,15 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "926720623",
       "category": "해외소식",
-      "title": "볼보·니오 해외소식 관련 해외 보도",
-      "summary": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n볼보·니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n볼보·니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "정비소에 있는 중고 볼보 XC60. 폴란드 사람들은 이 SUV를 정말 좋아해요. 두 세대 모델을 시승해 봤다",
+      "summary": "볼보 XC60은 폴란드에서 오랫동안 가장 많이 팔린 프리미엄 자동차로, 그야말로 센세이션을 일으켰다.\n덕분에 중고차 시장에는 매물이 풍부하며, 관리가 잘 된 차량도 많다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "볼보 XC60은 폴란드에서 오랫동안 가장 많이 팔린 프리미엄 자동차로, 그야말로 센세이션을 일으켰다.\n덕분에 중고차 시장에는 매물이 풍부하며, 관리가 잘 된 차량도 많다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "폴란드 Auto Świat",
       "sourceUrl": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/czy-uzywane-volvo-xc60-i-i-ii-to-dobry-suv-najlepsze-silniki-usterki-i-awarie/vdw3y3r",
       "author": "자동차뉴스",
@@ -644,8 +1796,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/czy-uzywane-volvo-xc60-i-i-ii-to-dobry-suv-najlepsze-silniki-usterki-i-awarie/vdw3y3r",
-      "embedTitle": "볼보·니오 해외소식 관련 해외 보도",
-      "embedDescription": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n볼보·니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "정비소에 있는 중고 볼보 XC60. 폴란드 사람들은 이 SUV를 정말 좋아해요. 두 세대 모델을 시승해 봤다",
+      "embedDescription": "볼보 XC60은 폴란드에서 오랫동안 가장 많이 팔린 프리미엄 자동차로, 그야말로 센세이션을 일으켰다.\n덕분에 중고차 시장에는 매물이 풍부하며, 관리가 잘 된 차량도 많다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://cdn.auto-swiat.pl/1/J_Fk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80YTkwNmQ2NDQ3ZjdlNTQwNGY2OGEyZDg5YjJlMjRmOS5qcGVnkpUDAMyCzQeAzQQ4kwXNCWDNBkDeAAKhMAehMQQ",
       "embedLogo": "",
       "embedSite": "폴란드 Auto Świat",
@@ -660,15 +1812,15 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "975604617",
       "category": "해외소식",
-      "title": "미국 자동차 해외소식 관련 해외 보도",
-      "summary": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "지금 바로 구매해야 할 2020년 최고의 소형 SUV",
+      "summary": "작을수록 좋을 수 있다.\n5년 된 소형 SUV 10대를 소개한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "작을수록 좋을 수 있다.\n5년 된 소형 SUV 10대를 소개한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "탑스피드 Top Speed",
       "sourceUrl": "https://www.topspeed.com/best-used-compact-suvs-2020",
       "author": "자동차뉴스",
@@ -676,8 +1828,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.topspeed.com/best-used-compact-suvs-2020",
-      "embedTitle": "미국 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "지금 바로 구매해야 할 2020년 최고의 소형 SUV",
+      "embedDescription": "작을수록 좋을 수 있다.\n5년 된 소형 SUV 10대를 소개한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/2024/10/wlqry3mc.jpeg",
       "embedLogo": "",
       "embedSite": "탑스피드 Top Speed",
@@ -692,15 +1844,15 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "977323141",
       "category": "해외소식",
-      "title": "니오 해외소식 관련 해외 보도",
-      "summary": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "제가 정한 블랙리스트: 하이브리드 없이 시동/정지 기능만 사용하는 것. 왜 이것이 이론상으로만 타당한지 설명한다",
+      "summary": "이번 글은 자동차를 더욱 현대적이고, 연비 효율을 높이고, 환경 친화적으로 만들겠다는 이론에는 부합하지만 실제로는 설계만 복잡하게 만들고, 운영 비용을 증가시키며, 운전자들을 불편하게 만드는 해결…\n폴란드 Auto Świat가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "이번 글은 자동차를 더욱 현대적이고, 연비 효율을 높이고, 환경 친화적으로 만들겠다는 이론에는 부합하지만 실제로는 설계만 복잡하게 만들고, 운영 비용을 증가시키며, 운전자들을 불편하게 만드는 해결…\n폴란드 Auto Świat가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "폴란드 Auto Świat",
       "sourceUrl": "https://www.auto-swiat.pl/porady/moja-czarna-lista-start-stop-bez-hybrydy-dlaczego-to-nie-ma-sensu/qyv6xkt",
       "author": "자동차뉴스",
@@ -708,8 +1860,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.auto-swiat.pl/porady/moja-czarna-lista-start-stop-bez-hybrydy-dlaczego-to-nie-ma-sensu/qyv6xkt",
-      "embedTitle": "니오 해외소식 관련 해외 보도",
-      "embedDescription": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "제가 정한 블랙리스트: 하이브리드 없이 시동/정지 기능만 사용하는 것. 왜 이것이 이론상으로만 타당한지 설명한다",
+      "embedDescription": "이번 글은 자동차를 더욱 현대적이고, 연비 효율을 높이고, 환경 친화적으로 만들겠다는 이론에는 부합하지만 실제로는 설계만 복잡하게 만들고, 운영 비용을 증가시키며, 운전자들을 불편하게 만드는 해결…\n폴란드 Auto Świat가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://cdn.auto-swiat.pl/1/Hklk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82MGU3OTc4Nzk5ZWMyMzM2NDJlYzZkMTMxZjI2OTNiZC5qcGeSlQMAzInNFCDNC1KTBc0JYM0GQN4AAqEwB6ExBA",
       "embedLogo": "",
       "embedSite": "폴란드 Auto Świat",
@@ -724,15 +1876,15 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "923704589",
       "category": "해외소식",
-      "title": "프랑스 자동차 해외소식 관련 해외 보도",
-      "summary": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "새해 전야: 술을 마신 후 차에서 자는 것은 허용되지만, 9000유로의 벌금에 주의해야 한다",
+      "summary": "새해 전야에 과음을 해서 운전할 기분이 안 나시나요?\n차에서 밤을 보내는 게 현명한 해결책처럼 보일 수도 있다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "새해 전야에 과음을 해서 운전할 기분이 안 나시나요?\n차에서 밤을 보내는 게 현명한 해결책처럼 보일 수도 있다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "오토모토 Auto moto",
       "sourceUrl": "https://www.auto-moto.com/insolite/reveillon-du-nouvel-an-dormir-dans-sa-voiture-apres-avoir-bu-est-autorise-mais-attention-a-cette-erreur-qui-peut-couter-tres-cher-90135",
       "author": "자동차뉴스",
@@ -740,8 +1892,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.auto-moto.com/insolite/reveillon-du-nouvel-an-dormir-dans-sa-voiture-apres-avoir-bu-est-autorise-mais-attention-a-cette-erreur-qui-peut-couter-tres-cher-90135",
-      "embedTitle": "프랑스 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "새해 전야: 술을 마신 후 차에서 자는 것은 허용되지만, 9000유로의 벌금에 주의해야 한다",
+      "embedDescription": "새해 전야에 과음을 해서 운전할 기분이 안 나시나요?\n차에서 밤을 보내는 게 현명한 해결책처럼 보일 수도 있다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://photos.auto-moto.com/32/2026/12/photo_article/90135/394268/1200-L-rveillon-du-nouvel-an-dormir-dans-sa-voiture-aprs-avoir-bu-est-autoris-mais-attention-au-4500-d-amende.jpg",
       "embedLogo": "",
       "embedSite": "오토모토 Auto moto",
@@ -756,15 +1908,15 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "930959312",
       "category": "해외소식",
-      "title": "토요타 해외소식 관련 해외 보도",
-      "summary": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "토요타는 수리비 부담을 싫어하는 사람들을 위해 이 SUV들을 만들었다",
+      "summary": "RepairPal 데이터에 따르면 RAV4부터 Sequoia까지, 이 다섯 대의 토요타 SUV는 모두 연간 수리 비용이 동급 평균보다 저렴한다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "RepairPal 데이터에 따르면 RAV4부터 Sequoia까지, 이 다섯 대의 토요타 SUV는 모두 연간 수리 비용이 동급 평균보다 저렴한다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "탑스피드 Top Speed",
       "sourceUrl": "https://www.topspeed.com/used-toyota-suvs-low-repair-costs",
       "author": "자동차뉴스",
@@ -772,8 +1924,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.topspeed.com/used-toyota-suvs-low-repair-costs",
-      "embedTitle": "토요타 해외소식 관련 해외 보도",
-      "embedDescription": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n토요타 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "토요타는 수리비 부담을 싫어하는 사람들을 위해 이 SUV들을 만들었다",
+      "embedDescription": "RepairPal 데이터에 따르면 RAV4부터 Sequoia까지, 이 다섯 대의 토요타 SUV는 모두 연간 수리 비용이 동급 평균보다 저렴한다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/2026/08/dynamic-front-34-shot-of-2026-toyota-rav4-hybrid.jpg",
       "embedLogo": "",
       "embedSite": "탑스피드 Top Speed",
@@ -788,15 +1940,15 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "1009433690",
       "category": "해외소식",
-      "title": "미국 자동차 해외소식 관련 해외 보도",
-      "summary": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "실생활에서의 편안함과 뛰어난 성능의 균형을 이룬 스포츠 바이크",
+      "summary": "KTM 990 RC R은 126마력의 947cc 트윈 엔진과 도로 주행에 최적화된 풋페그, 그리고 완벽하게 조절 가능한 WP 서스펜션을 결합하여 코너링 성능을 극대화하도록 설계되었다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "KTM 990 RC R은 126마력의 947cc 트윈 엔진과 도로 주행에 최적화된 풋페그, 그리고 완벽하게 조절 가능한 WP 서스펜션을 결합하여 코너링 성능을 극대화하도록 설계되었다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "탑스피드 Top Speed",
       "sourceUrl": "https://www.topspeed.com/ktm-990-rc-r-balances-real-world-comfort-with-serious-performance",
       "author": "자동차뉴스",
@@ -804,8 +1956,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.topspeed.com/ktm-990-rc-r-balances-real-world-comfort-with-serious-performance",
-      "embedTitle": "미국 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "실생활에서의 편안함과 뛰어난 성능의 균형을 이룬 스포츠 바이크",
+      "embedDescription": "KTM 990 RC R은 126마력의 947cc 트윈 엔진과 도로 주행에 최적화된 풋페그, 그리고 완벽하게 조절 가능한 WP 서스펜션을 결합하여 코너링 성능을 극대화하도록 설계되었다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/2026/06/ktm-990-rc-r-taking-a-corner-on-track.jpg",
       "embedLogo": "",
       "embedSite": "탑스피드 Top Speed",
@@ -820,15 +1972,15 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "929901910",
       "category": "해외소식",
-      "title": "폴란드 자동차 해외소식 관련 해외 보도",
-      "summary": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "지금까지 저희가 테스트한 차량 중 가장 우수하고 내구성이 뛰어난 SUV 7대를 소개한다. 10만 km 주행 테스트를 완료했다",
+      "summary": "지난 10년간 10만 km 이상 주행 테스트를 거친 차량 중 36대가 SUV였다.\n그중 7대가 6점 만점을 받았다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "지난 10년간 10만 km 이상 주행 테스트를 거친 차량 중 36대가 SUV였다.\n그중 7대가 6점 만점을 받았다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "폴란드 Auto Świat",
       "sourceUrl": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/najlepszy-suv-test-100-tys-km-wylonil-7-najlepszych-suv-ow/tzx4l0n",
       "author": "자동차뉴스",
@@ -836,8 +1988,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/najlepszy-suv-test-100-tys-km-wylonil-7-najlepszych-suv-ow/tzx4l0n",
-      "embedTitle": "폴란드 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "폴란드 Auto Świat가 전한 폴란드 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "지금까지 저희가 테스트한 차량 중 가장 우수하고 내구성이 뛰어난 SUV 7대를 소개한다. 10만 km 주행 테스트를 완료했다",
+      "embedDescription": "지난 10년간 10만 km 이상 주행 테스트를 거친 차량 중 36대가 SUV였다.\n그중 7대가 6점 만점을 받았다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://cdn.auto-swiat.pl/1/lknk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kNTdjZjhhOTBmZGNmNzUyNWQwZGEzZjIwMzc3ZDI1YS5wbmeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
       "embedLogo": "",
       "embedSite": "폴란드 Auto Świat",
@@ -852,15 +2004,15 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "928626531",
       "category": "바이크",
-      "title": "스즈키 바이크 관련 해외 보도",
-      "summary": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n스즈키 관련 바이크 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n스즈키 관련 바이크 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "15,000달러 미만의 투어링 모터사이클, 더 비싼 투어링 모터사이클을 사기 어렵게 만든다",
+      "summary": "8,599달러짜리 스즈키 SV-7GX부터 14,695달러짜리 트라이엄프 타이거 스포츠 800 투어까지, 15,000달러 미만의 이 투어링 바이크들은 훨씬 저렴한 가격으로 대형 바이크의 편안함을 제…\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "8,599달러짜리 스즈키 SV-7GX부터 14,695달러짜리 트라이엄프 타이거 스포츠 800 투어까지, 15,000달러 미만의 이 투어링 바이크들은 훨씬 저렴한 가격으로 대형 바이크의 편안함을 제…\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "탑스피드 Top Speed",
       "sourceUrl": "https://www.topspeed.com/touring-motorcycles-under-15k-make-pricier-tourers-hard-to-justify",
       "author": "자동차뉴스",
@@ -868,8 +2020,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.topspeed.com/touring-motorcycles-under-15k-make-pricier-tourers-hard-to-justify",
-      "embedTitle": "스즈키 바이크 관련 해외 보도",
-      "embedDescription": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\n스즈키 관련 바이크 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "15,000달러 미만의 투어링 모터사이클, 더 비싼 투어링 모터사이클을 사기 어렵게 만든다",
+      "embedDescription": "8,599달러짜리 스즈키 SV-7GX부터 14,695달러짜리 트라이엄프 타이거 스포츠 800 투어까지, 15,000달러 미만의 이 투어링 바이크들은 훨씬 저렴한 가격으로 대형 바이크의 편안함을 제…\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/2026/03/gsx-s1000gt_m5_action_3.jpg",
       "embedLogo": "",
       "embedSite": "탑스피드 Top Speed",
@@ -884,15 +2036,15 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "1001792829",
       "category": "해외소식",
-      "title": "스페인 자동차 해외소식 관련 해외 보도",
-      "summary": "모토스 Motor.es가 전한 스페인 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "모토스 Motor.es가 전한 스페인 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "620리터의 트렁크 공간, 5,700유로 이상의 할인 혜택, 그리고 친환경 인증까지 갖춘 이 SEAT는 가족에게 이상적인 SUV 대안이다",
+      "summary": "SEAT의 소형 패밀리카가 현재 최고의 SUV 경쟁 모델로 떠올랐다.\n모토스 Motor.es가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "SEAT의 소형 패밀리카가 현재 최고의 SUV 경쟁 모델로 떠올랐다.\n모토스 Motor.es가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "모토스 Motor.es",
       "sourceUrl": "https://www.motor.es/noticias/oferta-seat-leon-sportstourer-etsi-style-dsg-2026118613.html",
       "author": "자동차뉴스",
@@ -900,8 +2052,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.motor.es/noticias/oferta-seat-leon-sportstourer-etsi-style-dsg-2026118613.html",
-      "embedTitle": "스페인 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "모토스 Motor.es가 전한 스페인 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "620리터의 트렁크 공간, 5,700유로 이상의 할인 혜택, 그리고 친환경 인증까지 갖춘 이 SEAT는 가족에게 이상적인 SUV 대안이다",
+      "embedDescription": "SEAT의 소형 패밀리카가 현재 최고의 SUV 경쟁 모델로 떠올랐다.\n모토스 Motor.es가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://static.motor.es/fotos-noticias/2026/12/oferta-seat-leon-sportstourer-etsi-style-dsg-2026118613-1798716472_1.jpg",
       "embedLogo": "",
       "embedSite": "모토스 Motor.es",
@@ -916,15 +2068,15 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "988462274",
       "category": "해외소식",
-      "title": "BMW 해외소식 관련 해외 보도",
-      "summary": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\nBMW 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\nBMW 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "BMW 투어링 바이크, 할리데이비슨보다 편안하면서도 가격은 더 저렴하다",
+      "summary": "BMW K 1600 그랜드 아메리카는 30,175달러로, 32,999달러인 할리데이비슨 스트리트 글라이드 리미티드보다 저렴하면서도 160마력의 직렬 6기통 엔진과 더 많은 기본 사양을 갖추고 있습…\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "BMW K 1600 그랜드 아메리카는 30,175달러로, 32,999달러인 할리데이비슨 스트리트 글라이드 리미티드보다 저렴하면서도 160마력의 직렬 6기통 엔진과 더 많은 기본 사양을 갖추고 있습…\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "탑스피드 Top Speed",
       "sourceUrl": "https://www.topspeed.com/bmw-k-1600-grand-america-beats-harley-on-comfort-costs-less",
       "author": "자동차뉴스",
@@ -932,8 +2084,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.topspeed.com/bmw-k-1600-grand-america-beats-harley-on-comfort-costs-less",
-      "embedTitle": "BMW 해외소식 관련 해외 보도",
-      "embedDescription": "탑스피드 Top Speed가 전한 미국 자동차 소식입니다.\nBMW 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "BMW 투어링 바이크, 할리데이비슨보다 편안하면서도 가격은 더 저렴하다",
+      "embedDescription": "BMW K 1600 그랜드 아메리카는 30,175달러로, 32,999달러인 할리데이비슨 스트리트 글라이드 리미티드보다 저렴하면서도 160마력의 직렬 6기통 엔진과 더 많은 기본 사양을 갖추고 있습…\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/2026/11/p90451991_highres_bmw-k-1600-grand-ame.jpg",
       "embedLogo": "",
       "embedSite": "탑스피드 Top Speed",
@@ -948,47 +2100,15 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "1001829019",
-      "category": "해외소식",
-      "title": "아우디·니오 해외소식 관련 해외 보도",
-      "summary": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n아우디·니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n아우디·니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/mia_symfonia_gia_petrolheads_oi_kinitires_tis_audi_dimiourgoyn_mousiki_video-7860265",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T18:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/mia_symfonia_gia_petrolheads_oi_kinitires_tis_audi_dimiourgoyn_mousiki_video-7860265",
-      "embedTitle": "아우디·니오 해외소식 관련 해외 보도",
-      "embedDescription": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n아우디·니오 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261231/engine/imgi-94-784aca32-8780-45f4-9215-0b9fb3656a18_77761_493134_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식|아우디|니오",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.240Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "943863451",
       "category": "상용차",
-      "title": "프랑스 자동차 상용차 관련 해외 보도",
-      "summary": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n상용차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n상용차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "MotoGP: 칼 크러치로우가 마르케스에게 충격적인 발언을 하고 850cc 바이크에 대한 예상치 못한 사실을 폭로했다",
+      "summary": "칼 크러치로우는 마르크 마르케스에 대한 존경심을 숨기지 않았다.\n오토모토 Auto moto가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "칼 크러치로우는 마르크 마르케스에 대한 존경심을 숨기지 않았다.\n오토모토 Auto moto가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "오토모토 Auto moto",
       "sourceUrl": "https://sports.auto-moto.com/moto-gp/motogp-cal-crutchlow-lache-une-bombe-sur-marquez-et-fait-une-revelation-inattendue-sur-les-850-cm-45750",
       "author": "자동차뉴스",
@@ -996,8 +2116,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://sports.auto-moto.com/moto-gp/motogp-cal-crutchlow-lache-une-bombe-sur-marquez-et-fait-une-revelation-inattendue-sur-les-850-cm-45750",
-      "embedTitle": "프랑스 자동차 상용차 관련 해외 보도",
-      "embedDescription": "오토모토 Auto moto가 전한 프랑스 자동차 소식입니다.\n상용차 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "MotoGP: 칼 크러치로우가 마르케스에게 충격적인 발언을 하고 850cc 바이크에 대한 예상치 못한 사실을 폭로했다",
+      "embedDescription": "칼 크러치로우는 마르크 마르케스에 대한 존경심을 숨기지 않았다.\n오토모토 Auto moto가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://static.wui.fr/28/2026/12/photo_article/45750/394268/1200-L-motogp-cal-crutchlow-lche-une-bombe-sur-mrquez-et-fait-une-rvlation-inattendue-sur-les-850-cm.jpg",
       "embedLogo": "",
       "embedSite": "오토모토 Auto moto",
@@ -1012,7 +2132,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1044,7 +2164,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1076,7 +2196,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.269Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1108,7 +2228,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.269Z",
+      "collectedAt": "2027-01-01T03:36:42.307Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1140,7 +2260,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1172,7 +2292,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1204,7 +2324,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1236,7 +2356,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1268,7 +2388,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1300,7 +2420,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1332,39 +2452,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "945142660",
-      "category": "해외소식",
-      "title": "포드 해외소식 관련 해외 보도",
-      "summary": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n포드 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n포드 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/nea_tis_agoras/arthro/ford_protect_stantar_8etis_ergostasiaki_eggyisi_gia_ola_ta_montela_ti_perilambanei-7860279",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T16:30:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/nea_tis_agoras/arthro/ford_protect_stantar_8etis_ergostasiaki_eggyisi_gia_ola_ta_montela_ti_perilambanei-7860279",
-      "embedTitle": "포드 해외소식 관련 해외 보도",
-      "embedDescription": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n포드 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20260311/engine/2026-explorer-collection-3_77761_478976_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식|포드",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.240Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1396,7 +2484,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1428,7 +2516,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1460,7 +2548,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.299Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1492,7 +2580,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1524,15 +2612,15 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.269Z",
+      "collectedAt": "2027-01-01T03:36:42.307Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "932390929",
       "category": "해외소식",
-      "title": "영국 자동차 해외소식 관련 해외 보도",
-      "summary": "오토 익스프레스 Auto Express가 전한 영국 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "오토 익스프레스 Auto Express가 전한 영국 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "title": "제발 인공지능을 자동차에 넣지 마세요",
+      "summary": "혹시 모르셨다면, 인공지능(AI)은 미래의 핵심 기술이자 현재의 핵심 기술이기도 한다.\n오토 익스프레스 Auto Express가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "혹시 모르셨다면, 인공지능(AI)은 미래의 핵심 기술이자 현재의 핵심 기술이기도 한다.\n오토 익스프레스 Auto Express가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "source": "오토 익스프레스 Auto Express",
       "sourceUrl": "https://www.autoexpress.co.uk/opinion/371253/keep-ai-out-our-cars-please",
       "author": "자동차뉴스",
@@ -1540,8 +2628,8 @@
       "thumbnail": "",
       "images": "",
       "embed": "https://www.autoexpress.co.uk/opinion/371253/keep-ai-out-our-cars-please",
-      "embedTitle": "영국 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "오토 익스프레스 Auto Express가 전한 영국 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
+      "embedTitle": "제발 인공지능을 자동차에 넣지 마세요",
+      "embedDescription": "혹시 모르셨다면, 인공지능(AI)은 미래의 핵심 기술이자 현재의 핵심 기술이기도 한다.\n오토 익스프레스 Auto Express가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "embedImage": "https://images.autoexpress.co.uk/autoexpress/2026/12/opinion-car-ai.jpg?w=845&fit=scale&auto=format,compress",
       "embedLogo": "",
       "embedSite": "오토 익스프레스 Auto Express",
@@ -1556,7 +2644,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.256Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1588,7 +2676,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1620,7 +2708,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1652,7 +2740,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1684,39 +2772,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "985631085",
-      "category": "해외소식",
-      "title": "그리스 자동차 해외소식 관련 해외 보도",
-      "summary": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/moto_and_biker_eidiseis/arthro/harley_davidson_dinei_27_5_ekat_dolaria_gia_ti_livewire_afinontas_ektos_ti_dust_moto-7860291",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T15:45:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/moto_and_biker_eidiseis/arthro/harley_davidson_dinei_27_5_ekat_dolaria_gia_ti_livewire_afinontas_ektos_ti_dust_moto-7860291",
-      "embedTitle": "그리스 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261231/engine/dust-moto_252864_493176_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.240Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1748,7 +2804,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1780,7 +2836,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1812,7 +2868,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1844,7 +2900,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.278Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1876,7 +2932,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1908,7 +2964,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.279Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -1940,71 +2996,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "1001786173",
-      "category": "해외소식",
-      "title": "테슬라 해외소식 관련 해외 보도",
-      "summary": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n테슬라 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n테슬라 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/electric/arthro/agorazeis_ena_tesla_alla_poso_diko_sou_einai_telika_oi_apisteutoi_oroi_tis_symbasis-7860269",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T15:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/electric/arthro/agorazeis_ena_tesla_alla_poso_diko_sou_einai_telika_oi_apisteutoi_oroi_tis_symbasis-7860269",
-      "embedTitle": "테슬라 해외소식 관련 해외 보도",
-      "embedDescription": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n테슬라 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20241011/engine/tesla-robotaxi-1_77761_456283_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식|테슬라",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.240Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "1004997695",
-      "category": "해외소식",
-      "title": "【안녕 Impreza】스바루의 명차가 2027년 여름 무렵에 생산 종료!",
-      "summary": "스바루의 포장마차를 지지해 온 이름이 일본의 신차 라인업에서 사라진다.\nSUBARU는 임프레서(일본 사양차)의 생산을 2027년 여름 무렵에 종료한다고 밝혔다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "스바루의 포장마차를 지지해 온 이름이 일본의 신차 라인업에서 사라진다.\nSUBARU는 임프레서(일본 사양차)의 생산을 2027년 여름 무렵에 종료한다고 밝혔다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "베스트카웹",
-      "sourceUrl": "https://bestcarweb.jp/feature/column/1711733",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T15:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://bestcarweb.jp/feature/column/1711733",
-      "embedTitle": "【안녕 Impreza】스바루의 명차가 2027년 여름 무렵에 생산 종료!",
-      "embedDescription": "스바루의 포장마차를 지지해 온 이름이 일본의 신차 라인업에서 사라진다.\nSUBARU는 임프레서(일본 사양차)의 생산을 2027년 여름 무렵에 종료한다고 밝혔다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2026/12/31204530/impreza_E01-768x500.jpg",
-      "embedLogo": "",
-      "embedSite": "베스트카웹",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|해외소식|스바루",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2036,7 +3028,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2068,7 +3060,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2100,7 +3092,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2132,7 +3124,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2164,7 +3156,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2196,39 +3188,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "975907175",
-      "category": "해외소식",
-      "title": "그리스 자동차 해외소식 관련 해외 보도",
-      "summary": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/moto_nea_montela/arthro/kove_ilektrikes_filodoksies_se_xoma_kai_asfalto-7860290",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T14:30:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/moto_nea_montela/arthro/kove_ilektrikes_filodoksies_se_xoma_kai_asfalto-7860290",
-      "embedTitle": "그리스 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261231/engine/kove_252864_493175_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.240Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2260,12 +3220,12 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
       "id": "959603026",
-      "category": "상용차",
+      "category": "전기차·하이브리드",
       "title": "TNB 요금 AFA 요율(2027년 1월 기준): 가정용 +3.24센트/kWh, 사업용 +6.60~+13.44센트",
       "summary": "2027년 1월 1일부터 TNB 요금에 부과되는 자동 연료 조정(AFA) 할증료가 사용자 유형별로 차등 적용된다.\n에너지 위원회(ST)는 1월 가정용 요금을 12월의 +3.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
       "body": "2027년 1월 1일부터 TNB 요금에 부과되는 자동 연료 조정(AFA) 할증료가 사용자 유형별로 차등 적용된다.\n에너지 위원회(ST)는 1월 가정용 요금을 12월의 +3.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
@@ -2286,13 +3246,13 @@
       "views": "0",
       "comments": "0",
       "likes": "0",
-      "tags": "말레이시아|상용차",
+      "tags": "말레이시아|전기차·하이브리드",
       "country": "말레이시아",
       "region": "동남아시아",
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2324,7 +3284,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2356,7 +3316,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.269Z",
+      "collectedAt": "2027-01-01T03:36:42.307Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2388,7 +3348,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2420,7 +3380,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2452,7 +3412,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2484,7 +3444,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2516,7 +3476,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2548,7 +3508,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2580,7 +3540,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.256Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2612,39 +3572,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.256Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "1004170358",
-      "category": "해외소식",
-      "title": "그리스 자동차 해외소식 관련 해외 보도",
-      "summary": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/attiki_odos_sto_stoxastro_apateonon_oi_syndromites_e_pass_ti_prepei_na_gnorizoun_oi_odigoi-7860272",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T14:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/attiki_odos_sto_stoxastro_apateonon_oi_syndromites_e_pass_ti_prepei_na_gnorizoun_oi_odigoi-7860272",
-      "embedTitle": "그리스 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20221125/engine/attiki-odos-diodia_77761_428552_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.240Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2676,7 +3604,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.279Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2708,7 +3636,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2740,7 +3668,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.279Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2772,7 +3700,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2804,7 +3732,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.299Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2836,7 +3764,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.279Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2868,7 +3796,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2900,7 +3828,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2932,7 +3860,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -2964,71 +3892,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "1006434915",
-      "category": "해외소식",
-      "title": "BMW 해외소식 관련 해외 보도",
-      "summary": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\nBMW 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\nBMW 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/spy_photos/arthro/bmw_alpina_pairnei_morfi_to_proto_montelo_tis_neas_epoxis_me_v8_kai_teliki_ano_ton_300_km_h_photos-7860273",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T13:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/spy_photos/arthro/bmw_alpina_pairnei_morfi_to_proto_montelo_tis_neas_epoxis_me_v8_kai_teliki_ano_ton_300_km_h_photos-7860273",
-      "embedTitle": "BMW 해외소식 관련 해외 보도",
-      "embedDescription": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\nBMW 관련 해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261231/engine/bmw-alpina-7-8_77761_493140_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식|BMW",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.240Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "938483122",
-      "category": "신차",
-      "title": "닛산의 역습이 시작된다! 신형 스카이 라인에 순찰도 일본 상륙에! 2027년에 등장하는 주목 신형차 4선【닛산 SCOOP 정보】",
-      "summary": "2027년 닛산은 신형차 공세를 놓칠 수 없다!\n베스트카웹가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "2027년 닛산은 신형차 공세를 놓칠 수 없다!\n베스트카웹가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "베스트카웹",
-      "sourceUrl": "https://bestcarweb.jp/news/scoop/1711629",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T13:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://bestcarweb.jp/news/scoop/1711629",
-      "embedTitle": "닛산의 역습이 시작된다! 신형 스카이 라인에 순찰도 일본 상륙에! 2027년에 등장하는 주목 신형차 4선【닛산 SCOOP 정보】",
-      "embedDescription": "2027년 닛산은 신형차 공세를 놓칠 수 없다!\n베스트카웹가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2026/12/31123704/s-260921-01_2027-Nissan-Rogue-Hybrid_SR_01-768x479.jpg",
-      "embedLogo": "",
-      "embedSite": "베스트카웹",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|신차",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3060,7 +3924,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3092,7 +3956,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.269Z",
+      "collectedAt": "2027-01-01T03:36:42.307Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3124,7 +3988,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.279Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3156,7 +4020,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3188,7 +4052,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3220,7 +4084,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3252,7 +4116,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3284,7 +4148,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3316,7 +4180,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3348,7 +4212,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3380,7 +4244,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3412,7 +4276,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3444,7 +4308,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3476,7 +4340,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3508,7 +4372,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3540,7 +4404,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3572,71 +4436,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "987738236",
-      "category": "리콜·안전",
-      "title": "혼다는 NC750X 소유주들에게 발전기 화재 위험을 무릅쓰고 주행하지 말라고 경고했다",
-      "summary": "혼다는 스테이터 배선 결함 및 화재 위험으로 인해 2024년부터 2026년까지 생산된 NC750X 오토바이 1,634대를 리콜한다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "혼다는 스테이터 배선 결함 및 화재 위험으로 인해 2024년부터 2026년까지 생산된 NC750X 오토바이 1,634대를 리콜한다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "탑스피드 Top Speed",
-      "sourceUrl": "https://www.topspeed.com/2026-honda-tells-nc750x-owners-to-stop-riding-over-generator-fire-risk",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T12:00:22.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.topspeed.com/2026-honda-tells-nc750x-owners-to-stop-riding-over-generator-fire-risk",
-      "embedTitle": "혼다는 NC750X 소유주들에게 발전기 화재 위험을 무릅쓰고 주행하지 말라고 경고했다",
-      "embedDescription": "혼다는 스테이터 배선 결함 및 화재 위험으로 인해 2024년부터 2026년까지 생산된 NC750X 오토바이 1,634대를 리콜한다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/2026/12/honda_nc750x_recall_lead_image_16x9-1-2cd32a6d8339ee85af6aee3270fb15c1.jpg",
-      "embedLogo": "",
-      "embedSite": "탑스피드 Top Speed",
-      "embedProvider": "RSS",
-      "embedLang": "en",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "미국|리콜·안전|혼다",
-      "country": "미국",
-      "region": "북미",
-      "originalTitle": "",
-      "originalLanguage": "en",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "980336463",
-      "category": "해외소식",
-      "title": "성능 포기 없이 편안함을 원하는 라이더를 위해 제작된 혼다 크루저",
-      "summary": "2008년형 혼다 VTX1800F는 강력한 1,795cc V형 2기통 엔진, 편안한 크루저 스타일의 인체공학적 설계, 그리고 스포티한 섀시 부품을 중고 바이크 가격으로 제공한다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "2008년형 혼다 VTX1800F는 강력한 1,795cc V형 2기통 엔진, 편안한 크루저 스타일의 인체공학적 설계, 그리고 스포티한 섀시 부품을 중고 바이크 가격으로 제공한다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "탑스피드 Top Speed",
-      "sourceUrl": "https://www.topspeed.com/honda-vtx1800f-for-riders-who-want-comfort-and-performance",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T12:00:22.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.topspeed.com/honda-vtx1800f-for-riders-who-want-comfort-and-performance",
-      "embedTitle": "성능 포기 없이 편안함을 원하는 라이더를 위해 제작된 혼다 크루저",
-      "embedDescription": "2008년형 혼다 VTX1800F는 강력한 1,795cc V형 2기통 엔진, 편안한 크루저 스타일의 인체공학적 설계, 그리고 스포티한 섀시 부품을 중고 바이크 가격으로 제공한다.\n탑스피드 Top Speed가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://static0.topspeedimages.com/wordpress/wp-content/uploads/2026/04/honda-vtx-1800-studio-shot.jpg",
-      "embedLogo": "",
-      "embedSite": "탑스피드 Top Speed",
-      "embedProvider": "RSS",
-      "embedLang": "en",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "미국|해외소식|혼다",
-      "country": "미국",
-      "region": "북미",
-      "originalTitle": "",
-      "originalLanguage": "en",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3668,71 +4468,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "932710293",
-      "category": "해외소식",
-      "title": "그리스 자동차 해외소식 관련 해외 보도",
-      "summary": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/ilektrikos_sxediazontai_treis_neoi_stathmoi_poies_perioxes_tha_eksypiretoyn-7860270",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/ilektrikos_sxediazontai_treis_neoi_stathmoi_poies_perioxes_tha_eksypiretoyn-7860270",
-      "embedTitle": "그리스 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20250312/engine/hsap-ilektrikos-sidirodromos1_77761_462388_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.240Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "940845435",
-      "category": "해외소식",
-      "title": "AT 차로 매일하지 않니? 주차시의 시프트 조작에 요주의! 수리비 30만엔 초과! AT차주인이 무의식적으로 애차를 손상시키는 NG습관 5선",
-      "summary": "신차 가격이 치솟는 가운데, 지금 타고 있는 애차에 조금이라도 오랫동안 타고 싶다고 하는 사람은 많을 것이다.\n베스트카웹가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "신차 가격이 치솟는 가운데, 지금 타고 있는 애차에 조금이라도 오랫동안 타고 싶다고 하는 사람은 많을 것이다.\n베스트카웹가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "베스트카웹",
-      "sourceUrl": "https://bestcarweb.jp/feature/column/1711711",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://bestcarweb.jp/feature/column/1711711",
-      "embedTitle": "AT 차로 매일하지 않니? 주차시의 시프트 조작에 요주의! 수리비 30만엔 초과! AT차주인이 무의식적으로 애차를 손상시키는 NG습관 5선",
-      "embedDescription": "신차 가격이 치솟는 가운데, 지금 타고 있는 애차에 조금이라도 오랫동안 타고 싶다고 하는 사람은 많을 것이다.\n베스트카웹가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2026/12/31201310/AdobeStock_285566655-768x512.jpeg",
-      "embedLogo": "",
-      "embedSite": "베스트카웹",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|해외소식",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3764,7 +4500,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3796,7 +4532,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.279Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3828,7 +4564,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3860,7 +4596,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.279Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3892,7 +4628,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3924,39 +4660,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "921905978",
-      "category": "해외소식",
-      "title": "【잘못하면 부끄럽다!?】 이것을 읽을 수 있습니까? 난독지명 퀴즈 “키타자와자와”",
-      "summary": "올바른 읽는 방법이 곧 떠오르지 않거나 실수하기 쉬운 난독지 이름은 전국 각지에 존재한다.\n소중한 장면에서 실수해 버리고, 부끄러운 생각을 한 적 없습니까?\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "올바른 읽는 방법이 곧 떠오르지 않거나 실수하기 쉬운 난독지 이름은 전국 각지에 존재한다.\n소중한 장면에서 실수해 버리고, 부끄러운 생각을 한 적 없습니까?\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "베스트카웹",
-      "sourceUrl": "https://bestcarweb.jp/feature/column/1642937",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T11:27:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://bestcarweb.jp/feature/column/1642937",
-      "embedTitle": "【잘못하면 부끄럽다!?】 이것을 읽을 수 있습니까? 난독지명 퀴즈 “키타자와자와”",
-      "embedDescription": "올바른 읽는 방법이 곧 떠오르지 않거나 실수하기 쉬운 난독지 이름은 전국 각지에 존재한다.\n소중한 장면에서 실수해 버리고, 부끄러운 생각을 한 적 없습니까?\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2026/09/28170603/0562acd840fcd5f364541c6281a97fac-768x512.jpg",
-      "embedLogo": "",
-      "embedSite": "베스트카웹",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|해외소식",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -3988,7 +4692,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4020,7 +4724,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4052,7 +4756,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4084,7 +4788,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.299Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4116,7 +4820,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.264Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4148,71 +4852,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "996981365",
-      "category": "해외소식",
-      "title": "그리스 자동차 해외소식 관련 해외 보도",
-      "summary": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/byuing_guide/arthro/opel_to_frontera_apektise_amigos_thermiki_ekdosi_h_timi_stin_ellada_pinakas-7860276",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/byuing_guide/arthro/opel_to_frontera_apektise_amigos_thermiki_ekdosi_h_timi_stin_ellada_pinakas-7860276",
-      "embedTitle": "그리스 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20251003/engine/opel-frontera-hybrid-145-(16)_77761_471951_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.240Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "948438912",
-      "category": "해외소식",
-      "title": "신형 루미에 대망의 강 하이브리드! 경천동지의 카로라, GR세리카, 스타터보도 부활! 2027~2028년에 나오는 9대【토요타＆렉서스 SCOOP 정보】",
-      "summary": "2027년부터 2028년에 걸쳐 도요타의 신형차 공세가 굉장하다!\n대망의 하이브리드 탑재 루미로부터 GR세리카, 신형 칼로라까지, 주목차가 눈에 띈다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "2027년부터 2028년에 걸쳐 도요타의 신형차 공세가 굉장하다!\n대망의 하이브리드 탑재 루미로부터 GR세리카, 신형 칼로라까지, 주목차가 눈에 띈다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "베스트카웹",
-      "sourceUrl": "https://bestcarweb.jp/news/scoop/1711679",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://bestcarweb.jp/news/scoop/1711679",
-      "embedTitle": "신형 루미에 대망의 강 하이브리드! 경천동지의 카로라, GR세리카, 스타터보도 부활! 2027~2028년에 나오는 9대【토요타＆렉서스 SCOOP 정보】",
-      "embedDescription": "2027년부터 2028년에 걸쳐 도요타의 신형차 공세가 굉장하다!\n대망의 하이브리드 탑재 루미로부터 GR세리카, 신형 칼로라까지, 주목차가 눈에 띈다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2026/12/31190452/36c26bb280e824d7ec67552dd42ea22f-3-768x452.jpg",
-      "embedLogo": "",
-      "embedSite": "베스트카웹",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|해외소식",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4244,7 +4884,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4276,7 +4916,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4308,7 +4948,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4340,7 +4980,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4372,7 +5012,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4404,7 +5044,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4436,7 +5076,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4468,39 +5108,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "955694851",
-      "category": "신차",
-      "title": "렉서스 「IS」급의 신 「스포츠 세단」에 주목! 전장 4.7m 바디에 387마력의 직 6터보×4WD 채용…",
-      "summary": "BMW는 2026년 9월 30일, 8대째가 되는 신형 「3 시리즈」를 발표했다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "BMW는 2026년 9월 30일, 8대째가 되는 신형 「3 시리즈」를 발표했다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "쿠르마뉴스 kuruma-news.jp/",
-      "sourceUrl": "https://kuruma-news.jp/post/1158813",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T10:30:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://kuruma-news.jp/post/1158813",
-      "embedTitle": "렉서스 「IS」급의 신 「스포츠 세단」에 주목! 전장 4.7m 바디에 387마력의 직 6터보×4WD 채용…",
-      "embedDescription": "BMW는 2026년 9월 30일, 8대째가 되는 신형 「3 시리즈」를 발표했다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://kuruma-news.jp/wp-content/uploads/2027/12/20261217_BMW340_YG_2.jpg?v=1797499875",
-      "embedLogo": "",
-      "embedSite": "쿠르마뉴스 kuruma-news.jp/",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|신차|BMW",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4532,7 +5140,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4564,7 +5172,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4596,7 +5204,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4628,7 +5236,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4660,7 +5268,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4692,7 +5300,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4724,7 +5332,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4756,7 +5364,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4788,7 +5396,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4820,39 +5428,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "990153146",
-      "category": "산업·정책",
-      "title": "약 60만엔!? 스즈키 ““본격” 컴팩트 스포츠카”가 대단하다! 136마력의 1.6리터 엔진 탑재한 「스위프트 스포츠 ZC32S」중고 모델의 매력과는",
-      "summary": "다이하츠 「코펜」이나 스즈키 「스위프트 스포츠」의 생산이 종료해, 신차로 선택할 수 있는 콤팩트 스포츠카의 선택사항이 줄어든 가운데, 재차 주목하고 싶은 것이 중고차이다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "다이하츠 「코펜」이나 스즈키 「스위프트 스포츠」의 생산이 종료해, 신차로 선택할 수 있는 콤팩트 스포츠카의 선택사항이 줄어든 가운데, 재차 주목하고 싶은 것이 중고차이다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "쿠르마뉴스 kuruma-news.jp/",
-      "sourceUrl": "https://kuruma-news.jp/post/1150953",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T10:10:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://kuruma-news.jp/post/1150953",
-      "embedTitle": "약 60만엔!? 스즈키 ““본격” 컴팩트 스포츠카”가 대단하다! 136마력의 1.6리터 엔진 탑재한 「스위프트 스포츠 ZC32S」중고 모델의 매력과는",
-      "embedDescription": "다이하츠 「코펜」이나 스즈키 「스위프트 스포츠」의 생산이 종료해, 신차로 선택할 수 있는 콤팩트 스포츠카의 선택사항이 줄어든 가운데, 재차 주목하고 싶은 것이 중고차이다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://kuruma-news.jp/wp-content/uploads/2027/12/20261203_sport_005ai.jpg?v=1796281059",
-      "embedLogo": "",
-      "embedSite": "쿠르마뉴스 kuruma-news.jp/",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|산업·정책",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4884,7 +5460,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4916,7 +5492,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4948,7 +5524,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -4980,7 +5556,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5012,7 +5588,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5044,7 +5620,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.279Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5076,7 +5652,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5108,39 +5684,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "927574613",
-      "category": "해외소식",
-      "title": "그리스 자동차 해외소식 관련 해외 보도",
-      "summary": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "body": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/icaur_v27_to_kineziko_thorikto_ton_456_ps_etoimazei_apobasi_stin_europi_photos-7860246",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/icaur_v27_to_kineziko_thorikto_ton_456_ps_etoimazei_apobasi_stin_europi_photos-7860246",
-      "embedTitle": "그리스 자동차 해외소식 관련 해외 보도",
-      "embedDescription": "카앤드라이버 Car & Driver가 전한 그리스 자동차 소식입니다.\n해외소식 내용을 다룹니다.\n번역문 준비 전에는 원문 제목과 원문 요약을 화면에 노출하지 않습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261230/engine/icaur-v27_77761_493124_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.240Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5172,39 +5716,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "1003115978",
-      "category": "해외소식",
-      "title": "안녕 사랑스러운 명차들! 데미오, GR 수프라에 코펜, 렉서스 LC까지…",
-      "summary": "2026년도 남기는 곳 후에 불과.\n매력적인 신형차가 잇달아 등장한 한편, 오랫동안 자동차를 좋아하는 것을 즐겁게 해준 명차들이 차분히 모습을 지워갔다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "2026년도 남기는 곳 후에 불과.\n매력적인 신형차가 잇달아 등장한 한편, 오랫동안 자동차를 좋아하는 것을 즐겁게 해준 명차들이 차분히 모습을 지워갔다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "베스트카웹",
-      "sourceUrl": "https://bestcarweb.jp/news/entame/1711043",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://bestcarweb.jp/news/entame/1711043",
-      "embedTitle": "안녕 사랑스러운 명차들! 데미오, GR 수프라에 코펜, 렉서스 LC까지…",
-      "embedDescription": "2026년도 남기는 곳 후에 불과.\n매력적인 신형차가 잇달아 등장한 한편, 오랫동안 자동차를 좋아하는 것을 즐겁게 해준 명차들이 차분히 모습을 지워갔다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2026/12/29234303/155fbdbc5526aae1d5a2d5e193c1a7a4.jpg?v=1798555384",
-      "embedLogo": "",
-      "embedSite": "베스트카웹",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|해외소식",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5236,7 +5748,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5268,7 +5780,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5300,7 +5812,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5332,7 +5844,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5364,7 +5876,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5396,7 +5908,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5428,7 +5940,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5460,7 +5972,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5492,7 +6004,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5524,7 +6036,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5556,7 +6068,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5588,7 +6100,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5620,7 +6132,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5652,7 +6164,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5684,7 +6196,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5716,7 +6228,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5748,7 +6260,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5780,7 +6292,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5812,7 +6324,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5844,7 +6356,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5876,7 +6388,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5908,7 +6420,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5940,7 +6452,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -5972,7 +6484,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6004,7 +6516,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6036,7 +6548,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6068,7 +6580,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6100,7 +6612,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6132,7 +6644,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6164,7 +6676,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6196,7 +6708,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6228,7 +6740,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6260,7 +6772,7 @@
       "originalTitle": "",
       "originalLanguage": "no",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.243Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6292,7 +6804,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.283Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6324,7 +6836,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6356,7 +6868,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.290Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6388,7 +6900,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6420,7 +6932,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.256Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6452,7 +6964,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.256Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6484,7 +6996,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.256Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6516,7 +7028,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6548,7 +7060,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.256Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6580,39 +7092,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "988714434",
-      "category": "해외소식",
-      "title": "마즈다에 「전장 4.7m의 V6 세단」이 있었다! 작은 3 넘버 유려 바디의 '크로노스' 박물관에 자리 잡은 1대는 '시대의 물결'에 비친 파란의 차였다",
-      "summary": "마쓰다 본사 부지 내의 「마쓰다 뮤지엄」.\n2026년 11월 당시, 견학 코스에 놓여 있던 「크로노스」를 소개한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "마쓰다 본사 부지 내의 「마쓰다 뮤지엄」.\n2026년 11월 당시, 견학 코스에 놓여 있던 「크로노스」를 소개한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "쿠르마뉴스 kuruma-news.jp/",
-      "sourceUrl": "https://kuruma-news.jp/post/1161846",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T09:10:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://kuruma-news.jp/post/1161846",
-      "embedTitle": "마즈다에 「전장 4.7m의 V6 세단」이 있었다! 작은 3 넘버 유려 바디의 '크로노스' 박물관에 자리 잡은 1대는 '시대의 물결'에 비친 파란의 차였다",
-      "embedDescription": "마쓰다 본사 부지 내의 「마쓰다 뮤지엄」.\n2026년 11월 당시, 견학 코스에 놓여 있던 「크로노스」를 소개한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://kuruma-news.jp/wp-content/uploads/2027/12/20261102_mazda_cronos_004.jpg?v=1798084878",
-      "embedLogo": "",
-      "embedSite": "쿠르마뉴스 kuruma-news.jp/",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|해외소식",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.279Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6644,7 +7124,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6676,7 +7156,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6708,7 +7188,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6740,7 +7220,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6772,7 +7252,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.247Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6804,39 +7284,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "983981663",
-      "category": "해외소식",
-      "title": "새해 전야: 아테네 도심 교통 규칙 - 교통경찰 권고사항",
-      "summary": "신타그마 광장과 페디온 투 아레오스에서 열리는 2027년 새해맞이 축제 행사로 인해 특별 교통 통제가 시행된다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "신타그마 광장과 페디온 투 아레오스에서 열리는 2027년 새해맞이 축제 행사로 인해 특별 교통 통제가 시행된다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/paramoni_protoxronias_kykloforiakes_rythmiseis_sto_kentro_tis_athinas_oi_systaseis_tis_troxaias-7860266",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T09:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/paramoni_protoxronias_kykloforiakes_rythmiseis_sto_kentro_tis_athinas_oi_systaseis_tis_troxaias-7860266",
-      "embedTitle": "새해 전야: 아테네 도심 교통 규칙 - 교통경찰 권고사항",
-      "embedDescription": "신타그마 광장과 페디온 투 아레오스에서 열리는 2027년 새해맞이 축제 행사로 인해 특별 교통 통제가 시행된다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261231/engine/panepistimiou_77761_493136_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6868,39 +7316,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "923879508",
-      "category": "산업·정책",
-      "title": "신차시 400만엔급의 상급 왜건이 140만엔에! 디젤 탑재 마즈다 \"MAZDA6 왜건\"에 주목",
-      "summary": "마쓰다의 디젤 모델이 모습을 지우고 있다.\n세단과 마찬가지로 2024년에 판매를 종료한 마쓰다 6 세단에도 디젤이 설정되어 있었다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "마쓰다의 디젤 모델이 모습을 지우고 있다.\n세단과 마찬가지로 2024년에 판매를 종료한 마쓰다 6 세단에도 디젤이 설정되어 있었다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "베스트카웹",
-      "sourceUrl": "https://bestcarweb.jp/feature/column/1682834",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T09:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://bestcarweb.jp/feature/column/1682834",
-      "embedTitle": "신차시 400만엔급의 상급 왜건이 140만엔에! 디젤 탑재 마즈다 \"MAZDA6 왜건\"에 주목",
-      "embedDescription": "마쓰다의 디젤 모델이 모습을 지우고 있다.\n세단과 마찬가지로 2024년에 판매를 종료한 마쓰다 6 세단에도 디젤이 설정되어 있었다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2026/11/24172404/00_20221209_mazda6_wgn_exterior_l_head-768x512.jpg",
-      "embedLogo": "",
-      "embedSite": "베스트카웹",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|산업·정책|마쓰다",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6932,7 +7348,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6964,7 +7380,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -6996,7 +7412,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7028,7 +7444,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7060,7 +7476,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7092,7 +7508,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7124,39 +7540,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "923713080",
-      "category": "해외소식",
-      "title": "테살로니키 지하철: 2027년을 맞아 심야 운행 시작 - 열차는 몇 분 동안 운행될까?",
-      "summary": "2026년 12월 31일 기준 테살로니키 지하철 노선별 운행 빈도를 자세히 확인하세요.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "2026년 12월 31일 기준 테살로니키 지하철 노선별 운행 빈도를 자세히 확인하세요.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/metro_thessalonikis_olonyxtia_leitourgia_gia_tin_ypodoxi_tou_2027_ana_posa_lepta_tha_pernoyn_oi_syrmoi-7859905",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T08:45:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/metro_thessalonikis_olonyxtia_leitourgia_gia_tin_ypodoxi_tou_2027_ana_posa_lepta_tha_pernoyn_oi_syrmoi-7859905",
-      "embedTitle": "테살로니키 지하철: 2027년을 맞아 심야 운행 시작 - 열차는 몇 분 동안 운행될까?",
-      "embedDescription": "2026년 12월 31일 기준 테살로니키 지하철 노선별 운행 빈도를 자세히 확인하세요.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20250318/engine/metro-thess-4_77761_462630_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7188,7 +7572,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7220,7 +7604,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7252,7 +7636,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7284,7 +7668,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7316,7 +7700,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7348,7 +7732,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7380,7 +7764,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7412,7 +7796,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.279Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7444,7 +7828,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7476,7 +7860,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7508,7 +7892,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7540,7 +7924,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7572,7 +7956,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7604,7 +7988,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7636,39 +8020,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "1004705549",
-      "category": "해외소식",
-      "title": "“알파드” 넘어 거대한 몸의 “스포티 미니밴”에 주목! “카쿠카쿠 디자인”＆전용 그릴 채용의 메르세데스·벤츠 「비토 스포츠 X」란?",
-      "summary": "메르세데스 벤츠의 영국 법인은 2026년 8월 12일(현지 시간) 만능 미니밴 '비토'에 영국 한정의 신그레이드 '비토 스포츠 X'를 설정했다고 발표했다.\n어떤 특징을 갖추고 있습니까?\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "메르세데스 벤츠의 영국 법인은 2026년 8월 12일(현지 시간) 만능 미니밴 '비토'에 영국 한정의 신그레이드 '비토 스포츠 X'를 설정했다고 발표했다.\n어떤 특징을 갖추고 있습니까?\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "쿠르마뉴스 kuruma-news.jp/",
-      "sourceUrl": "https://kuruma-news.jp/post/1140770",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T08:10:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://kuruma-news.jp/post/1140770",
-      "embedTitle": "“알파드” 넘어 거대한 몸의 “스포티 미니밴”에 주목! “카쿠카쿠 디자인”＆전용 그릴 채용의 메르세데스·벤츠 「비토 스포츠 X」란?",
-      "embedDescription": "메르세데스 벤츠의 영국 법인은 2026년 8월 12일(현지 시간) 만능 미니밴 '비토'에 영국 한정의 신그레이드 '비토 스포츠 X'를 설정했다고 발표했다.\n어떤 특징을 갖추고 있습니까?\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://kuruma-news.jp/wp-content/uploads/2027/11/20261116_Benz_V_UK_01.jpg?v=1794800532",
-      "embedLogo": "",
-      "embedSite": "쿠르마뉴스 kuruma-news.jp/",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|해외소식",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7700,7 +8052,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7732,7 +8084,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7764,7 +8116,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7796,7 +8148,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7828,7 +8180,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.300Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7860,7 +8212,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7892,39 +8244,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "997138073",
-      "category": "해외소식",
-      "title": "산타클로스님, 부탁드려요!",
-      "summary": "그리고 그랜드 테프트 오토 VI를 개발하는 데 몇 년이나 걸렸는지, 예산은 얼마나 들었는지, 그리고 얼마나 현실성이 있는지를 보고 나니, 게다가 요즘 같은 시대에는…\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "그리고 그랜드 테프트 오토 VI를 개발하는 데 몇 년이나 걸렸는지, 예산은 얼마나 들었는지, 그리고 얼마나 현실성이 있는지를 보고 나니, 게다가 요즘 같은 시대에는…\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/baggelis_petrakis/arthro/agie_mou_basili_se_parakalo-7860238",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T08:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/baggelis_petrakis/arthro/agie_mou_basili_se_parakalo-7860238",
-      "embedTitle": "산타클로스님, 부탁드려요!",
-      "embedDescription": "그리고 그랜드 테프트 오토 VI를 개발하는 데 몇 년이나 걸렸는지, 예산은 얼마나 들었는지, 그리고 얼마나 현실성이 있는지를 보고 나니, 게다가 요즘 같은 시대에는…\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20250511/engine/apopseis2025-2petrakis_77761_465205_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7956,7 +8276,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -7988,7 +8308,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8020,7 +8340,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8052,7 +8372,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8084,7 +8404,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8116,7 +8436,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8148,7 +8468,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8180,7 +8500,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8212,7 +8532,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8244,7 +8564,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8276,7 +8596,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8308,7 +8628,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8340,7 +8660,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8372,39 +8692,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "924947570",
-      "category": "해외소식",
-      "title": "「코이츠, 움직인다!」 쇼와 초기의 「목탄 승용차」부활! 일본의 자동차사를 전하는 「시대의 생증인」이 장인의 기술로 살아난다! “상정외의 고난” 극복한 도요타 박물관 수장차 “동태 보존”에의 길",
-      "summary": "아이치현 나가쿠테시에 있는 「도요타 박물관」에서는, 전시 차량의 대부분을 「동태 보존」, 즉 달릴 수 있는 상태에 정비하고 있다만, 많은 고난을 수반하는 작업이 된다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "아이치현 나가쿠테시에 있는 「도요타 박물관」에서는, 전시 차량의 대부분을 「동태 보존」, 즉 달릴 수 있는 상태에 정비하고 있다만, 많은 고난을 수반하는 작업이 된다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "쿠르마뉴스 kuruma-news.jp/",
-      "sourceUrl": "https://kuruma-news.jp/post/1155519",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T07:10:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://kuruma-news.jp/post/1155519",
-      "embedTitle": "「코이츠, 움직인다!」 쇼와 초기의 「목탄 승용차」부활! 일본의 자동차사를 전하는 「시대의 생증인」이 장인의 기술로 살아난다! “상정외의 고난” 극복한 도요타 박물관 수장차 “동태 보존”에의 길",
-      "embedDescription": "아이치현 나가쿠테시에 있는 「도요타 박물관」에서는, 전시 차량의 대부분을 「동태 보존」, 즉 달릴 수 있는 상태에 정비하고 있다만, 많은 고난을 수반하는 작업이 된다.\n쿠르마뉴스 kuruma-news.jp/가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://kuruma-news.jp/wp-content/uploads/2027/12/20261211_buick_charcoal_car_003.jpg?v=1796982054",
-      "embedLogo": "",
-      "embedSite": "쿠르마뉴스 kuruma-news.jp/",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|해외소식",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8436,7 +8724,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8468,7 +8756,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8500,39 +8788,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "990793535",
-      "category": "해외소식",
-      "title": "대중교통: 새해 첫날과 주현절에 지하철, 버스, 트롤리버스는 어떻게 운행될까?",
-      "summary": "새해 전야와 빛의 축제 당일에는 버스, 지하철, 트램 노선의 운행 빈도가 변경될 예정이다.\n자세한 내용은 다음을 참조하세요.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "새해 전야와 빛의 축제 당일에는 버스, 지하철, 트램 노선의 운행 빈도가 변경될 예정이다.\n자세한 내용은 다음을 참조하세요.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/mmm_pos_tha_kinithoyn_metro_leoforeia_kai_trolei_tin_protoxronia_kai_ta_theofaneia-7860103",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T07:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/mmm_pos_tha_kinithoyn_metro_leoforeia_kai_trolei_tin_protoxronia_kai_ta_theofaneia-7860103",
-      "embedTitle": "대중교통: 새해 첫날과 주현절에 지하철, 버스, 트롤리버스는 어떻게 운행될까?",
-      "embedDescription": "새해 전야와 빛의 축제 당일에는 버스, 지하철, 트램 노선의 운행 빈도가 변경될 예정이다.\n자세한 내용은 다음을 참조하세요.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20240528/engine/ilektrika-leoforeia_77761_451387_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8564,7 +8820,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8596,7 +8852,7 @@
       "originalTitle": "",
       "originalLanguage": "sv",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8628,7 +8884,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8660,7 +8916,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8692,7 +8948,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8724,7 +8980,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8756,7 +9012,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8788,7 +9044,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8820,7 +9076,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8852,7 +9108,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8884,7 +9140,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8916,7 +9172,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8948,7 +9204,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -8980,7 +9236,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9012,7 +9268,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9044,7 +9300,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9076,7 +9332,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9108,7 +9364,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9140,7 +9396,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9172,39 +9428,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "957496040",
-      "category": "해외소식",
-      "title": "Car and Driver: 2026년 가장 인기 있는 기사 10선",
-      "summary": "하늘을 나는 순찰차와 교통 문제 해결책으로서의 운전면허증 배달부터, 쿠프라 모델을 그 이름이 붙은 지역에서만 운전할 수 있는 세계적인 독점권까지…\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "하늘을 나는 순찰차와 교통 문제 해결책으로서의 운전면허증 배달부터, 쿠프라 모델을 그 이름이 붙은 지역에서만 운전할 수 있는 세계적인 독점권까지…\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/car_and_driver_ta_10_dimofilestera_arthra_tou_2026-7860255",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T05:30:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/car_and_driver_ta_10_dimofilestera_arthra_tou_2026-7860255",
-      "embedTitle": "Car and Driver: 2026년 가장 인기 있는 기사 10선",
-      "embedDescription": "하늘을 나는 순찰차와 교통 문제 해결책으로서의 운전면허증 배달부터, 쿠프라 모델을 그 이름이 붙은 지역에서만 운전할 수 있는 세계적인 독점권까지…\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261230/engine/01-bugatti-bolide-testing_77761_493127_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9236,7 +9460,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9268,7 +9492,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9300,7 +9524,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9332,7 +9556,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9364,7 +9588,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9396,7 +9620,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9428,7 +9652,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9460,7 +9684,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.284Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9492,7 +9716,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9524,7 +9748,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9556,7 +9780,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9588,7 +9812,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9620,7 +9844,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9652,7 +9876,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.248Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9684,7 +9908,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9716,7 +9940,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9748,7 +9972,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9780,7 +10004,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9812,7 +10036,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9844,7 +10068,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.245Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9876,7 +10100,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9908,7 +10132,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.245Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9940,7 +10164,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -9972,7 +10196,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10004,7 +10228,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10036,7 +10260,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10068,7 +10292,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10100,71 +10324,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "949241839",
-      "category": "신차",
-      "title": "현대의 번영을 쌓은 『구세주』들 위기를 구한 명차 38선(후편) 포르쉐 박스터에 닛산 캐쉬카이, 테슬라 모델 S도",
-      "summary": "경영 파탄이나 브랜드 침체의 위기로부터 자동차 메이커를 구한 역사적 모델 38대를 연대순으로 특집한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "경영 파탄이나 브랜드 침체의 위기로부터 자동차 메이커를 구한 역사적 모델 38대를 연대순으로 특집한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "오토카 재팬 AUTOCAR JAPAN",
-      "sourceUrl": "https://www.autocar.jp/post/1303269",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T03:15:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.autocar.jp/post/1303269",
-      "embedTitle": "현대의 번영을 쌓은 『구세주』들 위기를 구한 명차 38선(후편) 포르쉐 박스터에 닛산 캐쉬카이, 테슬라 모델 S도",
-      "embedDescription": "경영 파탄이나 브랜드 침체의 위기로부터 자동차 메이커를 구한 역사적 모델 38대를 연대순으로 특집한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://www.autocar.jp/wp-content/uploads/2023/01/15-aston_martin_db7_autocar_2_1-3jm1yoq0xv.jpg",
-      "embedLogo": "",
-      "embedSite": "오토카 재팬 AUTOCAR JAPAN",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|신차",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "967496076",
-      "category": "신차",
-      "title": "도산 직전의 브랜드를 되살린 기사 회생의 1대란? 위기를 구한 명차 38선(중편) 푸조 205나 페라리 F355도",
-      "summary": "경영 파탄이나 브랜드 침체의 위기로부터 자동차 메이커를 구한 역사적 모델 38대를 연대순으로 특집한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "경영 파탄이나 브랜드 침체의 위기로부터 자동차 메이커를 구한 역사적 모델 38대를 연대순으로 특집한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "오토카 재팬 AUTOCAR JAPAN",
-      "sourceUrl": "https://www.autocar.jp/post/1303264",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T03:10:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.autocar.jp/post/1303264",
-      "embedTitle": "도산 직전의 브랜드를 되살린 기사 회생의 1대란? 위기를 구한 명차 38선(중편) 푸조 205나 페라리 F355도",
-      "embedDescription": "경영 파탄이나 브랜드 침체의 위기로부터 자동차 메이커를 구한 역사적 모델 38대를 연대순으로 특집한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://www.autocar.jp/wp-content/uploads/2023/01/05-volkswagen-golf-mk1_volkswage-k7zcbvajxh.jpg",
-      "embedLogo": "",
-      "embedSite": "오토카 재팬 AUTOCAR JAPAN",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|신차",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10196,39 +10356,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "965930288",
-      "category": "신차",
-      "title": "이 1대가 없으면 지금의 메이커는 없었다? 위기를 구한 명차 38선(전편) 폭스바겐 비틀에서 혼다 시빅까지",
-      "summary": "경영 파탄이나 브랜드 침체의 위기로부터 자동차 메이커를 구한 역사적 모델 38대를 연대순으로 특집한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "경영 파탄이나 브랜드 침체의 위기로부터 자동차 메이커를 구한 역사적 모델 38대를 연대순으로 특집한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "오토카 재팬 AUTOCAR JAPAN",
-      "sourceUrl": "https://www.autocar.jp/post/1303258",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T03:05:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.autocar.jp/post/1303258",
-      "embedTitle": "이 1대가 없으면 지금의 메이커는 없었다? 위기를 구한 명차 38선(전편) 폭스바겐 비틀에서 혼다 시빅까지",
-      "embedDescription": "경영 파탄이나 브랜드 침체의 위기로부터 자동차 메이커를 구한 역사적 모델 38대를 연대순으로 특집한다.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://www.autocar.jp/wp-content/uploads/2023/01/alfasud-grouptest-2021-olg-2-use-50jv8fo73i.jpg",
-      "embedLogo": "",
-      "embedSite": "오토카 재팬 AUTOCAR JAPAN",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|신차",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10260,7 +10388,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10292,103 +10420,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "973087608",
-      "category": "리콜·안전",
-      "title": "자전거를 추월하면 교통 위반!? 경찰차도 빠지지 않고 대 정체! 경시청이 노란색 센터 라인 약 850km를 재검토하는 이유",
-      "summary": "2026년 4월에 시행된 자전거의 추구 신규 룰.\n시공되고 나서 약 8개월이 지났지만 모야모야 상태가 계속되고 있다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "2026년 4월에 시행된 자전거의 추구 신규 룰.\n시공되고 나서 약 8개월이 지났지만 모야모야 상태가 계속되고 있다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "베스트카웹",
-      "sourceUrl": "https://bestcarweb.jp/feature/column/1711615",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T03:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://bestcarweb.jp/feature/column/1711615",
-      "embedTitle": "자전거를 추월하면 교통 위반!? 경찰차도 빠지지 않고 대 정체! 경시청이 노란색 센터 라인 약 850km를 재검토하는 이유",
-      "embedDescription": "2026년 4월에 시행된 자전거의 추구 신규 룰.\n시공되고 나서 약 8개월이 지났지만 모야모야 상태가 계속되고 있다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://img.bestcarweb.jp/wp-content/uploads/2026/12/31103459/f670c705161dbbf03a62664ced536767-1-768x586.jpeg",
-      "embedLogo": "",
-      "embedSite": "베스트카웹",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|리콜·안전",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "975614750",
-      "category": "해외소식",
-      "title": "람보르기니 판매 톱에 묻는 호조의 요인과 과제",
-      "summary": "11월 27일에 개최된 '람보르기니 데이 재팬 2026'.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "11월 27일에 개최된 '람보르기니 데이 재팬 2026'.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "오토카 재팬 AUTOCAR JAPAN",
-      "sourceUrl": "https://www.autocar.jp/post/1309784",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T02:50:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.autocar.jp/post/1309784",
-      "embedTitle": "람보르기니 판매 톱에 묻는 호조의 요인과 과제",
-      "embedDescription": "11월 27일에 개최된 '람보르기니 데이 재팬 2026'.\n오토카 재팬 AUTOCAR JAPAN가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://www.autocar.jp/wp-content/uploads/2026/12/lamborghini_in_japan_20261231_official_02.jpg",
-      "embedLogo": "",
-      "embedSite": "오토카 재팬 AUTOCAR JAPAN",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|해외소식",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "933247381",
-      "category": "해외소식",
-      "title": "람보르기니의 신기술 책임자에게 묻는 앞으로도 하이브리드가 필요한 이유 과제는 개발 속도 '전략을 공유하는 좋은 감독'을 목표로 한다",
-      "summary": "11월 27일에 개최된 '람보르기니 데이 재팬 2026'.\n많은 관계자가 일본에 온 가운데, 4월 30일 최고 기술 책임자(CTO)에 취임한 페르민 소네이라 씨에게 야마자키 모토히로가 인터뷰한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "11월 27일에 개최된 '람보르기니 데이 재팬 2026'.\n많은 관계자가 일본에 온 가운데, 4월 30일 최고 기술 책임자(CTO)에 취임한 페르민 소네이라 씨에게 야마자키 모토히로가 인터뷰한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "오토카 재팬 AUTOCAR JAPAN",
-      "sourceUrl": "https://www.autocar.jp/post/1309783",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-31T02:45:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.autocar.jp/post/1309783",
-      "embedTitle": "람보르기니의 신기술 책임자에게 묻는 앞으로도 하이브리드가 필요한 이유 과제는 개발 속도 '전략을 공유하는 좋은 감독'을 목표로 한다",
-      "embedDescription": "11월 27일에 개최된 '람보르기니 데이 재팬 2026'.\n많은 관계자가 일본에 온 가운데, 4월 30일 최고 기술 책임자(CTO)에 취임한 페르민 소네이라 씨에게 야마자키 모토히로가 인터뷰한다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://www.autocar.jp/wp-content/uploads/2026/12/lamborghini_day_japan_20261231_official_04.jpg",
-      "embedLogo": "",
-      "embedSite": "오토카 재팬 AUTOCAR JAPAN",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|해외소식",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10420,7 +10452,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10452,7 +10484,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10484,7 +10516,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10516,7 +10548,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10548,7 +10580,7 @@
       "originalTitle": "",
       "originalLanguage": "ms",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
+      "collectedAt": "2027-01-01T03:36:42.282Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10580,7 +10612,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10612,7 +10644,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10644,7 +10676,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10676,7 +10708,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10708,7 +10740,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10740,7 +10772,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10772,7 +10804,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10804,7 +10836,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10836,7 +10868,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10868,7 +10900,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10900,7 +10932,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10932,7 +10964,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10964,7 +10996,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -10996,7 +11028,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11028,7 +11060,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11060,7 +11092,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11092,7 +11124,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11124,7 +11156,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11156,7 +11188,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11188,7 +11220,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11220,7 +11252,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11252,7 +11284,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.299Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11284,7 +11316,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11316,7 +11348,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11348,7 +11380,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11380,7 +11412,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11412,7 +11444,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11444,7 +11476,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11476,7 +11508,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11508,7 +11540,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11540,7 +11572,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.299Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11572,7 +11604,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11604,7 +11636,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11636,7 +11668,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11668,39 +11700,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "1005674133",
-      "category": "해외소식",
-      "title": "아티카 지역 택시 노선이 변화한다. 최대 9인승 차량으로 교체될 가능성이 있다",
-      "summary": "택시 운전기사분들이 기존 면허증을 갱신하는 방법에 대한 자세한 정보와 필요한 모든 사항을 확인하세요.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "택시 운전기사분들이 기존 면허증을 갱신하는 방법에 대한 자세한 정보와 필요한 모든 사항을 확인하세요.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/allazei_o_xartis_ton_taksi_stin_attiki_dynatotita_antikatastasis_me_oximata_eos_9_theseon-7860251",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T18:00:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/allazei_o_xartis_ton_taksi_stin_attiki_dynatotita_antikatastasis_me_oximata_eos_9_theseon-7860251",
-      "embedTitle": "아티카 지역 택시 노선이 변화한다. 최대 9인승 차량으로 교체될 가능성이 있다",
-      "embedDescription": "택시 운전기사분들이 기존 면허증을 갱신하는 방법에 대한 자세한 정보와 필요한 모든 사항을 확인하세요.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261230/engine/sata-taxi-9thesio_77761_493117_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11732,7 +11732,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11764,7 +11764,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.254Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11796,7 +11796,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11828,7 +11828,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11860,7 +11860,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11892,7 +11892,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11924,7 +11924,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11956,7 +11956,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -11988,7 +11988,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12020,7 +12020,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12052,7 +12052,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12084,7 +12084,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12116,7 +12116,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12148,7 +12148,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12180,7 +12180,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12212,7 +12212,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12244,7 +12244,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12276,7 +12276,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12308,39 +12308,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "952116636",
-      "category": "해외소식",
-      "title": "천사 같은 고급스러움, 악마 같은 파워 – 새로운 666마력 벤틀리 컨버터블",
-      "summary": "이 영국 브랜드는 편안함과 고급스러운 디자인을 놓치지 않으면서도 성능에 중점을 둔 모델을 준비하고 있다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "이 영국 브랜드는 편안함과 고급스러운 디자인을 놓치지 않으면서도 성능에 중점을 둔 모델을 준비하고 있다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/spy_photos/arthro/aggeliki_polyteleia_diaboliki_dynami_h_nea_anoixti_bentley_ton_666_ps-7860253",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T16:30:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/spy_photos/arthro/aggeliki_polyteleia_diaboliki_dynami_h_nea_anoixti_bentley_ton_666_ps-7860253",
-      "embedTitle": "천사 같은 고급스러움, 악마 같은 파워 – 새로운 666마력 벤틀리 컨버터블",
-      "embedDescription": "이 영국 브랜드는 편안함과 고급스러운 디자인을 놓치지 않으면서도 성능에 중점을 둔 모델을 준비하고 있다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261230/engine/bentley-6_77761_493119_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12372,7 +12340,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12404,7 +12372,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12436,7 +12404,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12468,7 +12436,7 @@
       "originalTitle": "",
       "originalLanguage": "ru",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.281Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12500,7 +12468,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12532,7 +12500,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12564,7 +12532,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12596,7 +12564,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12628,7 +12596,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12660,7 +12628,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12692,7 +12660,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12724,7 +12692,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12756,7 +12724,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12788,7 +12756,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.285Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12820,7 +12788,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12852,7 +12820,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12884,39 +12852,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.249Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "925144524",
-      "category": "해외소식",
-      "title": "새로운 하이브리드 SUV가 러시아 현지 생산될 예정이다",
-      "summary": "록스 모터는 2027년 1분기에 러시아에서 록스 아다마스 SUV 조립 생산을 시작할 예정이다.\nzr.ru가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "록스 모터는 2027년 1분기에 러시아에서 록스 아다마스 SUV 조립 생산을 시작할 예정이다.\nzr.ru가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "zr.ru",
-      "sourceUrl": "https://www.zr.ru/content/news/990635-kaliningrad-gotovit-premialny",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T15:25:08.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.zr.ru/content/news/990635-kaliningrad-gotovit-premialny",
-      "embedTitle": "새로운 하이브리드 SUV가 러시아 현지 생산될 예정이다",
-      "embedDescription": "록스 모터는 2027년 1분기에 러시아에서 록스 아다마스 SUV 조립 생산을 시작할 예정이다.\nzr.ru가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://www.zr.ru/_ah/img/BsttmNK4RHmo90NtuZxXlg",
-      "embedLogo": "",
-      "embedSite": "zr.ru",
-      "embedProvider": "RSS",
-      "embedLang": "ru",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "러시아|해외소식",
-      "country": "러시아",
-      "region": "러시아/구소련/중앙아시아",
-      "originalTitle": "",
-      "originalLanguage": "ru",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.244Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12948,7 +12884,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -12980,39 +12916,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "997677853",
-      "category": "해외소식",
-      "title": "폭스바겐: 그리스에서 160마력 엔진으로 업그레이드된 골프 출시 (가격)",
-      "summary": "새로운 엔진은 R-Line More 버전에만 독점적으로 적용되어 골프에 더욱 스포티한 특성을 부여한다.\n자세한 성능 및 장비 사양은 해당 페이지를 참조하십시오.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "새로운 엔진은 R-Line More 버전에만 독점적으로 적용되어 골프에 더욱 스포티한 특성을 부여한다.\n자세한 성능 및 장비 사양은 해당 페이지를 참조하십시오.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/byuing_guide/arthro/volkswagen_stin_ellada_to_golf_me_ton_anabathmismeno_kinitira_ton_160_ps_timi-7860254",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T15:15:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/byuing_guide/arthro/volkswagen_stin_ellada_to_golf_me_ton_anabathmismeno_kinitira_ton_160_ps_timi-7860254",
-      "embedTitle": "폭스바겐: 그리스에서 160마력 엔진으로 업그레이드된 골프 출시 (가격)",
-      "embedDescription": "새로운 엔진은 R-Line More 버전에만 독점적으로 적용되어 골프에 더욱 스포티한 특성을 부여한다.\n자세한 성능 및 장비 사양은 해당 페이지를 참조하십시오.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261124/engine/volkswagen-golf-r-3_77761_491403_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식|폭스바겐",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13044,7 +12948,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13076,7 +12980,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13108,7 +13012,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13140,7 +13044,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.299Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13172,7 +13076,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13204,7 +13108,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13236,7 +13140,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13268,7 +13172,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13300,7 +13204,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13332,7 +13236,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13364,39 +13268,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "953126912",
-      "category": "해외소식",
-      "title": "포드 푸마 Gen-E: 실용성과 전기차의 장점을 결합한 모델, 우대 금융 혜택까지",
-      "summary": "실용적이고 다재다능하며 동급 최고 수준의 트렁크 공간과 8년 포드 프로텍트 보증을 제공하는 전기차 푸마 Gen-E는 일상생활을 더욱 편리하게 만들어 준다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "실용적이고 다재다능하며 동급 최고 수준의 트렁크 공간과 8년 포드 프로텍트 보증을 제공하는 전기차 푸마 Gen-E는 일상생활을 더욱 편리하게 만들어 준다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/smart_buys/arthro/ford_puma_gen_e_h_ilektriki_pleura_tis_praktikotitas_me_pronomiaki_xrimatodotisi-7860224",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T14:15:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/smart_buys/arthro/ford_puma_gen_e_h_ilektriki_pleura_tis_praktikotitas_me_pronomiaki_xrimatodotisi-7860224",
-      "embedTitle": "포드 푸마 Gen-E: 실용성과 전기차의 장점을 결합한 모델, 우대 금융 혜택까지",
-      "embedDescription": "실용적이고 다재다능하며 동급 최고 수준의 트렁크 공간과 8년 포드 프로텍트 보증을 제공하는 전기차 푸마 Gen-E는 일상생활을 더욱 편리하게 만들어 준다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20250620/engine/ford-puma-gen-e-(71)_77761_467285_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식|포드",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13428,7 +13300,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13460,7 +13332,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13492,7 +13364,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13524,7 +13396,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13556,7 +13428,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13588,7 +13460,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.256Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13620,39 +13492,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "962526687",
-      "category": "해외소식",
-      "title": "인도, 파키스탄, 이집트 출신 운전기사들이 아티카 버스를 운전한다고요? KTEL은 무슨 계획을 세우고 있는 걸까?",
-      "summary": "그리스의 심각한 전문 운전기사 부족 현상으로 인해 버스 회사들은 해외에서 운전기사를 고용하려 하고 있으며, 이러한 움직임은 이미 도시 교통 노동자 대표들의 반발을 불러일으키고 있다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "그리스의 심각한 전문 운전기사 부족 현상으로 인해 버스 회사들은 해외에서 운전기사를 고용하려 하고 있으며, 이러한 움직임은 이미 도시 교통 노동자 대표들의 반발을 불러일으키고 있다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/odigoi_apo_india_pakistan_kai_aigypto_sta_leoforeia_tis_attikis_ti_sxediazoun_ta_ktel-7860242",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T13:15:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/odigoi_apo_india_pakistan_kai_aigypto_sta_leoforeia_tis_attikis_ti_sxediazoun_ta_ktel-7860242",
-      "embedTitle": "인도, 파키스탄, 이집트 출신 운전기사들이 아티카 버스를 운전한다고요? KTEL은 무슨 계획을 세우고 있는 걸까?",
-      "embedDescription": "그리스의 심각한 전문 운전기사 부족 현상으로 인해 버스 회사들은 해외에서 운전기사를 고용하려 하고 있으며, 이러한 움직임은 이미 도시 교통 노동자 대표들의 반발을 불러일으키고 있다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20250602/engine/osy-hlektrika-leoforeia1_77761_466296_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13684,7 +13524,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13716,7 +13556,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13748,7 +13588,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13780,7 +13620,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13812,7 +13652,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13844,7 +13684,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.299Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13876,7 +13716,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13908,39 +13748,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "978668633",
-      "category": "해외소식",
-      "title": "리오-안티리오 다리: 2027년 새로운 통행료 발표",
-      "summary": "GEFYRA S.\nA.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "GEFYRA S.\nA.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/gefyra_riou_antirriou_anakoinothikan_oi_nees_times_ton_diodion_gia_to_2027-7860244",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T12:30:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/gefyra_riou_antirriou_anakoinothikan_oi_nees_times_ton_diodion_gia_to_2027-7860244",
-      "embedTitle": "리오-안티리오 다리: 2027년 새로운 통행료 발표",
-      "embedDescription": "GEFYRA S.\nA.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20240205/engine/312378983-548784123917603-3005503769616837339-n_77761_446915_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -13972,7 +13780,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14004,7 +13812,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14036,7 +13844,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14068,7 +13876,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14100,7 +13908,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14132,7 +13940,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14164,7 +13972,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14196,7 +14004,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14228,39 +14036,7 @@
       "originalTitle": "",
       "originalLanguage": "pl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "977834870",
-      "category": "해외소식",
-      "title": "포드는 르노의 도움을 받아 218마력의 피에스타 ST를 부활시키려 한다",
-      "summary": "포드의 월드 랠리 챔피언십 복귀는 유럽 시장에서 가장 사랑받는 핫 해치 중 하나의 부활을 위한 길을 열어주는 것으로 보인다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "포드의 월드 랠리 챔피언십 복귀는 유럽 시장에서 가장 사랑받는 핫 해치 중 하나의 부활을 위한 길을 열어주는 것으로 보인다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/h_ford_thelei_na_epanaferei_to_fiesta_st_me_218_ps_kai_ti_boitheia_tis_renault-7860232",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T11:50:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/h_ford_thelei_na_epanaferei_to_fiesta_st_me_218_ps_kai_ti_boitheia_tis_renault-7860232",
-      "embedTitle": "포드는 르노의 도움을 받아 218마력의 피에스타 ST를 부활시키려 한다",
-      "embedDescription": "포드의 월드 랠리 챔피언십 복귀는 유럽 시장에서 가장 사랑받는 핫 해치 중 하나의 부활을 위한 길을 열어주는 것으로 보인다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20250718/engine/fiesta-st-edition-018_77761_468536_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식|포드|르노",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.298Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14292,7 +14068,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14324,7 +14100,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14356,7 +14132,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14388,7 +14164,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14420,7 +14196,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14452,7 +14228,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14484,7 +14260,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14516,7 +14292,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14548,7 +14324,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.256Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14580,7 +14356,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14612,7 +14388,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14644,7 +14420,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14676,7 +14452,7 @@
       "originalTitle": "",
       "originalLanguage": "cs",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.262Z",
+      "collectedAt": "2027-01-01T03:36:42.297Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14708,7 +14484,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14740,7 +14516,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14772,7 +14548,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14804,39 +14580,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "952983781",
-      "category": "해외소식",
-      "title": "이 다치아 차량은 엔진 교체 없이 103만 km를 주행했다. 연료비로 5만 유로를 절약한 비결은 무엇일까? (영상)",
-      "summary": "운전자는 자신이 소유한 다치아 차량의 주행거리계를 어떻게 초기화했는지, 그리고 18년 동안 차를 소유하면서 어떤 수리를 해야 했는지를 공개한다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "운전자는 자신이 소유한 다치아 차량의 주행거리계를 어떻게 초기화했는지, 그리고 18년 동안 차를 소유하면서 어떤 수리를 해야 했는지를 공개한다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/ayto_to_dacia_ekane_1_030_000_km_xoris_na_allaksei_kinitira_pos_eksoikonomise_50_000_euro_se_kaysima_video-7860241",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T10:30:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/ayto_to_dacia_ekane_1_030_000_km_xoris_na_allaksei_kinitira_pos_eksoikonomise_50_000_euro_se_kaysima_video-7860241",
-      "embedTitle": "이 다치아 차량은 엔진 교체 없이 103만 km를 주행했다. 연료비로 5만 유로를 절약한 비결은 무엇일까? (영상)",
-      "embedDescription": "운전자는 자신이 소유한 다치아 차량의 주행거리계를 어떻게 초기화했는지, 그리고 18년 동안 차를 소유하면서 어떤 수리를 해야 했는지를 공개한다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261230/engine/dacia-record_77761_493111_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.299Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14868,7 +14612,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14900,7 +14644,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.255Z",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14932,7 +14676,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14964,7 +14708,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -14996,7 +14740,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15028,39 +14772,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "933389334",
-      "category": "해외소식",
-      "title": "말레이시아 연료 가격 (2020년 12월 31일~2027년 1월 6일) - 변동 없음; 경유 4.22링깃, RON95 휘발유 3.37링깃, RON97 휘발유 3.70링깃",
-      "summary": "수요일이다.\n그래서 또다시 주간 연료 가격 업데이트 시간이 돌아왔다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "수요일이다.\n그래서 또다시 주간 연료 가격 업데이트 시간이 돌아왔다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "폴타",
-      "sourceUrl": "https://paultan.org/2026/12/30/malaysian-fuel-prices-dec-31-jan-6-2027-no-change-diesel-at-rm4-22-ron95-at-rm3-37-ron97-at-rm3-70",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T10:02:42.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://paultan.org/2026/12/30/malaysian-fuel-prices-dec-31-jan-6-2027-no-change-diesel-at-rm4-22-ron95-at-rm3-37-ron97-at-rm3-70",
-      "embedTitle": "말레이시아 연료 가격 (2020년 12월 31일~2027년 1월 6일) - 변동 없음; 경유 4.22링깃, RON95 휘발유 3.37링깃, RON97 휘발유 3.70링깃",
-      "embedDescription": "수요일이다.\n그래서 또다시 주간 연료 가격 업데이트 시간이 돌아왔다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "",
-      "embedLogo": "",
-      "embedSite": "폴타",
-      "embedProvider": "RSS",
-      "embedLang": "ms",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "말레이시아|해외소식",
-      "country": "말레이시아",
-      "region": "동남아시아",
-      "originalTitle": "",
-      "originalLanguage": "ms",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.246Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15092,7 +14804,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15124,7 +14836,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.256Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15156,7 +14868,7 @@
       "originalTitle": "",
       "originalLanguage": "en",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.256Z",
+      "collectedAt": "2027-01-01T03:36:42.292Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15188,7 +14900,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15220,7 +14932,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15252,7 +14964,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15284,39 +14996,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "987119482",
-      "category": "해외소식",
-      "title": "설문조사: 2026년 가장 인기 있는 자동차 색상은 다음과 같다",
-      "summary": "2026년에는 신차 구매자 10명 중 8명 이상이 네 가지 색상 중 하나를 선택했으며, 일부 색상은 판매 점유율이 1%에도 미치지 못했다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "2026년에는 신차 구매자 10명 중 8명 이상이 네 가지 색상 중 하나를 선택했으며, 일부 색상은 판매 점유율이 1%에도 미치지 못했다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/eidiseis/arthro/ereuna_ayta_einai_ta_pio_dimofili_xromata_aytokiniton_tou_2026-7860236",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T09:30:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/eidiseis/arthro/ereuna_ayta_einai_ta_pio_dimofili_xromata_aytokiniton_tou_2026-7860236",
-      "embedTitle": "설문조사: 2026년 가장 인기 있는 자동차 색상은 다음과 같다",
-      "embedDescription": "2026년에는 신차 구매자 10명 중 8명 이상이 네 가지 색상 중 하나를 선택했으며, 일부 색상은 판매 점유율이 1%에도 미치지 못했다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20261122/engine/26c0326-005_77761_491292_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15348,7 +15028,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.286Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15380,7 +15060,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15412,7 +15092,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15444,7 +15124,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.263Z",
+      "collectedAt": "2027-01-01T03:36:42.299Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15476,7 +15156,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15508,7 +15188,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15540,7 +15220,7 @@
       "originalTitle": "",
       "originalLanguage": "hu",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.268Z",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15572,7 +15252,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15604,7 +15284,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.258Z",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15636,7 +15316,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15668,7 +15348,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15700,39 +15380,7 @@
       "originalTitle": "",
       "originalLanguage": "fr",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.265Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "967478093",
-      "category": "해외소식",
-      "title": "베르스타펜: 팀 동료들을 압도하는 그의 놀라운 통계",
-      "summary": "2016년 이후 레드불에서 막스 페르스타펜과 함께했던 드라이버들의 성적을 비교해 보면 두 선수 간의 엄청난 격차가 드러난다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "2016년 이후 레드불에서 막스 페르스타펜과 함께했던 드라이버들의 성적을 비교해 보면 두 선수 간의 엄청난 격차가 드러난다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "카앤드라이버 Car & Driver",
-      "sourceUrl": "https://www.caranddriver.gr/formula%201/arthro/verstappen_to_apisteuto_statistiko_pou_deixnei_tin_kyriarxia_tou_enanti_ton_teammates_tou-7860111",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T08:47:00.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.caranddriver.gr/formula%201/arthro/verstappen_to_apisteuto_statistiko_pou_deixnei_tin_kyriarxia_tou_enanti_ton_teammates_tou-7860111",
-      "embedTitle": "베르스타펜: 팀 동료들을 압도하는 그의 놀라운 통계",
-      "embedDescription": "2016년 이후 레드불에서 막스 페르스타펜과 함께했던 드라이버들의 성적을 비교해 보면 두 선수 간의 엄청난 격차가 드러난다.\n카앤드라이버 Car & Driver가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "https://media.caranddriver.gr/filesystem/images/20260716/engine/si202607040066_77761_484794_type10.jpg",
-      "embedLogo": "",
-      "embedSite": "카앤드라이버 Car & Driver",
-      "embedProvider": "RSS",
-      "embedLang": "el",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "그리스|해외소식",
-      "country": "그리스",
-      "region": "서/남유럽",
-      "originalTitle": "",
-      "originalLanguage": "el",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.241Z",
+      "collectedAt": "2027-01-01T03:36:42.303Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15764,7 +15412,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15796,7 +15444,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.296Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15828,7 +15476,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15860,7 +15508,7 @@
       "originalTitle": "",
       "originalLanguage": "fi",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.266Z",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15892,7 +15540,7 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15924,7 +15572,7 @@
       "originalTitle": "",
       "originalLanguage": "ja",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.260Z",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -15956,39 +15604,7 @@
       "originalTitle": "",
       "originalLanguage": "nl",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.242Z",
-      "collector": "해외자동차뉴스봇"
-    },
-    {
-      "id": "974013349",
-      "category": "해외소식",
-      "title": "미니밴에서도 도시에서 주차장 난민이 되지 않는 자동차 선택! 신차는 전멸이지만 「입주 OK의 중고 저전고 미니밴」 목표 5대",
-      "summary": "지금 팔리고 있는 미니밴은, 아무도 키가 큰 박스형 뿐이다.\n웹 카탑 WEB CARTOP가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "body": "지금 팔리고 있는 미니밴은, 아무도 키가 큰 박스형 뿐이다.\n웹 카탑 WEB CARTOP가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "source": "웹 카탑 WEB CARTOP",
-      "sourceUrl": "https://www.webcartop.jp/2026/12/1907787",
-      "author": "자동차뉴스",
-      "publishedAt": "2026-12-30T08:10:37.000Z",
-      "thumbnail": "",
-      "images": "",
-      "embed": "https://www.webcartop.jp/2026/12/1907787",
-      "embedTitle": "미니밴에서도 도시에서 주차장 난민이 되지 않는 자동차 선택! 신차는 전멸이지만 「입주 OK의 중고 저전고 미니밴」 목표 5대",
-      "embedDescription": "지금 팔리고 있는 미니밴은, 아무도 키가 큰 박스형 뿐이다.\n웹 카탑 WEB CARTOP가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
-      "embedImage": "",
-      "embedLogo": "",
-      "embedSite": "웹 카탑 WEB CARTOP",
-      "embedProvider": "RSS",
-      "embedLang": "ja",
-      "views": "0",
-      "comments": "0",
-      "likes": "0",
-      "tags": "일본|해외소식",
-      "country": "일본",
-      "region": "일본",
-      "originalTitle": "",
-      "originalLanguage": "ja",
-      "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.261Z",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
       "collector": "해외자동차뉴스봇"
     },
     {
@@ -16020,7 +15636,391 @@
       "originalTitle": "",
       "originalLanguage": "es",
       "relatedCount": "0",
-      "collectedAt": "2026-12-31T22:56:42.250Z",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "985852504",
+      "category": "시승·리뷰",
+      "title": "【지프 나침반 신형 시승】 유럽 나이즈 된 주행과 센스, 지프의 옷을 입은 또 다른 자동차이다 ... 나카무라 타카히토",
+      "summary": "지프 '나침반'이라는 이름이 처음 세상에 나온 것은 2002년 디트로이트 쇼에서.\n당시는 어디까지나 컨셉카로서의 데뷔였다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "지프 '나침반'이라는 이름이 처음 세상에 나온 것은 2002년 디트로이트 쇼에서.\n당시는 어디까지나 컨셉카로서의 데뷔였다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "리스펀스 (Response.jp)",
+      "sourceUrl": "https://response.jp/article/2026/12/30/420878.html",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T08:00:03.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://response.jp/article/2026/12/30/420878.html",
+      "embedTitle": "【지프 나침반 신형 시승】 유럽 나이즈 된 주행과 센스, 지프의 옷을 입은 또 다른 자동차이다 ... 나카무라 타카히토",
+      "embedDescription": "지프 '나침반'이라는 이름이 처음 세상에 나온 것은 2002년 디트로이트 쇼에서.\n당시는 어디까지나 컨셉카로서의 데뷔였다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://response.jp/imgs/rss/2275078.jpg",
+      "embedLogo": "",
+      "embedSite": "리스펀스 (Response.jp)",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|시승·리뷰",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "953347618",
+      "category": "상용차",
+      "title": "테슬라, 11월 유럽 자동차 판매 1위… BMW와 기아, 격차 좁혀",
+      "summary": "테슬라 모델 Y가 11월 유럽 자동차 판매 1위(26,346대, 146% 증가)를 차지했으며, 이제 전기차가 신차 등록 대수의 3분의 1을 차지하고 있다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "테슬라 모델 Y가 11월 유럽 자동차 판매 1위(26,346대, 146% 증가)를 차지했으며, 이제 전기차가 신차 등록 대수의 3분의 1을 차지하고 있다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "모터16 Motor16",
+      "sourceUrl": "https://www.motor16.com/noticias/ventas-coches-europa-tesla-lidera-noviembre",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.motor16.com/noticias/ventas-coches-europa-tesla-lidera-noviembre",
+      "embedTitle": "테슬라, 11월 유럽 자동차 판매 1위… BMW와 기아, 격차 좁혀",
+      "embedDescription": "테슬라 모델 Y가 11월 유럽 자동차 판매 1위(26,346대, 146% 증가)를 차지했으며, 이제 전기차가 신차 등록 대수의 3분의 1을 차지하고 있다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://static.motor16.com/wp-content/uploads/2026/12/Tesla-Model-3-Model-Y-FSD-20.jpg",
+      "embedLogo": "",
+      "embedSite": "모터16 Motor16",
+      "embedProvider": "RSS",
+      "embedLang": "es",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "스페인|상용차|기아|테슬라|BMW",
+      "country": "스페인",
+      "region": "서/남유럽",
+      "originalTitle": "",
+      "originalLanguage": "es",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "976240824",
+      "category": "해외소식",
+      "title": "이 혼다 시빅은 닷지 챌린저처럼 생겼고, 수동 변속기를 장착했으며, 일본에서는 타입 R보다 비싸서 단 10명만이 살 수 있을 정도이다",
+      "summary": "미쓰오카는 자사의 시빅을 닷지 챌린저로 변신시킨 특별 한정판 모델을 출시했다.\n'미쓰오카 M55 RS 타입-B'라는 이름의 이 모델은 수동 변속기를 탑재했으며, 단 10대만 생산될 예정이다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "미쓰오카는 자사의 시빅을 닷지 챌린저로 변신시킨 특별 한정판 모델을 출시했다.\n'미쓰오카 M55 RS 타입-B'라는 이름의 이 모델은 수동 변속기를 탑재했으며, 단 10대만 생산될 예정이다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "탑기어 Top Gear",
+      "sourceUrl": "https://www.topgear.es/garaje/este-honda-civic-parece-un-dodge-challenger-tiene-cambio-manual-cuesta-mas-que-un-type-r-japon-solo-10-personas-pueden-comprarlo_7078695_0.html",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.topgear.es/garaje/este-honda-civic-parece-un-dodge-challenger-tiene-cambio-manual-cuesta-mas-que-un-type-r-japon-solo-10-personas-pueden-comprarlo_7078695_0.html",
+      "embedTitle": "이 혼다 시빅은 닷지 챌린저처럼 생겼고, 수동 변속기를 장착했으며, 일본에서는 타입 R보다 비싸서 단 10명만이 살 수 있을 정도이다",
+      "embedDescription": "미쓰오카는 자사의 시빅을 닷지 챌린저로 변신시킨 특별 한정판 모델을 출시했다.\n'미쓰오카 M55 RS 타입-B'라는 이름의 이 모델은 수동 변속기를 탑재했으며, 단 10대만 생산될 예정이다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://imagenes.topgear.es/files/image_1920_1080/uploads/imagenes/2026/12/29/6b3398b8bbffc4-54001958.jpeg",
+      "embedLogo": "",
+      "embedSite": "탑기어 Top Gear",
+      "embedProvider": "RSS",
+      "embedLang": "es",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "스페인|해외소식|혼다",
+      "country": "스페인",
+      "region": "서/남유럽",
+      "originalTitle": "",
+      "originalLanguage": "es",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.291Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "971349193",
+      "category": "전기차·하이브리드",
+      "title": "해당 포드 쿠가 소유주들에게 연락을 부탁드린다",
+      "summary": "소비자협회(Consumentenbond)와 소비자클레임(ConsumentenClaim)은 배터리 문제로 어려움을 겪고 있는 포드 쿠가 플러그인 하이브리드 차량 소유주 및 개인 리스 운전자들에게 신…\n오토위크 AutoWeek가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "소비자협회(Consumentenbond)와 소비자클레임(ConsumentenClaim)은 배터리 문제로 어려움을 겪고 있는 포드 쿠가 플러그인 하이브리드 차량 소유주 및 개인 리스 운전자들에게 신…\n오토위크 AutoWeek가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "오토위크 AutoWeek",
+      "sourceUrl": "https://www.autoweek.nl/autonieuws/artikel/gedupeerde-ford-kuga-eigenaren-opgeroepen-zich-te-melden",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T07:54:12.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.autoweek.nl/autonieuws/artikel/gedupeerde-ford-kuga-eigenaren-opgeroepen-zich-te-melden",
+      "embedTitle": "해당 포드 쿠가 소유주들에게 연락을 부탁드린다",
+      "embedDescription": "소비자협회(Consumentenbond)와 소비자클레임(ConsumentenClaim)은 배터리 문제로 어려움을 겪고 있는 포드 쿠가 플러그인 하이브리드 차량 소유주 및 개인 리스 운전자들에게 신…\n오토위크 AutoWeek가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://images.autoweek.nl/259525176/width/800/259525176",
+      "embedLogo": "",
+      "embedSite": "오토위크 AutoWeek",
+      "embedProvider": "RSS",
+      "embedLang": "nl",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "네덜란드|전기차·하이브리드|포드",
+      "country": "네덜란드",
+      "region": "서/남유럽",
+      "originalTitle": "",
+      "originalLanguage": "nl",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.280Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "968699418",
+      "category": "해외소식",
+      "title": "마르크 마르케스가 MotoGP 은퇴를 확정하며 현재의 일정으로는 경기가 단축될 것이라고 경고했다",
+      "summary": "마르크 마르케스가 MotoGP 은퇴를 확정하며 프로모터에게 44경기 일정이 선수들의 선수 생활을 단축시킨다고 경고했다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "마르크 마르케스가 MotoGP 은퇴를 확정하며 프로모터에게 44경기 일정이 선수들의 선수 생활을 단축시킨다고 경고했다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "모터16 Motor16",
+      "sourceUrl": "https://www.motor16.com/las-ultimas-noticias/marc-marquez-retirada-motogp-2",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T07:50:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.motor16.com/las-ultimas-noticias/marc-marquez-retirada-motogp-2",
+      "embedTitle": "마르크 마르케스가 MotoGP 은퇴를 확정하며 현재의 일정으로는 경기가 단축될 것이라고 경고했다",
+      "embedDescription": "마르크 마르케스가 MotoGP 은퇴를 확정하며 프로모터에게 44경기 일정이 선수들의 선수 생활을 단축시킨다고 경고했다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://static.motor16.com/wp-content/uploads/2026/12/MARC-MARQUEZ-BMW-M2-xDrive4.jpg",
+      "embedLogo": "",
+      "embedSite": "모터16 Motor16",
+      "embedProvider": "RSS",
+      "embedLang": "es",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "스페인|해외소식",
+      "country": "스페인",
+      "region": "서/남유럽",
+      "originalTitle": "",
+      "originalLanguage": "es",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "937042118",
+      "category": "상용차",
+      "title": "80년대 마더보드, USB-C 전원 – 코모도어 64가 노트북으로 변신한다",
+      "summary": "작년에 출시된 노트북에는 라즈베리 파이가 탑재되었지만, 차기 버전은 실제 코모도어 64를 기반으로 제작될 예정이다.\n테키니칸 마일마 Tekniikan Maailma가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "작년에 출시된 노트북에는 라즈베리 파이가 탑재되었지만, 차기 버전은 실제 코모도어 64를 기반으로 제작될 예정이다.\n테키니칸 마일마 Tekniikan Maailma가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "테키니칸 마일마 Tekniikan Maailma",
+      "sourceUrl": "https://tekniikanmaailma.fi/80-luvun-emolevy-usb-c-virta-commodore-64sta-on-tulossa-kannettava",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T07:42:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://tekniikanmaailma.fi/80-luvun-emolevy-usb-c-virta-commodore-64sta-on-tulossa-kannettava",
+      "embedTitle": "80년대 마더보드, USB-C 전원 – 코모도어 64가 노트북으로 변신한다",
+      "embedDescription": "작년에 출시된 노트북에는 라즈베리 파이가 탑재되었지만, 차기 버전은 실제 코모도어 64를 기반으로 제작될 예정이다.\n테키니칸 마일마 Tekniikan Maailma가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://tekniikanmaailma.fi/wp-content/uploads/2026/12/Screenshot-from-2026-12-28-19-05-00.webp",
+      "embedLogo": "",
+      "embedSite": "테키니칸 마일마 Tekniikan Maailma",
+      "embedProvider": "RSS",
+      "embedLang": "fi",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "핀란드|상용차",
+      "country": "핀란드",
+      "region": "북유럽",
+      "originalTitle": "",
+      "originalLanguage": "fi",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.304Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "973639503",
+      "category": "해외소식",
+      "title": "테슬라 사이버캡 가격: 29,990달러, 월 할부금, 그리고 운전할 줄 모르는 고객",
+      "summary": "테슬라는 사이버캡을 29,990달러에 판매하지만, 월 299달러의 이용료, 지오펜싱 기능, 그리고 미국 도로교통안전국(NHTSA)의 조사로 인해 실제 비용은 더욱 커졌다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "테슬라는 사이버캡을 29,990달러에 판매하지만, 월 299달러의 이용료, 지오펜싱 기능, 그리고 미국 도로교통안전국(NHTSA)의 조사로 인해 실제 비용은 더욱 커졌다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "모터16 Motor16",
+      "sourceUrl": "https://www.motor16.com/las-ultimas-noticias/tesla-cybercab-precio-29990-dolares",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T07:40:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.motor16.com/las-ultimas-noticias/tesla-cybercab-precio-29990-dolares",
+      "embedTitle": "테슬라 사이버캡 가격: 29,990달러, 월 할부금, 그리고 운전할 줄 모르는 고객",
+      "embedDescription": "테슬라는 사이버캡을 29,990달러에 판매하지만, 월 299달러의 이용료, 지오펜싱 기능, 그리고 미국 도로교통안전국(NHTSA)의 조사로 인해 실제 비용은 더욱 커졌다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://static.motor16.com/wp-content/uploads/2026/11/2026-tesla-cybercab-precio-usa.webp",
+      "embedLogo": "",
+      "embedSite": "모터16 Motor16",
+      "embedProvider": "RSS",
+      "embedLang": "es",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "스페인|해외소식|테슬라",
+      "country": "스페인",
+      "region": "서/남유럽",
+      "originalTitle": "",
+      "originalLanguage": "es",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "960494508",
+      "category": "모터스포츠",
+      "title": "페르난도 알론소가 애스턴 마틴과 함께 2027년 다카르 랠리에 복귀한다. 콕스가 그의 랠리 레이드 도전을 후원한다",
+      "summary": "페르난도 알론소가 애스턴 마틴과 콕스의 후원을 받아 2027 다카르 랠리에 복귀한다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "페르난도 알론소가 애스턴 마틴과 콕스의 후원을 받아 2027 다카르 랠리에 복귀한다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "모터16 Motor16",
+      "sourceUrl": "https://www.motor16.com/las-ultimas-noticias/fernando-alonso-dakar-2027",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T07:30:00.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.motor16.com/las-ultimas-noticias/fernando-alonso-dakar-2027",
+      "embedTitle": "페르난도 알론소가 애스턴 마틴과 함께 2027년 다카르 랠리에 복귀한다. 콕스가 그의 랠리 레이드 도전을 후원한다",
+      "embedDescription": "페르난도 알론소가 애스턴 마틴과 콕스의 후원을 받아 2027 다카르 랠리에 복귀한다.\n모터16 Motor16가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://static.motor16.com/wp-content/uploads/2026/12/aston-martin-dreadnought-dakar-alonso.jpg",
+      "embedLogo": "",
+      "embedSite": "모터16 Motor16",
+      "embedProvider": "RSS",
+      "embedLang": "es",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "스페인|모터스포츠|니오",
+      "country": "스페인",
+      "region": "서/남유럽",
+      "originalTitle": "",
+      "originalLanguage": "es",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.287Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "987989614",
+      "category": "해외소식",
+      "title": "신형 기아 스포티지가 내년에 출시될 가능성이 있을까?",
+      "summary": "내부 소식통에 따르면 현재 판매 중인 5세대 기아 스포티지가 곧 단종될 예정이라고 한다.\n오토네비게이터가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "내부 소식통에 따르면 현재 판매 중인 5세대 기아 스포티지가 곧 단종될 예정이라고 한다.\n오토네비게이터가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "오토네비게이터",
+      "sourceUrl": "https://www.autonavigator.hu/autosvilag_hirei/mar-jovore-erkezhet-az-uj-kia-sportage",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T07:25:38.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://www.autonavigator.hu/autosvilag_hirei/mar-jovore-erkezhet-az-uj-kia-sportage",
+      "embedTitle": "신형 기아 스포티지가 내년에 출시될 가능성이 있을까?",
+      "embedDescription": "내부 소식통에 따르면 현재 판매 중인 5세대 기아 스포티지가 곧 단종될 예정이라고 한다.\n오토네비게이터가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://www.autonavigator.hu/wp-content/uploads/2026/12/kesz-7-2-2048x1152-1.webp",
+      "embedLogo": "",
+      "embedSite": "오토네비게이터",
+      "embedProvider": "RSS",
+      "embedLang": "hu",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "헝가리|해외소식|기아",
+      "country": "헝가리",
+      "region": "동유럽",
+      "originalTitle": "",
+      "originalLanguage": "hu",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.306Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "1001316741",
+      "category": "신차",
+      "title": "신규 개통 도로도 다수 수록, 컴팩트한 5 인치 휴대용 내비게이션 「NV-A011I」발매",
+      "summary": "자동차용품·오토바이용품 브랜드의 MAXWIN(맥스윈)은, 2027년판 지도를 탑재한 5인치 휴대용 내비게이션 「NV-A011I」의 판매를 개시했다.\n리스펀스 (Response.jp)가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "자동차용품·오토바이용품 브랜드의 MAXWIN(맥스윈)은, 2027년판 지도를 탑재한 5인치 휴대용 내비게이션 「NV-A011I」의 판매를 개시했다.\n리스펀스 (Response.jp)가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "리스펀스 (Response.jp)",
+      "sourceUrl": "https://response.jp/article/2026/12/30/420877.html",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T07:00:03.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://response.jp/article/2026/12/30/420877.html",
+      "embedTitle": "신규 개통 도로도 다수 수록, 컴팩트한 5 인치 휴대용 내비게이션 「NV-A011I」발매",
+      "embedDescription": "자동차용품·오토바이용품 브랜드의 MAXWIN(맥스윈)은, 2027년판 지도를 탑재한 5인치 휴대용 내비게이션 「NV-A011I」의 판매를 개시했다.\n리스펀스 (Response.jp)가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://response.jp/imgs/rss/2274433.jpg",
+      "embedLogo": "",
+      "embedSite": "리스펀스 (Response.jp)",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|신차",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "973744754",
+      "category": "전기차·하이브리드",
+      "title": "「NA의 3.4리터 6기통 사운드를 재현!?」0-100km/h가속 3초 미만. 가상 7단을 실은 최신 EV【포르쉐 718 박스터】에 걸친 개발진의 조건",
+      "summary": "전동 포르쉐에는 이미 4 문 Taycan이있다.\n그럼, 오픈 모델로서 사랑받아 온 박스터가 엔진을 내려도 승차감은 남는 것인가.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "전동 포르쉐에는 이미 4 문 Taycan이있다.\n그럼, 오픈 모델로서 사랑받아 온 박스터가 엔진을 내려도 승차감은 남는 것인가.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "모터매거진",
+      "sourceUrl": "https://web.motormagazine.co.jp/_ct/17882013",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T06:34:11.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://web.motormagazine.co.jp/_ct/17882013",
+      "embedTitle": "「NA의 3.4리터 6기통 사운드를 재현!?」0-100km/h가속 3초 미만. 가상 7단을 실은 최신 EV【포르쉐 718 박스터】에 걸친 개발진의 조건",
+      "embedDescription": "전동 포르쉐에는 이미 4 문 Taycan이있다.\n그럼, 오픈 모델로서 사랑받아 온 박스터가 엔진을 내려도 승차감은 남는 것인가.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://d1uzk9o9cg136f.cloudfront.net/f/16783018/rc/2026/12/12/58d4bfe987a1dcb59a0e473d9e32a2a6ce09a07b_normal.jpg?pr=web-motormagazine",
+      "embedLogo": "",
+      "embedSite": "모터매거진",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|전기차·하이브리드",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.295Z",
+      "collector": "해외자동차뉴스봇"
+    },
+    {
+      "id": "931901861",
+      "category": "산업·정책",
+      "title": "약 5분에 설영, 도요타 「RAV4」60계 전용 「2색 LED 첨부 사이드 텐트」발매, 14만 8000엔부터",
+      "summary": "카용품 브랜드·CRAFT WORKS(크래프트 워크스)는, 도요타 「RAV4」60계 전용의 「2색 LED 첨부 사이드 텐트」의 예약 판매를 개시했다.\n리스펀스 (Response.jp)가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "body": "카용품 브랜드·CRAFT WORKS(크래프트 워크스)는, 도요타 「RAV4」60계 전용의 「2색 LED 첨부 사이드 텐트」의 예약 판매를 개시했다.\n리스펀스 (Response.jp)가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "source": "리스펀스 (Response.jp)",
+      "sourceUrl": "https://response.jp/article/2026/12/30/420876.html",
+      "author": "자동차뉴스",
+      "publishedAt": "2026-12-30T06:00:03.000Z",
+      "thumbnail": "",
+      "images": "",
+      "embed": "https://response.jp/article/2026/12/30/420876.html",
+      "embedTitle": "약 5분에 설영, 도요타 「RAV4」60계 전용 「2색 LED 첨부 사이드 텐트」발매, 14만 8000엔부터",
+      "embedDescription": "카용품 브랜드·CRAFT WORKS(크래프트 워크스)는, 도요타 「RAV4」60계 전용의 「2색 LED 첨부 사이드 텐트」의 예약 판매를 개시했다.\n리스펀스 (Response.jp)가 제공한 기사 내용을 요약했습니다.\n세부 내용은 연결된 원문 기사에서 확인할 수 있습니다.",
+      "embedImage": "https://response.jp/imgs/rss/2274328.jpg",
+      "embedLogo": "",
+      "embedSite": "리스펀스 (Response.jp)",
+      "embedProvider": "RSS",
+      "embedLang": "ja",
+      "views": "0",
+      "comments": "0",
+      "likes": "0",
+      "tags": "일본|산업·정책",
+      "country": "일본",
+      "region": "일본",
+      "originalTitle": "",
+      "originalLanguage": "ja",
+      "relatedCount": "0",
+      "collectedAt": "2027-01-01T03:36:42.294Z",
       "collector": "해외자동차뉴스봇"
     }
   ]
